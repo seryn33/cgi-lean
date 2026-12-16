@@ -1,0 +1,25 @@
+# Lot 22, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, chapeau de liste en contexte (heuristique v14.1), types masqués, ancrage rangs 0/5/9
+0 95 / 95 B / 95 B: PR EF OB PR EF PR PR OB OB OB
+10 95 B / 95 D / 95 ter: OB DL PR PR EF PR CD CD DF DF
+20 95 ter / 95 ter / 95 ter: CD PR OB OB OB OB DL DL PR SA
+30 95 ter / 96 C / 96 F: PR PR OB OB OB OB OB OB OB EF
+40 96 F / 96 F quater / 96 F ter: DF DF DF EF EF EF EF EF DF DF
+50 96 F ter / 96 G / 96 I bis: DF DF EF OB OB OB OB OB OB OB
+60 96 I bis / 96 M / 96 N: OB OB PR OB DL OB DL OB PR OB
+70 96 N / 96 P / 96 P: OB EF PR CD CD CD CD CD OB CD
+80 97 bis / 98 A / 98 C: DF PR DF DF DF DF DF DF CD DF
+90 98 C / 01 / 01 quater: DF PR EF OB OB PR DF DF DF OB
+100 01 ter / 02 / 06: CD AS OB DL DF DF DF DF DF CD
+110 06 / 12 / 121 K ter: CD AS PR OB OB PR DF PR PR PR
+120 121 K ter / 121 KB / 121 KD: PR EF EF CD PR PR CD PR OB PR
+130 121 KE / 121 KG / 121 KK: OB DL PR PR PR PR EF EF DL OB
+140 121 KK / 121 KL bis / 121 KM: OB OB OB PR OB DL PR OB OB TX
+150 121 KM / 121 Z quinquies / 121 quinquies DB quater: TX PR PR PR EX PR PR PR OB EX
+160 121 quinquies DB quinquies / 121 quinquies DB quinquies / 121 quinquies DB sexies: CD CD CD CD CD CD AS DF CD CD
+170 121 quinquies DB sexies / 121 quinquies DB sexies / 121 quinquies DD: CD CD AS CD CD CD CD PR PR PR
+180 121 quinquies DD / 121 quinquies DF / 124: PR PR PR PR PR PR PR OB DL OB
+190 124 / 126 F / 128: OB DF EF CD DF EX PR PR PR PR
+200 128 / 128 / 129: OB SA PR PR PR OB OB PR PR OB
+210 129 / 13 / 130: PR PR PR PR OB PR PR EF OB OB
+220 130 / 131 / 131 A: DL PR DF SA PR OB PR PR AS EF
+230 131 A / 139 / 14: OB OB PR PR PR AS DL PR PR PR

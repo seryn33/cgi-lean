@@ -1,0 +1,25 @@
+# Lot 67, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 44 quindecies A@La date de reprise constituant le / 44 quindecies A@Le nombre de communes dont le / 44 quindecies A@F. - Le classement des communes: DL EF PR RV PR PR EF CD CD CD
+10 44 quindecies A@Par dérogation, le classement en zone / 44 quindecies A@B. - Pour bénéficier des exonérations / 44 quindecies A@Au-delà de 25 %, les bénéfices: EX EF AS RV DF CD CD CD CD AS
+20 44 quindecies A@Les exonérations prévues au I du / 44 quindecies A@- Lorsqu'elle répond aux conditions requises / 44 quindecies A@X. - Les exonérations prévues au: EF EF EF DF EF EF CD CD DL DL
+30 44 quindecies A@- Le contribuable qui cesse volontairement / 44 septdecies@4° Au moins 30 % de / 44 septdecies@-Pour bénéficier de l'exonération mentionnée au: SA DF DF EX CD CD CD AS RV CD
+40 44 septdecies@Lorsqu'une entreprise exerce une activité non / 44 septdecies@-Lorsqu'il répond aux conditions requises pour / 44 sexdecies@4° 70 % de la population: CD CD CD CD DF EF CD CD EF CD
+50 44 sexdecies@Le classement des communes en bassin / 44 sexdecies@Le capital d'une société nouvellement créée / 44 sexdecies@Les salariés employés à temps partiel: RV RV EF AS CD DF CD CD DF AS
+60 44 sexdecies@-Lorsqu'elle répond aux conditions requises pour / 44 sexies@Au-delà de 15 %, les bénéfices / 44 sexies@Pour l'application du premier alinéa, le: EF CD AS CD EF AS EF DL CD DF
+70 44 sexies@a-un associé exerce en droit ou / 44 sexies-0 A@1° elle est une petite ou / 44 sexies-0 A@Les conditions dans lesquelles est organisée: CD EF DF CD DF CD AS CD CD CD
+80 44 sexies-0 A@Ce décret définit notamment la nature / 44 sexies-0 A@5° elle n'est pas créée dans / 44 sexies A@La durée totale d'application de l'abattement: RV CD CD CD CD CD EX CD FG DL
+90 44 sexies A@– Le bénéfice de l'exonération prévue / 44 terdecies@L'exonération ne s'applique pas aux contribuables / 44 terdecies@Lorsque le contribuable n'exerce pas l'ensemble: CD EF CD EF EF EF AS AS AS AS
+100 44 terdecies@Par exception au sixième alinéa, le / 44 terdecies@– Lorsque le contribuable mentionné au / 441@Il ne peut plus établir de: EX EF CD CD DL AS EF RV EX OB
+110 455@Le conducteur d'un chargement dont le / 458@6° Dans les mêmes conditions que / 50-0@Le résultat imposable, avant prise en: OB OB DL EX EX EX EX CD CD AS
+120 50-0@Ces abattements ne peuvent être inférieurs / 50-0@Cette option doit être exercée dans / 50-0@Les entreprises qui n'ont pas exercé: AS RT AS AS EF DL DL DL DL OB
+130 500@Nul ne peut faire une déclaration / 53 A@Sous réserve des dispositions de l'article / 54@Les contribuables mentionnés à l'article 53: OB CD OB RV RD OB RV RV EF OB
+140 54@Si la comptabilité est tenue en / 54 quater@(1) Pour les renseignements que doit / 54 sexies@Les sociétés débitrices des intérêts versés: OB OB OB OB OB NR RV OB OB OB
+150 54 sexies@Le non-respect de l'obligation fixée au / 568@Le droit de licence est exigible / 57@Lorsque la méthode de détermination des: FG OB PR PR RV FG OB EF AS DF
+160 575 D@Dans des conditions et à partir / 575 E@Les unités de conditionnement doivent être / 6@le rattachement peut être demandé, au: OB FG AS AS AS OB RD RD EF DL
+170 6@3° Le rattachement au foyer fiscal / 60@Le bénéfice des sociétés visées à / 62@Le montant imposable des rémunérations visées: CD RD RD EF EF RT RT RD RD AS
+180 63@Sont considérés comme bénéfices de l'exploitation / 63@Sont également considérés comme bénéfices de / 635-0 A@L'enregistrement des cessions mentionnées à l'article: AS AS AS AS CD AS DL DL DL CD
+190 635 A@a) dans le délai d'un mois / 638 A@A défaut d'acte les constatant, la / 64 bis@Cet abattement ne peut être inférieur: DL DL DL DL RV OB RV AS AS AS
+200 64 bis@En cas de création d'activité, le / 640@A défaut d'actes, les mutations de / 642@– de six mois à compter: AS AS AS OB DL DL DL DL DL DL
+210 642@Toutefois, en ce qui concerne la / 647@- La formalité fusionnée doit être / 649@Les dispositions applicables aux immeubles situés: DL DL DL DL OB DL DL EF DL RV
+220 650@Les notaires ne peuvent faire enregistrer / 655@Les testaments faits en pays étrangers / 658@- Le paiement au comptant des: OB OB OB PR PR OB OB PR EX RV
+230 660@Le refus est constaté sur le / 668 ter@Lors de la transmission de ces / 670@Lorsqu'un acte renferme deux dispositions tarifées: PR EF EF FG FG FG AS AS AS AS

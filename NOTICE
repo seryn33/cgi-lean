@@ -1,0 +1,19 @@
+CGI Lean
+Copyright (c) 2026 Prompt ID (Samuel De Queiroz), https://prompt-id.com
+
+Contient des informations issues de la base LEGI de la DILA, Licence Ouverte 2.0
+Dernière mise à jour des données LEGI le 13/12/2026 à 21:27:49, selon le nom
+de la dernière archive de la Direction de l'information légale et administrative.
+Source https://echanges.dila.gouv.fr/OPENDATA/LEGI/
+Licence https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+
+Le code Lean, les scripts et les outils du projet relèvent de LICENSE.
+Les annotations, classements, registres de défauts et résultats de calcul
+produits par le projet relèvent de LICENSE-DATA. Pour les citer, indiquer
+CGI Lean, Prompt ID (Samuel De Queiroz), la version et la date des données.
+
+Les textes et extraits officiels conservent leur régime de réutilisation.
+Les matériaux historiques utilisent aussi les textes de la base JORF
+de la DILA (Licence Ouverte 2.0, archive du 08/11/2026) et des textes LEGI
+repris via https://github.com/lexifina/france-law au 07/12/2026
+(révision e43e5b33f9d3638ffda7dcc7122568e08dda2655).

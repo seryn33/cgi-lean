@@ -1,0 +1,8 @@
+Contrôle aveugle v13 : 60 règles du CGI et de ses annexes, ordre mélangé, sans aucun type.
+Lire GUIDE_v2_v3_v4_v5.txt (guide v2, précisions v3, v4, v4.1 et v5), puis typer chaque ligne de pages_p00.txt à pages_p02.txt (format « rang|article|citation »).
+Le texte entre crochets « [chapeau de liste : …] » et « [alinéa précédent : …] » est du contexte, seule la suite est à typer.
+Écrire etiquettes_lecteur.txt : 6 lignes « 0: XX XX … » (10 codes), « 10: … », … « 50: … ».
+Codes : TX taux, EX exonération, AS assiette, RD redevable, FG fait générateur, OB obligation, DL délai, PR procédure, SA sanction, DF définition,
+RV renvoi, RT renvoi à un autre texte, CD condition, EF effet, NR pas de règle.
+Ambiguïté réelle après application du guide : « XX~YY », XX étant le choix principal. Une seule étiquette principale par règle.
+Ne rien consulter d'autre que ce dossier (en particulier aucun fichier data/rules_reading_direct_*, work_l4v9/*_labels.txt, work_l4v11/*, work_l4v13/*, work_l4v13/relabels_v13.txt, work_l4v13/reste_08_11.txt ni la correspondance).

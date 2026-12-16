@@ -1,0 +1,25 @@
+# Lot 73, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 50-0 H@4° La déclaration préalable de profession / 50-0 J@Les pertes accidentelles doivent être signalées / 50-0 L@L'exonération est calculée et appliquée par: OB OB OB OB AS OB CD EX EX AS
+10 50-0 L@Pour les vins mousseux élaborés selon / 50-0 M@L'opérateur qui souhaite bénéficier de cette / 50-0 O@I. – Par dérogation aux taux: TX TX AS TX TX DL DL TX DL EF
+20 50-0 O@Dans ce cas, il soumet à / 50-0 O@Ce taux est reconduit pour l'exercice / 50-00 A@Pour l'application des dispositions du a: OB OB PR PR PR DL EF PR OB EX
+30 50-00 A@Dans ce cas, chacun des comptes / 50-00 C@En application de l'article 286 I / 50-00 D@Le système informatique doit être pourvu: OB OB DF OB PR OB OB OB OB OB
+40 50-00 D@Ce numéro et cette date doivent / 50-00 D@Toutes les opérations gérées par le / 50-00 G@A défaut d'opération de production, de: OB OB OB OB OB OB OB OB CD OB
+50 50-00 G@1° La déclaration récapitulative mensuelle comporte, / 50-00 G@2° Deux cases et une colonne / 50-00 G@Ce relevé est transmis par l'entrepositaire: OB OB OB OB OB OB OB PR PR PR
+60 50-00 G@Un exemplaire de chaque document d'accompagnement / 50-00 I@La déclaration comporte en outre une / 50-00 J@Cette déclaration est transmise au service: OB OB PR OB OB OB OB OB OB PR
+70 50-00 J@La déclaration est conforme aux modèles / 50 D@En ce qui concerne les appareils / 50 bis@S'il s'agit de cautionnement personnel la: PR OB OB OB PR OB OB OB OB OB
+80 50 decies@L'exonération de la taxe sur la / 50 duodecies@Mastic de vitrier, ciments de résine / 50 duodecies@Tous produits de cette position destinés: EF CD CD EX EX EX EX EX EX EX
+90 50 duodecies@Bois bruts, même écorcés, désaubiérés ou / 50 duodecies@Papiers et cartons goudronnés, bitumés ou / 50 duodecies@Verre coulé ou laminé, non travaillé: EX EX EX EX EX EX EX EX EX EX
+100 50 duodecies@Verre étiré ou soufflé, en feuilles, / 50 duodecies@Produits de ces positions uniquement destinés / 50 duodecies@Tubes, tuyaux et accessoires de tuyauterie: EX EX EX EX EX EX EX EX EX EX
+110 50 duodecies@Toiles et tissus, grillages, treillis, y / 50 duodecies@Chaudières à vapeur (générateurs de vapeur) / 50 duodecies@Chauffe eau non électrique, à chauffage: EX EX EX EX EX EX EX EX EX EX
+120 50 duodecies@Appareils de distillation ou de rectification. / 50 duodecies@Autres appareils et instruments de pesage / 50 duodecies@Machines automatiques de traitement de l'information,: EX EX EX EX EX EX EX EX EX EX
+130 50 duodecies@Machines et appareils mécaniques ayant une / 50 duodecies@Groupe électrogène et convertisseurs rotatifs électriques. / 50 duodecies@Appareils de radiodétection et de radiosondage: EX EX EX EX EX EX EX EX EX EX
+140 50 duodecies@Parties reconnaissables comme étant exclusivement ou / 50 duodecies@Carrosseries des véhicules automobiles des nos / 50 duodecies@Balances sensibles à un poids de: EX EX EX EX EX EX EX EX EX EX
+150 50 duodecies@Densimètres, aéromètres, pèse-liquides et instruments flottants / 50 duodecies A@La liste des matériels agricoles visée / 50 duodecies A bis@1° Pour les redevables de la: EX EX EX EX EX TX TX CD OB DL
+160 50 duodecies A bis@2° Pour les redevables de la / 50 octies@Pour l'application de la taxe sur / 50 octies@Pour les personnes de moins de: DL DL EX EX EX EX EX EX TX TX
+170 50 octies@La franchise ne s'applique que lorsque / 50 octies@Les franchises visées aux a, b / 50 octies@11° Les animaux de laboratoire et: CD TX TX AS AS EF DF EF TX EF
+180 50 octies@Les biens adressés à titre gratuit / 50 octies A@– L'exonération est applicable aux pièces / 50 quaterdecies-0 A@Le tarif majoré de la redevance: EF EF EF CD EX EF CD EF TX TX
+190 50 quaterdecies-0 A@Le montant maximum perçu par lot / 50 sexies B@I. – Toute entrée sur les / 50 sexies B@Si les billets comportent des mentions: TX RT DF DF EF OB RT OB OB OB
+200 50 sexies B@Les billets provenant d'un carnet à / 50 sexies C@Les carnets afférents à chaque représentation / 50 sexies E@Si, après la délivrance d'un billet: OB OB OB OB OB OB EF OB OB OB
+210 50 sexies F@I. - Les fabricants, importateurs ou / 50 sexies G@Les agents des impôts ont accès / 50 sexies I@I. – Tout utilisateur d'un système: OB OB DL DF OB PR OB OB OB RT
+220 50 sexies I@– Les utilisateurs susmentionnés déclarent à / 50 sexies K@Pour chaque assujetti qu'il représente, l'intermédiaire / 50 sexies M@b) les adresses physique et postale: OB OB OB OB OB OB PR OB PR OB
+230 50 terdecies@Le tarif de la redevance sanitaire / 50 undecies@Articles en bois pour la table / 50 undecies@Tissus de fibres artificielles discontinues.: TX TX EX EX EX EX EX EX EX EX

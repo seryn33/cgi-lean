@@ -1,0 +1,17 @@
+Guide de lecture L4 (Modèle de langage, 08/12/2026), fixé avant la lecture règle par règle et avant le nouvel échantillon à l'aveugle.
+Le type d'une règle est la fonction de sa proposition principale (ce que la phrase prescrit), pas celle d'une subordonnée
+(« lorsque », « sous réserve », « si ») ni d'un mot isolé (un pourcentage cité dans une condition ne fait pas un taux).
+taux : fixe un taux, un tarif, un montant, un plafond, un barème, une limite chiffrée.
+exoneration : exonère, exclut du champ, prévoit un abattement, une réduction de base ou un dégrèvement.
+assiette : détermine la base, ce qui est imposable ou compris, l'évaluation, le mode de calcul de la base ou du résultat.
+redevable : désigne la personne qui doit l'impôt.
+fait_generateur : fixe le fait générateur ou l'exigibilité.
+obligation : impose un devoir à une personne (déclarer, tenir, conserver, payer, joindre, déposer).
+delai : fixe principalement un délai, une durée, une date limite ou une période.
+procedure : établissement, lieu, recouvrement, contrôle, contentieux, décisions et actes de l'administration.
+sanction : amende, majoration, pénalité, reprise d'un avantage.
+definition : définit un terme ou le contenu d'une notion (« s'entend », « sont considérés », « comprend »).
+renvoi : délègue à un décret, un arrêté ou une autorité.
+renvoi_texte : déclare applicables ou régissantes d'autres dispositions sans autre contenu.
+condition : la phrase a pour objet principal de poser les conditions d'un régime (« est subordonné à », « doivent remplir »).
+effet : accorde un avantage, ouvre un droit ou une faculté (« peut », option), rend un régime applicable, institue un impôt.

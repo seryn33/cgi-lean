@@ -1,0 +1,359 @@
+01-176	AS	L'encours des crédits est pondéré pour calculer la provision.
+02-47	AS	La majoration est régularisée en pondérant les tranches par un rapport de rémunérations.
+02-101	AS	Le décompte écarte les participations dont des tiers supportent le risque.
+R820	AS	Le coefficient de déduction est ramené à l'unité pour la régularisation.
+04-8	AS	La liste précise les ressources versées à retenir dans le montant.
+R1986	AS	Le chapeau neutre ouvre le calcul de l'effectif de l'entreprise.
+06-147	AS	Le chapeau introduit les éléments de calcul de la rémunération conventionnelle.
+06-229	AS	Les intervalles répartissent les locaux selon le loyer moyen pour leur évaluation.
+06-230	AS	Les intervalles répartissent les locaux selon le loyer moyen pour leur évaluation.
+06-231	AS	Les intervalles répartissent les locaux selon le loyer moyen pour leur évaluation.
+06-232	AS	Les intervalles répartissent les locaux selon le loyer moyen pour leur évaluation.
+06-233	AS	Les intervalles répartissent les locaux selon le loyer moyen pour leur évaluation.
+06-234	AS	Les intervalles répartissent les locaux selon le loyer moyen pour leur évaluation.
+06-235	AS	Les intervalles répartissent les locaux selon le loyer moyen pour leur évaluation.
+06-236	AS	Les intervalles répartissent les locaux selon le loyer moyen pour leur évaluation.
+06-237	AS	Les intervalles répartissent les locaux selon le loyer moyen pour leur évaluation.
+06-238	AS	Le classement des locaux selon le loyer détermine les secteurs d'évaluation.
+07-3	AS	Le classement des locaux selon le loyer détermine les secteurs d'évaluation.
+08-54	AS	La période de douze mois délimite les distributions retenues pour la liquidation.
+08-173	AS	La citation fixe la date de mesure de la participation pour tester le seuil.
+08-216	AS	La valeur réelle des titres est évaluée à partir de leur entrée ou sortie d'actif.
+08-218	AS	La valeur réelle des titres est évaluée à partir de leur entrée ou sortie d'actif.
+11-60	AS	Le loyer de référence est évalué par tous moyens.
+R5038	AS	La puissance hydraulique intervient dans la répartition des valeurs locatives.
+R5149	AS	Le montant de l'investissement exclut les locations et inclut le crédit-bail.
+R5185	AS	Les surfaces non pondérées sont retenues pour l'évaluation.
+17-91	AS	Le coût de construction sert de base au calcul de la fraction.
+R8172	AS	La base bénéficiaire exclut les fractions distribuées ou couvertes par des crédits.
+18-143	AS	La liste énumère les postes de dépenses retenus pour le crédit d'impôt.
+R8301	AS	L'impôt de référence est évalué avant imputation des réductions et crédits.
+18-170	AS	La liste énumère les postes de dépenses retenus pour le crédit d'impôt.
+R8458	AS	Le crédit est imputé selon un ordre précisé par rapport aux autres crédits.
+R8480	AS	Le crédit est imputé selon un ordre précisé par rapport aux autres crédits.
+19-178	AS	Le calcul de la limite exclut provisoirement les sommes non réinvesties.
+R9182	AS	Le facteur d'actualisation est calculé à partir d'une moyenne de taux.
+R9217	AS	Le facteur d'actualisation est calculé à partir d'une moyenne de taux.
+20-208	AS	La disposition exclut l'imputation de l'avantage sur l'impôt de reprise.
+R9267	AS	Une fraction du coût de construction est retenue.
+20-233	AS	La disposition exclut l'imputation de l'avantage sur l'impôt de reprise.
+21-32	AS	La disposition exclut l'imputation de l'avantage sur l'impôt de reprise.
+21-217	AS	Le prix est augmenté d'un montant par pièce supplémentaire.
+R11391	TX	Les appareils complètent la liste des équipements soumis au taux réduit de TVA.
+72-14	AS	La disposition impose une teneur en oxygène pour la mesure des émissions.
+72-16	AS	La disposition impose une teneur en oxygène pour la mesure des émissions.
+75-11	TX	La disposition fixe expressément le barème forfaitaire.
+26-103	AS	La proportion d'investissement est pondérée par le rapport des primes.
+R15200	AS	Le pourcentage indique la part du produit de l'imposition hydraulique.
+27-203	AS	Le prorata de la durée d'hébergement détermine la base foncière.
+R15585	AS	Seule la quotité de l'abattement est fixée à la moitié de la base.
+R15655	AS	Le montant des revenus de référence est corrigé et majoré des postes énumérés.
+R15657	AS	Le chapeau ajoute les gains du plan d'épargne aux revenus pris en compte.
+R16265	AS	Seule la quotité d'abattement sur la base nette est calculée.
+R16302	AS	Seule la quotité d'abattement sur la base nette est calculée.
+R16308	AS	Seule la quotité d'abattement sur la base nette est calculée.
+R16319	AS	Seule la quotité d'abattement sur la base nette est calculée.
+R16329	AS	La liste désigne les postes exclus de la base de cotisation foncière.
+29-208	AS	La fraction donnée complète le calcul de la réduction de base.
+29-209	AS	La fraction donnée complète le calcul de la réduction de base.
+29-212	AS	La fraction donnée complète le calcul de la réduction de base.
+29-213	AS	La fraction donnée complète le calcul de la réduction de base.
+29-215	AS	La valeur locative des ouvrages est répartie entre communes.
+30-32	AS	La valeur locative est divisée par deux pour tenir compte de l'affectation.
+R16439	AS	Le prix de revient des sols et terrains augmente chaque année de détention.
+R16653	AS	La fraction de 65 % donne la quotité de l'abattement.
+R16783	DF	La proposition d'ouverture assimile les titres immobiliers non cotés à des titres cotés.
+R16814	AS	Le prorata des surfaces calcule la quotité de l'exonération déjà prévue.
+31-170	AS	Le calcul ajoute un montant par voie de péage.
+32-143	AS	Le coefficient de neutralisation est un rapport de valeurs locatives.
+32-146	AS	La valeur du coefficient de neutralisation reprend celle de 2018.
+32-147	AS	Le coefficient de neutralisation est un rapport de valeurs locatives.
+R17904	AS	La fraction entre dans la comparaison de deux montants pour calculer le plafond.
+R17910	AS	La fraction entre dans la comparaison de deux montants pour calculer le plafond.
+R17912	AS	La fraction entre dans la comparaison de deux montants pour calculer le plafond.
+R17914	AS	Le plafond individuel représente le tiers d'une limite déjà posée.
+33-145	AS	Les indemnités journalières sont écartées du revenu imposable.
+34-44	AS	Les revenus et charges retenus sont multipliés par un coefficient.
+34-69	AS	Le département reçoit une fraction déterminée du produit de l'imposition.
+R18233	AS	Le chapeau neutre ouvre la répartition de la valeur ajoutée entre immeubles.
+R18267	AS	L'ouverture de la liste annonce une somme pour composer le chiffre d'affaires.
+R18404	AS	La redevance est répartie entre départements au prorata.
+34-170	TX	La vente supporte le droit au taux explicite de 0,70 %.
+B3-58	AS	L'imposition forfaitaire est multipliée par un coefficient kilométrique.
+35-13	AS	La ligne raccordée est écartée du calcul de l'imposition de l'équipement.
+35-42	DF	L'annulation des actions ou parts est qualifiée de cession taxable.
+R18768	AS	La division du produit par le total des bases donne le taux.
+35-199	AS	La compensation relais remplace un terme du calcul de l'attribution.
+35-200	AS	Le calcul de la compensation additionne deux taux déjà votés.
+35-207	AS	La compensation est calculée selon la moyenne pondérée des taux communaux.
+35-237	AS	La compensation est calculée selon la moyenne pondérée des taux communaux.
+R19328	AS	La limite de déduction est une différence dont ce poste est un terme.
+R19329	AS	La limite de déduction est une différence dont ce poste est un terme.
+37-79	TX	La disposition borne le taux de la taxe d'aménagement.
+37-81	TX	La disposition borne le taux de la taxe d'aménagement.
+37-99	AS	La fraction de produit est répartie entre communes et groupements.
+R19579	AS	Les écarts de taux sont réduits par fractions annuelles.
+R19581	AS	Les taxes d'équipement sont réparties au prorata des recettes locales.
+R19582	AS	La taxe spéciale est répartie au prorata des recettes locales.
+37-169	AS	Les écarts de taux sont réduits par fractions annuelles égales.
+R19841	AS	La somme des taux communaux entre dans le calcul de la moyenne.
+R19844	AS	La somme des taux communaux entre dans le calcul de la moyenne.
+R19851	AS	Les bases de taxe professionnelle réintègrent les bases écrêtées.
+38-76	AS	Le chapeau introduit le calcul des taux de référence locaux.
+R19886	AS	Le taux local entre comme terme de la somme des taux de référence.
+R19887	AS	Le taux local entre comme terme de la somme des taux de référence.
+38-80	AS	Le chapeau introduit le calcul des taux de référence locaux.
+R19891	AS	Le taux local entre comme terme de la somme des taux de référence.
+38-82	AS	Le taux local entre comme terme de la somme des taux de référence.
+R19897	AS	Le taux local entre comme terme de la somme des taux de référence.
+38-84	AS	Le taux local entre comme terme de la somme des taux de référence.
+R19901	AS	Le taux local entre comme terme de la somme des taux de référence.
+38-86	AS	Le taux local entre comme terme de la somme des taux de référence.
+38-90	AS	Le chapeau introduit le calcul des taux de référence locaux.
+R19913	AS	Le taux communal de 2010 est repris comme valeur de référence.
+38-100	AS	Le chapeau neutre introduit le calcul des écarts résiduels de taux.
+R19925	AS	Le calcul des écarts prend les taux de 2010 pour référence.
+R19927	AS	Le calcul des écarts prend les taux de 2010 pour référence.
+B3-169	AS	La base minimum reprend un montant local fixé antérieurement.
+38-166	AS	La base minimum reprend le montant local de l'année précédente.
+R20082	AS	La dotation est minorée à partir du total versé l'année précédente.
+38-188	AS	La disposition répartit les ressources du fonds départemental.
+R20352	AS	La somme du barème est majorée de moitié selon le nombre d'éléments.
+R20635	DF	La disposition assimile les sociétés de libre partenariat à un fonds avant de préciser leurs devoirs.
+R20719	AS	L'aide accordée s'impute sur le crédit de l'année des dépenses.
+R20870	AS	L'excédent versé est imputé sur les autres prélèvements.
+B3-122	AS	La moitié de la taxe sert à calculer l'acompte.
+41-19	AS	Le crédit antérieur est exclu du report sur la déclaration de groupe.
+R21233	AS	La phrase détermine la période de calcul de l'intérêt de retard.
+41-113	AS	Le mois suivant la fin de la convention sert de départ au calcul des intérêts.
+41-130	AS	La règle ordonne le calcul des pénalités par taux décroissant.
+41-237	RD	La solidarité désigne qui répond du paiement de l'amende déjà prévue.
+B3-23	AS	L'amende déjà prévue vient en imputation sur d'autres pénalités.
+42-104	RD	La solidarité désigne qui répond du paiement de l'amende déjà prévue.
+42-105	RD	La solidarité désigne qui répond du paiement de l'amende déjà prévue.
+42-133	AS	Les droits rappelés forment la base de calcul de la majoration déjà prévue.
+R21947	AS	L'impôt brut résulte de la multiplication de la cotisation par les parts.
+43-91	AS	Le décompte du quotient familial ajoute une demi-part.
+44-106	AS	Le prix d'acquisition est augmenté du coût des travaux.
+R22428	AS	L'exercice de clôture détermine l'année d'imputation du crédit.
+45-56	AS	La composante s'ajoute au calcul du plafond de rendement annuel.
+45-57	AS	La composante s'ajoute au calcul du plafond de rendement annuel.
+45-85	AS	La part des versements retenue dans l'assiette résulte d'une fraction.
+R22724	AS	La liste compose les dépenses de restauration retenues sur la période.
+45-190	AS	Le chiffre d'affaires est ramené à douze mois.
+46-112	AS	Le taux sur les plus-values résulte d'un rapport entre deux termes.
+46-115	AS	Le calcul du taux reprend un rapport interne corrigé de l'abattement.
+46-117	AS	Le taux sur les plus-values résulte d'un rapport entre deux termes.
+46-142	AS	La somme augmente par personne à charge avec division en cas de garde partagée.
+46-144	AS	La dérogation modifie l'année des revenus retenus pour la comparaison.
+46-146	AS	La dérogation modifie l'année des revenus retenus pour la comparaison.
+46-152	AS	La facture détermine les dépenses à retenir dans le calcul de l'avantage.
+46-173	AS	La somme augmente par personne à charge avec division en cas de garde partagée.
+46-184	AS	Les sommes versées pour la garde composent les dépenses admises.
+46-190	AS	La facture détermine les dépenses à retenir dans le calcul de l'avantage.
+R23389	AS	Le prix des acquisitions de terrains antérieures augmente la base du crédit.
+47-79	AS	Le taux est recalculé selon les revenus du foyer après changement de situation.
+47-80	AS	Le taux est recalculé selon les revenus du foyer après changement de situation.
+47-82	AS	Le taux est recalculé selon les revenus du foyer après changement de situation.
+47-90	AS	Le chapeau neutre ouvre le calcul de la retenue après modulation ou changement de situation.
+R23697	AS	La retenue est calculée en appliquant les taux déjà déterminés à l'assiette.
+47-91	AS	Le chapeau neutre ouvre le calcul de la retenue après modulation ou changement de situation.
+R23700	AS	La retenue est calculée en appliquant les taux déjà déterminés à l'assiette.
+47-92	AS	Le chapeau neutre ouvre le calcul de la retenue après modulation ou changement de situation.
+R23703	AS	La retenue est calculée en appliquant les taux déjà déterminés à l'assiette.
+47-93	AS	Le chapeau neutre ouvre le calcul de la retenue après modulation ou changement de situation.
+R23706	AS	La retenue est calculée en appliquant les taux déjà déterminés à l'assiette.
+R23708	AS	Le chapeau introduit le calcul du prélèvement à retenir après changement de situation.
+R23709	AS	La retenue est calculée en appliquant les taux déjà déterminés à l'assiette.
+47-105	AS	L'addition des revenus personnels et de la moitié des revenus communs forme la base.
+47-154	RD	Les caisses locales sont désignées comme redevables de l'impôt sur les sociétés.
+R24037	AS	La reprise étend la prise en compte de l'écart de valeur liquidative.
+R24042	AS	Le numérateur du rapport exclut les titres rachetés.
+B3-4	AS	La somme à réintégrer augmente le résultat de l'exercice de sortie.
+48-54	AS	La somme à réintégrer augmente le résultat de l'exercice de sortie.
+48-157	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+48-158	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+48-159	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+R24272	AS	Les gains et pertes à taux particuliers corrigent le résultat servant au calcul.
+R24298	AS	Les charges financières nettes des contrats visés sont admises en déduction.
+48-168	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+R24306	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+48-169	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+R24316	AS	La fraction déductible des charges financières nettes est calculée à 75 %.
+48-177	AS	Le chapeau introduit le calcul des fractions déductibles des charges financières.
+48-178	AS	La limite retenue est pondérée par un rapport d'endettement.
+49-21	AS	Le chiffre d'affaires est ramené à douze mois.
+49-35	AS	La déduction porte sur le prix diminué des taxes, commissions et aides.
+50-77	AS	La phrase précise la période de calcul de l'intérêt.
+51-16	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+51-17	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+51-24	AS	Les charges financières nettes des contrats visés sont admises en déduction.
+51-25	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+51-26	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+51-27	AS	Le plafond de déduction est calculé par comparaison de deux montants.
+51-35	AS	Le chapeau introduit le calcul des fractions déductibles des charges financières.
+51-36	AS	La limite retenue est pondérée par un rapport d'endettement.
+R25541	DF	L'énumération des bénéficiaires complète la définition de l'impôt imputé qualifié.
+R25933	AS	La part de l'entité est réduite au prorata du temps de travail.
+R26014	AS	Le bénéfice qualifié est le quotient de l'impôt complémentaire par le taux minimum.
+R26041	AS	La part d'impôt complémentaire est calculée par multiplication.
+R26075	AS	La part d'impôt complémentaire est calculée par multiplication.
+R26089	AS	La part d'impôt complémentaire est calculée par multiplication.
+R26090	AS	Le total additionne les impôts complémentaires des entités du groupe.
+R26095	AS	La moitié du rapport des effectifs constitue un terme de la somme.
+R26220	AS	Le solde des états de suivi est déduit des impôts corrigés de chaque exercice.
+R26221	AS	La part d'impôt complémentaire est calculée par multiplication.
+53-96	AS	Les impôts différés sont évalués en retenant le plus faible des deux taux.
+53-100	AS	Le montant des actifs d'impôts différés reprend la valeur des états consolidés.
+54-47	AS	Les produits de cession sont rattachés à la catégorie des revenus passifs.
+54-48	AS	Les revenus de trésorerie sont écartés du décompte des revenus passifs.
+54-165	AS	La disposition fixe le périmètre de mesure du seuil de groupe.
+R27891	AS	Les dépenses retenues sont réparties au prorata des engagements.
+58-59	AS	Les versements échelonnés sont rattachés à leurs exercices respectifs.
+R28446	DF	Le chapeau assimile l'affectation du bien à une livraison à titre onéreux.
+R28874	AS	La TVA d'amont est déduite de celle de l'opération imposable.
+59-165	AS	La phrase détermine la période de calcul de l'intérêt de retard.
+R29322	AS	Le complément déjà dû est calculé au prorata des surfaces.
+61-32	AS	La liste compose le chiffre d'affaires hors taxes à retenir.
+61-33	AS	La liste compose le chiffre d'affaires hors taxes à retenir.
+R29805	AS	La liste retire du calcul de TVA déductible les produits de lubrification.
+61-209	AS	La contre-valeur en monnaie nationale est réévaluée chaque année.
+61-220	AS	La contre-valeur en monnaie nationale est réévaluée chaque année.
+R30580	AS	Les frais supportés par les porteurs sont exclus des charges déductibles.
+R31005	AS	Le prix d'achat des titres exclut les intérêts courus.
+65-192	AS	La fraction correspondant aux amortissements est rattachée aux plus-values à court terme.
+66-13	AS	La perte comptable vient en diminution de l'actif brut.
+R31742	AS	Le taux est calculé à partir du rendement moyen pondéré des obligations.
+R31951	AS	La moitié de l'abattement est retenue pour apprécier la condition.
+68-5	AS	La date de référence détermine la valeur imposable des biens transmis.
+68-138	AS	La provision et son plafond sont minorés selon l'exercice.
+R32757	AS	La valeur imposable du bail résulte de la capitalisation du revenu.
+68-199	AS	Les recettes des sociétés sont exclues du décompte applicable à l'exploitant.
+68-207	AS	Le bénéfice agricole imposable correspond à la moyenne sur trois ans.
+69-96	AS	La date de référence détermine la valeur imposable des biens transmis.
+R33047	AS	Les titres indirectement détenus entrent dans le calcul des pourcentages.
+R33570	AS	Le périmètre des cotisations patronales exclut certaines garanties.
+70-132	AS	Le plafond des versements déductibles est calculé sur une rémunération elle-même plafonnée.
+R34134	RD	Le bénéficiaire doit le prélèvement avant toute précision de versement.
+R34592	AS	Le résultat déjà calculé est minoré pour le moteur à gazole.
+R35472	TX	Le chapeau introduit les tarifs normaux de taxe pour 2026.
+R35488	TX	Le chapeau introduit les tarifs normaux de taxe pour 2026.
+R35504	TX	Le chapeau introduit les tarifs normaux de taxe pour 2026.
+R37076	AS	Les pourcentages répartissent le total entre les deux acomptes.
+R37144	AS	Le produit calculé avec le tarif unitaire entre dans la somme de l'acompte.
+R37145	AS	Le produit calculé avec le tarif unitaire entre dans la somme de l'acompte.
+R37225	AS	Le cumul des taxes et les montants à écarter déterminent le montant de référence.
+R37276	AS	Le taux déjà prévu entre dans le produit qui détermine l'acompte.
+R37345	AS	Le montant de chaque acompte correspond à une fraction du total.
+R37386	AS	Le montant de chaque acompte correspond à une fraction du total.
+R37540	AS	Les éléments obtenus ou à obtenir composent la contrepartie de l'opération.
+R37561	DF	Le chapeau définit la personne qui réalise l'importation.
+R37562	DF	Le chapeau définit la personne qui réalise l'importation.
+R37590	DF	Le taux nul est assimilé à une exonération sans fixation de tarif.
+R37625	RD	Le vendeur répond de l'imposition facturée.
+R37665	AS	La prescription arrondit les valeurs révisées au millier d'euros.
+R37671	AS	La prescription arrondit les valeurs révisées au millier d'euros.
+R37778	AS	Le montant constaté est diminué des sommes déjà comptées.
+R38456	RD	Le chapeau désigne qui doit l'accise sur l'énergie.
+R38460	RD	Le chapeau désigne qui doit l'accise sur l'énergie.
+R38470	RD	Le fait générateur sert à identifier la personne tenue à l'accise ou à la taxe.
+R38471	RD	Le détenteur du produit doit l'accise lors du changement de tarif.
+R38708	AS	Le calcul de l'accise retient le plus élevé de deux montants.
+R38710	AS	La somme de référence de l'accise combine un produit et un tarif.
+R38711	AS	La somme de référence de l'accise combine un produit et un tarif.
+R38713	AS	Le chapeau fixe le montant du prix par unité de taxation.
+R38714	AS	Le prix homologué en métropole entre dans la définition du montant à retenir.
+R38847	RD	Le changement maintient le redevable de l'accise antérieure.
+R38882	AS	Le montant à financer résulte de l'addition des postes énumérés.
+R38940	AS	Chaque tarif entre dans la somme annuelle due par installation.
+R38942	AS	Chaque tarif entre dans la somme annuelle due par installation.
+R38943	AS	Chaque tarif entre dans la somme annuelle due par installation.
+R38944	AS	Chaque tarif entre dans la somme annuelle due par installation.
+R38950	AS	Le besoin à financer entre dans la détermination des tarifs annuels.
+R38951	AS	La quantité et la toxicité des colis sont des paramètres du calcul tarifaire.
+R39018	RD	La taxe incombe au titulaire de l'autorisation de l'installation.
+R39062	RD	L'exploitant des centrales est désigné comme redevable.
+R39106	AS	Le montant annuel par entreprise résulte du produit des facteurs énumérés.
+R39107	AS	Le paramètre déjà défini entre dans le produit qui détermine la taxe annuelle.
+R39216	AS	Le montant annuel par entreprise résulte du produit des facteurs énumérés.
+R39217	AS	Le paramètre déjà défini entre dans le produit qui détermine la taxe annuelle.
+R39219	AS	Le paramètre déjà défini entre dans le produit qui détermine la taxe annuelle.
+R39365	DF	La disposition classe les suspensions équivalentes parmi les modèles pneumatiques.
+R39393	RD	La taxe incombe à l'entreprise affectataire du véhicule.
+R39445	AS	Le tarif unitaire est multiplié par la distance parcourue.
+R39453	AS	La puissance administrative du véhicule résulte du produit des facteurs énumérés.
+R39454	AS	La puissance administrative du véhicule résulte du produit des facteurs énumérés.
+R39456	AS	La puissance retenue vaut un cheval administratif, l'arrêté qualifie la machine.
+R39466	AS	La puissance administrative du véhicule résulte du produit des facteurs énumérés.
+R39467	AS	La puissance administrative du véhicule résulte du produit des facteurs énumérés.
+R39510	AS	La base imposable additionne les longueurs des sections de tarification.
+R39557	AS	Le tarif de la classe de référence est multiplié par un pourcentage.
+R39674	DF	Le chapeau assimile la modification de la copropriété à un changement de propriétaire.
+R39682	DF	La liste définit l'immatriculation de référence après perte de l'exonération.
+R39696	AS	La taxe résulte du produit du tarif régional par la puissance administrative.
+R39755	AS	Le coefficient de décote minore le montant calculé pour le véhicule.
+R42261	AS	Le coefficient de décote est déterminé à partir de l'ancienneté arrondie.
+R42316	AS	La taxe additionne les produits des fractions par les tarifs marginaux.
+R42317	AS	Le coefficient de décote minore le montant calculé pour le véhicule.
+R42321	AS	Le tarif maximal corrigé entre dans la différence qui forme le seuil.
+R42513	DF	La liste définit l'aérodrome national de référence selon le lieu d'embarquement.
+R42514	DF	La liste définit l'aérodrome national de référence selon le lieu d'embarquement.
+R42527	AS	La taxe par embarquement additionne plusieurs tarifs.
+R42528	AS	Le tarif déjà défini est un terme de la somme par embarquement.
+R42529	AS	Le tarif déjà défini est un terme de la somme par embarquement.
+R42530	AS	Le tarif déjà défini est un terme de la somme par embarquement.
+R42531	AS	Le tarif déjà défini est un terme de la somme par embarquement.
+R42621	RD	Les embarquements identifient l'exploitant redevable de la taxe.
+R42648	AS	Le calcul multiplie la masse mensuelle par une somme de tarifs.
+R42656	RD	Les embarquements identifient l'exploitant redevable de la taxe.
+R42665	AS	Le facteur aéronautique déjà défini entre dans le produit déterminant la taxe.
+R42666	AS	Le facteur aéronautique déjà défini entre dans le produit déterminant la taxe.
+R42667	AS	Le logarithme arrondi de la masse constitue un facteur du produit.
+R42692	DF	La reprise du vol complète la définition du transit direct.
+R42731	AS	La longueur de coque détermine le multiplicateur appliqué au tarif.
+R42865	AS	Le montant déjà fixé est divisé par deux en Guyane.
+R42888	AS	Les embarquements suivants réduisent de moitié le montant de taxe.
+R42899	DF	L'engin flottant complète la définition du navire taxable.
+R42946	AS	Les recettes énumérées composent les revenus d'exploitation de l'infrastructure.
+R42980	AS	Chaque tarif entre dans la somme annuelle due par installation.
+R42981	AS	Chaque tarif entre dans la somme annuelle due par installation.
+R42985	AS	Le tarif de stockage est construit par multiplication de facteurs.
+R42986	AS	Le volume autorisé est un facteur du produit servant au calcul du tarif.
+R43016	RD	La taxe incombe au titulaire de l'autorisation de l'installation.
+R43037	AS	La taxe par opération résulte du produit des facteurs énumérés.
+R43070	AS	La taxe par opération résulte du produit des facteurs énumérés.
+R43109	RD	Le titulaire ou l'exploitant répond de la taxe de l'installation.
+R43152	AS	La taxe par opération résulte du produit des facteurs énumérés.
+R43213	RD	Le titulaire ou l'exploitant répond de la taxe de l'installation.
+R43215	RD	L'apporteur de déchets complète la liste des redevables.
+R43322	AS	Les prix retenus dans le calcul sont minorés d'une fraction.
+R43324	AS	Les prix retenus dans le calcul sont minorés d'une fraction.
+R43441	AS	Le calcul de la taxe inclut la somme pondérée des contreparties.
+R43445	AS	La disposition écarte certaines sommes du total calculé.
+R43465	AS	Les prix retenus dans le calcul sont minorés d'une fraction.
+R43467	TX	Le taux du service de télévision est ramené à 2,575 %.
+R43495	AS	Le montant par service audiovisuel résulte du produit des facteurs énumérés.
+R43496	AS	La fraction des contreparties dépassant le seuil entre dans le produit.
+R43499	AS	Les montants acquittés diminuent un facteur de la taxe sur le service.
+R43521	AS	Le montant annuel par entreprise résulte du produit des facteurs énumérés.
+R43561	AS	Le paramètre déjà défini entre dans le produit qui détermine la taxe.
+R43563	AS	Le paramètre déjà défini entre dans le produit qui détermine la taxe.
+R43663	AS	Le montant par service audiovisuel résulte du produit des facteurs énumérés.
+R43667	RD	La défaillance déplace la dette sur le bénéficiaire du support.
+R43679	AS	Le seuil sert à isoler la fraction des recettes retenue pour le calcul.
+R43680	AS	Le seuil sert à isoler la fraction des recettes retenue pour le calcul.
+R43684	AS	Les ressources publiques sont retenues pour une fraction de leur valeur.
+R43742	AS	Le taux déjà prévu entre dans la multiplication des facteurs.
+R43743	AS	La fraction de plus-value constitue un terme de la comparaison des montants.
+R43768	AS	Le montant par bande de fréquences est le produit des facteurs énumérés.
+R43770	AS	La fraction de brouillages est un facteur du produit servant au calcul de la taxe.
+R43902	AS	Le taux ou tarif déjà fixé est multiplié par la valeur ou la masse des biens.
+R43903	AS	Le taux ou tarif déjà fixé est multiplié par la valeur ou la masse des biens.
+R43963	AS	Le montant de la taxe sur les opérations visées est minoré de 40 %.
+R43974	AS	Le montant de la taxe sur les opérations visées est minoré de 40 %.
+R43998	RD	Le fait générateur sert à identifier la personne tenue à l'accise ou à la taxe.
+R45418	DF	L'énumération définit les décisions et avis juridictionnels visés.
+R46605	AS	Les impositions supplémentaires augmentent le montant retenu.
+R47159	AS	Les frais sont répartis à parts égales entre États.
+R47413	AS	La base acceptée complète le calcul de l'impôt rectifié.
+R47414	AS	La base fixée par le service complète le calcul de l'impôt rectifié.

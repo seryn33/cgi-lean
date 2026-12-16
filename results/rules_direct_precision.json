@@ -1,0 +1,157 @@
+{
+ "seed": 60437,
+ "population": 17940,
+ "lecture_directe": {
+  "correct": 192,
+  "sample": 200,
+  "precision": 0.96,
+  "ic95_wilson": [
+   0.923,
+   0.98
+  ],
+  "hors_sans_regle": {
+   "correct": 192,
+   "sample": 199,
+   "precision": 0.965
+  }
+ },
+ "v8": {
+  "correct": 108,
+  "sample": 200,
+  "precision": 0.54,
+  "ic95_wilson": [
+   0.471,
+   0.608
+  ],
+  "hors_sans_regle": {
+   "correct": 108,
+   "sample": 199,
+   "precision": 0.543
+  }
+ },
+ "v7": {
+  "correct": 109,
+  "sample": 200,
+  "precision": 0.545,
+  "ic95_wilson": [
+   0.476,
+   0.613
+  ],
+  "hors_sans_regle": {
+   "correct": 109,
+   "sample": 199,
+   "precision": 0.548
+  }
+ },
+ "v6": {
+  "correct": 93,
+  "sample": 200,
+  "precision": 0.465,
+  "ic95_wilson": [
+   0.397,
+   0.534
+  ],
+  "hors_sans_regle": {
+   "correct": 93,
+   "sample": 199,
+   "precision": 0.467
+  }
+ },
+ "v5": {
+  "correct": 73,
+  "sample": 200,
+  "precision": 0.365,
+  "ic95_wilson": [
+   0.301,
+   0.434
+  ],
+  "hors_sans_regle": {
+   "correct": 73,
+   "sample": 199,
+   "precision": 0.367
+  }
+ },
+ "lues_sans_regle_reference": 1,
+ "accord_A_B_avec_NR": 193,
+ "confusions_lecture_directe": [
+  [
+   "delai",
+   "effet",
+   1
+  ],
+  [
+   "delai",
+   "procedure",
+   1
+  ],
+  [
+   "assiette",
+   "effet",
+   1
+  ],
+  [
+   "exoneration",
+   "condition",
+   1
+  ],
+  [
+   "taux",
+   "delai",
+   1
+  ],
+  [
+   "taux",
+   "assiette",
+   1
+  ],
+  [
+   "effet",
+   "assiette",
+   1
+  ]
+ ],
+ "confusions_v8": [
+  [
+   "assiette",
+   "taux",
+   8
+  ],
+  [
+   "assiette",
+   "effet",
+   5
+  ],
+  [
+   "effet",
+   "obligation",
+   4
+  ],
+  [
+   "obligation",
+   "condition",
+   4
+  ],
+  [
+   "condition",
+   "obligation",
+   4
+  ],
+  [
+   "taux",
+   "assiette",
+   4
+  ],
+  [
+   "assiette",
+   "definition",
+   3
+  ],
+  [
+   "procedure",
+   "taux",
+   3
+  ]
+ ],
+ "protocole": "méthode figée au commit 2746df5 (work_l4v9/PROTOCOLE.txt) ; tirage graine 60437 après le gel dans la population figée (règles non lues) ; lecture A en pages de production puis lecture B de référence en ordre mélangé avec citation entière ; NR de la référence compté comme erreur.",
+ "limite": "A et B sont lues par le même lecteur (Modèle de langage) le même jour : la précision de la lecture directe mesure sa constance et l'effet du contexte complet, pas un accord entre lecteurs indépendants ; elle est donc optimiste."
+}

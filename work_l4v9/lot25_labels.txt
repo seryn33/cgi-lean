@@ -1,0 +1,25 @@
+# Lot 25 (CGI), lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 et v18, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue
+0 1 A@Il est établi un impôt / 10@Les personnes physiques exerçant / 100 bis@en cas de révocation: EF AS AS PR PR RV OB OB AS EF
+10 100 bis@II - A compter / 1001@A 7 % pour les assurances / 1001@Toutefois, les taux de la taxe: PR EX EF OB TX TX DF TX TX TX
+20 1001@b) A 12 % pour les assurances / 1001@A 33 % pour les assurances / 1001@Les tarifs mentionnés: TX TX TX TX TX TX EF EF EF TX
+30 1004@Les assureurs étrangers / 1018 A@4° 338 € / 1018 A@Ce droit n'est pas dû: OB TX TX TX EF TX TX TX DF EX
+40 1018 A@Ce droit est recouvré / 102 ter@Les plus ou moins-values / 102 ter@Cette option doit: PR EF EF AS TX AS AS AS EF DL
+50 102 ter@Les contribuables peuvent renoncer / 1023@Pour bénéficier de cette exonération / 1027@Ainsi qu'il est dit: EF TX TX EF OB CD PR EX RV EF
+60 1027@Les modalités selon / 1031@Sous réserve des dispositions / 1039@Le bénéfice de cette disposition: RV EX EX EX EX EX EX RV EX CD
+70 1039@La réalisation de cette condition / 1041@Conformément à l'article L. 322-7 / 1043-0 A@Les transferts de biens: PR EX EF EF EX EX EX EX EX EX
+80 1043 A@La même réduction / 1045 bis@Les acquisitions et échanges / 1049@Sauf lorsqu'elle tient: TX EX EX EX EX EX EX EX EX EX
+90 1050@Les dispositions sujettes / 1052@I. – Sous réserve / 1055@Les actes, pièces et écrits relatifs: TX TX CD CD TX EX CD EX EX EX
+100 1055@La même exonération / 1056@Les dispositions du premier alinéa ne / 1058@Les actes, pièces, écrits qui: EX CD CD EF RV EF EF RT TX EX
+110 1062@Sous réserve des dispositions du 3° / 1066@Les dispositions du I sont / 1069@Lorsque des caisses mutuelles: EX EX EX EX EX EF CD EX EX RV
+120 1069@Les opérations entraînées / 1072@Les actes, extraits / 1074@1 Les actes de l'état civil: EX EX EX EX EX OB OB EF EF EX
+130 1075@Les dispositions de l'article 1083 / 108@Les revenus distribués par les personnes / 1088@Les certificats: RT EX EX AS RT AS EX EX EX EX
+140 1089@Les dispositions prévues / 1090@Ils sont assimilés / 1090 A@b) les actes et titres: RT EX EX AS AS PR EX EX PR PR
+150 1090 B@Lorsqu'elle tient lieu / 11@Lorsqu'un contribuable / 111@Les dépenses et charges: PR EX OB PR EX PR AS RD AS AS
+160 111 bis@Cette disposition est / 1115@Pour les reventes / 112@Toutefois, une répartition: EF EF EF DL DF DL EX EF AS CD
+170 112@Sous réserve des dispositions du 3° / 1122@Aucune pénalité / 1126@L'application: DF DF PR AS EX EX EF EX EX EF
+180 1129@Sous réserve des dispositions de l'article 679 / 1131@elle ne peut, en tout état / 1131@Le donateur et ses ayants cause: EX EX EF EF DL DL EF FG SA EF
+190 1133@Sous réserve des dispositions de l'article 1020, la réunion / 1135@Sous réserve qu'elles soient / 1135 bis@Ces exonérations ne sont: EX TX EF TX EF EX EX CD EX CD
+200 1135 ter@Sont exonérés de droits / 115@Le 1 s'applique / 115@Lorsque l'apport partiel: EX EX AS EF OB EF AS AS AS EF
+210 115@La demande d'agrément / 115@-l'actionnaire détenant / 115 A@Ces dispositions sont applicables en cas de scission d'une société de placement: DL CD CD CD EF CD EF EF AS EF
+220 115 A@Les obligations de distribution / 115 quinquies@3 Les dispositions du 1 / 1161@Sont exonérés de tout droit: OB AS AS PR EF EF RV RV AS EX
+230 1161@1° L’application / 117 quater@Pour le calcul de ce prélèvement / 117 quater@b) soit par la personne: EX EX OB SA TX AS EX EX PR PR

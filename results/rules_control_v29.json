@@ -1,0 +1,241 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 44,
+  "n": 60,
+  "taux": 0.733,
+  "ic95": [
+   0.61,
+   0.829
+  ]
+ },
+ "accord_compatible": {
+  "k": 46,
+  "n": 60,
+  "taux": 0.767,
+  "ic95": [
+   0.646,
+   0.856
+  ]
+ },
+ "methode_ic95": "Wilson",
+ "non_ambigus": {
+  "n": 56,
+  "k": 42
+ },
+ "ambigus": {
+  "n": 4,
+  "compatible": 4,
+  "strict": 2
+ },
+ "desaccords": [
+  {
+   "rang": 8,
+   "article": "151 septies",
+   "groupe": "CGI",
+   "premiere": "exoneration",
+   "seconde": "condition",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 19,
+   "article": "1499-00 A",
+   "groupe": "CGI",
+   "premiere": "assiette",
+   "seconde": "renvoi_texte",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 22,
+   "article": "238 bis HP",
+   "groupe": "CGI",
+   "premiere": "condition",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 23,
+   "article": "207",
+   "groupe": "CGI",
+   "premiere": "exoneration",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 25,
+   "article": "204 J",
+   "groupe": "CGI",
+   "premiere": "taux",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 29,
+   "article": "2 terdecies D",
+   "groupe": "annexes",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 30,
+   "article": "151 nonies",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "fait_generateur",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 31,
+   "article": "217 undecies",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 35,
+   "article": "1466 B bis",
+   "groupe": "CGI",
+   "premiere": "assiette",
+   "seconde": "exoneration",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 37,
+   "article": "1586",
+   "groupe": "CGI",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 39,
+   "article": "223 O",
+   "groupe": "CGI",
+   "premiere": "renvoi_texte",
+   "seconde": "assiette",
+   "alternative": "renvoi_texte",
+   "ambigu": true,
+   "compatible": true
+  },
+  {
+   "rang": 40,
+   "article": "1384 C",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "delai",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 45,
+   "article": "976",
+   "groupe": "CGI",
+   "premiere": "assiette",
+   "seconde": "exoneration",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 51,
+   "article": "151 octies A",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "fait_generateur",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 54,
+   "article": "313 BQ quater",
+   "groupe": "annexes",
+   "premiere": "obligation",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 58,
+   "article": "4 J",
+   "groupe": "annexes",
+   "premiere": "condition",
+   "seconde": "obligation",
+   "alternative": "condition",
+   "ambigu": true,
+   "compatible": true
+  }
+ ],
+ "par_groupe": {
+  "CGI": {
+   "n": 45,
+   "k": 32,
+   "compatible": 33,
+   "accord_global": {
+    "k": 32,
+    "n": 45,
+    "taux": 0.711,
+    "ic95": [
+     0.566,
+     0.823
+    ]
+   },
+   "accord_compatible": {
+    "k": 33,
+    "n": 45,
+    "taux": 0.733,
+    "ic95": [
+     0.59,
+     0.84
+    ]
+   }
+  },
+  "annexes": {
+   "n": 15,
+   "k": 12,
+   "compatible": 13,
+   "accord_global": {
+    "k": 12,
+    "n": 15,
+    "taux": 0.8,
+    "ic95": [
+     0.548,
+     0.93
+    ]
+   },
+   "accord_compatible": {
+    "k": 13,
+    "n": 15,
+    "taux": 0.867,
+    "ic95": [
+     0.621,
+     0.963
+    ]
+   }
+  }
+ }
+}

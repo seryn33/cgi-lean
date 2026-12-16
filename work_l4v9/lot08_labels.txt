@@ -1,0 +1,25 @@
+# Lot 08, lecture directe de production, guide v2 + v3 appliqué strictement, types masqués, ancrage rangs 0/5/9
+0 371 ter D / 371 ter G / 371 ter I: EF DL PR PR OB PR PR OB DL PR
+10 371 ter I / 371 ter I / 371 ter J: PR PR PR PR PR PR PR PR PR PR
+20 371 ter J / 371 ter L / 371 ter M: PR PR PR PR PR PR PR PR PR PR
+30 371 ter M / 371 ter S / 373: PR PR PR PR PR PR PR EF EF OB
+40 373 / 375 / 379: OB OB OB AS AS OB OB DL OB PR
+50 38 bis / 380 / 381: DL DL OB PR DF DL OB OB OB EF
+60 381 / 382 quater / 382 ter: OB DL CD EF PR OB PR PR PR PR
+70 382 ter / 383 ter / 384-0 A bis: PR PR PR AS DL AS PR PR PR PR
+80 384-0 A bis / 384 A bis / 384 A ter: PR PR EF OB PR PR DL PR OB PR
+90 384 A ter / 384 septies-0 B / 384 septies-0 B: DL PR PR PR PR PR PR PR PR PR
+100 384 septies-0 B / 39 A / 396 C: PR PR PR PR CD DF PR TX TX TX
+110 396 C / 396 bis / 396 bis: TX TX TX TX RT PR PR PR PR PR
+120 396 bis / 396 quater / 396 quinquies: RV PR PR PR PR PR PR PR PR PR
+130 396 quinquies / 396 sexies / 396 undecies: PR PR PR PR PR PR PR PR PR PR
+140 396 undecies / 408 / 408: PR PR PR PR PR PR PR PR PR PR
+150 408 / 408 / 409: PR PR PR PR PR PR PR PR PR PR
+160 41 / 44 / 46: AS PR AS AS AS AS DF AS AS AS
+170 48 / 50 bis / 50 duodecies: AS OB OB CD PR PR AS CD AS AS
+180 50 duodecies / 50 octies / 50 septies: AS DF AS EF EF CD AS AS OB OB
+190 50 septies / 50 undecies / 50 undecies: OB AS OB AS AS AS AS AS AS OB
+200 51 / 57 / 60 B: OB OB OB OB OB OB OB OB OB OB
+210 74-0 C / 74-0 E ter / 74-0 F: AS AS AS AS AS AS DF AS DF OB
+220 74-0 F / 74-0 G bis / 74-0 I: OB EF EF OB OB PR OB OB OB OB
+230 74-0 I / 74-0 M / 74 S bis: OB OB OB DL OB OB OB OB OB DF

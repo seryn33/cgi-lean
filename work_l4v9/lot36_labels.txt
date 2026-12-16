@@ -1,0 +1,25 @@
+# Lot 36 (CGI), lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v21, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue (lecture v22, 08/12/2026 soir)
+0 1609 quinquies C@Cette attribution ne peut être / 1609 quinvicies@Ce seuil est égal à 4 % / 1609 quinvicies@Elle est calculée aux taux: PR PR PR EF RD CD AS CD AS TX
+10 1609 quinvicies@1° 0,25 % / 1609 quinvicies@A compter de la contribution due / 1609 quinvicies@L'article 1599 ter K est applicable: TX TX TX TX TX TX TX RT RT RT
+20 1609 quinvicies@Pour les établissements mentionnés / 1609 sexdecies C@La vidéomusique / 1609 sexdecies C@La taxe est assise sur le montant hors taxe: TX RT EF EF DF DF DF AS AS AS
+30 1609 sexdecies C@Ces sommes sont prises / 1609 sexdecies C@La taxe est exigible / 1609 sexvicies@Les entreprises qui bénéficient: AS AS AS TX FG FG RT RT AS EX
+40 1609 sexvicies@La taxe est assise sur le montant non plafonné / 1609 sexvicies@La taxe est recouvrée / 1609 tertricies@Cette redevance est assise: AS TX AS AS AS RT RT RV EF AS
+50 1609 tertricies@Le taux de la redevance est fixé par décret / 1609 tertricies@Elle est recouvrée / 1609 tricies@Pour le calcul du prélèvement: RV TX FG OB OB RT RT OB EF AS
+60 1609 tricies@Ce prélèvement est dû / 1609 untricies@2° Pour les redevables / 1613 bis@b) Un ou plusieurs produits: RD TX RT FG OB OB OB AS EF EF
+70 1613 bis@font l'objet d'une taxe / 1613 bis@Les produits exonérés de l'accise / 1613 quater@La contribution est exigible: EF EF TX TX TX EX RT RT EF FG
+80 1613 quater@Le montant de la contribution est fixé / 1613 quater@Pour les produits relevant / 1613 quater@Pour l'application du présent IV: TX TX TX TX AS TX EX EF RD DF
+90 1613 quater@2° Pour les redevables / 1613 quater@D. - Les A à C / 1613 ter@Sont exclus du périmètre: OB OB RT RT OB EF OB EF EF EX
+100 1613 ter@La contribution est exigible / 1613 ter@En cas de recours au régime / 1613 ter@B. - La contribution est acquittée: FG TX AS EX OB RD OB OB OB PR
+110 1613 ter@Les réclamations sont présentées / 1613 ter@F. - Lorsque le redevable / 162@Ces dispositions sont applicables aux associés des sociétés civiles: RT OB PR SA EF OB EF FG EF EF
+120 1622@Cette contribution est calculée / 1622@Le solde résultant / 163-0 A@Lorsqu'au cours d'une année un contribuable a réalisé: AS RV OB OB OB OB RT RV RT AS
+130 163-0 A@Les dispositions prévues au premier alinéa sont également / 163 bis@Les prestations de retraite versées sous forme de capital / 163 bis AA@L'exonération porte seulement: EF AS EF EF EF EF AS CD EX EX
+140 163 bis AA@Les revenus provenant de sommes / 163 bis B@Les revenus des titres détenus dans un plan d'épargne retraite / 163 bis E@Les exonérations d'impôt: EX EX CD EX EX EX EX RV RT RT
+150 163 bis F@Sous réserve des dispositions / 163 bis G@Les sociétés par actions peuvent attribuer / 163 bis G@Lorsque ces bons sont attribués: EX TX AS AS FG EF EF EF PR CD
+160 163 bis G@Les filiales et sous-filiales / 163 bis G@La société n'a pas été créée / 163 bis G@3° Une société créée: CD CD CD AS AS CD CD EF EF EF
+170 163 bis G@b) Le respect de la condition / 163 bis G@Dans ce cas, le conseil / 163 bis H@En cas de transmission par voie de donation ou de don manuel des titres mentionnés: CD CD CD CD PR OB EF EF RV AS
+180 163 bis H@Le présent alinéa s'applique également / 163 bis H@La valeur réelle retenue ne peut / 163 bis H@B. - Lorsque cette fraction: EF CD CD SA AS AS AS AS AS AS
+190 163 bis H@En cas d'opération mentionnée à l'article 150-0 B / 163 bis H@2° De disposition, de cession / 163 duovicies@En cas de cession de tout: EF CD EF EF OB EF AS AS TX SA
+200 163 duovicies@Lorsqu'elles sont inscrites / 163 quatervicies@b) La différence / 163 quinquies B@Les dispositions du premier alinéa ne s'appliquent pas: AS RV AS AS AS AS AS AS EX EF
+210 163 quinquies B@L'exonération est subordonnée / 163 quinquies B@Ces droits sont retenus / 163 quinquies B@Toutefois, l'exonération est maintenue: CD CD CD AS CD AS CD CD SA EF
+220 163 quinquies B@L'exonération visée au I est également applicable / 163 quinquies C@et au moins 0,5 % / 163 quinquies C@4° L'actionnaire: EF CD RV EF CD CD RV EX CD CD
+230 163 quinquies C@Les dispositions du 2 ne s'appliquent pas / 1630@Conformément à l'article L. 422-1 / 1635-0 quinquies@Les montants et tarifs de l'imposition forfaitaire: EF SA EF EF EF RT RT EF RT TX

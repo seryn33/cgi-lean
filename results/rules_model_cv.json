@@ -1,0 +1,18 @@
+{
+ "n_v7": 1397,
+ "n_old": 2477,
+ "poids_old": 0.3,
+ "folds": "10 x 3",
+ "cv_modele": 0.6106,
+ "cv_hybride": 0.6318,
+ "priorite": {
+  "couverture": 242,
+  "justes": 214,
+  "precision": 0.8843,
+  "note": "règles écrites en lisant ces mêmes règles : précision optimiste"
+ },
+ "v6_sur_lectures_v7": "731/1397",
+ "v5_sur_lectures_v7": "560/1397",
+ "model": "priorités guide v2 puis TF-IDF mots 1-2 + caractères 3-5 + LinearSVC C=1",
+ "pure_python_agreement": "1397/1397"
+}

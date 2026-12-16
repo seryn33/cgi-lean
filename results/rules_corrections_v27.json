@@ -1,0 +1,1248 @@
+{
+ "passe": "corrections issues de l'analyse du contrôle aveugle v27 (09/12/2026)",
+ "lecture": "une par une, avec chapeau, alinéa précédent et article entier du corpus ; guide v2, précisions v3, v4, v5 et tous les rappels jusqu'à ceux des restes v26 ; les trois décisions de guide ont été prises avant la relecture (règle du guide la plus directe et la plus ancienne) ; changement seulement si la lecture le confirme ; aucun script de typage, aucune correction par expression (tools/rules_apply_v27.py n'applique que la liste écrite à la main, avec contrôle de l'article, de l'ancien type et de l'ancrage article@mots, testée d'abord sur une copie ; work_l4v25/show.py et find.py et work_l4v27/corrections/ctx.py, scan_cd.py et scan_cd2.py n'affichent ou ne cherchent que)",
+ "base": "HEAD 89522ed",
+ "source": "results/rules_control_v27_analyse.json (corrections_proposees, balayages_proposes, rappels_de_guide_proposes) ; révision du 09/12/2026",
+ "decisions_de_guide": [
+  {
+   "question": "Critères cumulatifs d'une définition : CD ou DF",
+   "decision": "CD pour chaque critère d'une liste dont le chapeau immédiat annonce des conditions (« remplit les conditions cumulatives suivantes », « l'une au moins des conditions suivantes est remplie », « répond aux conditions … »). DF reste pour le chapeau lui-même, pour les définitions incidentes (« réputés exister », « ne constituent pas ») et pour les chapeaux neutres.",
+   "raison": "La règle la plus ancienne et la plus directe est l'introduction du guide v2 (« liste de conditions : condition »), reprise par la question 10 (« éléments d'une liste de conditions ») et par R9 (le type est la fonction de la liste annoncée par le chapeau immédiat). Le rappel des restes v26 dit la même chose. Les décisions DF du rang 52 de v26 et de 223 WN n12 (restes v25) étaient des décisions d'analyse, pas des règles du guide ; la question 11 (définir un terme) s'applique au chapeau du 35° ou du 24°, pas à ses critères. Appliquée partout dans les lots 38 à 75 (20 règles de 8 articles)."
+  },
+  {
+   "question": "« S'applique aux X dont … » et « s'applique également » sous une liste de taux",
+   "decision": "(a) « s'applique aux X dont [nombre ou critère] » : CD, un nombre ou un critère qui dit QUI ou QUOI est éligible ; EF seulement pour « s'applique également à » et « s'applique aux exercices ouverts à compter de ». « Cette limite s'applique par objet et par an » : AS. (b) « s'applique également » sous une liste de taux : TX.",
+   "raison": "(a) Les précisions v3 (condition / taux) donnent « poids, effectif, performance technique » comme conditions, et la question 10 passe avant la question 14 ; la ligne v3 effet / assiette cite deux formules précises (« s'applique également à », « aux exercices ouverts à compter de ») qui ne couvrent pas un critère d'éligibilité. R11 bis range en AS la règle qui dit comment un seuil s'applique. (b) Le guide v2 (introduction : une phrase qui complète une liste prend la fonction de la liste ; question 5 avant la question 14) donne TX, et le type déjà posé est TX ; la ligne v3 effet / assiette ne tranche qu'entre EF et AS."
+  },
+  {
+   "question": "Date de référence : AS ou OB, jamais DL",
+   "decision": "AS quand la date sert à apprécier une situation ou à borner un calcul (situation au 1er janvier, point de départ ou arrêt du décompte d'un intérêt) ; OB quand elle dit ce que l'état doit contenir (informations arrêtées au 31 décembre) ; DL seulement pour l'échéance d'un acte posé ailleurs.",
+   "raison": "R2 b et R2 d réservent DL aux échéances d'actes et aux durées d'options, conventions, agréments ; R4 d range le contenu exigé d'un état en OB ; R11 bis et les précisions v3 (« la prise en compte ») rangent le calcul en AS ; 1727 n104 et n111, déjà AS, calculent l'intérêt entre deux dates."
+  }
+ ],
+ "rappels_ajoutes_au_guide": [
+  "Éléments d'une liste de critères sous « remplit les conditions cumulatives suivantes », « l'une au moins des conditions suivantes est remplie » : CD, y compris dans une définition (guide v2 introduction, question 10, R9, rappel restes v26) ; DF reste pour le chapeau et pour les paragraphes qui définissent un terme incident.",
+  "« s'applique aux X dont [nombre ou critère de performance] » : CD (précisions v3 condition / taux, question 10) ; « s'applique également à », « aux exercices ouverts à compter de » : EF (précisions v3 effet / assiette) ; « Cette limite s'applique par objet et par an » : AS (R11 bis).",
+  "« s'applique également » sous une liste de taux : TX, la phrase qui complète une liste prend sa fonction (guide v2 introduction, question 5).",
+  "Date de référence (« la situation est celle existant au 1er janvier », décompte d'un intérêt arrêté au dernier jour du mois) : AS ; ce que l'état doit contenir (« informations arrêtées au 31 décembre ») : OB (R4 d) ; jamais DL, qui exige un acte à accomplir avant une date (R2 b).",
+  "« L'impôt est déclaré / acquitté au plus tard le … » quand le devoir n'est posé nulle part ailleurs dans l'article : OB (R2 c, passif compris).",
+  "« doit se conformer au cahier des charges annexé à l'arrêté », « sont conformes à la description faite à l'article … » : RT (question 2 avant question 7).",
+  "« ne s'applique pas » qui écarte une règle de calcul, une condition, une obligation, une mention exigée ou la reprise d'un avantage ou d'une déduction : EF ; EX seulement pour un impôt, un prélèvement, une amende, une majoration ou un paiement écartés (rappels v24 et v26).",
+  "Éléments sous un chapeau qui désigne les personnes tenues au paiement (« sont tenues au paiement de l'impôt : ») : RD, jamais FG par le contenu des cas énumérés (R9, rappel v21)."
+ ],
+ "decisions_au_dela_du_guide": [
+  "Listes de taux : TX pour « s'applique également » restreint la portée du rappel v21 (« s'applique également à … = EF même quand l'avantage est une exonération ») aux phrases qui ne complètent pas une liste de taux ; le rappel v21 n'est pas modifié.",
+  "« La taxe est due : » (231 ter et 231 quater) : EF choisi pour les éléments par R9 et la question 14 (« institue un impôt », champ de l'impôt, rappel v21) ; le guide n'a aucune règle écrite pour ce chapeau, ambiguïté EF~FG. Pas de rappel ajouté au guide pour cette décision.",
+  "Reprise ou réintégration écartée : EF. Le guide dit « règle de calcul, condition, avantage » (rappels v24 et v26) ; l'étendre à la reprise d'une déduction ou d'une réduction est une application, pas un texte du guide. Rappel ajouté sous la forme d'une redite avec cette précision.",
+  "Spécifications techniques publiées (41 septies J et N) : non rendues RT ; c'est une lecture de la question 2 (« autre article ou texte ») qui n'est pas écrite dans le guide.",
+  "1727 : les dates de départ et d'arrêt du calcul de l'intérêt de retard sont rangées AS comme n104 et n111, bien que la question 3 cite l'intérêt de retard (SA, n110) ; arbitrage non écrit dans le guide."
+ ],
+ "nombre_regles_relues": 152,
+ "changees": 65,
+ "gardees": 61,
+ "lots_touches": [
+  "40",
+  "41",
+  "43",
+  "44",
+  "45",
+  "46",
+  "48",
+  "49",
+  "51",
+  "52",
+  "53",
+  "55",
+  "56",
+  "58",
+  "59",
+  "60",
+  "62",
+  "67",
+  "72",
+  "73",
+  "74"
+ ],
+ "changements": [
+  {
+   "lot": "51",
+   "n": 177,
+   "article": "223 VK",
+   "debut_citation": "a) L'avantage en impôt peut être cédé à l'entité tierce non liée à un prix supérieur ou égal à 80 % ",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a) du 3° bis : le chapeau immédiat dit « remplit les conditions prévues au a … et au b » : l'élément est un critère. CD (guide v2 introduction « liste de conditions : condition », question 10, R9, rappel restes v26)."
+  },
+  {
+   "lot": "51",
+   "n": 178,
+   "article": "223 VK",
+   "debut_citation": "b) Au cours de l'exercice durant lequel elle en a fait l'acquisition, l'entité tierce non liée peut ",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "b) du 3° bis : même chapeau immédiat « remplit les conditions prévues au a … et au b », critère cumulatif. CD comme n177."
+  },
+  {
+   "lot": "51",
+   "n": 195,
+   "article": "223 VK",
+   "debut_citation": "b) La législation de l'Etat ou du territoire dans lequel est situé son détenteur, direct ou indirect",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "b) du 14° bis « Entité hybride : une entité constitutive qui remplit les conditions cumulatives suivantes » : critère. CD (reprend le rang 52 de v26, tranché DF à l'époque par l'analyse, pas par une règle du guide)."
+  },
+  {
+   "lot": "51",
+   "n": 208,
+   "article": "223 VK",
+   "debut_citation": "a) L'entité ou le dispositif est constitué pour mettre en commun des actifs financiers ou non financ",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a) du 24° « Fonds d'investissement : une entité ou un dispositif qui remplit les conditions cumulatives suivantes » : critère cumulatif. CD."
+  },
+  {
+   "lot": "51",
+   "n": 209,
+   "article": "223 VK",
+   "debut_citation": "f) L'entité, le dispositif ou leur gestionnaire est soumis aux règles applicables aux fonds d'invest",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "f) du 24° (rang 54 du v27) : critère cumulatif sous le même chapeau que a) n208. CD."
+  },
+  {
+   "lot": "51",
+   "n": 214,
+   "article": "223 VK",
+   "debut_citation": "a) Elle est constituée et exploitée dans son Etat ou territoire de résidence :",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a) du 35° « Organisation à but non lucratif : une entité qui remplit les conditions cumulatives suivantes » (rang 7 du v27) : critère. CD. Ses sous-éléments a) b) c) du 39° suivant (n216 à n218) relèvent d'un autre chapeau neutre et restent DF."
+  },
+  {
+   "lot": "53",
+   "n": 12,
+   "article": "223 WN",
+   "debut_citation": "a) La contrepartie du transfert est constituée, en totalité ou en grande partie, de parts de capitau",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a) du 1° Réorganisation « qui remplit cumulativement les conditions suivantes » (restes v25 notés DF) : critère. CD."
+  },
+  {
+   "lot": "53",
+   "n": 14,
+   "article": "223 WN",
+   "debut_citation": "b) La plus ou moins-value de l'entité constitutive cédante sur ces actifs n'est pas soumise à l'impô",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "b) du 1° Réorganisation, même chapeau que n12 : critère. CD."
+  },
+  {
+   "lot": "53",
+   "n": 23,
+   "article": "223 WP",
+   "debut_citation": "a) Si les entités mères ultimes des groupes distincts sont cotées en bourse, au moins 50 % des titre",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a) du 2° Accord de jumelage d'actions « qui remplissent les conditions cumulatives suivantes » : critère. CD."
+  },
+  {
+   "lot": "53",
+   "n": 24,
+   "article": "223 WP",
+   "debut_citation": "b) L'une des entités mères ultimes établit des états financiers consolidés réunissant les actifs, le",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "b) du 2°, même chapeau que n23 : critère. CD."
+  },
+  {
+   "lot": "53",
+   "n": 25,
+   "article": "223 WP",
+   "debut_citation": "b) Les entités mères ultimes exercent leurs activités comme si elles constituaient une entité économ",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "b) du 3° Accord de double cotation « qui remplissent les conditions cumulatives suivantes » : critère. CD."
+  },
+  {
+   "lot": "53",
+   "n": 26,
+   "article": "223 WP",
+   "debut_citation": "c) Les entités mères ultimes effectuent des distributions de dividendes ou, en cas de liquidation, d",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "c) du 3°, même chapeau que n25 : critère. CD."
+  },
+  {
+   "lot": "58",
+   "n": 106,
+   "article": "256",
+   "debut_citation": "a) La livraison de biens est effectuée au profit d'un assujetti ou d'une personne morale non assujet",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a) du 1° du II bis, vente à distance intracommunautaire « lorsque les conditions suivantes sont réunies » : critère. CD (même règle appliquée partout)."
+  },
+  {
+   "lot": "58",
+   "n": 108,
+   "article": "256",
+   "debut_citation": "a) La livraison de biens est effectuée au profit d'un assujetti ou d'une personne morale non assujet",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a) du 2° du II bis, même construction que n106 : critère. CD."
+  },
+  {
+   "lot": "59",
+   "n": 235,
+   "article": "278 sexies B",
+   "debut_citation": "b) Ils font l'objet d'une convention de renouvellement urbain conclue au plus tard le 31 décembre 20",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "b) du 2° « Les anciens quartiers prioritaires s'entendent des quartiers qui répondent aux conditions cumulatives suivantes » : critère. CD. Le chapeau n234 reste DF."
+  },
+  {
+   "lot": "67",
+   "n": 42,
+   "article": "44 septdecies",
+   "debut_citation": "a) Un associé exerce en droit ou en fait une fonction de direction ou d'encadrement dans une autre e",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a) sous « le capital … est détenu indirectement par d'autres sociétés lorsque l'une au moins des conditions suivantes est remplie » : critère alternatif. CD (rappel restes v26). Le chapeau n55 reste DF."
+  },
+  {
+   "lot": "67",
+   "n": 43,
+   "article": "44 septdecies",
+   "debut_citation": "b) Un associé détient avec les membres de son foyer fiscal au moins 25 % des droits sociaux dans une",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "b) sous le même chapeau que n42 : critère. CD."
+  },
+  {
+   "lot": "67",
+   "n": 56,
+   "article": "44 sexdecies",
+   "debut_citation": "a) Un associé exerce en droit ou en fait une fonction de direction ou d'encadrement dans une autre e",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a) sous « détenu indirectement … l'une au moins des conditions suivantes est remplie » : critère. CD, comme 44 septdecies."
+  },
+  {
+   "lot": "67",
+   "n": 57,
+   "article": "44 sexdecies",
+   "debut_citation": "b) Un associé détient avec les membres de son foyer fiscal 25 % au moins des droits sociaux dans une",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "b) sous le même chapeau que n56 : critère. CD."
+  },
+  {
+   "lot": "67",
+   "n": 70,
+   "article": "44 sexies",
+   "debut_citation": "a-un associé exerce en droit ou en fait une fonction de direction ou d'encadrement dans une autre en",
+   "avant": "DF",
+   "apres": "CD",
+   "raison": "a- sous « détenu indirectement … l'une au moins des conditions suivantes est remplie » : critère. CD, comme 44 septdecies et sexdecies."
+  },
+  {
+   "lot": "51",
+   "n": 194,
+   "article": "223 VK",
+   "debut_citation": "Cette condition est présumée remplie même lorsque la législation de l'Etat ou du territoire ne compo",
+   "avant": "DF",
+   "apres": "EF",
+   "raison": "« Cette condition est présumée remplie même lorsque la législation … ne comporte pas d'impôt équivalent » : une condition est tenue pour remplie, c'est une fiction avec conséquence. EF (rappel v26 « la condition … est réputée remplie » ; « présumée satisfaite » : EF)."
+  },
+  {
+   "lot": "43",
+   "n": 107,
+   "article": "196 bis",
+   "debut_citation": "La situation dont il doit être tenu compte est celle existant au 1er janvier de l'année de l'imposit",
+   "avant": "DL",
+   "apres": "AS",
+   "raison": "« La situation dont il doit être tenu compte est celle existant au 1er janvier » : date d'appréciation de la situation de famille pour le calcul, aucun acte à accomplir avant cette date (R2 b ne s'applique pas). AS (R11 bis, précisions v3 « prise en compte »)."
+  },
+  {
+   "lot": "43",
+   "n": 108,
+   "article": "196 bis",
+   "debut_citation": "Toutefois, l'année de la réalisation ou de la cessation de l'un ou de plusieurs des événements ou de",
+   "avant": "DL",
+   "apres": "AS",
+   "raison": "« il est tenu compte de la situation au 31 décembre de l'année d'imposition » : même date d'appréciation que n107, exception de l'année de l'événement. AS."
+  },
+  {
+   "lot": "43",
+   "n": 109,
+   "article": "196 bis",
+   "debut_citation": "Les charges de famille dont il doit être tenu compte sont celles existant au 1er janvier de l'année ",
+   "avant": "DL",
+   "apres": "AS",
+   "raison": "« Les charges de famille dont il doit être tenu compte sont celles existant au 1er janvier » (rang 8 du v27) : date d'appréciation. AS."
+  },
+  {
+   "lot": "41",
+   "n": 105,
+   "article": "1727",
+   "debut_citation": "En matière d'impôt sur la fortune immobilière, le point de départ du calcul de l'intérêt de retard e",
+   "avant": "DL",
+   "apres": "AS",
+   "raison": "« le point de départ du calcul de l'intérêt de retard est le 1er juillet » : date de départ d'un calcul, pas l'échéance d'un acte ; même famille que n104 et n111 (calcul de l'intérêt, AS). AS."
+  },
+  {
+   "lot": "41",
+   "n": 106,
+   "article": "1727",
+   "debut_citation": "En cas d'imposition établie dans les conditions fixées aux articles 201 à 204, le point de départ du",
+   "avant": "DL",
+   "apres": "AS",
+   "raison": "« le point de départ du calcul de l'intérêt de retard est le premier jour du quatrième mois suivant » : date de départ d'un calcul, comme n105. AS."
+  },
+  {
+   "lot": "41",
+   "n": 108,
+   "article": "1727",
+   "debut_citation": "Lorsqu'il est fait application de l'article 1728, le décompte de l'intérêt de retard est arrêté au d",
+   "avant": "DL",
+   "apres": "AS",
+   "raison": "« le décompte de l'intérêt de retard est arrêté au dernier jour du mois de la proposition de rectification » : date d'arrêt du calcul, aucun acte du contribuable. AS."
+  },
+  {
+   "lot": "41",
+   "n": 109,
+   "article": "1727",
+   "debut_citation": "Lorsqu'il est fait application de l'article 1729, le décompte de l'intérêt de retard est arrêté au d",
+   "avant": "DL",
+   "apres": "AS",
+   "raison": "« le décompte de l'intérêt de retard est arrêté au dernier jour du mois … » : date d'arrêt du calcul, comme n108. AS."
+  },
+  {
+   "lot": "41",
+   "n": 112,
+   "article": "1727",
+   "debut_citation": "Lorsqu'il est fait application de l'article L. 188 A du livre des procédures fiscales, le décompte d",
+   "avant": "DL",
+   "apres": "AS",
+   "raison": "« le décompte de l'intérêt de retard est arrêté au dernier jour du mois de la proposition de rectification … ou au dernier jour de ce délai » : date d'arrêt du calcul, comme n108. AS."
+  },
+  {
+   "lot": "44",
+   "n": 230,
+   "article": "199 terdecies-0 A",
+   "debut_citation": "Les informations qui figurent sur cet état sont celles arrêtées au 31 décembre de l'année.",
+   "avant": "DL",
+   "apres": "OB",
+   "raison": "« Les informations qui figurent sur cet état sont celles arrêtées au 31 décembre » : l'état récapitulatif est posé à l'alinéa précédent ; la phrase dit ce que l'état doit contenir (R4 d), pas une échéance. OB, pas DL."
+  },
+  {
+   "lot": "62",
+   "n": 136,
+   "article": "302 U bis",
+   "debut_citation": "L'impôt est déclaré au plus tard le dixième jour du mois suivant l'exigibilité auprès du bureau de d",
+   "avant": "DL",
+   "apres": "OB",
+   "raison": "« L'impôt est déclaré au plus tard le dixième jour du mois suivant l'exigibilité auprès du bureau de douane » : le II dit seulement que l'impôt est dû par le représentant fiscal ; le devoir de déclarer n'est posé que par cette phrase, qui y joint le délai (R2 c, passif compris). OB."
+  },
+  {
+   "lot": "40",
+   "n": 19,
+   "article": "1668",
+   "debut_citation": "S'il résulte de cette liquidation un complément d'impôt, il est acquitté lors du dépôt du relevé de ",
+   "avant": "DL",
+   "apres": "OB",
+   "raison": "« S'il résulte de cette liquidation un complément d'impôt, il est acquitté lors du dépôt du relevé de solde au plus tard le 15 du quatrième mois » : les acomptes ont leur propre échéance, mais le devoir de payer le solde n'est posé que par cette phrase (R2 c). OB."
+  },
+  {
+   "lot": "40",
+   "n": 104,
+   "article": "1673 bis",
+   "debut_citation": "La retenue à la source exigible en vertu des dispositions de l'article 115 quinquies est déclarée et",
+   "avant": "DL",
+   "apres": "OB",
+   "raison": "« La retenue à la source … est déclarée et versée au Trésor par la société au plus tard le quinzième jour du quatrième mois » : première phrase de l'article, qui pose le devoir en passif avec son délai (R2 c). OB. La phrase suivante (versement au plus tard le 15 mai) fixe seulement le délai du devoir déjà posé et reste DL."
+  },
+  {
+   "lot": "73",
+   "n": 219,
+   "article": "50 sexies I",
+   "debut_citation": "I. – Tout utilisateur d'un système de billetterie informatisée doit se conformer au cahier des charg",
+   "avant": "OB",
+   "apres": "RT",
+   "raison": "« Tout utilisateur d'un système de billetterie informatisée doit se conformer au cahier des charges annexé à l'arrêté du 8 mars 1993 » : la phrase se borne à rendre applicable un autre texte, RT (question 2 avant question 7, rappel v18 « sont tenus de se conformer aux prescriptions des articles … »). La phrase suivante (n220) crée un devoir de déclarer et reste OB."
+  },
+  {
+   "lot": "72",
+   "n": 232,
+   "article": "50-0 D",
+   "debut_citation": "Les capsules visées à l'article 50-0 C sont conformes à la description qui en est faite à l'article ",
+   "avant": "OB",
+   "apres": "RT",
+   "raison": "« Les capsules visées à l'article 50-0 C sont conformes à la description qui en est faite à l'article 54-0 D » : renvoie à la description d'un autre article, RT, comme 54-0 B n104 (RT) et 208 septies n235 n237 (RT)."
+  },
+  {
+   "lot": "60",
+   "n": 70,
+   "article": "284",
+   "debut_citation": "1° Lorsqu'elles utilisent les biens pour des usages non éligibles ;",
+   "avant": "FG",
+   "apres": "RD",
+   "raison": "1° du B « Les personnes destinataires des livraisons … sont tenues au paiement de l'impôt afférent à cette opération : » : la liste annoncée désigne les personnes tenues au paiement, RD (R9, la fonction du chapeau et non le contenu de l'élément, rappel v21 ; question 8)."
+  },
+  {
+   "lot": "60",
+   "n": 71,
+   "article": "284",
+   "debut_citation": "2° Lorsqu'elles prêtent, louent ou cèdent les biens à des personnes autres que les victimes des cata",
+   "avant": "FG",
+   "apres": "RD",
+   "raison": "2° du B, même chapeau « sont tenues au paiement de l'impôt » : RD (R9)."
+  },
+  {
+   "lot": "60",
+   "n": 72,
+   "article": "284",
+   "debut_citation": "3° Lorsqu'elles cessent d'être des personnes éligibles.",
+   "avant": "FG",
+   "apres": "RD",
+   "raison": "3° du B (rang 51 du v27), même chapeau : RD (R9). Les cas d'exigibilité énumérés ne font pas de l'élément un fait générateur."
+  },
+  {
+   "lot": "53",
+   "n": 222,
+   "article": "231 ter",
+   "debut_citation": "2° Pour les locaux commerciaux, qui s'entendent des locaux destinés à l'exercice d'une activité de c",
+   "avant": "AS",
+   "apres": "EF",
+   "raison": "2° de « III. – La taxe est due : » : liste des locaux taxables, champ de la taxe, EF (rappel v21 « champ de l'impôt = EF », question 14 « institue un impôt »). La définition des locaux qui « s'entendent » ne fait pas de l'élément une assiette (R9). Ambiguïté EF~FG notée."
+  },
+  {
+   "lot": "53",
+   "n": 223,
+   "article": "231 ter",
+   "debut_citation": "3° Pour les locaux de stockage, qui s'entendent des locaux ou aires couvertes destinés à l'entreposa",
+   "avant": "AS",
+   "apres": "EF",
+   "raison": "3° de « La taxe est due : » : même fonction de liste que n222. EF."
+  },
+  {
+   "lot": "53",
+   "n": 224,
+   "article": "231 ter",
+   "debut_citation": "4° Pour les surfaces de stationnement, qui s'entendent des locaux ou aires, couvertes ou non couvert",
+   "avant": "AS",
+   "apres": "EF",
+   "raison": "4° de « La taxe est due : » : même fonction de liste que n222. EF."
+  },
+  {
+   "lot": "53",
+   "n": 207,
+   "article": "231 quater",
+   "debut_citation": "2° Pour les locaux commerciaux, qui s'entendent des locaux destinés à l'exercice d'une activité de c",
+   "avant": "AS",
+   "apres": "EF",
+   "raison": "III 2° (rang 53 du v27) sous « La taxe est due : » : même texte et même décision que 231 ter n222. EF."
+  },
+  {
+   "lot": "53",
+   "n": 208,
+   "article": "231 quater",
+   "debut_citation": "3° Pour les locaux de stockage, qui s'entendent des locaux ou aires couvertes destinés à l'entreposa",
+   "avant": "AS",
+   "apres": "EF",
+   "raison": "III 3° sous « La taxe est due : » : comme n207. EF."
+  },
+  {
+   "lot": "53",
+   "n": 209,
+   "article": "231 quater",
+   "debut_citation": "4° Pour les surfaces de stationnement, qui s'entendent des locaux ou aires, couvertes ou non couvert",
+   "avant": "AS",
+   "apres": "EF",
+   "raison": "III 4° sous « La taxe est due : » : comme n207. EF."
+  },
+  {
+   "lot": "58",
+   "n": 171,
+   "article": "257",
+   "debut_citation": "Cette limite s'applique par objet et par an pour un même bénéficiaire ;",
+   "avant": "CD",
+   "apres": "AS",
+   "raison": "« Cette limite s'applique par objet et par an pour un même bénéficiaire » : la limite elle-même est fixée par arrêté (n170, RV) ; la phrase dit seulement la maille d'application d'un seuil de valeur. AS (R11 bis : règle de calcul qui sert à apprécier un seuil). Pas de formule de condition dans la phrase."
+  },
+  {
+   "lot": "52",
+   "n": 65,
+   "article": "223 VR",
+   "debut_citation": "Le premier alinéa ne s'applique pas :",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Le premier alinéa ne s'applique pas : » : le premier alinéa est une règle de calcul (le résultat net comptable est réduit à concurrence de la quote-part …). Règle de calcul écartée, EF (rappels v24 et v26)."
+  },
+  {
+   "lot": "49",
+   "n": 41,
+   "article": "217 undecies",
+   "debut_citation": "Toutefois, la reprise de la déduction n'est pas effectuée lorsque les biens ayant ouvert droit à déd",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« la reprise de la déduction n'est pas effectuée lorsque les biens … sont transmis dans le cadre des opérations mentionnées aux articles 210 A ou 210 B si le bénéficiaire … s'engage » : reprise d'une déduction écartée, ce n'est pas un impôt, une amende ou un paiement. EF."
+  },
+  {
+   "lot": "49",
+   "n": 58,
+   "article": "217 undecies",
+   "debut_citation": "ces dispositions ne sont pas applicables si les immobilisations en cause sont comprises dans un appo",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« ces dispositions ne sont pas applicables si les immobilisations en cause sont comprises dans un apport partiel d'actif … » : la règle écartée est la réintégration des sommes déduites (phrase précédente). EF."
+  },
+  {
+   "lot": "49",
+   "n": 78,
+   "article": "217 undecies",
+   "debut_citation": "Toutefois, ces dispositions ne sont pas applicables dans le cas où, dans le délai mentionné au premi",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Toutefois, ces dispositions ne sont pas applicables dans le cas où … l'entreprise propriétaire des titres fait l'objet d'une transmission » (rang 32 du v27) : la règle écartée est la réintégration des sommes déduites (IV). EF."
+  },
+  {
+   "lot": "49",
+   "n": 80,
+   "article": "217 undecies",
+   "debut_citation": "Il en est de même dans le cas où les titres souscrits avec le bénéfice de la déduction prévue aux II",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Il en est de même dans le cas où les titres … sont apportés ou échangés » : reprend n78 (réintégration écartée). EF."
+  },
+  {
+   "lot": "45",
+   "n": 44,
+   "article": "199 terdecies-0 AB",
+   "debut_citation": "Les dispositions du troisième alinéa du présent 4° ne s'appliquent pas en cas de licenciement, d'inv",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Les dispositions du troisième alinéa du présent 4° ne s'appliquent pas en cas de licenciement, d'invalidité, de décès » : l'alinéa écarté est la remise en cause de l'avantage fiscal en cas de non-respect de la conservation, ce n'est pas un impôt. EF."
+  },
+  {
+   "lot": "45",
+   "n": 78,
+   "article": "199 terdecies-0 B",
+   "debut_citation": "Sous réserve des conditions mentionnées aux d et f du I, ces dispositions ne s'appliquent pas en cas",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Sous réserve des conditions … ces dispositions ne s'appliquent pas en cas d'invalidité … ou du décès » : les dispositions écartées sont la reprise des réductions d'impôt (V). Reprise écartée, EF."
+  },
+  {
+   "lot": "46",
+   "n": 23,
+   "article": "199 undecies C",
+   "debut_citation": "La condition mentionnée au 5° n'est pas applicable aux logements dont la convention mentionnée au 7°",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« La condition mentionnée au 5° n'est pas applicable aux logements dont la convention … prévoit la cession » : condition écartée. EF (rappel v24 : dispense de condition)."
+  },
+  {
+   "lot": "46",
+   "n": 85,
+   "article": "200",
+   "debut_citation": "Toutefois, ces dispositions ne sont pas applicables lorsque la gestion de l'immeuble est désintéress",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Toutefois, ces dispositions ne sont pas applicables lorsque la gestion de l'immeuble est désintéressée et que … » : la règle écartée est l'interdiction d'exploitation commerciale des immeubles (alinéa précédent). EF."
+  },
+  {
+   "lot": "48",
+   "n": 44,
+   "article": "209-0 B",
+   "debut_citation": "Les dispositions de l'alinéa précédent ne s'appliquent pas si l'une des conditions suivantes est rem",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Les dispositions de l'alinéa précédent ne s'appliquent pas si l'une des conditions suivantes est remplie » : l'alinéa écarté exclut du régime des navires, règle d'application d'un régime. EF."
+  },
+  {
+   "lot": "48",
+   "n": 81,
+   "article": "210",
+   "debut_citation": "L'obligation prévue au a n'est pas applicable aux fusions ou apports visés au 1 et au 2° du 2 qui on",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« L'obligation prévue au a n'est pas applicable aux fusions ou apports … réalisés avant le 1er janvier 1950 » : obligation écartée. EF."
+  },
+  {
+   "lot": "48",
+   "n": 217,
+   "article": "217 duodecies",
+   "debut_citation": "La condition prévue au 2° du même I bis n'est pas applicable.",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« La condition prévue au 2° du même I bis n'est pas applicable » : condition écartée. EF."
+  },
+  {
+   "lot": "55",
+   "n": 70,
+   "article": "238 bis-0 I ter",
+   "debut_citation": "Cette rectification n'est pas applicable lorsque :",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Cette rectification n'est pas applicable lorsque : » : la rectification de la valeur d'un actif transféré est une règle de calcul, écartée pour des cas. EF (le chapeau et ses éléments suivent R9)."
+  },
+  {
+   "lot": "56",
+   "n": 239,
+   "article": "244 quater E",
+   "debut_citation": "Toutefois, les dispositions de l'alinéa précédent ne sont pas applicables lorsque le bien est transm",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« les dispositions de l'alinéa précédent ne sont pas applicables lorsque le bien est transmis » : l'alinéa précédent est la reprise du crédit d'impôt. Reprise écartée, EF."
+  },
+  {
+   "lot": "58",
+   "n": 72,
+   "article": "244 quater Y",
+   "debut_citation": "Ces dispositions ne sont pas applicables si les immobilisations en cause sont comprises dans un appo",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Ces dispositions ne sont pas applicables si les immobilisations en cause sont comprises dans un apport partiel d'actif » : la règle écartée est la reprise de la réduction d'impôt (phrase précédente). EF."
+  },
+  {
+   "lot": "58",
+   "n": 73,
+   "article": "244 quater Y",
+   "debut_citation": "Ces dispositions ne sont pas applicables dans le cas où l'entreprise propriétaire des titres fait l'",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« Ces dispositions ne sont pas applicables dans le cas où l'entreprise propriétaire des titres fait l'objet d'une transmission » : reprise écartée, comme n72. EF."
+  },
+  {
+   "lot": "59",
+   "n": 24,
+   "article": "261",
+   "debut_citation": "La condition d'exclusion des ressources issues des versements effectués par des personnes morales de",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« La condition d'exclusion des ressources issues des versements effectués par des personnes morales de droit public … n'est pas applicable aux associations de jeunesse » : condition écartée. EF."
+  },
+  {
+   "lot": "72",
+   "n": 228,
+   "article": "50-0 BC",
+   "debut_citation": "Pour les boutiques de vente à bord d'aéronefs, les informations reprises aux points b, d et f ne son",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« les informations reprises aux points b, d et f ne sont pas exigées » : des mentions exigées d'un document sont écartées, c'est une obligation écartée, pas une dispense de déclaration ni de paiement. EF (rappels v24 et v26)."
+  },
+  {
+   "lot": "74",
+   "n": 222,
+   "article": "56 J sexdecies",
+   "debut_citation": "Toutefois, l'indication du poids et du titre des ouvrages n'est pas exigée si leur identification es",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« l'indication du poids et du titre des ouvrages n'est pas exigée si leur identification est possible » : mention du registre écartée, obligation écartée. EF."
+  },
+  {
+   "lot": "74",
+   "n": 227,
+   "article": "56 J sexdecies",
+   "debut_citation": "Toutefois, l'indication du poids et du titre des ouvrages n'est pas exigée si leur identification es",
+   "avant": "EX",
+   "apres": "EF",
+   "raison": "« l'indication du poids et du titre des ouvrages n'est pas exigée … » : même phrase que n222 pour l'autre registre. EF."
+  }
+ ],
+ "gardees_liste": [
+  {
+   "lot": "55",
+   "n": 103,
+   "article": "238 bis HP",
+   "type": "CD",
+   "debut_citation": "Les actions souscrites doivent revêtir la forme nominative.",
+   "raison": "Proposition du rang 14 (CD>OB) non appliquée : « Les actions souscrites doivent revêtir la forme nominative » est une exigence de l'agrément posée sans formule de condition, mais ses voisines n101, n102, n104 et n105 (« doit être détenue pendant cinq ans », « ne peut détenir plus de 25 % », « doivent conclure une convention ») sont typées CD comme conditions de l'agrément. Changer n103 seul casserait la cohérence de l'article ; changer les sept exige de choisir entre la question 7 (« doit » : OB) et la question 10 (condition d'un régime), ce que le guide ne tranche pas et qui irait au-delà de la demande. Gardée CD, ambiguïté CD~OB."
+  },
+  {
+   "lot": "65",
+   "n": 54,
+   "article": "39 decies A",
+   "type": "CD",
+   "debut_citation": "B.-La déduction prévue au A du présent I bis s'applique aux véhicules dont le poids total autorisé e",
+   "raison": "Proposition du rang 22 (CD>EF) non appliquée : « La déduction … s'applique aux véhicules dont le poids total autorisé en charge est supérieur ou égal à 2,6 tonnes et dont la transformation est engagée à compter du 1er janvier 2024 » : le poids est un nombre qui dit QUOI est éligible, condition (précisions v3 condition / taux ; question 10 avant la question 14). EF reste pour « s'applique également à » et « s'applique aux exercices ouverts à compter de » (v3 effet / assiette). Décision 2 du guide."
+  },
+  {
+   "lot": "65",
+   "n": 145,
+   "article": "39 decies F",
+   "type": "CD",
+   "debut_citation": "-La déduction mentionnée au I s'applique aux engins mobiles non routiers inscrits à l'actif immobili",
+   "raison": "« La déduction mentionnée au I s'applique aux engins mobiles non routiers … dont le moteur satisfait aux limites d'émission de la phase V » : critère de performance technique qui dit QUOI est éligible, CD (v3 condition / taux, exemple « performance technique »). Décision 2."
+  },
+  {
+   "lot": "43",
+   "n": 200,
+   "article": "199 novovicies",
+   "type": "CD",
+   "debut_citation": "Pour les logements qui ont fait l'objet des travaux mentionnés aux mêmes 2° à 5° avant l'acquisition",
+   "raison": "« la réduction d'impôt s'applique aux logements qui n'ont pas été utilisés ou occupés … depuis l'achèvement des travaux » : critère qui dit QUOI est éligible, CD (décision 2). Gardée."
+  },
+  {
+   "lot": "43",
+   "n": 207,
+   "article": "199 novovicies",
+   "type": "CD",
+   "debut_citation": "– Sous réserve des dispositions du IV bis, la réduction d'impôt s'applique exclusivement aux logemen",
+   "raison": "« la réduction d'impôt s'applique exclusivement aux logements situés dans des communes classées » : restriction posée par « exclusivement », CD (question 10, décision 2). Gardée."
+  },
+  {
+   "lot": "43",
+   "n": 208,
+   "article": "199 novovicies",
+   "type": "CD",
+   "debut_citation": "-La réduction d'impôt mentionnée au 5° du B du I s'applique aux logements situés dans les communes d",
+   "raison": "« s'applique aux logements situés dans les communes dont le besoin de réhabilitation … est particulièrement marqué ou qui ont conclu une convention » : critère de localisation, CD (décision 2). Gardée."
+  },
+  {
+   "lot": "45",
+   "n": 116,
+   "article": "199 tervicies A",
+   "type": "CD",
+   "debut_citation": "La réduction d'impôt s'applique aux locaux qui n'ont pas été utilisés ou occupés à quelque titre que",
+   "raison": "« La réduction d'impôt s'applique aux locaux qui n'ont pas été utilisés ou occupés … depuis l'achèvement des travaux » : critère qui dit QUOI est éligible, CD (décision 2). Gardée."
+  },
+  {
+   "lot": "45",
+   "n": 188,
+   "article": "199 undecies B",
+   "type": "CD",
+   "debut_citation": "Ce seuil de chiffre d'affaires est ramené à 15 millions d'euros et à 10 millions d'euros pour les in",
+   "raison": "« Ce seuil de chiffre d'affaires est ramené à 15 millions d'euros … » : fixe la valeur d'un seuil d'éligibilité, CD (R11 bis). Gardée, comme prévu par l'analyse."
+  },
+  {
+   "lot": "46",
+   "n": 229,
+   "article": "200 sexdecies",
+   "type": "CD",
+   "debut_citation": "Cette limite est majorée de 25 % par demi-part supplémentaire.",
+   "raison": "« Cette limite est majorée de 25 % par demi-part supplémentaire » : fixe la valeur d'une limite, CD. Gardée, comme prévu par l'analyse."
+  },
+  {
+   "lot": "59",
+   "n": 184,
+   "article": "278-0 bis",
+   "type": "TX",
+   "debut_citation": "Pour les appareillages, équipements et matériels mentionnés aux c et f du présent 2°, la taxe sur la",
+   "raison": "Rang 3 (TX ou EF), laissé : « la taxe sur la valeur ajoutée au taux réduit de 5,5 % s'applique également aux opérations définies à l'article 1709 » sous la liste de taux du 2°. Décision 2 : sous une liste de taux, la phrase qui complète la liste prend la fonction de la liste (guide v2 introduction, question 5 avant la question 14), donc TX, ce qui est le type déjà posé. Aucun changement."
+  },
+  {
+   "lot": "59",
+   "n": 186,
+   "article": "278-0 bis",
+   "type": "TX",
+   "debut_citation": "Ce taux s'applique également aux prestations d'hébergement et d'accompagnement social rendues dans l",
+   "raison": "« Ce taux s'applique également aux prestations d'hébergement … » : même décision que n184, TX. Aucun changement."
+  },
+  {
+   "lot": "72",
+   "n": 150,
+   "article": "41 septies J",
+   "type": "OB",
+   "debut_citation": "Les données de transaction mentionnées à l'article 242 nonies M de l'annexe II au code général des i",
+   "raison": "« Les données de transaction … sont conformes aux normes sémantiques précisées par les spécifications externes publiées sur le site internet de l'administration » : des spécifications techniques ne sont pas des dispositions d'un autre article ou texte rendues applicables (question 2) ; les voisines n149 et n161, sur les mêmes spécifications, sont OB. Gardée OB, ambiguïté OB~RT."
+  },
+  {
+   "lot": "72",
+   "n": 160,
+   "article": "41 septies N",
+   "type": "OB",
+   "debut_citation": "Les données de paiement mentionnées à l'article 242 nonies P de l'annexe II au code général des impô",
+   "raison": "Même phrase que n150 pour les données de paiement, mêmes voisines (n159, n161 OB). Gardée OB, ambiguïté OB~RT."
+  },
+  {
+   "lot": "74",
+   "n": 104,
+   "article": "54-0 B",
+   "type": "RT",
+   "debut_citation": "Les capsules représentatives de droits visées au II de l'article 302 M du code général des impôts so",
+   "raison": "« Les capsules … sont conformes à la description des marques fiscales faite au 2° du II de l'article 164 AM » : renvoie à la description d'un autre article, RT, aligné sur 50-0 D n232 corrigé."
+  },
+  {
+   "lot": "47",
+   "n": 235,
+   "article": "208 septies",
+   "type": "RT",
+   "debut_citation": "Pour la détermination de leurs résultats imposables, les bénéficiaires des transferts doivent se con",
+   "raison": "« les bénéficiaires des transferts doivent se conformer aux dispositions prévues aux a, b, c et e du 3 de l'article 210 A » : se conformer à un autre article, RT (rappel v18). Gardée."
+  },
+  {
+   "lot": "47",
+   "n": 237,
+   "article": "208 septies",
+   "type": "RT",
+   "debut_citation": "Pour la détermination de leurs résultats imposables, les bénéficiaires des transferts doivent se con",
+   "raison": "Même phrase que n235. Gardée RT."
+  },
+  {
+   "lot": "73",
+   "n": 220,
+   "article": "50 sexies I",
+   "type": "OB",
+   "debut_citation": "– Les utilisateurs susmentionnés déclarent à la direction des services fiscaux dont ils dépendent la",
+   "raison": "« Les utilisateurs susmentionnés déclarent à la direction des services fiscaux … au plus tard lors de la première utilisation » : crée le devoir de déclarer avec son délai (R2 c). Gardée OB."
+  },
+  {
+   "lot": "39",
+   "n": 90,
+   "article": "1649 ter A",
+   "type": "DL",
+   "debut_citation": "-La déclaration prévue au I est souscrite par voie électronique au plus tard le 31 janvier de l'anné",
+   "raison": "« La déclaration prévue au I est souscrite par voie électronique au plus tard le 31 janvier » : le devoir est posé au I (« prévue au I »), la phrase fixe l'échéance et la forme. DL (R2 b). Gardée."
+  },
+  {
+   "lot": "70",
+   "n": 201,
+   "article": "88",
+   "type": "DL",
+   "debut_citation": "Cette déclaration est souscrite auprès de l'administration fiscale, au plus tard le 31 janvier de l'",
+   "raison": "« Cette déclaration est souscrite … au plus tard le 31 janvier » : le devoir est posé par la phrase d'avant (« est tenue de déclarer »). DL (R2 b). Gardée."
+  },
+  {
+   "lot": "75",
+   "n": 13,
+   "article": "6 C",
+   "type": "DL",
+   "debut_citation": "En application du 2° de l'article 87 A du code général des impôts, la déclaration mentionnée à l'art",
+   "raison": "« la déclaration mentionnée à l'article 87-0 A … est déposée au plus tard le 10 du mois suivant » : le devoir est posé dans un autre article. DL (R2 b). Gardée."
+  },
+  {
+   "lot": "41",
+   "n": 110,
+   "article": "1727",
+   "type": "SA",
+   "debut_citation": "En cas de retard de paiement d'une créance de nature fiscale devant être acquittée auprès d'un compt",
+   "raison": "« En cas de retard de paiement …, l'intérêt de retard est calculé à compter du premier jour du mois qui suit » : même famille de calcul que n104 et n111 (AS), mais l'intérêt de retard est cité dans la question 3 (sanction). Type d'avant gardé : hors des sept dates de référence de la proposition, signalée comme incohérence restante."
+  },
+  {
+   "lot": "62",
+   "n": 176,
+   "article": "302 bis WC",
+   "type": "FG",
+   "debut_citation": "Le fait générateur est constitué par l'introduction du lait cru dans le centre ou l'établissement ;",
+   "raison": "« Le fait générateur est constitué par l'introduction du lait cru » : dit le fait générateur, FG. Hors de la décision sur les éléments d'une liste (c'est un alinéa propre). Gardée."
+  },
+  {
+   "lot": "62",
+   "n": 174,
+   "article": "302 bis WC",
+   "type": "FG",
+   "debut_citation": "I. – Il est institué au profit de l'Etat une redevance sanitaire pour le contrôle de certaines subst",
+   "raison": "« Il est institué au profit de l'Etat une redevance sanitaire » : institue un impôt, ce qui est la définition de l'effet (question 14), mais « Il est institué … » est typé de cinq façons dans les lots (EF, RD, AS, FG, TX). Non modifiée : la famille entière est à trancher, signalée."
+  },
+  {
+   "lot": "41",
+   "n": 148,
+   "article": "1729 B",
+   "type": "EX",
+   "debut_citation": "Les amendes prévues aux 1 et 2 ne sont pas applicables, en cas de première infraction commise au cou",
+   "raison": "« Les amendes prévues aux 1 et 2 ne sont pas applicables, en cas de première … » : amende écartée, EX (rappels v24 et v26)."
+  },
+  {
+   "lot": "41",
+   "n": 149,
+   "article": "1729 B",
+   "type": "EX",
+   "debut_citation": "Les amendes prévues aux 1 et 2 du présent article ne sont pas applicables aux déclarations de change",
+   "raison": "« Les amendes prévues aux 1 et 2 du présent article ne sont pas applicables … » : amende écartée, EX."
+  },
+  {
+   "lot": "41",
+   "n": 177,
+   "article": "1731",
+   "type": "EX",
+   "debut_citation": "La majoration prévue au 1 n'est pas applicable lorsque le dépôt tardif d'une déclaration ou d'un act",
+   "raison": "« La majoration prévue au 1 n'est pas applicable lorsque le dépôt tardif … » : majoration (pénalité) écartée, EX."
+  },
+  {
+   "lot": "41",
+   "n": 180,
+   "article": "1731 A",
+   "type": "EX",
+   "debut_citation": "Toutefois, ces dispositions ne s'appliquent pas si le montant d'impôt sur les sociétés estimé a été ",
+   "raison": "« ces dispositions ne s'appliquent pas si le montant d'impôt … a été déterminé à partir du compte de résultat prévisionnel » : l'article 1731 A applique l'intérêt de retard et la majoration à la différence d'acompte ; ce sont eux qui sont écartés, EX."
+  },
+  {
+   "lot": "41",
+   "n": 212,
+   "article": "1736",
+   "type": "EX",
+   "debut_citation": "Cette amende n'est pas applicable pour les infractions commises sur la base des informations fournie",
+   "raison": "« Cette amende n'est pas applicable pour les infractions commises sur la … » : amende écartée, EX."
+  },
+  {
+   "lot": "41",
+   "n": 214,
+   "article": "1736",
+   "type": "EX",
+   "debut_citation": "L'amende n'est pas applicable en cas de première infraction commise au cours de l'année civile en co",
+   "raison": "« L'amende n'est pas applicable en cas de première infraction » : amende écartée, EX."
+  },
+  {
+   "lot": "41",
+   "n": 227,
+   "article": "1736",
+   "type": "EX",
+   "debut_citation": "L'amende n'est pas applicable, en cas de première infraction commise au cours de l'année civile en c",
+   "raison": "« L'amende n'est pas applicable, en cas de première infraction » : amende écartée, EX."
+  },
+  {
+   "lot": "41",
+   "n": 234,
+   "article": "1736",
+   "type": "EX",
+   "debut_citation": "L'amende n'est pas applicable en cas de première infraction commise au cours de l'année civile en co",
+   "raison": "« L'amende n'est pas applicable en cas de première infraction » : amende écartée, EX."
+  },
+  {
+   "lot": "42",
+   "n": 6,
+   "article": "1737",
+   "type": "EX",
+   "debut_citation": "V. - Les amendes mentionnées au 3 du I et aux II, III et IV du présent article ne sont pas applicabl",
+   "raison": "« V. - Les amendes mentionnées au 3 du I et aux II, III et IV … ne sont pas applicables » : amendes écartées, EX."
+  },
+  {
+   "lot": "42",
+   "n": 39,
+   "article": "1740 A bis",
+   "type": "EX",
+   "debut_citation": "L'amende n'est pas applicable en cas de poursuites engagées contre le professionnel sur le fondement",
+   "raison": "« L'amende n'est pas applicable en cas de poursuites engagées » : amende écartée, EX."
+  },
+  {
+   "lot": "42",
+   "n": 47,
+   "article": "1740 C",
+   "type": "EX",
+   "debut_citation": "Le premier alinéa du présent article n'est pas applicable pour la mise en œuvre de l'accord entre le",
+   "raison": "« Le premier alinéa du présent article n'est pas applicable pour la mise en œuvre de l'accord … » : le premier alinéa est l'amende de 1 500 €, EX."
+  },
+  {
+   "lot": "42",
+   "n": 114,
+   "article": "1758 A",
+   "type": "EX",
+   "debut_citation": "– Cette majoration n'est pas applicable :",
+   "raison": "« Cette majoration n'est pas applicable : » : majoration écartée (chapeau), EX."
+  },
+  {
+   "lot": "42",
+   "n": 130,
+   "article": "1763",
+   "type": "EX",
+   "debut_citation": "L'amende n'est pas applicable, en cas de première infraction commise au cours de l'année civile en c",
+   "raison": "« L'amende n'est pas applicable, en cas de première infraction » : amende écartée, EX."
+  },
+  {
+   "lot": "42",
+   "n": 161,
+   "article": "1767",
+   "type": "EX",
+   "debut_citation": "Ces amendes ne sont pas applicables lorsque les sociétés concernées apportent la preuve que le Tréso",
+   "raison": "« Ces amendes ne sont pas applicables lorsque les sociétés concernées … » : amendes écartées, EX."
+  },
+  {
+   "lot": "42",
+   "n": 163,
+   "article": "1767",
+   "type": "EX",
+   "debut_citation": "Cette amende n'est pas applicable lorsque cette ventilation erronée des distributions ou répartition",
+   "raison": "« Cette amende n'est pas applicable lorsque cette ventilation erronée … » : amende écartée, EX."
+  },
+  {
+   "lot": "42",
+   "n": 165,
+   "article": "1767",
+   "type": "EX",
+   "debut_citation": "Cette amende n'est pas applicable lorsque celle mentionnée au 3 est appliquée pour les mêmes revenus",
+   "raison": "« Cette amende n'est pas applicable lorsque celle mentionnée au 3 est appliquée » : amende écartée, EX."
+  },
+  {
+   "lot": "42",
+   "n": 173,
+   "article": "1770 terdecies",
+   "type": "EX",
+   "debut_citation": "Cette amende n'est pas applicable lorsqu'il est fait application à raison des mêmes faits d'une autr",
+   "raison": "« Cette amende n'est pas applicable lorsqu'il est fait application … » : amende écartée, EX."
+  },
+  {
+   "lot": "42",
+   "n": 209,
+   "article": "1788 D",
+   "type": "EX",
+   "debut_citation": "V. - Les amendes mentionnées au présent article ne sont pas applicables en cas de première infractio",
+   "raison": "« V. - Les amendes mentionnées au présent article ne sont pas applicables … » : amendes écartées, EX."
+  },
+  {
+   "lot": "43",
+   "n": 4,
+   "article": "182 B bis",
+   "type": "EX",
+   "debut_citation": "La retenue à la source prévue à l'article 182 B n'est pas applicable aux redevances payées par une p",
+   "raison": "« La retenue à la source prévue à l'article 182 B n'est pas applicable aux redevances payées … » : prélèvement écarté, EX."
+  },
+  {
+   "lot": "43",
+   "n": 32,
+   "article": "1840 G ter",
+   "type": "EX",
+   "debut_citation": "Le présent III n'est pas applicable en cas de licenciement, d'invalidité correspondant aux 2° et 3° ",
+   "raison": "« Le présent III n'est pas applicable en cas de licenciement, d'invalidité, de décès » : le III est le droit complémentaire de 15 %, un impôt écarté, EX."
+  },
+  {
+   "lot": "43",
+   "n": 48,
+   "article": "1840 Y",
+   "type": "EX",
+   "debut_citation": "Cette majoration n'est pas applicable lorsque le dépôt tardif de la déclaration est accompagné du pa",
+   "raison": "« Cette majoration n'est pas applicable lorsque le dépôt tardif … » : majoration écartée, EX."
+  },
+  {
+   "lot": "54",
+   "n": 102,
+   "article": "235 ter XB",
+   "type": "EX",
+   "debut_citation": "- La taxe n'est pas applicable :",
+   "raison": "« La taxe n'est pas applicable : » : chapeau, impôt écarté pour des cas, EX (rappel v25). Les éléments suivent le chapeau."
+  },
+  {
+   "lot": "54",
+   "n": 126,
+   "article": "235 ter ZD",
+   "type": "EX",
+   "debut_citation": "-La taxe n'est pas applicable :",
+   "raison": "« La taxe n'est pas applicable : » : chapeau, impôt écarté pour des cas, EX (rappel v25)."
+  },
+  {
+   "lot": "56",
+   "n": 130,
+   "article": "244 bis A",
+   "type": "EX",
+   "debut_citation": "Le premier alinéa du présent 1 n'est pas applicable à la cession de l'immeuble qui constituait la ré",
+   "raison": "« Le premier alinéa du présent 1 n'est pas applicable à la cession de l'immeuble qui constituait la résidence principale » : le premier alinéa soumet les plus-values à un prélèvement, prélèvement écarté, EX."
+  },
+  {
+   "lot": "51",
+   "n": 179,
+   "article": "223 VK",
+   "type": "DF",
+   "debut_citation": "Pour l'application du présent 3° bis, des liens de dépendance sont réputés exister entre deux entité",
+   "raison": "« Pour l'application du présent 3° bis, des liens de dépendance sont réputés exister entre deux entités constitutives lorsque … » : définition incidente d'une notion, pas un critère de la liste. DF (rappel v26, fiction de qualification de personnes)."
+  },
+  {
+   "lot": "51",
+   "n": 180,
+   "article": "223 VK",
+   "type": "DF",
+   "debut_citation": "un avantage en impôt pouvant être acquis en trésorerie ou en équivalent de trésorerie par une entité",
+   "raison": "Second paragraphe du 3° bis (crédit d'impôt transférable négociable) : définition même du terme, pas un critère. DF."
+  },
+  {
+   "lot": "51",
+   "n": 181,
+   "article": "223 VK",
+   "type": "DF",
+   "debut_citation": "dans le cadre de l'application d'une règle ou d'un principe spécifique prévu par une norme de compta",
+   "raison": "Corps du 4° Ecart significatif : définition du terme, pas un critère. DF."
+  },
+  {
+   "lot": "51",
+   "n": 196,
+   "article": "223 VK",
+   "type": "DF",
+   "debut_citation": "une entité constitutive qui détient, directement ou indirectement, une participation dans une autre ",
+   "raison": "Corps du 13° Entité détentrice de titres : définition du terme. DF."
+  },
+  {
+   "lot": "51",
+   "n": 197,
+   "article": "223 VK",
+   "type": "DF",
+   "debut_citation": "une entité constitutive qui n'est pas considérée comme une entité mère ultime, un établissement stab",
+   "raison": "Corps du 17° Entité mère partiellement détenue : définition du terme. DF."
+  },
+  {
+   "lot": "51",
+   "n": 215,
+   "article": "223 VK",
+   "type": "DF",
+   "debut_citation": "Un siège est réputé détenir les participations conférant le contrôle de ses établissements stables ;",
+   "raison": "« Un siège est réputé détenir les participations conférant le contrôle de ses établissements stables » : qualification d'une personne sans grandeur, DF (rappel restes v26). Pas un critère de la liste du 36°."
+  },
+  {
+   "lot": "52",
+   "n": 146,
+   "article": "223 VZ bis",
+   "type": "DF",
+   "debut_citation": "Les instruments mentionnés à l'article 223 VO septies ne constituent pas une convention de financeme",
+   "raison": "« Les instruments mentionnés à l'article 223 VO septies ne constituent pas une convention de financement hybride » : exclusion d'une notion, DF (rappel v19 « ne sont pas considérés comme »). Pas un critère."
+  },
+  {
+   "lot": "53",
+   "n": 124,
+   "article": "223 WZ",
+   "type": "DF",
+   "debut_citation": "-Pour l'application du 2° du I, est entendu par Etat ou territoire de référence l'Etat ou le territo",
+   "raison": "« est entendu par Etat ou territoire de référence l'Etat … » : définition d'un terme, DF. Les deux conditions cumulatives du I sont les éléments 1° et 2° (non typés ici)."
+  },
+  {
+   "lot": "51",
+   "n": 216,
+   "article": "223 VK",
+   "type": "DF",
+   "debut_citation": "a) Dans lequel les bénéfices sont imposés uniquement lorsque ceux-ci sont distribués ou sont réputés",
+   "raison": "a) du 39° : le chapeau du 39° est « Régime éligible … : un régime applicable dans un Etat : », chapeau neutre de définition, sans le mot condition. DF."
+  },
+  {
+   "lot": "51",
+   "n": 217,
+   "article": "223 VK",
+   "type": "DF",
+   "debut_citation": "b) Dont le taux d'imposition est égal ou supérieur au taux minimum d'imposition défini au 45° ;",
+   "raison": "b) du 39°, même chapeau neutre que n216. DF."
+  },
+  {
+   "lot": "51",
+   "n": 218,
+   "article": "223 VK",
+   "type": "DF",
+   "debut_citation": "c) Et qui était en vigueur au plus tard le 1er juillet 2021 ;",
+   "raison": "c) du 39°, même chapeau neutre que n216. DF."
+  },
+  {
+   "lot": "58",
+   "n": 110,
+   "article": "256",
+   "type": "DF",
+   "debut_citation": "a) A être utilisé temporairement pour les besoins de prestations de services effectuées par l'assuje",
+   "raison": "a) de « à l'exception de l'expédition … d'un bien qui, dans l'Etat membre d'arrivée, est destiné : » : chapeau d'exclusion neutre, sans le mot condition. DF."
+  },
+  {
+   "lot": "58",
+   "n": 112,
+   "article": "256",
+   "type": "CD",
+   "debut_citation": "4° L'assujetti qui expédie ou transporte les biens inscrit le transfert des biens dans le registre p",
+   "raison": "4° « L'assujetti qui expédie … inscrit le transfert des biens dans le registre » : déjà CD sous « lorsque les conditions suivantes sont remplies », ce qui confirme la décision 1 pour les 1° à 3° non typés."
+  },
+  {
+   "lot": "67",
+   "n": 44,
+   "article": "44 septdecies",
+   "type": "DF",
+   "debut_citation": "L'existence d'un contrat, quelle qu'en soit la dénomination, ayant pour objet d'organiser un partena",
+   "raison": "« L'existence d'un contrat … caractérise l'extension d'une activité préexistante » : définition incidente, pas un critère de la liste a) b). DF. Idem n58 (44 sexdecies) et n72 (44 sexies)."
+  }
+ ],
+ "groupes_lus": [
+  {
+   "lot": "51",
+   "elements": "172 à 176",
+   "chapeau": 171,
+   "meme_liste": "non",
+   "constat": "définitions successives de 3° (crédit d'impôt qualifié) et de 3° bis : chapeaux neutres de définition, aucun critère annoncé",
+   "decision": "garde DF"
+  },
+  {
+   "lot": "51",
+   "elements": "198 à 207",
+   "chapeau": 197,
+   "meme_liste": "non",
+   "constat": "définitions de termes (activité commerciale, établissement stable, états financiers) : chapeau immédiat sans le mot condition ni critère (affichage par expression, vérifié sur le texte des éléments lus)",
+   "decision": "garde DF"
+  },
+  {
+   "lot": "58",
+   "elements": "113 à 115",
+   "chapeau": 111,
+   "meme_liste": "non",
+   "constat": "N'est pas assimilé à une livraison … : chapeau de qualification, paragraphes qui qualifient la suite ; DF gardé, seul le 4° n112 est un critère (déjà CD)",
+   "decision": "garde DF"
+  },
+  {
+   "lot": "59",
+   "elements": "236, 237",
+   "chapeau": 234,
+   "meme_liste": "non",
+   "constat": "1° et 2° « Pour l'application du a du 2° … » : définitions de périodes d'application, pas des critères de la liste des anciens quartiers",
+   "decision": "garde DF"
+  },
+  {
+   "lot": "67",
+   "elements": "55, 58, 59",
+   "chapeau": 55,
+   "meme_liste": "oui",
+   "constat": "chapeau n55 et paragraphes d'extension d'activité : chapeau DF, contrat de partenariat DF",
+   "decision": "garde DF"
+  }
+ ],
+ "propositions_refusees_ou_reformulees": [
+  "Rang 14 (238 bis HP n103, CD>OB) : refusée. Les voisines n101, n102, n104, n105 suivent le même schéma (« doit », « ne peut ») et sont CD ; décider entre la question 7 et la question 10 pour l'article entier irait au-delà du guide.",
+  "Rang 22 (39 decies A n54, CD>EF) : refusée. Le poids du véhicule dit QUOI est éligible, condition (précisions v3 condition / taux, question 10 avant la question 14). Même décision gardée pour 39 decies F n145, 199 novovicies n200 n207 n208 et 199 tervicies A n116.",
+  "Rang 3 (278-0 bis n184, TX ou EF) : laissé TX. La décision 2 sur les listes de taux (guide v2 introduction et question 5) tranche pour TX, qui est le type déjà posé ; aucun changement.",
+  "Rang 40 : 41 septies J n150 et N n160 gardés OB (spécifications techniques publiées, pas un texte rendu applicable) ; seuls 50 sexies I n219 et 50-0 D n232 passent en RT.",
+  "Proposition du balayage 1 de passer en CD les 21 règles repérées par expression régulière : appliquée seulement aux critères d'une liste (20 règles de 8 articles, dont 223 VK, 223 WN, 223 WP, 256, 278 sexies B, 44 sexies, 44 sexdecies, 44 septdecies) ; refusée pour 223 VK n179, n180, n181, n196, n197, n215, 223 VZ bis n146 et 223 WZ n124, qui sont des définitions incidentes ou des chapeaux de définition (bruit annoncé par l'analyse).",
+  "Balayage 4 (passif « au plus tard ») : 39 n90 (1649 ter A), 70 n201 (88) et 75 n13 (6 C) gardées DL, le devoir étant posé ailleurs ; changées seulement 40 n19, 40 n104 et 62 n136.",
+  "Balayage « ne s'applique pas » typé EX : sur 41 règles proposées, 17 changées en EF (règle, condition, obligation, reprise ou mention écartée), plus 49 n41 et n80 relues avec elles ; les 24 autres sont des amendes, majorations, intérêts, retenues, droits ou taxes écartés et restent EX (liste dans gardees_liste).",
+  "Le 1° de 231 ter et de 231 quater (III « La taxe est due : ») : relu, EF comme les 2° à 4° ; non modifié, car il n'est pas une règle lue directement : c'est un élément mécanique (basis mechanical, role element) hors des 17 932 règles des lots, comme 19 741 autres éléments ; aucune étiquette de lot à changer."
+ ],
+ "regles_encore_signalees": [
+  "1727 n110 (SA) : même famille de calcul de l'intérêt de retard que n104, n105, n106, n111 (AS) ; SA gardé car la question 3 cite l'intérêt de retard ; à trancher.",
+  "« Il est institué … » : typé EF, RD, AS, FG et TX selon les articles (39 n79 à n151 EF, 53 n143 et n155 RD, 54 n161 AS, 54 n186 et 62 n174 n203 n206 n207 FG, 62 n229 TX) ; famille à trancher, aucune règle écrite pour « institue une taxe ».",
+  "238 bis HP n100 à n106 : « doit » et « ne peut » sans formule de condition typés CD ; question 7 contre question 10 à trancher pour l'article entier.",
+  "« La taxe est due : » (231 ter, 231 quater) : EF choisi, ambiguïté avec FG (exigibilité) ; le guide ne dit rien de « est due » sans « par ».",
+  "41 septies J n150, N n160 : spécifications techniques, OB~RT.",
+  "Définitions typées DF sous un chapeau « critères » (« satisfait à l'un des critères suivants » en 223 VZ bis) : non balayées au-delà du mot « condition » ; l'analyse ne les citait pas."
+ ],
+ "suffixe_etiquettes_avant": "_avant_corrections_v27 (jsonl, labels, trace, types_apres, types_saisis dans work_l4v23/relecture/)",
+ "ancrage": "article@mots vérifié sur chaque paquet touché",
+ "verification": {
+  "ancrage": "article@mots vérifié sur 2 679 ancres des lots 38 à 75 (0 problème) ; types des fichiers d'étiquettes égaux aux types des jsonl sur les 38 lots",
+  "detecteur_v18": "work_l4v18/detect_shift_v18.py relancé (54 s) : zones restantes dans les lots 38 à 75 : 38 (54 à 104), 41 (49 à 64), 43 (100 à 119), 68 (228 à 239), 73 (174 à 181), toutes déjà présentes avant la passe ; une zone nouvelle au lot 56 (rangs 135 à 144, décalage +1, gain 7,7 nats) : faux positif, les ancres de ces rangs sont justes et la passe n'a touché qu'un autre rang du lot (n239) ; une zone nouvelle au lot 21 (165 à 211, gain 13,3 nats, ancres du lot vérifiées justes), hors des lots relus 38 à 75, lot non touché, effet du réapprentissage du détecteur sur les autres lots",
+  "totaux_depuis_v24": {
+   "depuis_v24": 364,
+   "composantes_v24": [
+    49,
+    22,
+    84,
+    11,
+    33,
+    10,
+    54,
+    36,
+    65
+   ],
+   "depuis_v25": 198,
+   "depuis_v26": 155,
+   "depuis_v27": 65
+  }
+ },
+ "repartition_changements": {
+  "definition>condition": 20,
+  "exoneration>effet": 20,
+  "delai>assiette": 8,
+  "assiette>effet": 6,
+  "delai>obligation": 4,
+  "fait_generateur>redevable": 3,
+  "obligation>renvoi_texte": 2,
+  "definition>effet": 1,
+  "condition>assiette": 1
+ },
+ "totaux": {
+  "changees": 65,
+  "gardees": 61,
+  "relues": 152,
+  "relues_une_a_une": 126,
+  "verifiees_en_groupe": 26
+ },
+ "controle_v27": {
+  "strict": "44/60 = 73,3 % (IC 95 % 61,0 à 82,9 %)",
+  "estimation_analyse": "46/60 = 76,7 % (estimation de l'analyste, pas une mesure)"
+ }
+}

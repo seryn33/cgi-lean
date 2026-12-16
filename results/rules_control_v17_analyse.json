@@ -1,0 +1,202 @@
+{
+ "controle": "v17, graine 182526, lots 25 et 26 (CGI lui-même), lecteur séparé neuf",
+ "accord_strict": "44/60 = 73,3 % (IC 95 % 61,0 à 82,9 %)",
+ "bilan": {
+  "lecteur_juste": 13,
+  "premiere_juste": 1,
+  "ambigus": 2
+ },
+ "familles": {
+  "faculte_de_demander": {
+   "n": 4,
+   "rangs": [
+    6,
+    12,
+    27,
+    38
+   ]
+  },
+  "effet_contre_assiette": {
+   "n": 5,
+   "rangs": [
+    23,
+    30,
+    43,
+    52,
+    54
+   ]
+  },
+  "assiette_contre_definition": {
+   "n": 3,
+   "rangs": [
+    34,
+    45,
+    50
+   ]
+  },
+  "renvoi_texte": {
+   "n": 1,
+   "rangs": [
+    10
+   ]
+  },
+  "autres": {
+   "n": 3,
+   "rangs": [
+    29,
+    37,
+    42
+   ]
+  }
+ },
+ "diagnostic": "Famille dominante : faculté de demander (4 sur 16) typée EF alors que l'exception de R13 et les précisions v3 donnent PR (ou EX pour une dispense). Les lots 01 à 24 appliquaient déjà PR à la même tournure (lot08, 380 : PR) ; la dérive date des lots 25-26 et suit le rappel v18 « R13 avant R3 », étendu à tort à « peut demander ». Le reste applique mal des règles existantes (R11, R11 bis, questions 2 et 9).",
+ "decision": "Pas de règle nouvelle : rappels v19 dans data/rules_reading_guide_v5.txt, qui redisent R13, R11, R11 bis, les précisions v3 et l'ordre des questions, et bornent le rappel v18 à la faculté d'agir.",
+ "corrections": "16 tracées (work_l4v19/relabels_v19.txt, results/rules_relabel_v19.json) : 13 règles du contrôle où le lecteur a raison, 3 de la même famille (lot25 170 chapeau des apports, lot26 119 demande par réclamation, lot04 69 demande de modification d'adressage). Rangs 29, 42 et 45 inchangés.",
+ "limite": "Les corrections sont faites après avoir vu les étiquettes du lecteur : elles ne changent pas la mesure v17 (73,3 %), qui reste le chiffre à citer pour la lecture du CGI.",
+ "desaccords": [
+  {
+   "rang": 6,
+   "article": "100 bis",
+   "premiere": "EF",
+   "lecteur": "PR~AS",
+   "qui_a_raison": "lecteur",
+   "motif": "R13 : « peuvent demander qu'il soit tenu compte » est une demande adressée à l'administration (exception de R13), PR",
+   "famille": "faculte_de_demander"
+  },
+  {
+   "rang": 10,
+   "article": "1057",
+   "premiere": "EF",
+   "lecteur": "RT~EF",
+   "qui_a_raison": "lecteur",
+   "motif": "question 2 : rend applicable le I d'un AUTRE article (1056), RT",
+   "famille": "renvoi_texte"
+  },
+  {
+   "rang": 12,
+   "article": "115 quinquies",
+   "premiere": "EF",
+   "lecteur": "PR",
+   "qui_a_raison": "lecteur",
+   "motif": "R13 et précisions v3 : demande de nouvelle liquidation de la retenue, PR",
+   "famille": "faculte_de_demander"
+  },
+  {
+   "rang": 23,
+   "article": "100 bis",
+   "premiere": "EF",
+   "lecteur": "AS~EF",
+   "qui_a_raison": "lecteur",
+   "motif": "précisions v3 : la proposition principale dit comment la base est déterminée (moyenne des recettes moins moyenne des dépenses), AS",
+   "famille": "effet_contre_assiette"
+  },
+  {
+   "rang": 27,
+   "article": "125 A",
+   "premiere": "EF",
+   "lecteur": "EX~PR",
+   "qui_a_raison": "lecteur",
+   "motif": "question 4 : demander à être dispensé du prélèvement, EX avant PR",
+   "famille": "faculte_de_demander"
+  },
+  {
+   "rang": 29,
+   "article": "1090 B",
+   "premiere": "OB",
+   "lecteur": "FG~OB",
+   "qui_a_raison": "ambigu",
+   "motif": "« doit être acquittée lors de la radiation » : devoir de payer (question 7) ou exigibilité (question 9) ; l'ordre des questions donne OB, le lecteur a noté OB en alternative",
+   "famille": "autres"
+  },
+  {
+   "rang": 30,
+   "article": "111 ter",
+   "premiere": "AS",
+   "lecteur": "EF",
+   "qui_a_raison": "lecteur",
+   "motif": "R11 : « entraîne les mêmes conséquences fiscales que » est une conséquence juridique, EF",
+   "famille": "effet_contre_assiette"
+  },
+  {
+   "rang": 34,
+   "article": "120",
+   "premiere": "AS",
+   "lecteur": "DF~EX",
+   "qui_a_raison": "lecteur",
+   "motif": "R11 et R11 ter : « ne sont pas considérées comme des apports » qualifie une notion, DF",
+   "famille": "assiette_contre_definition"
+  },
+  {
+   "rang": 37,
+   "article": "1131",
+   "premiere": "CD",
+   "lecteur": "FG~DF",
+   "qui_a_raison": "lecteur",
+   "motif": "question 9 avant 10 : fixe le moment où la donation est réalisée, FG",
+   "famille": "autres"
+  },
+  {
+   "rang": 38,
+   "article": "119 bis A",
+   "premiere": "EF",
+   "lecteur": "PR~CD",
+   "qui_a_raison": "lecteur",
+   "motif": "précisions v3 : la demande et le paiement d'une restitution relèvent de la procédure",
+   "famille": "faculte_de_demander"
+  },
+  {
+   "rang": 42,
+   "article": "1000",
+   "premiere": "OB",
+   "lecteur": "CD~OB",
+   "qui_a_raison": "ambigu",
+   "motif": "« il ne peut être fait usage … s'ils n'ont été soumis au visa » : devoir (OB, question 7) ou subordination (CD) ; R7 réserve CD aux formules explicites, le lecteur a noté OB en alternative",
+   "famille": "autres"
+  },
+  {
+   "rang": 43,
+   "article": "119 quater",
+   "premiere": "AS",
+   "lecteur": "EF~AS",
+   "qui_a_raison": "lecteur",
+   "motif": "question 2 : « les dispositions du 1 ne s'appliquent qu'à ce dernier montant », dispositions du même article, EF",
+   "famille": "effet_contre_assiette"
+  },
+  {
+   "rang": 45,
+   "article": "118",
+   "premiere": "AS",
+   "lecteur": "DF",
+   "qui_a_raison": "premiere",
+   "motif": "question 11 : « Sont considérés comme revenus au sens des présentes dispositions » rattache à la catégorie des revenus de capitaux mobiliers, AS",
+   "famille": "assiette_contre_definition"
+  },
+  {
+   "rang": 50,
+   "article": "112",
+   "premiere": "AS",
+   "lecteur": "DF~EX",
+   "qui_a_raison": "lecteur",
+   "motif": "élément de la liste « ne sont pas considérés comme des apports » (R9 et R11), DF",
+   "famille": "assiette_contre_definition"
+  },
+  {
+   "rang": 52,
+   "article": "1000",
+   "premiere": "DF",
+   "lecteur": "EF~DF",
+   "qui_a_raison": "lecteur",
+   "motif": "R11 : « sont réputés situés » est une conséquence juridique, EF",
+   "famille": "effet_contre_assiette"
+  },
+  {
+   "rang": 54,
+   "article": "102 ter",
+   "premiere": "CD",
+   "lecteur": "AS",
+   "qui_a_raison": "lecteur",
+   "motif": "R11 bis et précisions v3 : « il est tenu compte des recettes » dit ce qui entre dans le calcul servant au seuil, AS",
+   "famille": "effet_contre_assiette"
+  }
+ ]
+}

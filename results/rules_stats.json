@@ -1,0 +1,68 @@
+{
+ "categories": {
+  "regle": 21449,
+  "enumeration": 9635,
+  "regle_non_type_v6": 3176,
+  "etiquette": 708,
+  "intitule": 1278,
+  "element_orphelin": 1004,
+  "note": 112,
+  "non_type_lu_sans_regle": 25,
+  "tableau": 10106,
+  "tableau_separateur": 2294
+ },
+ "units": 50598,
+ "units_in_force": 49787,
+ "units_typed": 44366,
+ "units_untyped": 5421,
+ "rules": 47620,
+ "quotes_not_found": 0,
+ "by_kind": {
+  "obligation": 6830,
+  "procedure": 4201,
+  "effet": 3960,
+  "renvoi_texte": 845,
+  "renvoi": 1075,
+  "delai": 1146,
+  "assiette": 6254,
+  "definition": 2638,
+  "sanction": 985,
+  "condition": 3860,
+  "taux": 2547,
+  "redevable": 442,
+  "fait_generateur": 485,
+  "exoneration": 2246,
+  "bareme": 10106
+ },
+ "elements": 19741,
+ "v6": {
+  "main_by_basis": {
+   "lecture_directe": 17933,
+   "lecture": 4072,
+   "apprentissage": 5862,
+   "lecture_sans_regle": 12
+  },
+  "v7_lectures_appliquees": 1600,
+  "non_type_added": 3176,
+  "non_type_read_no_rule": 25,
+  "retyped_vs_v5": 18763,
+  "model_cv": {
+   "n_v7": 1397,
+   "n_old": 2477,
+   "poids_old": 0.3,
+   "folds": "10 x 3",
+   "cv_modele": 0.6106,
+   "cv_hybride": 0.6318,
+   "priorite": {
+    "couverture": 242,
+    "justes": 214,
+    "precision": 0.8843,
+    "note": "règles écrites en lisant ces mêmes règles : précision optimiste"
+   },
+   "v6_sur_lectures_v7": "731/1397",
+   "v5_sur_lectures_v7": "560/1397",
+   "model": "priorités guide v2 puis TF-IDF mots 1-2 + caractères 3-5 + LinearSVC C=1",
+   "pure_python_agreement": "1397/1397"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+# Lot 18, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1, chapeau de liste en contexte (heuristique v14.1), types masqués, ancrage rangs 0/5/9
+0 46 AZA octies / 46 AZA octies-0 A / 46 AZA octies-0 AA: DF DF DF DF DF DF DF DF DF DF
+10 46 AZA octies-0 AA / 46 AZA octies-0 AA / 46 AZA octies A: DF DF CD CD DF DF CD CD TX DF
+20 46 AZA octies A / 46 AZA quaterdecies / 46 AZA quindecies: DF TX DF OB OB OB OB OB OB OB
+30 46 AZA quindecies / 46 AZA septdecies / 46 AZA sexdecies: OB DL DL OB OB PR OB DF OB OB
+40 46 AZA sexdecies / 46 AZA sexies / 46 AZA ter: OB OB OB OB OB OB OB OB AS AS
+50 46 AZA terdecies / 46 AZA terdecies / 46 AZA undecies: OB OB OB OB OB PR OB OB OB OB
+60 46 AZA undecies / 46 AZA undecies / 46 AZB: OB OB OB OB OB DL DL DL CD CD
+70 46 AZB / 46 AZC / 46 AZC: EF CD CD OB OB OB OB OB DL DL
+80 46 AZC / 46 AZC / 46 B: OB DL OB OB OB OB OB OB OB OB
+90 46 B / 46 D / 46 F: DL OB OB OB OB OB AS AS PR PR
+100 46 quater-0 A / 46 quater-0 FB / 46 quater-0 R: RT EF OB PR DL OB OB DL EF CD
+110 46 quater-0 R / 46 quater-0 U / 46 quater-0 YE: EF EF EF OB AS AS EF OB OB DF
+120 46 quater-0 YE / 46 quater-0 YE / 46 quater-0 YM: DF OB OB OB OB OB OB OB AS AS
+130 46 quater-0 YM / 46 quater-0 YM / 46 quater-0 YO: TX TX AS CD TX TX AS AS DF DF
+140 46 quater-0 YO / 46 quater-0 YS / 46 quater-0 YU: DF DF OB DF AS EF OB OB OB AS
+150 46 quater-0 YV / 46 quater-0 YW ter / 46 quater-0 YZ: TX TX TX AS OB OB OB AS AS AS
+160 46 quater-0 YZA / 46 quater-0 YZD / 46 quater-0 YZF: DF OB OB AS OB OB OB DF OB OB
+170 46 quater-0 YZG / 46 quater-0 YZI / 46 quater-0 Z: DF AS OB OB OB AS AS AS AS AS
+180 46 quater-0 ZC / 46 quater-0 ZD / 46 quater-0 ZD: AS PR OB OB DL DL DL EF PR DL
+190 46 quater-0 ZE / 46 quater-0 ZF / 46 quater-0 ZG: PR DL OB PR AS AS AS EF CD DF
+200 46 quater-0 ZG / 46 quater-0 ZH / 46 quater-0 ZH: DF AS AS AS AS AS AS EF AS EF
+210 46 quater-0 ZH / 46 quater-0 ZJ bis / 46 quater-0 ZJ bis: RT RT AS PR AS AS AS AS AS AS
+220 46 quater-0 ZJ bis / 46 quater-0 ZJ bis / 46 quater-0 ZK: OB AS AS AS AS AS OB DL OB PR
+230 46 quater-0 ZL / 46 quater-0 ZL / 46 quater-0 ZM: OB OB OB OB OB OB PR RT RT OB

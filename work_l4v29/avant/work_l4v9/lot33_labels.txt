@@ -1,0 +1,25 @@
+# Lot 33 (CGI), lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v21, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue (lecture v21, 08/12/2026 soir)
+0 1519 B@Elle est recouvrée / 1519 C@2° 35 % / 1519 C@4° 5 %: PR PR PR PR PR PR PR RV PR PR
+10 1519 C@Les modalités de répartition / 1519 D@Le contrôle, le recouvrement / 1519 E@Le contrôle: RV EF OB DL OB PR EF TX OB PR
+20 1519 F@L'imposition forfaitaire mentionnée à l'article 1635-0 quinquies s'applique aux centrales / 1519 F@En cas de cessation définitive / 1519 G@La tension en amont s'entend: EF TX TX DF TX OB EF EX TX DF
+30 1519 G@Le redevable de la taxe déclare / 1519 H@Ces montants sont réduits de 75 % / 1519 H@Un arrêté du ministre: OB PR EF TX TX AS AS EX EX RV
+40 1519 H@Le montant de l'imposition forfaitaire est fixé à 270 € / 1519 HA@Le montant de l'imposition forfaitaire est fixé à / 1519 HA@123 168 €: TX EX AS OB EF TX TX TX TX TX
+50 1519 HA@Le redevable de la taxe déclare / 1519 HB@Le contrôle / 1519 I@Pour l'application du premier alinéa: OB PR EF TX DL PR EF RD TX TX
+60 1519 I@Pour l'application du premier alinéa aux établissements publics de coopération intercommunale à fiscalité propre dont le territoire est situé sur plusieurs régions / 1520@3° Les dépenses réelles / 1520@à compter du 1er janvier de l'année où est intervenue: TX TX EF TX EF DF EF RT EF EF
+70 1520@L'administration fiscale communique / 1521@Les conseils municipaux peuvent exonérer / 1522@elle est majorée chaque année: PR EF EX PR EF EX PR EX AS AS
+80 1522@Par dérogation au II du présent article, lorsqu'un / 1522 bis@Lorsque la quantité de déchets / 1522 bis@Les communes et leurs établissements publics de coopération intercommunale peuvent instituer la part incitative: AS AS EF TX TX AS EF EF EF EF
+90 1522 bis@Lorsqu'il est fait application du présent article / 1523@Les dispositions des articles 1502 et 1508 / 1529@Lorsqu'un établissement public: EF EF PR PR RD RT PR PR EF EF
+100 1529@L'établissement public de coopération intercommunale peut décider / 1529@La taxe est égale à 10 % / 1529@Les dispositions des I et II de l'article 150 VF: PR EF EX AS AS TX EX OB RT RT
+110 1529@La délibération prévue au I s'applique / 1530@Les établissements publics de coopération intercommunale à fiscalité propre ayant / 1530@La taxe n'est pas due lorsque: EF DL AS EF EF EF RD AS TX EX
+120 1530@Le contrôle, le recouvrement, le contentieux, les garanties et les sanctions / 1530 bis@A compter des impositions établies au titre de 2022 / 1530 bis@Les organismes d'habitations: PR EF PR PR AS AS AS DL PR EX
+130 1530 bis@Les dégrèvements accordés / 154 bis@b) Ou 10 % / 154 bis@Les revenus exonérés: PR AS AS AS AS AS AS AS AS AS
+140 154 bis-0 A@Les cotisations versées par les chefs d'exploitation / 154 bis A@Les indemnités journalières / 154 quinquies@a) Les gains mentionnés: AS AS AS AS AS EX AS AS AS AS
+150 154 quinquies@b) Les avantages salariaux / 155@Sous réserve d'une option expresse / 155@Sous réserve du VII de l'article 151 septies, en cas de cession d'un élément d'actif immobilisé, la différence: AS AS AS RT AS EF CD CD AS AS
+160 155@Les revenus, profits et plus-values mentionnés / 155@La location du local d'habitation est réputée / 155 B@Le premier alinéa est applicable sous réserve: AS DF CD CD CD DF CD AS EX CD
+170 155 B@Le bénéfice du régime d'exonération est conservé / 155 B@Les salariés et personnes mentionnés au présent I ne peuvent / 155 B@c) Gains réalisés: EF DF AS EX EF EF EX EX EX EX
+180 155 B@Corrélativement / 156@Les déficits non déductibles pour ces motifs / 156@Dans les autres cas, elles sont applicables: AS AS AS TX DF AS EF AS EF EF
+190 156@Cette fraction est déterminée au moyen / 156@1° ter Des déficits / 156@L'imputation est limitée à 10 700 €: AS EF AS EX EX AS AS AS EF TX
+200 156@La limite mentionnée au deuxième alinéa est portée / 156@Un contribuable ne peut pour un même logement / 156@versements de sommes d'argent: TX TX SA SA EF EF AS AS AS AS
+210 156@contribution aux charges du mariage / 156 bis@Le bénéfice des dispositions de l'article 156 propres aux immeubles classés / 156 bis@2° Ou lorsque le monument: AS AS AS AS TX CD EX EX DF EX
+220 156 bis@Les deuxième à cinquième alinéas / 156 bis@Le bénéfice des dispositions de l'article 156 propres aux immeubles classés / 157@toutefois, les produits procurés: CD EF CD SA EF CD DF CD EX EX
+230 157@De même, les plus-values procurées / 157@soit par les titulaires autres / 157 bis@Le contribuable âgé de plus de soixante-cinq ans: EX EX EX EX EX EX AS EF RV AS

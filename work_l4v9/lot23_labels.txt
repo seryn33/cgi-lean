@@ -1,0 +1,25 @@
+# Lot 23, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2 et rappels v17, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue
+0 145@Les établissements visés / 145@Lorsqu'un établissement / 149@Le tarif de la cagnotte: RT OB OB EF OB EF CD AS OB OB
+10 15@Les relevés sont / 15@c. le montant / 150@Ce prélèvement donne: PR PR OB OB OB OB OB OB PR PR
+20 150@S'il s'agit / 150@Les comptes de jeux / 150@Le 1er de chaque: PR OB OB OB OB OB AS OB OB OB
+30 151@Pendant les séances / 151@Après réception / 151@A partir d'une date: RD PR PR OB PR OB SA EF SA OB
+40 151@Les modalités d'emploi / 152@Le 1er de chaque / 155-0 bis@I. – Pour: RV OB OB OB OB OB PR EF OB DF
+50 155-0 bis@Les matériels roulants / 155-0 bis@les motrices de matériel / 155-0 bis@c) Pour le décompte: DF DF DF DF DF DF DF AS DF AS
+60 155-0 bis@les automotrices / 155-0 ter@Les matériels roulants / 16@Les relevés visés: DF DF DF AS DF DF DF TX DF DL
+70 164 AA@Le concessionnaire doit / 164 AE@les supports qui / 164 AG@Toutes facilités: OB OB OB OB CD EF OB OB OB OB
+80 164 AG@Ces interventions / 164 AK@L'administration n'encourt / 164 AM@Sont désignés sous le nom: PR RD RD OB RD EF SA SA DF DF
+90 164 AM@Sont désignés sous le nom / 164 AM@La marque d'identification / 164 AN@Pour les matériels informatiques: DF OB OB OB OB OB OB PR OB OB
+100 164 AN@Divers degrés / 164 AQ@L'administration statue / 164 AS@Le fournisseur doit sans délai: EF EF OB CD OB PR OB OB OB OB
+110 164 AS@Avant d'être mis / 164 AU@A cette occasion / 164 AU@Par dérogation à l'engagement: PR OB OB OB OB PR PR OB OB EF
+120 164 AV@Les fournisseurs sont pécuniairement / 164 F quatervicies@Pour la mise en œuvre / 164 FB@Les déclarations d'ouverture: RD RD OB SA SA OB OB OB OB OB
+130 164 FC@Les déclarations d'ouverture / 164 FG@Ces journaux mentionnent / 164 FG@Lorsque l'autorité: DL PR PR OB PR PR PR PR PR PR
+140 164 FG@Le responsable du traitement / 164 N@Les organes de fonctionnement / 164 Q@La demande d'agrément: PR DF DF OB OB OB PR PR PR PR
+150 164 Q@Elle doit spécifier / 164 U@Aucune remise / 164 W@Les machines à timbrer: OB EF OB PR OB EF OB CD OB RT
+160 164 X@Les concessionnaires sont tenus / 165@Nonobstant toutes / 166@Ils sont également: OB DL OB PR PR RD RD RD RD RD
+170 166@Sont d'autre part / 17@Ils doivent conserver / 17 B@Les personnes et organismes: EX RD RD DF OB OB OB OB OB OB
+180 17 B@L'indication sur / 17 D@Les documents états / 17 E@Pour bénéficier de la réduction: OB OB OB OB OB OB DF OB OB CD
+190 17 quater@Les conditions d'ouverture / 17 ter@Sont réputés ouverts / 170@les régies municipales: OB OB OB OB OB EF EF EF DF DF
+200 170 decies@I. – L'agrément / 170 octies@Les compétences attribuées / 170 septies H@Il est statué par: PR PR PR PR PR PR PR PR PR PR
+210 170 sexies@Il est statué sur / 170 undecies@En application du III / 18-0 bis C@Pour l'application du IV: PR PR PR PR PR PR DF DF CD DF
+220 18-0 bis E@Pour l'application du II / 18 bis@Toitures-terrasses / 18 bis@Les facteurs de transmission: CD CD CD DF CD CD CD CD CD AS
+230 18 bis@Fenêtres en toitures / 18 bis@- 82 % / 18 bis@Pour les chaudières: CD AS CD AS CD CD CD AS AS AS

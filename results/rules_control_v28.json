@@ -1,0 +1,206 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 44,
+  "n": 60,
+  "taux": 0.733,
+  "ic95": [
+   0.61,
+   0.829
+  ]
+ },
+ "non_ambigus": {
+  "k": 33,
+  "n": 40
+ },
+ "accord_compatible": {
+  "k": 51,
+  "n": 60,
+  "taux": 0.85,
+  "ic95": [
+   0.739,
+   0.919
+  ]
+ },
+ "ambigus": {
+  "n": 20,
+  "strict": 11,
+  "compatible": 18
+ },
+ "desaccords": [
+  {
+   "rang": 0,
+   "article": "199 septies",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "renvoi",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 1,
+   "article": "210 C",
+   "groupe": "CGI",
+   "premiere": "condition",
+   "seconde": "renvoi_texte",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 4,
+   "article": "965",
+   "groupe": "CGI",
+   "premiere": "exoneration",
+   "seconde": "procedure",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 5,
+   "article": "53 A",
+   "groupe": "CGI",
+   "premiere": "delai",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 10,
+   "article": "44 octies A",
+   "groupe": "CGI",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 17,
+   "article": "199 septvicies",
+   "groupe": "CGI",
+   "premiere": "exoneration",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 26,
+   "article": "300 bis",
+   "groupe": "CGI",
+   "premiere": "taux",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 27,
+   "article": "54-0 M",
+   "groupe": "annexe_IV",
+   "premiere": "effet",
+   "seconde": "obligation",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 34,
+   "article": "209-0 A",
+   "groupe": "CGI",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 37,
+   "article": "256",
+   "groupe": "CGI",
+   "premiere": "definition",
+   "seconde": "effet",
+   "alternative": "fait_generateur",
+   "ambigu": true
+  },
+  {
+   "rang": 38,
+   "article": "200 quater C",
+   "groupe": "CGI",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 41,
+   "article": "1679",
+   "groupe": "CGI",
+   "premiere": "renvoi",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 43,
+   "article": "41 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "definition",
+   "seconde": "obligation",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 45,
+   "article": "1655 sexies",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "renvoi_texte",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 56,
+   "article": "56 J quaterdecies",
+   "groupe": "annexe_IV",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 58,
+   "article": "72 F",
+   "groupe": "CGI",
+   "premiere": "assiette",
+   "seconde": "condition",
+   "alternative": "assiette",
+   "ambigu": true
+  }
+ ],
+ "par_groupe": {
+  "CGI": {
+   "k": 32,
+   "compatible": 36,
+   "n": 45
+  },
+  "annexe_IV": {
+   "k": 12,
+   "compatible": 15,
+   "n": 15
+  }
+ },
+ "comparaison": {
+  "v12": 0.667,
+  "v13": 0.817,
+  "v14": 0.8,
+  "v15": 0.683,
+  "v16": 0.833,
+  "v17": 0.733,
+  "v18": 0.933,
+  "v19": 0.817,
+  "v22": 0.783,
+  "v23": 0.383,
+  "v24": 0.617,
+  "v25": 0.7,
+  "v26": 0.733,
+  "v27": 0.733
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes",
+ "premieres_lectures_modifiees_depuis_tirage": []
+}

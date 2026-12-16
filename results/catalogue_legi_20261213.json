@@ -1,0 +1,1134 @@
+{
+  "fraicheur": "2026-12-13T21:27:49",
+  "sources": {
+    "LEGIARTI000038668407": {
+      "debut": "2019-06-08",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "fb1189b6f4598865ecdd40a2ef49d07fd0ba2f8d2fd85e246aab129521548a62"
+    },
+    "LEGIARTI000038668387": {
+      "debut": "2019-06-08",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "3667f11915ca67f946a92dff9b71ddc96eb8f3cf33f2d2be327d178f0e7f9774"
+    },
+    "LEGIARTI000006294733": {
+      "debut": "2001-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "d846d3cf377ac40e1f775179b6fa6ec628495df99e0a53d9ad535dfa9fee77dd"
+    },
+    "LEGIARTI000032881388": {
+      "debut": "2016-07-10",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "d0ff14661b7265b6f46bf6a1d44b15b0cdf82b1c11ee13d3608a200f030b16f0"
+    },
+    "LEGIARTI000033481507": {
+      "debut": "2017-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "527c016e3ca88736c421514f79762ec295afff9d84fbe025483db30d7d6cafdb"
+    },
+    "LEGIARTI000033481501": {
+      "debut": "2017-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "e3a2bf9e1d9f81e305f37a06bca70c7a2eff1cd395a68f11c602797be0ffa2ad"
+    },
+    "LEGIARTI000054363092": {
+      "debut": "2026-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "ad999535d42cc7c4bf98d6410499681c698b72c2957414bf685164b1e9020877"
+    },
+    "LEGIARTI000006295668": {
+      "debut": "2002-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "df12fb5ef46e4d4fdfa542ba5b5c69b9d861f5b1750a3ad9ca405e9a355bc144"
+    },
+    "LEGIARTI000006294770": {
+      "debut": "2002-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "7d0ad35298bdd2086737550c840b7ca1ae2f421589ad868d86226c37ac1dc3ad"
+    },
+    "LEGIARTI000022151697": {
+      "debut": "2010-05-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "a99db62bc2364b563160c7fa4401066fdb71b5e705bea9554d28eaa17273f50c"
+    },
+    "LEGIARTI000006294820": {
+      "debut": "1999-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "2dba6dc648888b338630f61236201303d753f306779f71af71d4cada4789930b"
+    },
+    "LEGIARTI000044174720": {
+      "debut": "2021-10-09",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "588ac118dcfb99e847aa9a8bf4067a8631892d26c60930df4258b0a17ed9d0c1"
+    },
+    "LEGIARTI000044176875": {
+      "debut": "2021-10-09",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "5390f8ba8381f38268d63a38597481918ea767ff417266e7c13b32578d77159e"
+    },
+    "LEGIARTI000033238661": {
+      "debut": "2019-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "89081c37a9bf81444fc37670d7c9acdbd8acad143289382aac43b3eba4aa0aac"
+    },
+    "LEGIARTI000033238655": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "8a538978c77bded6708c8ef08825cb7901fdb5b31a6cc2c84ccc39e05f5579dc"
+    },
+    "LEGIARTI000033240703": {
+      "debut": "2019-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "a0e75e3e6c96428e7185b72f10ae666605518a58c88faf0bfbc95b6782d596f2"
+    },
+    "LEGIARTI000033238633": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "fd8ef6c662db2dd384cb722cf3cb0b3d2b485435e5bd1f7726b4525c7cd2fd55"
+    },
+    "LEGIARTI000033238602": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "3487af70f4867c6f76b07e7f8a075e50bad8bedb5177ae317275364c13accb1f"
+    },
+    "LEGIARTI000044174772": {
+      "debut": "2021-10-09",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "01de17e30aaebc98471baa645b746c3039c6515c93ded0389aed20450cef65ee"
+    },
+    "LEGIARTI000044176865": {
+      "debut": "2021-10-09",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "763ed9bdfde7e75632da1e94d236ca27b80e4daac7215c331b422baaaf2edbdd"
+    },
+    "LEGIARTI000033238577": {
+      "debut": "2019-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "a7bb45118feb7a5b06ecf07efc466a741fd5ae45eb8af3e5eeb21edaf28426a6"
+    },
+    "LEGIARTI000033238571": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "0cb3b3dc6d7713a1ae7de5b6617cd2973e76db1ee2049480f670ec49593cf5f5"
+    },
+    "LEGIARTI000033240761": {
+      "debut": "2019-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "8b397b68cbbd8c0aa7ae46075b21cd1ea9a215c02157cbd66e9a04f87de01bc0"
+    },
+    "LEGIARTI000006295081": {
+      "debut": "1979-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "474a52e5c00b7273c053f3bd21664d3faf81f589ede62492c1efad0c0677e5da"
+    },
+    "LEGIARTI000033238671": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "44f9f2e9343d01997686c1e9f077ec1271062cd23c8d4ac6571861ed793f71ab"
+    },
+    "LEGIARTI000033238703": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "5a3e9515d76370dd7a52d63e8d233f0d41a849d9b18341b3b7e2887c14b91e28"
+    },
+    "LEGIARTI000033238677": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "e158745bf53345737f4212f9e1aebc5351ddbc2d9381b71cf222316f7c9dd57c"
+    },
+    "LEGIARTI000033238674": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "90c88926ef531ad99b8c6f112c0a2d04a8e5c63f838374eb39f4a150f7d5cd93"
+    },
+    "LEGIARTI000033238768": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "0d19f2fb3a368779ffc3a039bcf992f76edbe970d3783a9ec4c909120b45b971"
+    },
+    "LEGIARTI000033230802": {
+      "debut": "2019-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "edef57127eba13e6cc8996ce839fbb0fc823aa889e097a152ba0bc586109c52a"
+    },
+    "LEGIARTI000024182220": {
+      "debut": "2011-06-12",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "9765b003743d241811cf35eee6ba8c55797fe3415920eff29bc4cd333349a594"
+    },
+    "LEGIARTI000033238749": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "a17729e42a42978b129605bd1a275533f78e729ee98b6b0f3a2f6b918c8976d9"
+    },
+    "LEGIARTI000022006310": {
+      "debut": "2010-03-22",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "dca64dcd097d5dd23a9484adea425659becb80ffe139a74a95296e11f6e04e9e"
+    },
+    "LEGIARTI000033238711": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "d1600538d564625312107f893850f581fe7b74249028c08497a022701ff90d90"
+    },
+    "LEGIARTI000033230872": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "a413d15215c93a8b1b5234dd63786c2fd8462b496839d5ca3f8fd4b37b00ef35"
+    },
+    "LEGIARTI000033231158": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "54b6befc24c23163005fd313ce784742f8b4f20498bbbe45771c61acddc2b0e2"
+    },
+    "LEGIARTI000033231171": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "e9d7446fc439f6477ff260102082eaa8ef32ca6f603b0f5474afa656cca0bc34"
+    },
+    "LEGIARTI000006299039": {
+      "debut": "2002-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "14af034a3da9eaf42e64559390434e27d87f00838b695d58c71d2e811098a9b8"
+    },
+    "LEGIARTI000054364291": {
+      "debut": "2026-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "760d6da8f34f484f069cfc462a45f0db5452683d57bf1928ddd86631e0390066"
+    },
+    "LEGIARTI000028026910": {
+      "debut": "2013-10-15",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "3d1f1b81ba8d4c0f670bf657dfc6eadb1a19f6b68962830fd611973aef1321d5"
+    },
+    "LEGIARTI000029043440": {
+      "debut": "2014-05-30",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "d5eafc9cb9e9ad6981f410068ab1054a0c5ceb035366b1cdb8758e9eb93df2d0"
+    },
+    "LEGIARTI000006298857": {
+      "debut": "2005-07-06",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "6799c1fd1386261965d54803537a7a033954ce8b522862840a99d73ab0934ad3"
+    },
+    "LEGIARTI000030256475": {
+      "debut": "2015-04-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "19398692d4c22ca67484d1f7cb93701c39525d410efc114c14ad5d79a6448379"
+    },
+    "LEGIARTI000022327996": {
+      "debut": "2010-06-11",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "cd43713c6b8c2fb106aa87963a07c3005f8b877510e16eb4a744de15e028d79e"
+    },
+    "LEGIARTI000022327920": {
+      "debut": "2010-06-11",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "e236dab1397b6b833356aa9d85944eb92ed4d1448665b3605d179e5cab3e04f0"
+    },
+    "LEGIARTI000022327977": {
+      "debut": "2010-06-11",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "1487b755e2ce2406ab89a65bee6d49cd676f7c6e1746e812c557a53b08e4d401"
+    },
+    "LEGIARTI000006298918": {
+      "debut": "1997-04-11",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "774070c7dba5c7793f2c6457b1c642fde707799cec424089d243a9f97cdd93f7"
+    },
+    "LEGIARTI000006298919": {
+      "debut": "2006-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "6f0eb127384671e704c5ba961ae1f8cd7b925129071afb3517537adb8e9ea310"
+    },
+    "LEGIARTI000006298923": {
+      "debut": "2007-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "2526a70eb109f9afd783701faa2281c3c80a431d64fcf8cae74e335f50fcd74c"
+    },
+    "LEGIARTI000037100724": {
+      "debut": "2018-06-23",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "4f482903375aa121d1d32ca018dcfa5714b8e914915e2b5ff529d8fc97756ad2"
+    },
+    "LEGIARTI000022327971": {
+      "debut": "2010-06-11",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "6bd333960198ea51cf8af24e3572d6773aac9926b5af72bdb0d4cd6c83fb195e"
+    },
+    "LEGIARTI000006299128": {
+      "debut": "2006-07-23",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "07f6f3750816535b1d61529c46a19d6fd10aefe5548dd869dfe7bf18194d43a0"
+    },
+    "LEGIARTI000051821306": {
+      "debut": "2025-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "6f87f4e1555047c43effb049691cd4db352c359412f31f71ff0eb781966cadbe"
+    },
+    "LEGIARTI000054364269": {
+      "debut": "2026-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "8788ef8a0197727d89bfcb125c90f05c7a026236386a6879884f58554582af7d"
+    },
+    "LEGIARTI000024182514": {
+      "debut": "2011-06-12",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "4e5c991c565fbd792f8cc255eef832d89a5fa01a03c124325575ba02b16f343b"
+    },
+    "LEGIARTI000006299703": {
+      "debut": "1979-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "d8a4cbfde4d8cf4cd7d270d43f81f118a7fa1326cf1098edab203a90a38b7b0b"
+    },
+    "LEGIARTI000006299706": {
+      "debut": "2006-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "dfcdec87ffb005e0cb426b2bd20c2048a193cbb9a4442408b2a59dbcfa53a8b6"
+    },
+    "LEGIARTI000042160752": {
+      "debut": "2020-07-25",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "882ace96051c8ffc8f50b3f7d1d79e13c41592c0967e98b5d0012f1910566310"
+    },
+    "LEGIARTI000006298085": {
+      "debut": "1992-07-04",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "c04242777804a9e124521f2fe3f79afba3ed0fd15d112facbbc0e2bdd33121be"
+    },
+    "LEGIARTI000006298083": {
+      "debut": "1992-07-04",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "438f5055ab2f048567a41672df3b4aeec6d1dc6f1bf10e3b7aaa644d8c22fb2e"
+    },
+    "LEGIARTI000022179709": {
+      "debut": "2010-05-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "ebacbadb817a8a6d4bea541a73b9b70d9cf421cb1c4949853fe66670c8ef3b69"
+    },
+    "LEGIARTI000018663273": {
+      "debut": "2008-04-19",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "6dfa877b96910cfca7e3d1e09d46dd3d9729fa787127bf1a20606f6c09f8432d"
+    },
+    "LEGIARTI000049642443": {
+      "debut": "2024-06-02",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "82d7a0774166a3bcef3d6b6e6603a2b1b3fd3cc8f496a9832684b3a8c57c2134"
+    },
+    "LEGIARTI000037100804": {
+      "debut": "2018-06-23",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "3bc0d62cae72aa771adf7a9a3472643eaa1f48c1562326831bea01a32a61f172"
+    },
+    "LEGIARTI000037100779": {
+      "debut": "2018-06-23",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "0b582ec931bdef64be23725e9c02167af94bc12c33fe18f9fd3f15d65c3850a6"
+    },
+    "LEGIARTI000006300874": {
+      "debut": "1979-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "7bf3625ff48f5e3a4f73baa90f330acf7d07bada107d2867b2ae780bda5ec74f"
+    },
+    "LEGIARTI000006301654": {
+      "debut": "2005-05-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "32fdd60e7194c93e76b81c92578656b46f6825b617a2d65cbefc1fb8bca91e33"
+    },
+    "LEGIARTI000006300884": {
+      "debut": "2007-10-07",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "91204e840076a7aa61a1dc99e04e09c2385c00c06e0919fe303ca929b0b1b895"
+    },
+    "LEGIARTI000006301663": {
+      "debut": "1985-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "a579a3d6fb847d378342599d39d9e0862a2f9bc1cbf5d9bcaa8d0fb036f45f97"
+    },
+    "LEGIARTI000006301670": {
+      "debut": "2002-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "66cf60ea454c1601619a66e5f9ab8351873c6f50d6b81b97d8125ff9d83f474a"
+    },
+    "LEGIARTI000030684923": {
+      "debut": "2015-06-06",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "5fa583e3ab4b9fe5d97678b86282b86ed9f4c08ad4f8c450907449c29a0ef1d8"
+    },
+    "LEGIARTI000051757572": {
+      "debut": "2025-06-19",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "11a706c94cf567a3bb14bc0da061ecd73c05b6fca69d9c116e529ed0b04ef1e9"
+    },
+    "LEGIARTI000006301681": {
+      "debut": "1993-01-05",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "b7c8807010f94d2ec2cde5f18d57b859752037ee4c922a24a3659e3b5b6810c9"
+    },
+    "LEGIARTI000054359528": {
+      "debut": "2026-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "a8f83b620025b78541708e287ba620eaecfcc29d3a548c5c1979b7ab60395896"
+    },
+    "LEGIARTI000006301047": {
+      "debut": "1979-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "b4fe0ddc42d835978ca8d782a22e0158220e1a725abecde8997686b313320255"
+    },
+    "LEGIARTI000035423127": {
+      "debut": "2017-08-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "0d2a113c0abf3f8b68c882d31e8da34794efefd3e72083b7c1c58cd3132170bb"
+    },
+    "LEGIARTI000035423129": {
+      "debut": "2017-08-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "5a2e93899bb1b07225a58c97e9e2d7df554950d59b650ab9be8a914d48de6d0c"
+    },
+    "LEGIARTI000037106129": {
+      "debut": "2018-06-23",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "cabd09419920b63a7a8628944c246b56a22036c6611fa221ffa9d3ccf01abb96"
+    },
+    "LEGIARTI000035423135": {
+      "debut": "2017-08-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "fe3a0bcbcbf21c6d6e65abb5d30c06864b8f2475606cf390005b5717fff96818"
+    },
+    "LEGIARTI000032694368": {
+      "debut": "2016-06-13",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "632d729334ed1f91d8c5619e3599a7e82c6c0fc45c39af1735ddbb03b5952113"
+    },
+    "LEGIARTI000032694360": {
+      "debut": "2016-06-13",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "275c79908fb7f68ecf01a3043d7fe22a6b17107c42840e6cead4ff460739fb6c"
+    },
+    "LEGIARTI000051821545": {
+      "debut": "2025-06-30",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "7984052187fa76c099a0513e2edd4421e1e9594ecb977cd2928b04e564775ebe"
+    },
+    "LEGIARTI000006301349": {
+      "debut": "1986-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "9ce58f12be6161404531a7d16cabd71a6220ddc41662bff5eca1c9e032100eb6"
+    },
+    "LEGIARTI000020786757": {
+      "debut": "2009-06-25",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "29e2e60b51b1eb85df3d40fae86a980e185fac5a7032394cf8d757561026173f"
+    },
+    "LEGIARTI000006300458": {
+      "debut": "1979-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "2db3477a003b78126e93ad89c16c9262c2ad718c1ab83aac60ec4134a9b4240d"
+    },
+    "LEGIARTI000006301404": {
+      "debut": "2006-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "aea799f88d4a2a02167be3e72bc427c3e1295d69174f843551a60526d9c0f00d"
+    },
+    "LEGIARTI000006301406": {
+      "debut": "1979-03-11",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "3b590900303def80745b042c6cef7314c3f37bbab806ec68acf548a9284c6705"
+    },
+    "LEGIARTI000006300480": {
+      "debut": "2001-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "227bdb25b7bf867db5f796f3c2f066e12e83b012eab387f023f842649b0e5ccd"
+    },
+    "LEGIARTI000006300607": {
+      "debut": "1979-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "16ac5cfeb06bdc1cb1028fc566d225b9deb3a30a5587d2c197fb5d68f93e9eeb"
+    },
+    "LEGIARTI000006300610": {
+      "debut": "2006-02-15",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "224e42e1d639101e91f60c41033d22deb91ba39d5cf9c884601a67a587eafc54"
+    },
+    "LEGIARTI000006298592": {
+      "debut": "2006-08-25",
+      "fin": "2026-11-23",
+      "etat": "ABROGE",
+      "sha256": "b9819424f96966348c66fa336d1217a9a9479840598909d79d4519e08033224f"
+    },
+    "LEGIARTI000006298593": {
+      "debut": "2006-08-25",
+      "fin": "2026-11-23",
+      "etat": "ABROGE",
+      "sha256": "ef2603ec25fb620f1fa4a82b4fe6b0d28fcd276c7fcce016d761407767de68b4"
+    },
+    "LEGIARTI000032362648": {
+      "debut": "2016-04-03",
+      "fin": "2026-11-23",
+      "etat": "ABROGE",
+      "sha256": "ee5500a79a330155b28796bf374eea52fb5ba5e7b54124962263deb393ce1d6f"
+    },
+    "LEGIARTI000006298589": {
+      "debut": "2006-08-25",
+      "fin": "2026-11-23",
+      "etat": "ABROGE",
+      "sha256": "967b387da34c937ebfb9cf3fae6fa018797941a815bf5bbaf4a2b87d4aacfb4d"
+    },
+    "LEGIARTI000051762558": {
+      "debut": "2025-06-19",
+      "fin": "2026-11-23",
+      "etat": "MODIFIE",
+      "sha256": "705d3dbb33ba4fdedf5ad5d98c02d39fa4ab60e6cf41356a741ada0f4fad5109"
+    },
+    "LEGIARTI000051762566": {
+      "debut": "2025-06-19",
+      "fin": "2026-11-23",
+      "etat": "MODIFIE",
+      "sha256": "80eed131ec6cce456e5c527e2680b96fd8e549ab7230facaf4031805c68cab9a"
+    },
+    "LEGIARTI000006300790": {
+      "debut": "1979-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "ca22d2c35d5c2c2a2767d34f6b67911571372db3ed9f5626411b704b8087d454"
+    },
+    "LEGIARTI000006305820": {
+      "debut": "2002-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "4fe0353ad305c5f7f49509f5578dacf776d8a1631c746864a866fcc57abe6df9"
+    },
+    "LEGIARTI000049107087": {
+      "debut": "1950-04-30",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "05362e3b086d73acd98c32b7980dd48606f8dd405cc7b9bf0c226b01c0814f65"
+    },
+    "LEGIARTI000048846633": {
+      "debut": "2023-12-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "f73bc9c65ae2e515d48616ff877862a77cb56e1f7b678b125fd5c5c9f332967e"
+    },
+    "LEGIARTI000006306074": {
+      "debut": "1994-09-02",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "2cb6282d932513f50c6bad27abe5ad947787645789b6df30a3007ecefc545163"
+    },
+    "LEGIARTI000006307388": {
+      "debut": "2004-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "2713885655a88cc106e07cc08670f388b495455644547a70aad9ead11ea0c209"
+    },
+    "LEGIARTI000042654123": {
+      "debut": "2020-12-09",
+      "fin": "2027-01-01",
+      "etat": "ABROGE_DIFF",
+      "sha256": "96dea4fac7c81731efa72e6b9943876ee5580da2a4aa410522cda6f40c302d87"
+    },
+    "LEGIARTI000034596360": {
+      "debut": "2017-05-05",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "7d76265357ae6b24f10607071d1861ebbb0e0fdeb7d6a49f391ad81ea9920ec5"
+    },
+    "LEGIARTI000047623370": {
+      "debut": "2023-06-03",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "15b5adffffe628772d2430ae9aacc1acb9a58a04e117baadef547a94833bae34"
+    },
+    "LEGIARTI000053546085": {
+      "debut": "2026-02-21",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "7eafd5f9061da0750207c17f51f4d78b00f29620678c0658a21d0e56cec464a0"
+    },
+    "LEGIARTI000048638140": {
+      "debut": "2025-07-01",
+      "fin": "2029-01-01",
+      "etat": "ABROGE_DIFF",
+      "sha256": "42ea33b90653f4ac39c4b647b2841062499579dd5fb97c38096c8e7976be61b2"
+    },
+    "LEGIARTI000029355581": {
+      "debut": "2015-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "e221cc0d25ff566f78f1989cb341696596262fdc2d8cc81fe1d7ba8859cbbda0"
+    },
+    "LEGIARTI000046201218": {
+      "debut": "2023-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "627264de956fa12165686f1cd68bfc5ebd76a5328b09ab42d51a66d60ff0600c"
+    },
+    "LEGIARTI000051803375": {
+      "debut": "2025-06-19",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "a0408a0015df01924c0f24f5b295bd5675ea3467d218b97530a8386317648b56"
+    },
+    "LEGIARTI000053546807": {
+      "debut": "2026-02-21",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "f4e82398091dded46fe1d39d0dcab46fb41b1d80eb56666864ff4bf1e5f2c904"
+    },
+    "LEGIARTI000048834124": {
+      "debut": "2023-12-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "31ae8912d39fd2493b915b48c0b57438450407d9fc3b0c973296b91265f2a16e"
+    },
+    "LEGIARTI000038314793": {
+      "debut": "2019-03-25",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "d55f8f13ca2324cb4aa11cab8f989150e2928e8de73d853e58782c091737d0cd"
+    },
+    "LEGIARTI000047861093": {
+      "debut": "2023-07-20",
+      "fin": "2029-01-01",
+      "etat": "ABROGE_DIFF",
+      "sha256": "7bbf700f5fad86a60939a5491fa1054569afc7cf20e69118185b7a854c0da97c"
+    },
+    "LEGIARTI000048639294": {
+      "debut": "2025-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "05460d08a92ba53a00b5fd412e43a190731eb8f29454ec19afa019f075f8815e"
+    },
+    "LEGIARTI000053881343": {
+      "debut": "2026-05-01",
+      "fin": "2027-01-01",
+      "etat": "ABROGE_DIFF",
+      "sha256": "604ae9bd49eb093615aa941adde8dd804bd2ba56354688712d675f7eec657c82"
+    },
+    "LEGIARTI000048639271": {
+      "debut": "2025-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "e5c4942b32f776fb9754c36cca9f39d70fc1cfb68d6448aa2ec4d51a5206ce4a"
+    },
+    "LEGIARTI000053543390": {
+      "debut": "2026-02-21",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "678c047c75f2000bf37cd36eb3cc235eef728b1cbec085df7f2706383f0095cc"
+    },
+    "LEGIARTI000049493915": {
+      "debut": "1954-10-19",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "b4e0ff08ea55859a8569f40da4280ab7e5aca2c5cf6e8800d314e4fb690c595d"
+    },
+    "LEGIARTI000049258033": {
+      "debut": "1950-04-30",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "ab59ef02982ddd64dda08c65c2f8e0cb7ff2bb91c935a72c5d973522430f98e3"
+    },
+    "LEGIARTI000044072896": {
+      "debut": "2023-01-01",
+      "fin": "2027-01-01",
+      "etat": "ABROGE_DIFF",
+      "sha256": "ccd8fcb297ff9385e5cea2df23b59838c35a7720513e2eae92d3d2fc687d1299"
+    },
+    "LEGIARTI000046892900": {
+      "debut": "2026-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "68ed92b1beee1cd9ab5ae7e34e934e082392b1f3f68ee4f95d538a43b64e7a9b"
+    },
+    "LEGIARTI000042912650": {
+      "debut": "2022-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "f20ac1f45a24f27c632635fef6aba48bf23f8d5e9dc68788b196bab03c7e8631"
+    },
+    "LEGIARTI000046893133": {
+      "debut": "2026-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "0afe010b543432fc8f35eb28faa9f7ce45b4545a1737d9843dec9dad9611efb7"
+    },
+    "LEGIARTI000006304076": {
+      "debut": "1985-12-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "bc4fa498402af343ff72cdb239a3b2d9a09e8c834aaf5c337bd57b2d8fbe68d2"
+    },
+    "LEGIARTI000006309155": {
+      "debut": "2001-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "3fe5ff7babb735131c6517209e8a5e376feda71736e56930ade1ede968064a69"
+    },
+    "LEGIARTI000041535200": {
+      "debut": "2026-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "75bdd09fb4134bdc731ec6b92887972e52e7aa72186acc1fc9ef892648ba0597"
+    },
+    "LEGIARTI000041472187": {
+      "debut": "2021-01-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "413d96593e1afea34026f53b54d5ad53aa586b01599fd2242e426f52b2d88802"
+    },
+    "LEGIARTI000043829226": {
+      "debut": "2021-07-21",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "9128a3c61e66d23b5d0c5712b4e8c76bd94108c2faf8dfe096e3da6669db0f39"
+    },
+    "LEGIARTI000050085168": {
+      "debut": "2022-01-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "d177d741ae9df9a97aca2f1cdae84f7931d8b39e2da8c180616da579e3cf291a"
+    },
+    "LEGIARTI000021664269": {
+      "debut": "2010-04-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "2505759d10882b178bb5c110bc439a94481cf1a0c5699a1bb7a5033bb8bb6990"
+    },
+    "LEGIARTI000036365498": {
+      "debut": "2018-01-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "c0b89d927306b8d27f136beb0f8f560e3bcfe147ac81ac995f380773802fde40"
+    },
+    "LEGIARTI000042623631": {
+      "debut": "2020-12-05",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "3d5cb418e23a0bb59c270a291d06d98975c056abf9ce6f44719e3be231f8e1ed"
+    },
+    "LEGIARTI000041472195": {
+      "debut": "2020-01-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "02390537e887eb93239ab439bf0443c398a54f1925ab790edd24bcde8f41f2fb"
+    },
+    "LEGIARTI000053544761": {
+      "debut": "2026-02-21",
+      "fin": "2027-01-01",
+      "etat": "ABROGE_DIFF",
+      "sha256": "6444875231792a984aadd759c896cfe8d8e18460b88df41273b3a58464721c99"
+    },
+    "LEGIARTI000006309757": {
+      "debut": "1992-12-31",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "c9a27cf8f8893b5fb058ae2479219a055bac019dacef76c1ccf6f0c7edcf33e8"
+    },
+    "LEGIARTI000031781366": {
+      "debut": "2017-07-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "da1bc2801a506f69b8c9568329b7a84932b0f5f74742638026ed9466af7a5cc8"
+    },
+    "LEGIARTI000006305011": {
+      "debut": "1950-04-30",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "c0cce133ac1b9de27b6eb6a9846a83a4ab215d331e3ef6dadb7914e2aa5157e2"
+    },
+    "LEGIARTI000048805546": {
+      "debut": "2024-01-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "8137d1bf47d6944d6926d844fb4fe3c6659f4f14c65e15f5d2bfb17037cd24b1"
+    },
+    "LEGIARTI000031781361": {
+      "debut": "2017-07-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "2c8074d312e10e5d1bfa389bc0b66fc22a33ecf6f1dfd6586d7445b48fcbdf14"
+    },
+    "LEGIARTI000031781342": {
+      "debut": "2017-07-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "f3cc11a52a321635ac27ceeb62fcee2059b9357961f88234413457a3c26a1823"
+    },
+    "LEGIARTI000006309990": {
+      "debut": "2004-07-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "d33381320910110ec7c867b096ae5e908a7df2b7faf4f6aeae7871f30456b365"
+    },
+    "LEGIARTI000041469648": {
+      "debut": "2020-01-01",
+      "fin": "2222-02-22",
+      "etat": "ABROGE_DIFF",
+      "sha256": "2d0047b248024a6c305ca52ce13ec51f6f3ae4f56216de0274c1d446798abb0d"
+    },
+    "LEGIARTI000006310169": {
+      "debut": "1982-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "6eeefb9e759bbab511fb541da04cc61d24bc17dbddc1af10b2e68fdb98878eb9"
+    },
+    "LEGIARTI000022200706": {
+      "debut": "2010-05-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "99dafc26f417abacd9379341ea7843ec40f40c0a474985e2aec0367fce3d0a4c"
+    },
+    "LEGIARTI000051149498": {
+      "debut": "2025-02-09",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "663be8e5ca89b4055dcf02f4c141773c19d24a9eb561b6aa5b2feaebad369df4"
+    },
+    "LEGIARTI000051821246": {
+      "debut": "2025-07-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "c4030c08518a224fdf4883955f3373e1417d5559f2fb822529fb074cf666cd03"
+    },
+    "LEGIARTI000006293313": {
+      "debut": "2002-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "0d8346da25bde8531e9d4e98bda58a58019edd8df7a2e889ae32eb0008323206"
+    },
+    "LEGIARTI000032881261": {
+      "debut": "2016-07-10",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "0c6e66490f128a68838e226c5f57080d74d6883c930e473e34bb697ab9b0219d"
+    },
+    "LEGIARTI000024182260": {
+      "debut": "2011-06-12",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "74eb9a3fece45cc6395ba3e08c864c4b113a3ec134a2057df599275a9c24cfc0"
+    },
+    "LEGIARTI000006295611": {
+      "debut": "2000-03-31",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "292bff0b02a8741a504effb2db53e673a66a47e95c55e470ab41313bc95ce611"
+    },
+    "LEGIARTI000006295637": {
+      "debut": "2007-01-01",
+      "fin": "2027-08-01",
+      "etat": "ABROGE_DIFF",
+      "sha256": "f836f84ce28a6ab8a3b7d8d85cd282c8d2cbca156aa92ab14bef75cf16370078"
+    },
+    "LEGIARTI000027518856": {
+      "debut": "2013-06-07",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "a0e03f726ca4993a58658ab1313b4fa521500cd6ce1d8bc2fdca7b616896353b"
+    },
+    "LEGIARTI000025622306": {
+      "debut": "2012-04-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "fda2ab433bc1a0672407829dcf412a8b26f045f7d366bc10b70ea3b15b6b13ac"
+    },
+    "LEGIARTI000033238558": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "77ee4a513fb66d9464fff3ce351e7416df9be75b6aa861a17abe15e1057eab8e"
+    },
+    "LEGIARTI000033238525": {
+      "debut": "2016-10-14",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "7aebf39468de387f0b36aa08e01432fa24fa527d5097fd8f83565f2bf421b02e"
+    },
+    "LEGIARTI000006299500": {
+      "debut": "2007-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "6514b12f98c081cdbd54d31b148d8c4e2016f4367f46e67898e2d7af2d6e9972"
+    },
+    "LEGIARTI000024678964": {
+      "debut": "2011-10-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "866e5a63b685957acb04b9ab2cd7ca1953e1fcace0279431ffca5ae2920e9d2c"
+    },
+    "LEGIARTI000050333145": {
+      "debut": "2025-05-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "bcfbdb83e7c57cf0c947c2aeaf09758cf13ba8de20d5edaed8043c668314ac9c"
+    },
+    "LEGIARTI000043972143": {
+      "debut": "2021-08-26",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "56e51efda751101fcf79c93b8a9dc043a266d924c57d1e5585341406c1a4c953"
+    },
+    "LEGIARTI000029012314": {
+      "debut": "2014-05-30",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "b991e9bb5c9c67a74d6aa79c651b8a203ea3f1b4cde75c57c462a21f1cdb216e"
+    },
+    "LEGIARTI000006314985": {
+      "debut": "1992-12-31",
+      "fin": "2027-05-01",
+      "etat": "ABROGE",
+      "sha256": "72f9846d867f997e4b087ebb00dc0443416cc7de32ca2b86436e53186a0e4d37"
+    },
+    "LEGIARTI000032749505": {
+      "debut": "2016-06-13",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "f421f09c5aac8fca969c75bde5653c7b058ed9d658552024ef640c0fa7dab683"
+    },
+    "LEGIARTI000032749493": {
+      "debut": "2016-06-13",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "365dfe2abf5fa80d531606a6c959332521c8fa8cd69672c3bc309aae2b9acbdd"
+    },
+    "LEGIARTI000049635636": {
+      "debut": "2024-06-02",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "7300a620adf80859e955b880b4766dfd082e479405ff7cb753fac964e6a10586"
+    },
+    "LEGIARTI000032749487": {
+      "debut": "2016-06-13",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "bcf21f6fdbcaae57f45ee7b32cdf23f9726efb1fd2932889de18569e11d66319"
+    },
+    "LEGIARTI000037561474": {
+      "debut": "2018-11-02",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "c223a4e7460b99f126166a82c686404ffb6aaa9d5c2e0d53f2bae7c36ab7dd80"
+    },
+    "LEGIARTI000036429140": {
+      "debut": "2018-01-01",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "e4235109c7b78b51e8c5bf45313e8df9fd8fe208ab0fcbc0c715c32950a8262d"
+    },
+    "LEGIARTI000025092435": {
+      "debut": "2011-12-30",
+      "fin": "2027-05-01",
+      "etat": "ABROGE",
+      "sha256": "bc0b39e8618a23d8aad9fca63fa205ef4c8d0c6c85154e5e0c780693d620d828"
+    },
+    "LEGIARTI000037312447": {
+      "debut": "2018-08-12",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "7d226279516ab80514a5d18033ba0139bd751dd365d98202b81e0b3222c2b1c9"
+    },
+    "LEGIARTI000037312444": {
+      "debut": "2018-08-12",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "c6b9d22d84b7e9619239a5048e47b633c66addcfa8048b1e31e36d211c4deca4"
+    },
+    "LEGIARTI000053545671": {
+      "debut": "2026-02-21",
+      "fin": "2999-01-01",
+      "etat": "VIGUEUR",
+      "sha256": "2549f88e9d4670e6eafb0c3bd9c13517ee9b5685142fe80fcb6431005326d268"
+    }
+  },
+  "futurs": {
+    "cgi": {
+      "1649-quater-E": [
+        {
+          "id": "LEGIARTI000046875411",
+          "debut": "2030-01-01",
+          "fin": "2999-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "9d739ec8b7497493903738fe8b759788ae217892b5605fa5cfee3cc48d2cb7f3"
+        }
+      ],
+      "1649-quater-H": [
+        {
+          "id": "LEGIARTI000046875405",
+          "debut": "2030-01-01",
+          "fin": "2999-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "e077aceb0598405ed5417d89b0a23baab2df3c98be9720a230c3042a295217b8"
+        }
+      ],
+      "1515": [
+        {
+          "id": "LEGIARTI000053188721",
+          "debut": "2027-01-01",
+          "fin": "2999-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "5f06c03cb41b81873494d7793581d60a09e1b838b3b34ab891a68b8b2fb0875f"
+        }
+      ],
+      "1649-quater-0-B-bis": [
+        {
+          "id": "LEGIARTI000053903698",
+          "debut": "2029-01-01",
+          "fin": "2999-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "bbadaad6d9d3ea3db4981f243826aad0c0fb48999e4bb0f8ac830773b80216cf"
+        }
+      ],
+      "1751-A": [
+        {
+          "id": "LEGIARTI000052848539",
+          "debut": "2029-01-01",
+          "fin": "2999-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "0036cf47cf4f011444c37d2e75b82506268684f0e35f68eaa261026f92fb4fe0"
+        }
+      ],
+      "1929-quater": [
+        {
+          "id": "LEGIARTI000053189078",
+          "debut": "2027-01-01",
+          "fin": "2029-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "e6a9cb06ea6a8507291990ed7430d89d81738a7d8c509689daea3cd6372cfec2"
+        },
+        {
+          "id": "LEGIARTI000054591306",
+          "debut": "2029-01-01",
+          "fin": "2999-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "e7965c11ab84d61903247feb9dcedcd50228c133b25e2e2f8692cd9a2ca9a780"
+        }
+      ],
+      "31": [
+        {
+          "id": "LEGIARTI000053154357",
+          "debut": "2027-01-01",
+          "fin": "2999-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "71db8c149788fef1a6f064202aa790af25487ec3fc3bc1ed704ce765abd2ec54"
+        }
+      ],
+      "39-quinquies-G": [
+        {
+          "id": "LEGIARTI000053548420",
+          "debut": "2222-02-22",
+          "fin": "2999-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "afa1d697af09c7bd8293bdd7e596c216d305e0c241029b74dbbb5e972deddea8"
+        }
+      ]
+    },
+    "an2": {
+      "276": [
+        {
+          "id": "LEGIARTI000054411891",
+          "debut": "2027-08-01",
+          "fin": "2999-01-01",
+          "etat": "VIGUEUR_DIFF",
+          "sha256": "cde77f40bc28546ebcc8aedde9d9e02e21a35a234749cedd32a1b73d386884cb"
+        }
+      ]
+    }
+  },
+  "bornes": {
+    "164 L": "LEGIARTI000006301896"
+  }
+}

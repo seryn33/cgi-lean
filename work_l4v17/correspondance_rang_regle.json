@@ -1,0 +1,494 @@
+{
+ "graine": 172324,
+ "lots": [
+  "23",
+  "24"
+ ],
+ "empreintes": {
+  "23": "16f757576427bd329d01ba3dc4b899200620cf2c5af014b1b2c646166a02d104",
+  "24": "cb896787c2371a1c193b814864fd19f69a0e2b260a135464f3aed1c1da919907"
+ },
+ "note": "aucun type ici ; ne pas transmettre au lecteur",
+ "regles": [
+  {
+   "rang": 0,
+   "code": "an4",
+   "stem": "214",
+   "article": "214",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 1,
+   "code": "an4",
+   "stem": "164-AP",
+   "article": "164 AP",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 2,
+   "code": "an4",
+   "stem": "155-0-bis",
+   "article": "155-0 bis",
+   "unit": 2,
+   "start": 0
+  },
+  {
+   "rang": 3,
+   "code": "an4",
+   "stem": "164-AB",
+   "article": "164 AB",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 4,
+   "code": "an4",
+   "stem": "145",
+   "article": "145",
+   "unit": 3,
+   "start": 243
+  },
+  {
+   "rang": 5,
+   "code": "an4",
+   "stem": "30-0-B",
+   "article": "30-0 B",
+   "unit": 9,
+   "start": 0
+  },
+  {
+   "rang": 6,
+   "code": "an4",
+   "stem": "190",
+   "article": "190",
+   "unit": 17,
+   "start": 0
+  },
+  {
+   "rang": 7,
+   "code": "an4",
+   "stem": "150",
+   "article": "150",
+   "unit": 3,
+   "start": 127
+  },
+  {
+   "rang": 8,
+   "code": "an4",
+   "stem": "164-FG",
+   "article": "164 FG",
+   "unit": 11,
+   "start": 0
+  },
+  {
+   "rang": 9,
+   "code": "an4",
+   "stem": "149",
+   "article": "149",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 10,
+   "code": "an4",
+   "stem": "192-bis",
+   "article": "192 bis",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 11,
+   "code": "an4",
+   "stem": "17-D",
+   "article": "17 D",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 12,
+   "code": "an4",
+   "stem": "219",
+   "article": "219",
+   "unit": 8,
+   "start": 0
+  },
+  {
+   "rang": 13,
+   "code": "an4",
+   "stem": "164-AB",
+   "article": "164 AB",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 14,
+   "code": "an4",
+   "stem": "155-0-bis",
+   "article": "155-0 bis",
+   "unit": 15,
+   "start": 0
+  },
+  {
+   "rang": 15,
+   "code": "an4",
+   "stem": "30-0-D",
+   "article": "30-0 D",
+   "unit": 12,
+   "start": 0
+  },
+  {
+   "rang": 16,
+   "code": "an4",
+   "stem": "191",
+   "article": "191",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 17,
+   "code": "an4",
+   "stem": "145",
+   "article": "145",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 18,
+   "code": "an4",
+   "stem": "29-C",
+   "article": "29 C",
+   "unit": 9,
+   "start": 0
+  },
+  {
+   "rang": 19,
+   "code": "an4",
+   "stem": "164-V",
+   "article": "164 V",
+   "unit": 2,
+   "start": 0
+  },
+  {
+   "rang": 20,
+   "code": "an4",
+   "stem": "30-0-C",
+   "article": "30-0 C",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 21,
+   "code": "an4",
+   "stem": "151",
+   "article": "151",
+   "unit": 6,
+   "start": 0
+  },
+  {
+   "rang": 22,
+   "code": "an4",
+   "stem": "201",
+   "article": "201",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 23,
+   "code": "an4",
+   "stem": "155-0-bis",
+   "article": "155-0 bis",
+   "unit": 21,
+   "start": 5
+  },
+  {
+   "rang": 24,
+   "code": "an4",
+   "stem": "15",
+   "article": "15",
+   "unit": 0,
+   "start": 3
+  },
+  {
+   "rang": 25,
+   "code": "an4",
+   "stem": "164-L",
+   "article": "164 L",
+   "unit": 4,
+   "start": 3
+  },
+  {
+   "rang": 26,
+   "code": "an4",
+   "stem": "23-M-bis",
+   "article": "23 M bis",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 27,
+   "code": "an4",
+   "stem": "17-E",
+   "article": "17 E",
+   "unit": 15,
+   "start": 5
+  },
+  {
+   "rang": 28,
+   "code": "an4",
+   "stem": "30-0-D-octies",
+   "article": "30-0 D octies",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 29,
+   "code": "an4",
+   "stem": "23-L-quater",
+   "article": "23 L quater",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 30,
+   "code": "an4",
+   "stem": "155-0-bis",
+   "article": "155-0 bis",
+   "unit": 19,
+   "start": 0
+  },
+  {
+   "rang": 31,
+   "code": "an4",
+   "stem": "151",
+   "article": "151",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 32,
+   "code": "an4",
+   "stem": "164-V",
+   "article": "164 V",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 33,
+   "code": "an4",
+   "stem": "164-AA",
+   "article": "164 AA",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 34,
+   "code": "an4",
+   "stem": "164-FB",
+   "article": "164 FB",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 35,
+   "code": "an4",
+   "stem": "23-L-duodecies",
+   "article": "23 L duodecies",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 36,
+   "code": "an4",
+   "stem": "17-E",
+   "article": "17 E",
+   "unit": 16,
+   "start": 4
+  },
+  {
+   "rang": 37,
+   "code": "an4",
+   "stem": "164-FG",
+   "article": "164 FG",
+   "unit": 8,
+   "start": 0
+  },
+  {
+   "rang": 38,
+   "code": "an4",
+   "stem": "170-undecies",
+   "article": "170 undecies",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 39,
+   "code": "an4",
+   "stem": "150",
+   "article": "150",
+   "unit": 11,
+   "start": 0
+  },
+  {
+   "rang": 40,
+   "code": "an4",
+   "stem": "150",
+   "article": "150",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 41,
+   "code": "an4",
+   "stem": "17",
+   "article": "17",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 42,
+   "code": "an4",
+   "stem": "155-0-ter",
+   "article": "155-0 ter",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 43,
+   "code": "an4",
+   "stem": "30-0-D",
+   "article": "30-0 D",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 44,
+   "code": "an4",
+   "stem": "188-0-H",
+   "article": "188-0 H",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 45,
+   "code": "an4",
+   "stem": "170-sexies",
+   "article": "170 sexies",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 46,
+   "code": "an4",
+   "stem": "24-A",
+   "article": "24 A",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 47,
+   "code": "an4",
+   "stem": "23-L-septies",
+   "article": "23 L septies",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 48,
+   "code": "an4",
+   "stem": "30-0-B",
+   "article": "30-0 B",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 49,
+   "code": "an4",
+   "stem": "30-0-C",
+   "article": "30-0 C",
+   "unit": 11,
+   "start": 0
+  },
+  {
+   "rang": 50,
+   "code": "an4",
+   "stem": "147",
+   "article": "147",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 51,
+   "code": "an4",
+   "stem": "215",
+   "article": "215",
+   "unit": 12,
+   "start": 4
+  },
+  {
+   "rang": 52,
+   "code": "an4",
+   "stem": "164-AF",
+   "article": "164 AF",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 53,
+   "code": "an4",
+   "stem": "164-R",
+   "article": "164 R",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 54,
+   "code": "an4",
+   "stem": "212",
+   "article": "212",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 55,
+   "code": "an4",
+   "stem": "18-0-bis",
+   "article": "18-0 bis",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 56,
+   "code": "an4",
+   "stem": "166",
+   "article": "166",
+   "unit": 0,
+   "start": 3
+  },
+  {
+   "rang": 57,
+   "code": "an4",
+   "stem": "18-ter-A",
+   "article": "18 ter A",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 58,
+   "code": "an4",
+   "stem": "155-0-bis",
+   "article": "155-0 bis",
+   "unit": 17,
+   "start": 3
+  },
+  {
+   "rang": 59,
+   "code": "an4",
+   "stem": "188-C",
+   "article": "188 C",
+   "unit": 0,
+   "start": 0
+  }
+ ]
+}

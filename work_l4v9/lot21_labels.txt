@@ -1,0 +1,25 @@
+# Lot 21, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, chapeau de liste en contexte (heuristique v14.1), types masqués, ancrage rangs 0/5/9 ; v17 : réalignement de deux zones (rangs 103 à 156 et 174 à 232) où la première lecture avait sauté un rang, rangs 103 et 174 lus, détail work_l4v16/REALIGNEMENT_LOT21.txt
+0 49 septies ZZW / 49 septies ZZX bis / 49 septies ZZX bis: PR PR PR AS DF DF DF CD CD CD
+10 49 septies ZZX bis / 49 septies ZZX bis / 49 septies ZZY quater: CD EF CD AS EF DF OB DF CD CD
+20 49 septies ZZY quater / 49 septies ZZY quater / 49 septies ZZY quinquies: CD CD CD CD AS AS OB DL DL OB
+30 49 septies ZZY quinquies / 49 septies ZZY ter / 49 septies ZZY ter: OB CD EF AS AS AS AS AS AS AS
+40 49 sexies / 5 / 53 bis: RT AS AS AS AS AS AS RV RD EF
+50 53 quater / 55 / 58 Q: EF CD CD CD DL PR OB PR OB OB
+60 58 Q / 58 Q / 58 R: OB OB AS AS AS AS PR OB DL OB
+70 58 R / 58 R / 58 S: PR PR OB PR AS OB PR OB OB AS
+80 58 S / 64 bis / 64 ter: CD AS AS AS AS AS OB OB PR PR
+90 65 / 70 sexies / 71: DF DF AS AS EF DF DF DF DF DF
+100 72 / 72 / 72: CD EF EF CD RV CD EF DF CD CD
+110 72 / 73 A / 73 D: CD DF CD CD CD EF DF DF DF DF
+120 73 E / 73 H / 74: DF DF CD EX CD CD OB OB DF CD
+130 74 / 74 / 75 A: CD EF EF CD EF PR EX EF PR RV
+140 76 / 78 / 79: AS OB EF DL DL EF CD EF CD DL
+150 8 / 8 bis / 80: AS AS AS AS AS AS AS AS AS CD
+160 81 / 84 A / 84 B: DL DF DL EF OB OB OB OB EF OB
+170 85 / 85 / 85 A: PR CD CD PR PR OB PR PR DL SA
+180 85 A / 85 C / 85 E: DL PR PR SA SA SA DF DF EF DF
+190 85 E / 85 F / 85 F: DF DF EF PR EF EF CD CD CD CD
+200 85 F / 85 I / 85 bis: CD CD EF EF EF EF PR OB RD CD
+210 85 bis / 86 / 88: CD CD CD OB OB TX CD CD CD DF
+220 89 / 89 / 89: CD CD AS CD AS CD CD CD CD CD
+230 89 / 9 / 95: AS DF DF EF AS AS AS EF PR PR

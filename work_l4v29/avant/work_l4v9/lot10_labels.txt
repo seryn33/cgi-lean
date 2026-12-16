@@ -1,0 +1,25 @@
+# Lot 10, lecture directe de production, guide v2 + v3 appliqué strictement, types masqués, ancrage rangs 0/5/9
+0 111-0 F / 111-0 G / 111-0 G: OB OB OB OB OB OB OB OB OB OB
+10 111-0 G / 111-0 H / 111-0 HB: DL OB OB OB OB OB CD OB EF OB
+20 111-0 HB / 111-0 HC / 111-0 HC: OB OB RV OB EF CD OB OB RV EF
+30 111-0 HC / 111-00 D / 111 H decies: OB OB DF EF OB OB EX EX EF OB
+40 111 H decies / 111 H quater / 111 H quater: PR PR PR EF PR OB OB EF PR OB
+50 111 H quaterdecies / 111 H quindecies / 111 H sexdecies: PR EF EF PR EF EF OB OB OB EF
+60 111 H sexdecies / 111 H undecies / 111 M: CD RD OB OB EF OB CD RD RV RT
+70 111 M / 111 quater J / 111 quater LA: RT AS EX TX TX TX RV RD AS AS
+80 111 quater LA / 111 quater LA / 111 quater O: EX DF AS DL EX EX EX EX EX EX
+90 111 quater P / 111 quater P / 111 quater P: AS TX TX TX TX TX TX TX TX TX
+100 111 quater P / 111 quater Q / 111 quater R: TX TX TX TX TX TX TX TX TX AS
+110 111 quater R / 143 A / 143 A 3: EX OB OB DF EF DF RV RV RV RV
+120 143 A 3 / 144 bis / 169-0 A: OB OB SA OB DL RT EF RV OB PR
+130 171 / 174 / 176: DF OB OB OB OB OB PR OB PR EF
+140 176 / 178-0 bis A / 178-0 bis B: OB SA AS OB DF EF DF CD OB EF
+150 178-0 bis B / 186 bis / 189: AS RV RV PR PR OB EF CD PR PR
+160 190 / 2 B / 2 C: PR EF RV AS OB PR OB OB OB PR
+170 2 C bis / 2 D / 2 F: PR OB PR OB PR DL OB AS DF DF
+180 2 F / 2 duodecies / 2 duodecies: DF AS AS CD CD CD EF RV DF DF
+190 2 duodecies / 2 duovicies / 2 novodecies A: CD CD CD CD DF OB AS DF RT AS
+200 2 novodecies A / 2 octodecies / 2 octodecies A: AS TX PR CD OB PR CD OB PR CD
+210 2 octodecies A / 2 octodecies B / 2 quindecies: OB OB OB OB OB OB CD CD OB PR
+220 2 quindecies / 2 quindecies A / 2 quindecies A: CD OB CD CD CD RT CD PR PR OB
+230 2 quindecies B / 2 quindecies C / 2 quindecies D: DF CD DF DF CD CD CD CD CD OB

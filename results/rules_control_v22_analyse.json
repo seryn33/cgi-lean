@@ -1,0 +1,149 @@
+{
+ "controle": "v22",
+ "graine": 313233,
+ "lots": [
+  "31",
+  "32",
+  "33"
+ ],
+ "code": "CGI (plus-values, impôts locaux, IR)",
+ "accord_strict": "47/60 = 78,3 % (IC 95 % 66,4 à 86,9 %)",
+ "avec_alternative": "55/60",
+ "non_ambigus": "36/41",
+ "par_groupe": {
+  "plus-values": "22/25",
+  "impots_locaux": "14/20",
+  "ir": "11/15"
+ },
+ "desaccords": [
+  {
+   "rang": 1,
+   "article": "151 octies C",
+   "premiere": "EF",
+   "lecteur": "EX~EF",
+   "verdict": "premiere",
+   "motif": "« la transformation … n'entraîne pas : » institue l'absence de déclenchement fiscal (effet, question 14) ; EX est possible en alternatif mais le chapeau n'exonère pas une base, il écarte les conséquences de la transformation",
+   "correction": "aucune"
+  },
+  {
+   "rang": 8,
+   "article": "154 bis-0 A",
+   "premiere": "AS",
+   "lecteur": "TX~AS",
+   "verdict": "premiere",
+   "motif": "proposition principale « sont déductibles … » (assiette) ; la limite annoncée ouvre une liste de montants, TX en secondaire possible",
+   "correction": "aucune"
+  },
+  {
+   "rang": 18,
+   "article": "1519",
+   "premiere": "PR",
+   "lecteur": "AS",
+   "verdict": "lecteur",
+   "motif": "« Ne sont pas comprises dans cette répartition les communes … » compose la répartition du produit, ce n'est pas un acte d'établissement ou de recouvrement (question 13)",
+   "correction": "PR vers AS"
+  },
+  {
+   "rang": 25,
+   "article": "1519 C",
+   "premiere": "PR",
+   "lecteur": "AS",
+   "verdict": "lecteur",
+   "motif": "élément de la liste d'affectation du produit (« est affecté … selon les pourcentages suivants ») : composition de la répartition = assiette, pas procédure",
+   "correction": "PR vers AS"
+  },
+  {
+   "rang": 27,
+   "article": "1530 bis",
+   "premiere": "PR",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "motif": "« Les dégrèvements … sont à la charge de la commune » fixe qui supporte la charge financière (effet), pas un acte de procédure ; le remboursement/restitution reste PR (v3), ici il s'agit de la charge",
+   "correction": "PR vers EF"
+  },
+  {
+   "rang": 28,
+   "article": "1518",
+   "premiere": "AS",
+   "lecteur": "DL~AS",
+   "verdict": "premiere",
+   "motif": "date de référence d'évaluation (paramètre d'assiette), pas un délai pour une obligation posée ailleurs (question 6)",
+   "correction": "aucune"
+  },
+  {
+   "rang": 29,
+   "article": "155 B",
+   "premiere": "AS",
+   "lecteur": "EX~AS",
+   "verdict": "premiere",
+   "motif": "constatation des moins-values à hauteur de 50 % = calcul de la base ; pas une exclusion du champ (question 4)",
+   "correction": "aucune"
+  },
+  {
+   "rang": 30,
+   "article": "156",
+   "premiere": "TX",
+   "lecteur": "AS",
+   "verdict": "premiere",
+   "motif": "révision annuelle d'un montant comme la limite de tranche du barème (question 5, montant/plafond) avant l'assiette",
+   "correction": "aucune"
+  },
+  {
+   "rang": 35,
+   "article": "154 bis",
+   "premiere": "AS",
+   "lecteur": "TX~AS",
+   "verdict": "premiere",
+   "motif": "élément d'une liste de cotisations déductibles ; fonction de la liste = assiette ; les plafonds chiffrés peuvent être TX en secondaire",
+   "correction": "aucune"
+  },
+  {
+   "rang": 38,
+   "article": "151 octies D",
+   "premiere": "AS",
+   "lecteur": "EF~AS",
+   "verdict": "premiere",
+   "motif": "réduction du montant des réintégrations à due concurrence = calcul du résultat (assiette)",
+   "correction": "aucune"
+  },
+  {
+   "rang": 41,
+   "article": "1509",
+   "premiere": "PR",
+   "lecteur": "SA",
+   "verdict": "premiere",
+   "motif": "remboursement des sommes perçues si l'arrêté est annulé : restitution (précisions v3 = procédure), pas une sanction",
+   "correction": "aucune"
+  },
+  {
+   "rang": 51,
+   "article": "150 VG",
+   "premiere": "PR",
+   "lecteur": "DL~PR",
+   "verdict": "premiere",
+   "motif": "élément de la liste « Elle est déposée : » qui fixe le service destinataire et un délai : lieu/destinataire d'un dépôt = procédure (v3) ; DL en secondaire",
+   "correction": "aucune"
+  },
+  {
+   "rang": 57,
+   "article": "1530",
+   "premiere": "PR",
+   "lecteur": "RT~PR",
+   "verdict": "lecteur",
+   "motif": "« Le contrôle, le recouvrement … sont régis comme en matière de taxe foncière » se borne à rendre applicables d'autres dispositions (question 2 renvoi_texte avant procédure)",
+   "correction": "PR vers RT"
+  }
+ ],
+ "bilan": {
+  "lecteur_juste": 4,
+  "premiere_juste": 9,
+  "ambigus_compatibles": 0,
+  "note": "sur 13 désaccords stricts : 4 où le lecteur a raison (tous sur une première lecture PR), 9 où la première lecture tient (dont 5 avec alternative du lecteur compatible)"
+ },
+ "familles": {
+  "affectation_repartition_produit": "mêmes listes 1519 et 1519 C : pourcentages affectés/répartis entre communes, encore étiquetés PR à tort → AS"
+ },
+ "diagnostic": "Cinq premières lectures PR sont en jeu ; quatre sont fausses (répartition/affectation du produit, charge des dégrèvements, renvoi de régime de contrôle). Une PR est juste (remboursement = restitution). Pas de décalage de rang détecté.",
+ "decision": "Rappels v23 sans règle nouvelle : (1) répartition ou affectation du produit d'une taxe entre collectivités = AS (ou EF si seule l'ouverture du droit), pas PR ; (2) « sont régis comme en matière de … » pour contrôle/recouvrement/contentieux = RT (Q2). Redire restitution = PR. Corriger les 4 désaccords lecteur + la famille d'affectation 1519 / 1519 C.",
+ "limite": "analyse après mesure du lecteur séparé ; le contrôle v22 n'est pas relu par le rédacteur de cette analyse pour les étiquettes"
+}

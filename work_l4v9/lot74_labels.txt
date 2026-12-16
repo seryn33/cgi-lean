@@ -1,0 +1,25 @@
+# Lot 74, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 50 undecies@Fils et cordes de caoutchouc, recouverts / 50 undecies@Couvertures autres que les couvertures chauffantes / 50 undecies@Parties, garnitures et accessoires pour articles: EX EX EX EX EX EX EX EX EX EX
+10 50 undecies@Laines de laitier, de scories, de / 50 undecies@Objets en verre pour le service / 50 undecies@Tables, feuilles et bandes en plomb: EX EX EX EX EX EX EX EX EX EX
+20 50 undecies@Articles de ménage, d'hygiène, d'économie domestique / 50 undecies@Cuillers, fourchettes, louches, écumoires, pelles à / 50 undecies@Machines à laver le linge, même: EX EX EX EX EX EX EX EX EX EX
+30 50 undecies@Machines et appareils (autres que les / 50 undecies@Appareils électromécaniques à moteur électrique incorporé, / 50 undecies@Parties reconnaissables comme étant exclusivement ou: EX EX EX EX EX EX EX EX EX EX
+40 50 undecies@Voitures de tourisme et autres véhicules / 50 undecies@Instruments de musique dont le son / 50 undecies@L'exonération dont sont susceptibles de bénéficier: EX EX EX EX EX EX EX EX EX CD
+50 50 undecies@Pour bénéficier de la franchise de / 51 A@En ce qui concerne les loueurs / 51 G@Lorsque l'administration refuse le rachat,le requérant: CD OB NR PR PR OB OB PR PR DL
+60 51 H@Lorsque l'administration accepte le rachat, la / 51 octies B@Pour les mises en fermentation en / 51 septies@Ce numéro ainsi que l'indication de: PR DL RT OB OB OB PR PR PR OB
+70 51 septies@Les tuyaux dans lesquels circule l'alcool / 51 septies E@Si l'incident affecte l'écoulement normal de / 51 septies F@Les résultats des relevés sont consignés: OB OB OB PR OB OB PR PR OB PR
+80 51 septies H@Lorsqu'ils sont expédiés à destination d'une / 51 sexies@Le retrait est obligatoire lorsque l'infraction / 51 ter@Cette demande doit mentionner: OB AS AS OB EF SA SA SA SA OB
+90 52@Peuvent présenter une richesse alcoolique inférieure / 52 ter@Le contingent annuel d'exportation de 153 / 54-0 AB@Les marques fiscales et les capsules: EF CD CD DL SA AS RT EF OB OB
+100 54-0 AB@Ce bon de commande doit être / 54-0 B@Au sens des articles 50-0 C / 54-0 BW@La répartition des capsules collectives représentatives: PR DL OB EF RT DF DF EF OB CD
+110 54-0 BW@Ne peuvent être habilités que les / 54-0 BX@Les capsules visées à l'article 54-0 / 54-0 C@Ces indications doivent être apposées avant: CD OB EF OB OB RT OB OB OB OB
+120 54-0 C@Dans le cas où un négociant / 54-0 D@e) Les opérateurs peuvent substituer une / 54-0 H@Quel que soit le support, la: OB OB OB OB OB EF OB OB PR OB
+130 54-0 H@Cette déclaration de profession est accompagnée / 54-0 L@Elles sont inscrites dans une comptabilité / 54-0 M@En sortie, par destinataire et par: OB OB PR OB OB OB OB OB OB OB
+140 54-0 M@Cette comptabilité matières ainsi que les / 54-0 O@Doivent figurer dans la comptabilité matières / 54-0 T@Les marques fiscales et les capsules: OB OB EF OB OB OB OB OB OB OB
+150 54-0 T@Elles sont expédiées par le fabricant / 54-0 V@Il est procédé à cette apposition / 54-0 Z@En aucun cas il n'est fait: OB OB OB RT EF OB OB RD OB PR
+160 54-0 Z@Seule peut être autorisée la restitution / 54 bis@Bénéficient des dispositions du 5° de / 56 AC@Chaque fournisseur recouvre auprès des débitants: PR EF OB EF OB EF PR OB OB AS
+170 56 AE@Le crédit à la livraison autorise / 56 AG@Le montant du crédit saisonnier consenti / 56 AJ@Pour les tabacs manufacturés mis à: DL CD AS AS AS AS DL OB EF PR
+180 56 AJ@La déclaration des quantités de tabacs / 56 AO@En l'absence de document douanier, les / 56 J bis@La rémunération due par les professionnels,: PR TX OB OB OB OB OB EF OB TX
+190 56 J bis@La rémunération est perçue par les / 56 J duodecies@La direction régionale des douanes et / 56 J novodecies@La direction générale des douanes et: PR OB OB OB OB PR OB OB OB PR
+200 56 J novodecies@En cas de changement d'organisme de / 56 J quaterdecies@Toutefois, un établissement principal peut tenir / 56 J quaterdecies@Les ventes réalisées par les magasins: OB OB EX OB OB EF OB OB OB OB
+210 56 J quaterdecies@Les magasins doivent être en mesure / 56 J septdecies@De même, la présentation des documents / 56 J sexdecies@Le registre prévu à l'article 56: OB RT OB PR EF EF EF PR OB EF
+220 56 J sexdecies@Un registre coté et paraphé par / 56 J sexdecies@Ou une comptabilité conforme, suivant le / 56 J sexdecies@Les modifications éventuelles doivent être justifiées: EF EF EF EF EF EF OB EF OB OB
+230 56 J sexdecies@L'opérateur doit être en mesure d'éditer / 56 J sexies@La direction interrégionale ou régionale mentionnée / 56 J terdecies@c) La méthode de gestion des: OB EF EF OB PR PR OB PR PR OB

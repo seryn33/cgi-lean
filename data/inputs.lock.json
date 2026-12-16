@@ -1,0 +1,9 @@
+{
+ "france_law_repo": "https://github.com/lexifina/france-law",
+ "france_law_commit": "e43e5b33f9d3638ffda7dcc7122568e08dda2655",
+ "france_law_commit_date": "2026-12-07T16:27:29Z",
+ "flags_csv_sha256": "67e46dcb06cf66a4af96e561f81ca902133e0c5e651307bd614adfd19e8a2d38",
+ "reviewed_csv_sha256": "1d82790c25c105211c55a33286563c97996726a360f770b87a87b59723bd12ec",
+ "lean_toolchain": "leanprover/lean4:v4.35.0",
+ "source_licence": "Texte : DILA, base LEGI, Licence Ouverte 2.0 ; listes Lexifina : MIT"
+}

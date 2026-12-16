@@ -1,0 +1,492 @@
+{
+ "graine": 120817,
+ "lots": [
+  "17",
+  "18",
+  "19",
+  "20"
+ ],
+ "note": "aucun type ici ; ne pas transmettre au lecteur",
+ "regles": [
+  {
+   "rang": 0,
+   "code": "an3",
+   "stem": "46-quater-0-ZH",
+   "article": "46 quater-0 ZH",
+   "unit": 16,
+   "start": 3
+  },
+  {
+   "rang": 1,
+   "code": "an3",
+   "stem": "49-septies-T",
+   "article": "49 septies T",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 2,
+   "code": "an3",
+   "stem": "46-ter-D",
+   "article": "46 ter D",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 3,
+   "code": "an3",
+   "stem": "416",
+   "article": "416",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 4,
+   "code": "an3",
+   "stem": "49-ZC",
+   "article": "49 ZC",
+   "unit": 58,
+   "start": 0
+  },
+  {
+   "rang": 5,
+   "code": "an3",
+   "stem": "46-AI-ter",
+   "article": "46 AI ter",
+   "unit": 10,
+   "start": 4
+  },
+  {
+   "rang": 6,
+   "code": "an3",
+   "stem": "46-AG-quindecies",
+   "article": "46 AG quindecies",
+   "unit": 9,
+   "start": 233
+  },
+  {
+   "rang": 7,
+   "code": "an3",
+   "stem": "46-AI-quinquies-A",
+   "article": "46 AI quinquies A",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 8,
+   "code": "an3",
+   "stem": "49-septies-ZZT",
+   "article": "49 septies ZZT",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 9,
+   "code": "an3",
+   "stem": "49-septies-YC",
+   "article": "49 septies YC",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 10,
+   "code": "an3",
+   "stem": "49-septies-VD",
+   "article": "49 septies VD",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 11,
+   "code": "an3",
+   "stem": "49-N",
+   "article": "49 N",
+   "unit": 0,
+   "start": 321
+  },
+  {
+   "rang": 12,
+   "code": "an3",
+   "stem": "49-septies-ZZD",
+   "article": "49 septies ZZD",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 13,
+   "code": "an3",
+   "stem": "46-AI-septies",
+   "article": "46 AI septies",
+   "unit": 9,
+   "start": 0
+  },
+  {
+   "rang": 14,
+   "code": "an3",
+   "stem": "49-septies-ZZW",
+   "article": "49 septies ZZW",
+   "unit": 0,
+   "start": 470
+  },
+  {
+   "rang": 15,
+   "code": "an3",
+   "stem": "43",
+   "article": "43",
+   "unit": 2,
+   "start": 0
+  },
+  {
+   "rang": 16,
+   "code": "an3",
+   "stem": "46-AG-terdecies",
+   "article": "46 AG terdecies",
+   "unit": 21,
+   "start": 0
+  },
+  {
+   "rang": 17,
+   "code": "an3",
+   "stem": "49-septies-ZZ-bis",
+   "article": "49 septies ZZ bis",
+   "unit": 7,
+   "start": 0
+  },
+  {
+   "rang": 18,
+   "code": "an3",
+   "stem": "49-septies-Q",
+   "article": "49 septies Q",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 19,
+   "code": "an3",
+   "stem": "46-quater-0-ZZD",
+   "article": "46 quater-0 ZZD",
+   "unit": 4,
+   "start": 0
+  },
+  {
+   "rang": 20,
+   "code": "an3",
+   "stem": "49-quater",
+   "article": "49 quater",
+   "unit": 0,
+   "start": 5
+  },
+  {
+   "rang": 21,
+   "code": "an3",
+   "stem": "46-quindecies-L",
+   "article": "46 quindecies L",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 22,
+   "code": "an3",
+   "stem": "46-AI-quinquies-0-A",
+   "article": "46 AI quinquies-0 A",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 23,
+   "code": "an3",
+   "stem": "46-quater-0-ZZF",
+   "article": "46 quater-0 ZZF",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 24,
+   "code": "an3",
+   "stem": "46-terdecies-DA",
+   "article": "46 terdecies DA",
+   "unit": 9,
+   "start": 0
+  },
+  {
+   "rang": 25,
+   "code": "an3",
+   "stem": "46-AZA-octies",
+   "article": "46 AZA octies",
+   "unit": 2,
+   "start": 0
+  },
+  {
+   "rang": 26,
+   "code": "an3",
+   "stem": "46-AI-quinquies",
+   "article": "46 AI quinquies",
+   "unit": 1,
+   "start": 4
+  },
+  {
+   "rang": 27,
+   "code": "an3",
+   "stem": "46-AW-ter",
+   "article": "46 AW ter",
+   "unit": 2,
+   "start": 246
+  },
+  {
+   "rang": 28,
+   "code": "an3",
+   "stem": "46-AG-sexdecies",
+   "article": "46 AG sexdecies",
+   "unit": 17,
+   "start": 4
+  },
+  {
+   "rang": 29,
+   "code": "an3",
+   "stem": "49-ZA",
+   "article": "49 ZA",
+   "unit": 2,
+   "start": 0
+  },
+  {
+   "rang": 30,
+   "code": "an3",
+   "stem": "46-AZC",
+   "article": "46 AZC",
+   "unit": 12,
+   "start": 0
+  },
+  {
+   "rang": 31,
+   "code": "an3",
+   "stem": "46-C",
+   "article": "46 C",
+   "unit": 4,
+   "start": 190
+  },
+  {
+   "rang": 32,
+   "code": "an3",
+   "stem": "46-quater-0-ZF",
+   "article": "46 quater-0 ZF",
+   "unit": 0,
+   "start": 315
+  },
+  {
+   "rang": 33,
+   "code": "an3",
+   "stem": "46-quater-0-ZZE",
+   "article": "46 quater-0 ZZE",
+   "unit": 7,
+   "start": 4
+  },
+  {
+   "rang": 34,
+   "code": "an3",
+   "stem": "46-quater-0-YU",
+   "article": "46 quater-0 YU",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 35,
+   "code": "an3",
+   "stem": "46-AZA-undecies",
+   "article": "46 AZA undecies",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 36,
+   "code": "an3",
+   "stem": "46-AGD",
+   "article": "46 AGD",
+   "unit": 10,
+   "start": 5
+  },
+  {
+   "rang": 37,
+   "code": "an3",
+   "stem": "46-AGE",
+   "article": "46 AGE",
+   "unit": 4,
+   "start": 146
+  },
+  {
+   "rang": 38,
+   "code": "an3",
+   "stem": "46-quindecies-E",
+   "article": "46 quindecies E",
+   "unit": 10,
+   "start": 8
+  },
+  {
+   "rang": 39,
+   "code": "an3",
+   "stem": "46-AZA-nonies",
+   "article": "46 AZA nonies",
+   "unit": 19,
+   "start": 5
+  },
+  {
+   "rang": 40,
+   "code": "an3",
+   "stem": "46-AG-duodecies",
+   "article": "46 AG duodecies",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 41,
+   "code": "an3",
+   "stem": "416-E",
+   "article": "416 E",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 42,
+   "code": "an3",
+   "stem": "49-septies-F",
+   "article": "49 septies F",
+   "unit": 4,
+   "start": 397
+  },
+  {
+   "rang": 43,
+   "code": "an3",
+   "stem": "46-AZB",
+   "article": "46 AZB",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 44,
+   "code": "an3",
+   "stem": "46-AZC",
+   "article": "46 AZC",
+   "unit": 15,
+   "start": 0
+  },
+  {
+   "rang": 45,
+   "code": "an3",
+   "stem": "49-quinquies",
+   "article": "49 quinquies",
+   "unit": 3,
+   "start": 60
+  },
+  {
+   "rang": 46,
+   "code": "an3",
+   "stem": "46-quater-0-YO",
+   "article": "46 quater-0 YO",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 47,
+   "code": "an3",
+   "stem": "49-Y",
+   "article": "49 Y",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 48,
+   "code": "an3",
+   "stem": "46-AZC",
+   "article": "46 AZC",
+   "unit": 33,
+   "start": 0
+  },
+  {
+   "rang": 49,
+   "code": "an3",
+   "stem": "49-septies-ZZ",
+   "article": "49 septies ZZ",
+   "unit": 2,
+   "start": 0
+  },
+  {
+   "rang": 50,
+   "code": "an3",
+   "stem": "49-F",
+   "article": "49 F",
+   "unit": 3,
+   "start": 3
+  },
+  {
+   "rang": 51,
+   "code": "an3",
+   "stem": "46-quindecies-QA",
+   "article": "46 quindecies QA",
+   "unit": 2,
+   "start": 0
+  },
+  {
+   "rang": 52,
+   "code": "an3",
+   "stem": "49-septies-ZZ-bis",
+   "article": "49 septies ZZ bis",
+   "unit": 1,
+   "start": 162
+  },
+  {
+   "rang": 53,
+   "code": "an3",
+   "stem": "46-AI-sexies",
+   "article": "46 AI sexies",
+   "unit": 14,
+   "start": 3
+  },
+  {
+   "rang": 54,
+   "code": "an3",
+   "stem": "49-septies-WF",
+   "article": "49 septies WF",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 55,
+   "code": "an3",
+   "stem": "46-AG-quindecies",
+   "article": "46 AG quindecies",
+   "unit": 19,
+   "start": 0
+  },
+  {
+   "rang": 56,
+   "code": "an3",
+   "stem": "49-D",
+   "article": "49 D",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 57,
+   "code": "an3",
+   "stem": "46-AZA-quindecies",
+   "article": "46 AZA quindecies",
+   "unit": 12,
+   "start": 273
+  },
+  {
+   "rang": 58,
+   "code": "an3",
+   "stem": "46-quater-0-ZZB",
+   "article": "46 quater-0 ZZB",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 59,
+   "code": "an3",
+   "stem": "49-septies-ZZP",
+   "article": "49 septies ZZP",
+   "unit": 1,
+   "start": 0
+  }
+ ]
+}

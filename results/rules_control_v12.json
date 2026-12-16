@@ -1,0 +1,188 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 40,
+  "n": 60,
+  "taux": 0.667,
+  "ic95": [
+   0.541,
+   0.773
+  ]
+ },
+ "non_ambigus": {
+  "k": 25,
+  "n": 31
+ },
+ "ambigus": {
+  "n": 29,
+  "strict": 15,
+  "compatible": 24
+ },
+ "desaccords": [
+  {
+   "rang": 0,
+   "article": "317 B",
+   "premiere": "condition",
+   "seconde": "obligation",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 1,
+   "article": "344 H",
+   "premiere": "procedure",
+   "seconde": "delai",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 3,
+   "article": "317 B",
+   "premiere": "condition",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 5,
+   "article": "331",
+   "premiere": "condition",
+   "seconde": "obligation",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 6,
+   "article": "344 G duodecies",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 10,
+   "article": "32 C bis",
+   "premiere": "procedure",
+   "seconde": "condition",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 11,
+   "article": "326 quater",
+   "premiere": "exoneration",
+   "seconde": null,
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 12,
+   "article": "324 AL",
+   "premiere": "obligation",
+   "seconde": "assiette",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 14,
+   "article": "344 quindecies",
+   "premiere": "assiette",
+   "seconde": "taux",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 15,
+   "article": "326 quater",
+   "premiere": "exoneration",
+   "seconde": null,
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 21,
+   "article": "371 QA",
+   "premiere": "condition",
+   "seconde": "effet",
+   "alternative": "exoneration",
+   "ambigu": true
+  },
+  {
+   "rang": 22,
+   "article": "286 P",
+   "premiere": "obligation",
+   "seconde": "effet",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 25,
+   "article": "337",
+   "premiere": "procedure",
+   "seconde": "assiette",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 40,
+   "article": "322 H",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 48,
+   "article": "371 V",
+   "premiere": "sanction",
+   "seconde": "procedure",
+   "alternative": "sanction",
+   "ambigu": true
+  },
+  {
+   "rang": 49,
+   "article": "371 bis H",
+   "premiere": "sanction",
+   "seconde": "procedure",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 50,
+   "article": "310-0 H",
+   "premiere": "condition",
+   "seconde": "taux",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 51,
+   "article": "371 bis H",
+   "premiere": "sanction",
+   "seconde": "procedure",
+   "alternative": "sanction",
+   "ambigu": true
+  },
+  {
+   "rang": 52,
+   "article": "330",
+   "premiere": "condition",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 58,
+   "article": "371 bis L",
+   "premiere": "condition",
+   "seconde": "effet",
+   "alternative": "condition",
+   "ambigu": true
+  }
+ ],
+ "comparaison": {
+  "v10": 0.667,
+  "v11_borne_haute": 0.967
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes"
+}

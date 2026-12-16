@@ -1,0 +1,25 @@
+# Lot 11, lecture directe de production, guide v2 + v3 appliqué strictement, types masqués, ancrage rangs 0/5/9
+0 2 septdecies / 2 septdecies / 2 sexdecies: OB OB OB OB OB OB OB OB DF DF
+10 2 sexdecies / 2 sexdecies-0 A quater / 2 sexdecies-0 A ter: OB OB OB CD OB OB OB OB OB AS
+20 2 sexdecies-0 A ter / 2 sexdecies A / 2 terdecies: CD OB CD OB OB OB AS CD CD RT
+30 2 terdecies A / 2 terdecies B / 2 terdecies C: CD RV RT CD CD CD CD RV RT CD
+40 2 terdecies C / 2 terdecies C / 2 terdecies D: CD CD DF CD CD CD CD DF RT CD
+50 2 terdecies D / 2 terdecies D / 2 terdecies D: CD AS AS RT CD CD CD DF RV CD
+60 2 terdecies D / 2 terdecies E / 2 terdecies F: CD PR PR CD EF RT RT CD CD RT
+70 2 terdecies F / 2 terdecies G / 2 terdecies G: CD DF CD RT CD CD CD RT EF DF
+80 2 terdecies H / 2 terdecies H / 2 terdecies H: CD AS AS AS AS AS AS RV AS CD
+90 2 terdecies H / 2 terdecies H / 2 terdecies H: CD AS CD CD AS AS CD CD CD CD
+100 2 terdecies H / 2 vicies / 203: DF CD DF OB OB AS AS AS PR PR
+110 204 / 209-0 A / 209-0 B: PR PR PR PR OB OB OB PR RV EF
+120 209-0 C / 211 A / 212 A: PR PR AS OB OB OB PR OB DL CD
+130 212 A / 213 / 248: EF CD OB OB OB OB DL SA EF EF
+140 249 / 251 / 253: EF EF CD EF PR PR OB OB PR PR
+150 253 / 253 / 256: PR RT PR PR PR RT OB RV OB PR
+160 257 / 265 / 265: PR EF PR OB EF CD CD CD CD CD
+170 265 / 266 bis / 266 bis: CD CD CD CD OB OB EX EX CD DL
+180 266 bis / 280 / 280 A: PR DL OB OB RT OB AS EF OB OB
+190 280 B / 281 E / 281 F: RT OB OB OB PR PR OB EF PR PR
+200 281 F / 281 G / 281 G: OB OB OB OB PR PR OB OB OB OB
+210 281 G / 281 H / 281 H: CD CD PR PR PR OB DL DL OB DF
+220 281 H bis / 281 J / 281 L: OB OB OB DL PR DL PR OB PR PR
+230 281 L / 281 M / 281 O: PR DL DL SA PR OB PR EF PR PR

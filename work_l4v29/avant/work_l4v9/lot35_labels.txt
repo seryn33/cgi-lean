@@ -1,0 +1,25 @@
+# Lot 35 (CGI), lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v21, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue (lecture v22, 08/12/2026 soir)
+0 1599 quater A@Par exception, les matériels / 1599 quater A bis@L'imposition forfaitaire mentionnée à l'article 1635-0 quinquies s'applique au matériel roulant utilisé sur les lignes / 1599 quater A bis@Le redevable de l'imposition déclare: AS AS OB OB PR EF TX RV AS OB
+10 1599 quater A bis@Le contrôle, le recouvrement / 1599 quater C@Sont soumises à la taxe les personnes / 1599 quater C@Les tarifs au mètre carré sont fixés: PR PR TX EX PR RD RD DF TX TX
+20 1599 quater C@Par dérogation, pour les surfaces / 1599 quater D@Une taxe additionnelle spéciale / 1599 quater D@La base de la taxe est déterminée: AS AS OB PR PR EF AS AS AS AS
+30 1599 quater E@La région d'Ile-de-France peut / 1599 quinquies B@Les services de l'Etat / 1599 sexies@Cette taxe est assise: PR EF TX TX AS PR RV EF TX PR
+40 16@Les revenus des logements / 1600@Sont exonérés de cette taxe / 1600@Le taux de cette taxe est égal à 1,12 %: EX EF EF DF PR EX EX RD AS TX
+50 1600@Le produit de la taxe additionnelle à la cotisation foncière / 1600-0 E@Le taux des contributions sociales / 1600 A@Par dérogation au II de l'article 1600: PR TX PR PR PR RT RT RT RT AS
+60 1600 A@Ce taux est égal à 0,044 % / 1600 A@Un arrêté conjoint / 1601@La taxe est acquittée par les chefs: TX TX PR PR PR RV EF PR PR RD
+70 1601@Le bénéfice de cette exonération / 1601-0 A@Les règles applicables en cas / 1604@Les chambres d'agriculture mentionnées au troisième alinéa: CD TX TX EX PR PR RV EF PR PR
+80 1604@Pour chaque chambre d'agriculture / 1604@1° Une part du produit de la taxe à hauteur de 10 % / 1604@En sus de la part mentionnée: TX PR PR TX PR PR PR PR PR PR
+90 1604@Le produit de la taxe perçue sur tous les immeubles / 1605 nonies@1° Aux cessions de terrains / 1605 nonies@Lorsque la cession est exonérée: PR EF PR AS AS EX EX TX OB EX
+100 1605 nonies@L'acte de cession / 1607 bis@Les établissements concernés / 1607 bis@Les redevables au nom desquels: OB RT EX AS EF PR PR AS EX EX
+110 1607 bis@Les conditions d'application / 1607 ter@Pour les trois années / 1609 B@Le montant de cette taxe est arrêté: RV EF PR PR PR PR PR RT EF PR
+120 1609 B@Le montant mentionné au troisième / 1609 C@Le produit est déterminé / 1609 G@Le produit mentionné au deuxième: AS EX RV EF PR RT EF PR RT AS
+130 1609 G@Les recettes à prendre / 1609 H@Les valeurs sont arrondies / 1609 I@Le produit de cette taxe est fixé: AS AS AS EF TX AS AS AS RV TX
+140 1609 I@Les valeurs sont arrondies / 1609 nonies C@Pour les centrales de production / 1609 nonies C@La première année d'application du présent article, ainsi que: AS TX AS PR PR PR PR PR PR TX
+150 1609 nonies C@1° a) Le taux de la cotisation / 1609 nonies C@c) Le conseil mentionné au II / 1609 nonies C@d) Lorsqu'un établissement: TX TX EF TX TX PR DL PR TX TX
+160 1609 nonies C@le taux constaté l'année précédente / 1609 nonies C@Le coût des dépenses liées / 1609 nonies C@Lorsqu'il est fait application à un établissement: TX EF EF PR PR AS AS AS PR PR
+170 1609 nonies C@A la demande de l'organe / 1609 nonies C@Cette réduction des attributions / 1609 nonies C@Dans ce cas, cette diminution: PR PR PR PR PR PR PR PR PR PR
+180 1609 nonies C@Ces délibérations peuvent prévoir / 1609 nonies C@L'attribution de compensation est majorée du produit / 1609 nonies C@Lorsque la fusion s'accompagne: PR PR PR PR PR PR PR PR PR PR
+190 1609 nonies C@A titre dérogatoire / 1609 nonies C@Un protocole financier général / 1609 nonies C@Pour les établissements publics de coopération intercommunale qui font application pour la première fois en 2011: PR PR PR PR PR PR PR PR PR PR
+200 1609 nonies C@Pour les communes membres d'un établissement public de coopération intercommunale soumis / 1609 nonies C@ce taux est, le cas échéant / 1609 nonies C@Les dispositions des I à VIII sont applicables: TX TX PR PR TX TX TX PR TX EF
+210 1609 nonies G@Il est institué une taxe sur les plus-values / 1609 novovicies@Un prélèvement de 5,1 % / 1609 quater@Le comité d'un syndicat: EF EX AS TX OB TX AS AS FG EF
+220 1609 quater@Ils votent le taux de cette taxe / 1609 quinquies BA@Ces établissements publics peuvent / 1609 quinquies C@a) Le conseil des établissements: TX PR PR TX RT PR PR EF EF TX
+230 1609 quinquies C@Lorsque l'établissement public de coopération intercommunale décide / 1609 quinquies C@ce taux est, le cas échéant / 1609 quinquies C@L'établissement public de coopération intercommunale peut verser: TX EF TX RT TX TX TX PR TX PR

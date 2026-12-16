@@ -1,0 +1,14 @@
+kind,basis,screen,count,horodatage
+HIE-01,proved,confirme_double,126,2026-12-13T21:27:49
+HIE-01,proved,rejete,18,2026-12-13T21:27:49
+LOG-01,mechanical,rejete,1,2026-12-13T21:27:49
+LOG-01,reading,confirme_officiel,1,2026-12-13T21:27:49
+NUM-01,mechanical,rejete,150,2026-12-13T21:27:49
+NUM-02,mechanical,rejete,89,2026-12-13T21:27:49
+REF-01,proved,confirme_double,135,2026-12-13T21:27:49
+REF-01,proved,incertain,1,2026-12-13T21:27:49
+REF-01,proved,rejete,104,2026-12-13T21:27:49
+REF-05,mechanical,rejete,3,2026-12-13T21:27:49
+TMP-01,mechanical,rejete,75,2026-12-13T21:27:49
+TMP-01,reading,confirme_double,3,2026-12-13T21:27:49
+TXT-02,official,anomalie_base,13,2026-12-13T21:27:49

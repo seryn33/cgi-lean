@@ -1,0 +1,19 @@
+Format de réponse attendu : contrôle aveugle v28 (CGI Lean)
+
+1. Lire CONSIGNES.txt puis GUIDE_v2_v3_v4_v5.txt en entier, puis typer les 60 règles de pages_p00.txt, pages_p01.txt et pages_p02.txt (format des lignes : « rang|article|citation »).
+2. Déposer dans ce même dossier un fichier texte brut nommé exactement : v28-reponses.txt
+3. Contenu : exactement 6 lignes, une par paquet de 10 rangs, dans cet ordre (0, 10, 20, 30, 40, 50) :
+   0 article@mots / article@mots / article@mots: XX XX XX XX XX XX XX XX XX XX
+   10 article@mots / article@mots / article@mots: XX XX XX XX XX XX XX XX XX XX
+   ...
+   50 article@mots / article@mots / article@mots: XX XX XX XX XX XX XX XX XX XX
+   - Les trois ancres désignent les rangs N, N+5 et N+9 du paquet.
+   - « article » = 2e colonne de la page, recopiée exactement.
+   - « mots » = les 4 à 8 premiers mots de la citation à typer de ce rang (après les crochets de contexte), recopiés exactement, sans deux-points ni « / » isolé.
+   - Une ancre fausse fait rejeter la ligne entière.
+   - 10 codes par ligne, séparés par une espace, dans l'ordre des rangs.
+4. Codes autorisés : TX AS EX RD FG OB DL PR SA DF RV RT CD EF NR. Ambiguïté réelle après application du guide : « XX~YY », XX étant le choix principal.
+5. Aucun autre texte dans le fichier (pas d'explication, pas de titre). Ne consulter aucune autre source que les fichiers de ce dossier.
+
+Exemple de ligne (fictive, pour la forme seulement) :
+0 199 septies@3° Un arrêté du ministre / 12 A@Les dispositions du présent article / 80 B@Sont considérés comme des revenus: CD AS EX OB DF RV CD~EF TX NR PR

@@ -1,0 +1,52 @@
+Précisions v4 du guide de lecture L4 (Modèle de langage, 08/12/2026, 18 h 40), à lire avec data/rules_reading_guide_v2.txt (guide v2 et précisions v3, inchangés).
+Écrites après la mesure de contrôle v10 (results/rules_control_v10.json, 20 désaccords sur 60) et AVANT toute relecture des lots 05 à 07 et tout nouveau contrôle.
+Elles ne changent ni la mesure (type principal unique, comparaison stricte), ni l'ordre général des questions 1 à 14 : elles disent comment répondre
+aux questions 1, 6, 7, 10 et 13 dans les quatre zones de désaccord relevées. Un cas reste « ambigu » seulement si, après ces règles, deux réponses restent possibles.
+
+Ordre de décision dans les zones délai / procédure / condition / renvoi / obligation (appliquer dans cet ordre, le premier oui l'emporte) :
+
+R1 Renvoi seulement si l'arrêté, le décret, le ministre ou l'autorité est le SUJET ou l'AGENT du verbe principal
+   (« Un arrêté fixe … », « Les modalités sont fixées par arrêté », « La liste est déterminée par décret »).
+   Si l'arrêté figure dans un complément (« des contrôles précisés par arrêté », « des limites fixées par décret », « dans les conditions fixées par arrêté »,
+   « conforme au modèle fixé par l'administration »), on type la proposition principale.
+   Désaccords v10 : 242 nonies N « les plateformes agréées procèdent à des contrôles de conformité précisés par arrêté » : obligation (pas renvoi, pas procédure) ;
+   140 nonies « les montants … ne peuvent excéder des limites fixées par décret » : condition.
+
+R2 Date, délai, durée. Si la proposition principale fixe seulement une date, un délai ou une durée :
+   a) l'acteur est l'administration ou un de ses organes (délai d'instruction, de décision, de remboursement, de notification) : procédure ;
+      Désaccord v10 : 242-0 Y « le service des impôts doit procéder au remboursement … dans un délai de dix jours » : procédure.
+   b) l'acte du contribuable ou du tiers est posé ailleurs (déclaration, option, renonciation, demande, dépôt prévus par un autre article ou alinéa) : délai,
+      même si la phrase en fixe aussi la forme, le lieu ou le destinataire (le délai passe avant la procédure dans l'ordre général) ;
+      Désaccord v10 : 260 I « La renonciation à cette option est formulée par lettre recommandée adressée au service … deux mois au moins avant l'expiration » : délai.
+   c) la phrase crée elle-même le devoir et y joint le délai (« il en informe … au plus tard trois mois avant ») : obligation ;
+      Désaccord v10 : 202 O « Si l'opérateur souhaite cesser son activité, il en informe le directeur … au plus tard trois mois avant » : obligation.
+   d) durée d'une option, d'une convention, d'un agrément, d'un engagement ou d'une période de reconduction : délai, quel que soit l'auteur.
+
+R3 Acteur administratif. Sujet = administration, service, comptable, directeur, ministre agissant comme administration, commission, comité, bureau de garantie,
+   organisme public chargé de la formalité : procédure, même avec « doit » ou « est tenu ».
+
+R4 Contribuable ou tiers. Sujet = contribuable, redevable, entreprise, plateforme, prestataire, établissement payeur, notaire, gérant, intermédiaire :
+   a) « Pour bénéficier de [régime, exonération, réduction, déduction] » + justifier / joindre / produire / s'engager : condition ;
+   b) « Pour obtenir [un acte de l'administration : agrément, attestation, certificat, rescrit] » + demande : procédure ;
+      Désaccord v10 : 202 A « Pour obtenir l'attestation …, les personnes … souscrivent une demande sur un imprimé » : procédure ;
+   c) sinon, transmettre, déclarer, informer, tenir, conserver, joindre, mentionner : obligation, même si le destinataire est l'administration ;
+      Désaccord v10 : 242 unvicies « Le prestataire … transmet les informations … à la direction générale des finances publiques » : obligation ;
+   d) une phrase qui fixe SEULEMENT la forme, le lieu, le destinataire, le nombre d'exemplaires, la signature ou le modèle d'un dépôt prévu ailleurs : procédure ;
+      le CONTENU exigé (mentions, pièces jointes) : obligation ;
+      Désaccord v10 : 1 B « l'option … doit comporter la date d'acquisition … ainsi que l'identité et l'adresse » : obligation (contenu).
+
+R5 Contenu d'un contrat, d'une convention, d'un engagement, d'un avis ou d'une procédure de sélection dont dépend un régime : condition.
+   Désaccord v10 : 171 BL « Le choix du cocontractant est effectué en application de critères objectifs … » : condition.
+
+R6 Chapeau de liste (« Pour l'application du … : », « La déclaration comporte : ») : on type la fonction de la liste annoncée (règle du guide v2), pas NR ;
+   NR reste réservé aux titres, listes de références sans prescription et textes abrogés.
+
+Notation des ambiguïtés (inchangée) : « XX~YY » quand, après R1 à R6, deux types restent défendables ; XX est le choix principal noté avant toute comparaison.
+
+Précision v4.1 de R1 (Modèle de langage, 08/12/2026, 18 h 55), écrite avant la relecture des lots 08 à 11 et le tirage du contrôle aveugle v12 ; elle explicite la pratique déjà suivie aux lots 12 et 13 :
+R1 ne vise que les actes qui posent une norme générale (décret, arrêté réglementaire, ministre ou autorité qui « fixe », « définit », « détermine », « précise »
+une liste, un modèle, des modalités, un taux, des zones). Une décision individuelle (agrément, autorisation, répartition entre communes réglée par arrêté
+préfectoral, retrait, notification, arrêté d'homologation de prix d'un produit, arrêté pris pour un agrément donné) n'est pas un renvoi : elle relève de R3 (procédure).
+Exemples : 321 « la répartition est réglée par arrêté du préfet rendu sur les propositions du directeur » : procédure ; 321 « L'arrêté préfectoral ou ministériel fixe
+notamment les conditions de l'attribution … » : renvoi (l'arrêté fixe des conditions générales) ; 344 K « Les arrêtés prévus au II de l'article 1649 nonies sont pris
+… lorsqu'il s'agit d'agrément » : procédure (compétence pour une décision individuelle).

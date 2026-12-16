@@ -1,0 +1,11 @@
+Total 273
+Actifs 208
+Corrigés depuis 8
+Maintenus avec date future 53
+Écartés après relecture 4
+Constats retenus après relecture 261
+Répartition des 273 fiches par classe, cas écartés compris
+HIE 142
+LOG 1
+REF 127
+TMP 3

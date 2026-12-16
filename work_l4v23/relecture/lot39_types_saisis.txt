@@ -1,0 +1,240 @@
+0 EX
+1 PR
+2 EX
+3 EF
+4 CD
+5 EX
+6 EF
+7 CD
+8 EX
+9 DL
+10 OB
+11 RV
+12 OB
+13 DL
+14 DL
+15 CD
+16 EF
+17 DF
+18 DF
+19 DF
+20 DF
+21 DF
+22 CD
+23 CD
+24 CD
+25 DF
+26 DF
+27 DF
+28 DF
+29 DF
+30 DF
+31 DF
+32 OB
+33 PR  # v29, voir relabels_v29.txt (39-33)
+34 OB
+35 PR
+36 DF
+37 RT
+38 RV
+39 EF
+40 EF
+41 RV
+42 RV
+43 PR
+44 DL
+45 SA  # v29, voir relabels_v29.txt (39-45)
+46 PR  # v29, voir relabels_v29.txt (39-46)
+47 PR
+48 PR
+49 SA
+50 PR
+51 AS
+52 AS
+53 CD
+54 PR
+55 PR  # v29, voir relabels_v29.txt (39-55)
+56 EF
+57 PR
+58 OB
+59 CD
+60 CD
+61 EF  # v29, voir relabels_v29.txt (39-61)
+62 EF  # v29, voir relabels_v29.txt (39-62)
+63 EF  # v29, voir relabels_v29.txt (39-63)
+64 EF
+65 OB
+66 PR
+67 EX
+68 PR
+69 PR
+70 PR
+71 PR
+72 PR
+73 PR
+74 PR
+75 PR
+76 RV
+77 EF
+78 RT
+79 PR
+80 PR  # v29, voir relabels_v29.txt (39-80)
+81 OB
+82 RV
+83 OB
+84 OB
+85 OB
+86 PR  # v29, voir relabels_v29.txt (39-86)
+87 OB
+88 EX
+89 OB
+90 DL
+91 OB
+92 CD
+93 EX
+94 EX
+95 EX
+96 OB
+97 EX
+98 CD
+99 OB
+100 OB
+101 PR
+102 PR
+103 OB
+104 OB
+105 DL
+106 DL
+107 PR
+108 CD
+109 PR  # v29, voir relabels_v29.txt (39-109)
+110 DL
+111 PR
+112 PR
+113 PR
+114 CD
+115 PR  # v29, voir relabels_v29.txt (39-115)
+116 RT  # v29, voir relabels_v29.txt (39-116)
+117 RV
+118 PR
+119 PR  # v29, voir relabels_v29.txt (39-119)
+120 PR  # v29, voir relabels_v29.txt (39-120)
+121 PR  # v29, voir relabels_v29.txt (39-121)
+122 RV
+123 PR
+124 PR  # v29, voir relabels_v29.txt (39-124)
+125 PR
+126 PR
+127 PR
+128 EF
+129 PR
+130 PR
+131 CD
+132 PR
+133 PR
+134 CD
+135 PR  # v29, voir relabels_v29.txt (39-135)
+136 PR  # v29, voir relabels_v29.txt (39-136)
+137 PR  # v29, voir relabels_v29.txt (39-137)
+138 PR  # v29, voir relabels_v29.txt (39-138)
+139 PR
+140 PR
+141 PR
+142 PR  # v29, voir relabels_v29.txt (39-142)
+143 PR  # v29, voir relabels_v29.txt (39-143)
+144 PR  # v29, voir relabels_v29.txt (39-144)
+145 PR
+146 CD
+147 PR
+148 PR
+149 CD
+150 PR
+151 PR
+152 PR  # v29, voir relabels_v29.txt (39-152)
+153 PR
+154 PR
+155 RV  # v29, voir relabels_v29.txt (39-155)
+156 PR  # v29, voir relabels_v29.txt (39-156)
+157 PR
+158 CD
+159 CD
+160 PR  # v29, voir relabels_v29.txt (39-160)
+161 PR  # v29, voir relabels_v29.txt (39-161)
+162 EF
+163 PR
+164 PR
+165 PR  # v29, voir relabels_v29.txt (39-165)
+166 PR  # v29, voir relabels_v29.txt (39-166)
+167 PR  # v29, voir relabels_v29.txt (39-167)
+168 PR  # v29, voir relabels_v29.txt (39-168)
+169 RT  # v29, voir relabels_v29.txt (39-169)
+170 CD
+171 PR
+172 PR  # v29, voir relabels_v29.txt (39-172)
+173 PR  # v29, voir relabels_v29.txt (39-173)
+174 PR  # v29, voir relabels_v29.txt (39-174)
+175 PR  # v29, voir relabels_v29.txt (39-175)
+176 PR  # v29, voir relabels_v29.txt (39-176)
+177 EF
+178 EF
+179 PR  # v29, voir relabels_v29.txt (39-179)
+180 EF
+181 RD
+182 EX
+183 OB
+184 PR  # v29, voir relabels_v29.txt (39-184)
+185 OB
+186 CD
+187 AS
+188 OB
+189 CD
+190 DF
+191 PR  # v29, voir relabels_v29.txt (39-191)
+192 PR  # v29, voir relabels_v29.txt (39-192)
+193 RT
+194 RT
+195 EF
+196 EF
+197 RT  # v29, voir relabels_v29.txt (39-197)
+198 RT
+199 RT
+200 RT
+201 EF
+202 RT
+203 RT
+204 EX
+205 EF
+206 RT
+207 EF
+208 AS
+209 AS
+210 EX
+211 EX
+212 EX
+213 PR
+214 PR
+215 PR
+216 PR
+217 PR
+218 AS
+219 FG  # v29, voir relabels_v29.txt (39-219)
+220 FG
+221 FG
+222 FG
+223 PR
+224 FG
+225 FG
+226 RT  # v29, voir relabels_v29.txt (39-226)
+227 DL
+228 PR
+229 EF
+230 DL
+231 DL
+232 DL
+233 PR  # v29, voir relabels_v29.txt (39-233)
+234 EF
+235 EX
+236 RT
+237 EF
+238 TX
+239 EF

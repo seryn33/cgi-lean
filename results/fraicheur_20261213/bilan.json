@@ -1,0 +1,4673 @@
+{
+  "fraicheur": "2026-12-13T21:27:49",
+  "initial": {
+    "fraicheur": "2026-11-08T14:00:00",
+    "xml": 50541,
+    "versions": 43008,
+    "articles": 7445,
+    "renvois": 23413,
+    "candidats": 728,
+    "confirmes": 273,
+    "confirmes_prouves": 269,
+    "verdicts": {
+      "confirme_double": 272,
+      "rejete": 438,
+      "incertain": 1,
+      "anomalie_base": 13,
+      "a_relire": 3,
+      "confirme_officiel": 1
+    },
+    "accords": 285,
+    "controles": 286,
+    "doublons": [
+      {
+        "code": "an3",
+        "article": "382-0-C-bis",
+        "retenue": "LEGIARTI000036256024",
+        "versions": [
+          "LEGIARTI000034729420",
+          "LEGIARTI000036256024"
+        ]
+      }
+    ]
+  },
+  "final": {
+    "fraicheur": "2026-12-13T21:27:49",
+    "xml": 50558,
+    "versions": 43025,
+    "articles": 7440,
+    "renvois": 23407,
+    "candidats": 719,
+    "confirmes": 265,
+    "confirmes_prouves": 261,
+    "verdicts": {
+      "confirme_double": 264,
+      "rejete": 440,
+      "incertain": 1,
+      "anomalie_base": 13,
+      "confirme_officiel": 1
+    },
+    "accords": 277,
+    "controles": 278,
+    "doublons": [
+      {
+        "code": "an3",
+        "article": "382-0-C-bis",
+        "retenue": "LEGIARTI000036256024",
+        "versions": [
+          "LEGIARTI000034729420",
+          "LEGIARTI000036256024"
+        ]
+      }
+    ]
+  },
+  "changements": [
+    {
+      "code": "an3",
+      "article": "2-duodecies",
+      "avant": {
+        "id": "LEGIARTI000045766417",
+        "num": "2 duodecies",
+        "etat": "VIGUEUR",
+        "debut": "2022-05-07",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/45/76/64/LEGIARTI000045766417.xml",
+        "sha256": "56f002834c36e36b1296263fe4ab8ada665d7042e2891682602eec8993b39819"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000045766417",
+        "num": "2 duodecies",
+        "etat": "MODIFIE",
+        "debut": "2022-05-07",
+        "fin": "2026-11-21",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/45/76/64/LEGIARTI000045766417.xml",
+        "sha256": "5c99658e5e1996d3adb7898921aee2f93ccb9c1246926e30fb2628529383fa34"
+      },
+      "apres": {
+        "id": "LEGIARTI000055114295",
+        "num": "2 duodecies",
+        "etat": "VIGUEUR",
+        "debut": "2026-11-21",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/55/11/42/LEGIARTI000055114295.xml",
+        "sha256": "e75c03b01dc06cab27dcdc0e73d1704f743c677b4c40dedbb5bfd88e01ee6d1a"
+      }
+    },
+    {
+      "code": "an3",
+      "article": "41-DO",
+      "avant": {
+        "id": "LEGIARTI000047480561",
+        "num": "41 DO",
+        "etat": "VIGUEUR",
+        "debut": "2023-04-23",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/47/48/05/LEGIARTI000047480561.xml",
+        "sha256": "99137d63d25c2eec6b1d710d1ec07d3ecc0e51e5254435f462a611143912f92b"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000047480561",
+        "num": "41 DO",
+        "etat": "MODIFIE",
+        "debut": "2023-04-23",
+        "fin": "2026-11-21",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/47/48/05/LEGIARTI000047480561.xml",
+        "sha256": "bd57180d5661a7518901f7d02ef4100cdd518a66409622fbfb360938cfe9b46e"
+      },
+      "apres": {
+        "id": "LEGIARTI000055114313",
+        "num": "41 DO",
+        "etat": "VIGUEUR",
+        "debut": "2026-11-21",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/55/11/43/LEGIARTI000055114313.xml",
+        "sha256": "4ac6cc54457b590ca4503cb589bac5e8e50afd528026f001c502616bfbf20b90"
+      }
+    },
+    {
+      "code": "an3",
+      "article": "46-quater-0-S",
+      "avant": {
+        "id": "LEGIARTI000051762566",
+        "num": "46 quater-0 S",
+        "etat": "VIGUEUR",
+        "debut": "2025-06-19",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/51/76/25/LEGIARTI000051762566.xml",
+        "sha256": "8488de6ad1d343f5c4e49d00f48fa5aba624fbadaab2d274fc84414839a74270"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000051762566",
+        "num": "46 quater-0 S",
+        "etat": "MODIFIE",
+        "debut": "2025-06-19",
+        "fin": "2026-11-23",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/51/76/25/LEGIARTI000051762566.xml",
+        "sha256": "80eed131ec6cce456e5c527e2680b96fd8e549ab7230facaf4031805c68cab9a"
+      },
+      "apres": {
+        "id": "LEGIARTI000055125030",
+        "num": "46 quater-0 S",
+        "etat": "VIGUEUR",
+        "debut": "2026-11-23",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/55/12/50/LEGIARTI000055125030.xml",
+        "sha256": "8088d9328746549b35fee484d277c849dd94820fbf4193dd58d941c04a4223e4"
+      }
+    },
+    {
+      "code": "an3",
+      "article": "46-quater-0-W",
+      "avant": {
+        "id": "LEGIARTI000051762558",
+        "num": "46 quater-0 W",
+        "etat": "VIGUEUR",
+        "debut": "2025-06-19",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/51/76/25/LEGIARTI000051762558.xml",
+        "sha256": "d379ffe00931c1db04b675edf7a2f16420f0d0da36f17bcacd0d4a0181628ac8"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000051762558",
+        "num": "46 quater-0 W",
+        "etat": "MODIFIE",
+        "debut": "2025-06-19",
+        "fin": "2026-11-23",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/51/76/25/LEGIARTI000051762558.xml",
+        "sha256": "705d3dbb33ba4fdedf5ad5d98c02d39fa4ab60e6cf41356a741ada0f4fad5109"
+      },
+      "apres": {
+        "id": "LEGIARTI000055125024",
+        "num": "46 quater-0 W",
+        "etat": "VIGUEUR",
+        "debut": "2026-11-23",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/55/12/50/LEGIARTI000055125024.xml",
+        "sha256": "619c97921def5c9c926a5de3c6d004a68288c9b65084375a7c1f98574225c346"
+      }
+    },
+    {
+      "code": "an3",
+      "article": "49-septies-ZC",
+      "avant": {
+        "id": "LEGIARTI000006298589",
+        "num": "49 septies ZC",
+        "etat": "VIGUEUR",
+        "debut": "2006-08-25",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/06/29/85/LEGIARTI000006298589.xml",
+        "sha256": "1a39dca55777ed0ff57188920389a0259b7c1f771ad847adb1b4f831abc35023"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000006298589",
+        "num": "49 septies ZC",
+        "etat": "ABROGE",
+        "debut": "2006-08-25",
+        "fin": "2026-11-23",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/06/29/85/LEGIARTI000006298589.xml",
+        "sha256": "967b387da34c937ebfb9cf3fae6fa018797941a815bf5bbaf4a2b87d4aacfb4d"
+      },
+      "apres": null
+    },
+    {
+      "code": "an3",
+      "article": "49-septies-ZD",
+      "avant": {
+        "id": "LEGIARTI000038668601",
+        "num": "49 septies ZD",
+        "etat": "VIGUEUR",
+        "debut": "2019-06-08",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/38/66/86/LEGIARTI000038668601.xml",
+        "sha256": "af172553d382a066c38af97d34750ec405bae36143eadd7fcbee8d3a3edd2198"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000038668601",
+        "num": "49 septies ZD",
+        "etat": "ABROGE",
+        "debut": "2019-06-08",
+        "fin": "2026-11-23",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/38/66/86/LEGIARTI000038668601.xml",
+        "sha256": "65611a2c189732e6d7644b47235d4fa9c80651c2b973cfe25050e21f21be00e1"
+      },
+      "apres": null
+    },
+    {
+      "code": "an3",
+      "article": "49-septies-ZE",
+      "avant": {
+        "id": "LEGIARTI000006298591",
+        "num": "49 septies ZE",
+        "etat": "VIGUEUR",
+        "debut": "2006-08-25",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/06/29/85/LEGIARTI000006298591.xml",
+        "sha256": "3ffd340391b25bf8a3daef6f947761df32a653cd618503694ba7d3b153b4d472"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000006298591",
+        "num": "49 septies ZE",
+        "etat": "ABROGE",
+        "debut": "2006-08-25",
+        "fin": "2026-11-23",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/06/29/85/LEGIARTI000006298591.xml",
+        "sha256": "d85d29b2bc2a2fa53c3522a59cc91dab131d532d28868551b8adcc16c3bdfabe"
+      },
+      "apres": null
+    },
+    {
+      "code": "an3",
+      "article": "49-septies-ZF",
+      "avant": {
+        "id": "LEGIARTI000006298592",
+        "num": "49 septies ZF",
+        "etat": "VIGUEUR",
+        "debut": "2006-08-25",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/06/29/85/LEGIARTI000006298592.xml",
+        "sha256": "2a28c66f49e061c0bbec34b1331085b0217ac6ca1f50f027ef4dfcbe0d0872c5"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000006298592",
+        "num": "49 septies ZF",
+        "etat": "ABROGE",
+        "debut": "2006-08-25",
+        "fin": "2026-11-23",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/06/29/85/LEGIARTI000006298592.xml",
+        "sha256": "b9819424f96966348c66fa336d1217a9a9479840598909d79d4519e08033224f"
+      },
+      "apres": null
+    },
+    {
+      "code": "an3",
+      "article": "49-septies-ZG",
+      "avant": {
+        "id": "LEGIARTI000006298593",
+        "num": "49 septies ZG",
+        "etat": "VIGUEUR",
+        "debut": "2006-08-25",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/06/29/85/LEGIARTI000006298593.xml",
+        "sha256": "52e423ab2ebf74ff581822769d4c270f4d98dee1519c460330b93e45b457b055"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000006298593",
+        "num": "49 septies ZG",
+        "etat": "ABROGE",
+        "debut": "2006-08-25",
+        "fin": "2026-11-23",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/06/29/85/LEGIARTI000006298593.xml",
+        "sha256": "ef2603ec25fb620f1fa4a82b4fe6b0d28fcd276c7fcce016d761407767de68b4"
+      },
+      "apres": null
+    },
+    {
+      "code": "an3",
+      "article": "49-septies-ZH",
+      "avant": {
+        "id": "LEGIARTI000032362648",
+        "num": "49 septies ZH",
+        "etat": "VIGUEUR",
+        "debut": "2016-04-03",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/32/36/26/LEGIARTI000032362648.xml",
+        "sha256": "d7cfe3cc2c990fbd72ff9b6a7542b530bbf6db390efa4cc176891932734874ff"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000032362648",
+        "num": "49 septies ZH",
+        "etat": "ABROGE",
+        "debut": "2016-04-03",
+        "fin": "2026-11-23",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069574/article/LEGI/ARTI/00/00/32/36/26/LEGIARTI000032362648.xml",
+        "sha256": "ee5500a79a330155b28796bf374eea52fb5ba5e7b54124962263deb393ce1d6f"
+      },
+      "apres": null
+    },
+    {
+      "code": "an4",
+      "article": "30-0-E",
+      "avant": {
+        "id": "LEGIARTI000052233125",
+        "num": "30-0 E",
+        "etat": "VIGUEUR",
+        "debut": "2025-10-01",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069576/article/LEGI/ARTI/00/00/52/23/31/LEGIARTI000052233125.xml",
+        "sha256": "1c34c5caa649d19d1e8f172f09a5a0cbe55066a1d351a59bf3b93606e3c9f9c9"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000052233125",
+        "num": "30-0 E",
+        "etat": "MODIFIE",
+        "debut": "2025-10-01",
+        "fin": "2026-12-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069576/article/LEGI/ARTI/00/00/52/23/31/LEGIARTI000052233125.xml",
+        "sha256": "8c4f1890d3ec917fcd4b3b7ab2e287db797c571b04c1c2f3c7dcbe9552f43903"
+      },
+      "apres": {
+        "id": "LEGIARTI000055142094",
+        "num": "30-0 E",
+        "etat": "VIGUEUR",
+        "debut": "2026-12-01",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069576/article/LEGI/ARTI/00/00/55/14/20/LEGIARTI000055142094.xml",
+        "sha256": "5fe561e2b072d39c1ad5091040bc49996490ee97dce0eb8a165f166b4d7e6b23"
+      }
+    },
+    {
+      "code": "an4",
+      "article": "Annexe-1-à-l'article-30-0-E",
+      "avant": null,
+      "ancienne_version": null,
+      "apres": {
+        "id": "LEGIARTI000055142106",
+        "num": "Annexe 1 à l'article 30-0 E",
+        "etat": "VIGUEUR",
+        "debut": "2026-12-01",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069576/article/LEGI/ARTI/00/00/55/14/21/LEGIARTI000055142106.xml",
+        "sha256": "fbfbc177ff82aa1dfc1bcb15ce6492a5177392821f3647c75f7efd55c16b06fc"
+      }
+    },
+    {
+      "code": "an4",
+      "article": "Annexe-2-à-l'article-30-0-E",
+      "avant": null,
+      "ancienne_version": null,
+      "apres": {
+        "id": "LEGIARTI000055142117",
+        "num": "Annexe 2 à l'article 30-0 E",
+        "etat": "VIGUEUR",
+        "debut": "2026-12-01",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069576/article/LEGI/ARTI/00/00/55/14/21/LEGIARTI000055142117.xml",
+        "sha256": "2fbfb3a9a8eb15cbbdc8fa4749868ad409b55414da2151bdc115f992afb598f8"
+      }
+    },
+    {
+      "code": "cgi",
+      "article": "1904",
+      "avant": {
+        "id": "LEGIARTI000049258365",
+        "num": "1904",
+        "etat": "ABROGE_DIFF",
+        "debut": "1950-04-30",
+        "fin": "2222-02-22",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069577/article/LEGI/ARTI/00/00/49/25/83/LEGIARTI000049258365.xml",
+        "sha256": "5ae8c6899b36e1170d3214e731f5f142a85707342ca48df85a3693d76b9c10e3"
+      },
+      "ancienne_version": null,
+      "apres": null
+    },
+    {
+      "code": "cgi",
+      "article": "73",
+      "avant": {
+        "id": "LEGIARTI000054373816",
+        "num": "73",
+        "etat": "VIGUEUR",
+        "debut": "2026-07-01",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069577/article/LEGI/ARTI/00/00/54/37/38/LEGIARTI000054373816.xml",
+        "sha256": "366b197a61fdba59cc21c3334879501608f2e0782aa6be177141d581e1b535c7"
+      },
+      "ancienne_version": {
+        "id": "LEGIARTI000054373816",
+        "num": "73",
+        "etat": "MODIFIE",
+        "debut": "2026-07-01",
+        "fin": "2026-11-21",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069577/article/LEGI/ARTI/00/00/54/37/38/LEGIARTI000054373816.xml",
+        "sha256": "b9e033e21699e3a7924be76bb56a56b205d2252fd5d3c93ef215a1e97331494b"
+      },
+      "apres": {
+        "id": "LEGIARTI000055114361",
+        "num": "73",
+        "etat": "VIGUEUR",
+        "debut": "2026-11-21",
+        "fin": "2999-01-01",
+        "path": "code_et_TNC_en_vigueur/code_en_vigueur/LEGI/TEXT/00/00/06/06/95/LEGITEXT000006069577/article/LEGI/ARTI/00/00/55/11/43/LEGIARTI000055114361.xml",
+        "sha256": "1b510113183d36cbf10473e0676c2051ab3f24cec23e0c8e16965ff3ef27ab59"
+      }
+    }
+  ],
+  "correspondance": [
+    {
+      "id": "REF-01-0001",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0002",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0003",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0004",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0005",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0006",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0007",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0008",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0009",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0010",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0011",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0012",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0013",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0014",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0015",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0016",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0017",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0018",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": null
+    },
+    {
+      "id": "REF-01-0019",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": null
+    },
+    {
+      "id": "REF-01-0020",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": null
+    },
+    {
+      "id": "REF-01-0021",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": null
+    },
+    {
+      "id": "REF-01-0022",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": null
+    },
+    {
+      "id": "REF-01-0023",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0024",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0025",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0026",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0027",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0028",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0029",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0030",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0031",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0032",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0033",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0034",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0035",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0036",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0037",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0038",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0039",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0040",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0041",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0042",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0043",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0044",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0045",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0046",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0047",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0048",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0049",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0050",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0051",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0052",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0053",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0054",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0055",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0056",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0057",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0058",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0059",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0060",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0061",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0062",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0063",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0064",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0065",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0066",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0067",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0068",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0069",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0070",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0071",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0072",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0073",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0074",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0075",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0076",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0077",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0078",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0079",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0080",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0081",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0082",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0083",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0084",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0085",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0086",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0087",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0088",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0089",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0090",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0091",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0092",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0093",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0094",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0095",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0096",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0097",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0098",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0099",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0100",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0101",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0102",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0103",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0104",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0105",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0106",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0107",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0108",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0109",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0110",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0111",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0112",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0113",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0114",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0115",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0116",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0117",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0118",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0119",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0120",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0121",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0122",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0123",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0124",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0125",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0126",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0127",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0001",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0002",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0003",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0004",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0128",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0005",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0006",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0007",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0008",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0009",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0010",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0011",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0012",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0013",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0014",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0015",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0016",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0017",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0018",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0019",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0020",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0021",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0129",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0022",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0130",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0131",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0132",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0023",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0024",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0025",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0026",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0027",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0028",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0133",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0134",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0135",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0029",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0030",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0031",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0032",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0136",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0033",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0034",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0035",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0137",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0036",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0037",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0038",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0039",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0040",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0041",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0138",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0042",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0043",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0044",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0139",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0045",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0140",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0046",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0047",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0141",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0048",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0049",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0050",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0051",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0052",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0142",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0143",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0144",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0053",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0145",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0054",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0055",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0056",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0057",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0058",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0059",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0060",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0061",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0062",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0063",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0064",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0065",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0066",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0067",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0068",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0069",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0070",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0071",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0072",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0073",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0074",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0075",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0076",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0077",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0078",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0079",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0080",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0146",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0147",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0148",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0149",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0150",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0151",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0152",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0153",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0081",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0082",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0083",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0084",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0085",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0086",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0087",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0088",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0089",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0154",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0090",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0155",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0156",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0091",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0092",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0093",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0157",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0094",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0095",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0158",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0096",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0159",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0160",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0097",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0098",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0161",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0099",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0100",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0101",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0102",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0103",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0104",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0162",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0105",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0163",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0106",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0107",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0108",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0109",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0110",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0164",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0165",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0166",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0167",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0168",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0111",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0169",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0112",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0170",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0113",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0171",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0114",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0115",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0116",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0117",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0118",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0119",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0120",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0172",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0121",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0173",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0122",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0174",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0123",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0175",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "HIE-01-0124",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0125",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0176",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0126",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0127",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0128",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0129",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0177",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0178",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0130",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0131",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0132",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0133",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0134",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0135",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0136",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0137",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "HIE-01-0138",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0179",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0180",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0181",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0182",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0183",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0184",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0185",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0186",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0187",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0188",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0189",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0190",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0191",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0192",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0193",
+      "verdict_historique": "incertain",
+      "verdict_initial": "incertain",
+      "verdict_final": "incertain"
+    },
+    {
+      "id": "REF-01-0194",
+      "verdict_historique": "rejete",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0195",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0196",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0197",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0198",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0199",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0200",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0201",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0202",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0203",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0204",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0205",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0206",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0207",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0208",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0209",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0210",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0211",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0212",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0213",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0214",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0215",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0216",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0217",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0218",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "REF-01-0219",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0220",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0221",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0222",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0223",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0224",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0225",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0226",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0227",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0228",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0229",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0230",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-01-0231",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TXT-02-0001",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0002",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0003",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0004",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0005",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0006",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0007",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0008",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0009",
+      "verdict_historique": "rejete",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0010",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0011",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0012",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TXT-02-0013",
+      "verdict_historique": "anomalie_base",
+      "verdict_initial": "anomalie_base",
+      "verdict_final": "anomalie_base"
+    },
+    {
+      "id": "TMP-01-0001",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0002",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0003",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0004",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0005",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0006",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0007",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0008",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0009",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0010",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0011",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0012",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0013",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0014",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "TMP-01-0015",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "TMP-01-0016",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0017",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0018",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0019",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0020",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0021",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0022",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0023",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0024",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0025",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0026",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0027",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0028",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0029",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0030",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0031",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0032",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0033",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0034",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0035",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0036",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0037",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0038",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0039",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0040",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0041",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0042",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0043",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0044",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0045",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0046",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0047",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0048",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0049",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0050",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0051",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0052",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0053",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0054",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0055",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0056",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0057",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0058",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0059",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0060",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0061",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0062",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0063",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0064",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0065",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0066",
+      "verdict_historique": "confirme_double",
+      "verdict_initial": "confirme_double",
+      "verdict_final": "confirme_double"
+    },
+    {
+      "id": "TMP-01-0067",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0068",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0069",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0070",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0071",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0072",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0073",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0074",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0075",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0076",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0077",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "TMP-01-0078",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0001",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0001",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0002",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0003",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0004",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0005",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0006",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0002",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0003",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0004",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0005",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0007",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0008",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0009",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0010",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0011",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0012",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0013",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0006",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0007",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0014",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0008",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0009",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0015",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0016",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0017",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": null
+    },
+    {
+      "id": "NUM-02-0018",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0019",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0010",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0011",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0012",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0020",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0021",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0022",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0023",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0013",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0014",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0015",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0016",
+      "verdict_historique": "rejete",
+      "verdict_initial": null,
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0017",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0018",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0019",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0024",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0025",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0020",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0026",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0027",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0028",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0029",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0030",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0031",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0032",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0021",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0022",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0023",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0024",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0025",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0033",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0026",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0027",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0028",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0029",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0034",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0035",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0036",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0030",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0031",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0037",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0038",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0039",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0040",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0041",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0042",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0043",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0044",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0032",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0033",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0034",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0045",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0035",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0036",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0037",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0046",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0047",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0048",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0038",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0049",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0039",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0040",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0050",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0051",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0052",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0053",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0041",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0042",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0043",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0044",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0045",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0046",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0054",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0047",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": null
+    },
+    {
+      "id": "NUM-02-0055",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0056",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0057",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0058",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0059",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0060",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0048",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0049",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0061",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0062",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0063",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0064",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0065",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0066",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0050",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0051",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0052",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0053",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0067",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0068",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0054",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0055",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0056",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0057",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0058",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0059",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0060",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0061",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0069",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0070",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0071",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0072",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0073",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0062",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0063",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0064",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0065",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0066",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0067",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0068",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0069",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0070",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0071",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0072",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0073",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0074",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0075",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0076",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0074",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0077",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0078",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0079",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0080",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0075",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0081",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0082",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0083",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0084",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0085",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0086",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0087",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0088",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0089",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0076",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0077",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0090",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0091",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0092",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0093",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0094",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0078",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0079",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0080",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0081",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0082",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0095",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0096",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0083",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0097",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0084",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0085",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0098",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0099",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0100",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0101",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0086",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0102",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0103",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0104",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0105",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0106",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0107",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0087",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0108",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0109",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0110",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0111",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0112",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0113",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0114",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0115",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0116",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0117",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0118",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0119",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0120",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0121",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0122",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0123",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0124",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0125",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0126",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0127",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0128",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0129",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0130",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0131",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0132",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0133",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0134",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0088",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0089",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0135",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0136",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0137",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0138",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0139",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-02-0090",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0140",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0141",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0142",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0143",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0144",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0145",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0146",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0147",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0148",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0149",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0150",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "NUM-01-0151",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "LOG-01-0001",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "LOG-01-0002",
+      "verdict_historique": "confirme_officiel",
+      "verdict_initial": "confirme_officiel",
+      "verdict_final": "confirme_officiel"
+    },
+    {
+      "id": "REF-05-0003",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-05-0004",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    },
+    {
+      "id": "REF-05-0005",
+      "verdict_historique": "rejete",
+      "verdict_initial": "rejete",
+      "verdict_final": "rejete"
+    }
+  ]
+}

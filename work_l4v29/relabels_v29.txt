@@ -1,0 +1,765 @@
+lot-n	code	stem	unit	start	article	avant	apres	classe	raison
+01-161	an2	1-C	1	0	1 C	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+01-192	an2	102-SA	2	5	102 SA	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+02-17	an2	139	0	0	139	OB	CD	condition	D. La phrase pose expressément un préalable pour obtenir l'avantage.
+02-55	an2	16-A	0	0	16 A	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+02-56	an2	16-A	0	381	16 A	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+02-198	an2	171-octies-A	0	0	171 octies A	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+03-5	an2	171-quaterdecies	1	0	171 quaterdecies	RV	PR	renvoi	R1 et R4 d, la principale fixe la forme ou les modalités d’une formalité déjà prévue. Le renvoi est subordonné.
+03-33	an2	202-A	0	0	202 A	OB	PR	obligation	R4 b ou d, demande d’attestation ou modalités de dépôt d’un état déjà prévu.
+03-65	an2	202-K	3	0	202 K	DF	EF	definition	J. Les conditions sont tenues pour satisfaites.
+03-73	an2	202-L	44	577	202 L	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+03-150	an2	208	0	139	208	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+04-7	an2	242-C	4	4	242 C	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+04-52	an2	242-nonies-B	22	0	242 nonies B	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+04-53	an2	242-nonies-B	23	0	242 nonies B	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+04-77	an2	242-nonies-E-ter	9	216	242 nonies E ter	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+04-209	an2	267-quater-F	0	5	267 quater F	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+05-62	an2	286-D	1	0	286 D	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+05-68	an2	286-I	3	0	286 I	PR	OB	obligation	Q7, le professionnel doit tenir, organiser ou conserver des registres ou une comptabilité sur place.
+05-81	an2	286-I	20	4	286 I	PR	OB	obligation	Q7, le professionnel doit tenir, organiser ou conserver des registres ou une comptabilité sur place.
+05-82	an2	286-I	21	0	286 I	PR	OB	obligation	Q7, le professionnel doit tenir, organiser ou conserver des registres ou une comptabilité sur place.
+05-91	an2	286-J	10	4	286 J	PR	OB	obligation	Q7, le professionnel doit tenir, organiser ou conserver des registres ou une comptabilité sur place.
+05-111	an2	286-J	45	6	286 J	PR	OB	obligation	Q7, le professionnel doit tenir, organiser ou conserver des registres ou une comptabilité sur place.
+05-124	an2	286-K	2	0	286 K	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+05-168	an2	293	0	0	293	CD	AS	calcul	F. Décompte, prorata ou valorisation pour apprécier une condition.
+05-187	an2	294-bis	15	0	294 bis	CD	OB	liste	A/G. L’attestation de la société doit certifier la fonction exercée et la restriction statutaire.
+05-188	an2	294-bis	16	0	294 bis	CD	OB	liste	A/G. L’attestation de la société doit certifier la fonction exercée et la restriction statutaire.
+05-216	an2	301-F	1	0	301 F	CD	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+06-42	an2	310-HA	1	0	310 HA	DF	AS	calcul	F. Décompte, prorata ou valorisation pour apprécier une condition.
+06-48	an2	310-HB-septies	0	0	310 HB septies	EX	PR	faculte	D. Demande à présenter à l'administration ou au comptable public.
+06-117	an2	317-B	1	0	317 B	CD	OB	liste	A/G. Le 1° précise la mention à porter dans l’acte, comme le 2°. La subordination porte sur la formalité.
+06-221	an2	336	5	3	336	PR	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+07-143	an2	371-W	4	0	371 W	CD	EF	liste	A/E. Le c) dispense de la condition d’adhésion lors d’un retrait ou non-renouvellement d’agrément.
+07-166	an2	371-Z-quaterdecies	1	0	371 Z quaterdecies	RT	EF	renvoi	Q2 et rappel v27, la phrase écarte une prescription ou une condition.
+07-192	an2	371-bis-C	0	0	371 bis C	CD	PR	obligation	G. Refus de conclure la convention par le commissaire et motif de ce refus.
+07-193	an2	371-bis-C	1	0	371 bis C	CD	PR	obligation	G. Refus de conclure la convention par le commissaire et motif de ce refus.
+07-238	an2	371-ter-C	1	0	371 ter C	CD	PR	obligation	G. Refus de conclure la convention par le commissaire et motif de ce refus.
+08-23	an2	371-ter-K	0	0	371 ter K	RV	PR	renvoi	R1 et v4.1, la reconnaissance ou la désignation vise un cas particulier.
+08-195	an2	50-undecies	1	3	50 undecies	CD	AS	liste	A/F. Les corrections du numérateur et leurs sous-cas déterminent la valeur des titres à intégrer ou déduire.
+08-196	an2	50-undecies	2	3	50 undecies	CD	AS	liste	A/F. Les corrections du numérateur et leurs sous-cas déterminent la valeur des titres à intégrer ou déduire.
+08-197	an2	50-undecies	3	0	50 undecies	CD	AS	liste	A/F. Les corrections du numérateur et leurs sous-cas déterminent la valeur des titres à intégrer ou déduire.
+08-198	an2	50-undecies	5	0	50 undecies	CD	AS	liste	A/F. Les corrections du numérateur et leurs sous-cas déterminent la valeur des titres à intégrer ou déduire.
+08-202	an2	52	1	0	52	PR	OB	obligation	Q7 et rappel v26, le versement est expressément obligatoire pour le tiers.
+09-162	an3	10-GA-ter	0	0	10 GA ter	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+10-146	an3	178-0-bis-B	0	0	178-0 bis B	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+10-151	an3	183	0	0	183	OB	RT	renvoi	Q2 et rappel v27, la phrase impose la seule conformité à une norme technique ou à des prescriptions externes.
+10-188	an3	2-duodecies	3	0	2 duodecies	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+10-191	an3	2-duodecies	39	0	2 duodecies	CD	AS	calcul	F. Méthode d'actualisation et d'arrondi des plafonds.
+10-219	an3	2-quindecies	13	4	2 quindecies	PR	OB	obligation	R4 d et R7, la phrase impose une pièce ou précise son contenu obligatoire.
+10-227	an3	2-quindecies-A	3	4	2 quindecies A	PR	OB	obligation	R4 d et R7, la phrase impose une pièce ou précise son contenu obligatoire.
+11-8	an3	2-sexdecies	0	0	2 sexdecies	NR	DF	liste	A. Introduction mixte, la liste commence par définir le personnel.
+11-19	an3	2-sexdecies-0-A-ter	0	0	2 sexdecies-0 A ter	NR	AS	liste	A et F. Introduction du calcul du loyer à retenir pour apprécier la condition.
+11-49	an3	2-terdecies-D	0	5	2 terdecies D	NR	CD	liste	A et D. Chapeau des plafonds de loyer ouvrant le régime.
+11-84	an3	2-terdecies-H	5	0	2 terdecies H	CD	AS	liste	A/F. La méthode estime le loyer de marché de référence en retranchant des charges forfaitaires.
+12-49	an3	313-BQ-quater	5	0	313 BQ quater	RT	EF	renvoi	Q2, l’extension vise des dispositions du même article.
+12-56	an3	313-BQ-quater	20	5	313 BQ quater	RT	EF	renvoi	Q2, l’extension vise des dispositions du même article.
+12-59	an3	314	0	0	314	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+12-92	an3	315-ter-A	171	0	315 ter A	CD	EF	liste	A/E. Le 2° et sa sous-liste de constructions écartent l’exigence de respect des critères de sécurité.
+12-93	an3	315-ter-A	175	0	315 ter A	CD	EF	liste	A/E. Le 2° et sa sous-liste de constructions écartent l’exigence de respect des critères de sécurité.
+12-120	an3	321-H	0	0	321 H	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+12-187	an3	324-AE	0	0	324 AE	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+13-73	an3	328-G-nonies-A	0	0	328 G nonies A	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+13-74	an3	328-G-nonies-A	2	192	328 G nonies A	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+13-91	an3	328-G-sexies	0	0	328 G sexies	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+13-110	an3	328-W	2	86	328 W	PR	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+13-127	an3	336-ter	0	0	336 ter	PR	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+13-136	an3	344-0-C	0	0	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-138	an3	344-0-C	2	0	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-139	an3	344-0-C	2	220	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-140	an3	344-0-C	3	7	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-141	an3	344-0-C	8	6	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-142	an3	344-0-C	11	13	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-143	an3	344-0-C	12	0	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-144	an3	344-0-C	13	0	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-145	an3	344-0-C	14	3	344-0 C	DL	EF	delai	H. Fin d'application d'un régime aux situations énumérées.
+13-146	an3	344-0-C	16	0	344-0 C	DL	EF	delai	H. Fin d'application d'un régime aux situations énumérées.
+13-147	an3	344-0-C	18	4	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-148	an3	344-0-C	20	0	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-149	an3	344-0-C	21	5	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-151	an3	344-0-C	22	149	344-0 C	DL	RT	delai	B et H. Application positive de deux autres articles aux déclarations visées.
+13-157	an3	344-A	5	0	344 A	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+14-59	an3	350-quater	5	5	350 quater	NR	PR	liste	A/G. Le 5° complète l’attribution de compétences aux douanes, dont le verbe est dans le chapeau du I.
+14-87	an3	358	1	3	358	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+14-95	an3	361	1	0	361	PR	OB	obligation	R4 d et R7, la phrase impose une pièce ou précise son contenu obligatoire.
+14-120	an3	374	2	0	374	PR	RT	renvoi	Q2, les modalités sont intégralement renvoyées à un autre texte.
+14-121	an3	375	0	0	375	PR	RT	renvoi	Q2, les modalités sont intégralement renvoyées à un autre texte.
+14-124	an3	376	1	0	376	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+14-127	an3	378	0	0	378	PR	RT	renvoi	Q2, les modalités sont intégralement renvoyées à un autre texte.
+14-155	an3	38-nonies	0	3	38 nonies	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+14-180	an3	38-quinquies	4	0	38 quinquies	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+14-181	an3	38-quinquies	5	0	38 quinquies	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+14-210	an3	38-sexdecies-A	0	0	38 sexdecies A	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+15-4	an3	38-sexdecies-P	4	4	38 sexdecies P	OB	RT	renvoi	Q2 et rappel v27, la phrase impose la seule conformité à une norme technique ou à des prescriptions externes.
+15-126	an3	39-B	4	0	39 B	EF	PR	obligation	R4 d, la seule fonction est de fixer les supports possibles d’un dépôt déjà prévu.
+15-218	an3	406	0	3	406	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+16-49	an3	41-DA	5	0	41 DA	RT	NR	renvoi	Grille NR. La note invite à consulter des annexes sans énoncer ni rendre applicable une règle.
+16-163	an3	41-quater	0	0	41 quater	PR	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+16-183	an3	41-septvicies	1	0	41 septvicies	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+17-96	an3	46-AG-sexdecies	28	453	46 AG sexdecies	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+17-222	an3	46-AZA	0	0	46 AZA	DF	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+18-18	an3	46-AZA-octies-A	0	0	46 AZA octies A	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+18-21	an3	46-AZA-octies-B	0	0	46 AZA octies B	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+18-130	an3	46-quater-0-YM	18	0	46 quater-0 YM	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+18-131	an3	46-quater-0-YM	20	0	46 quater-0 YM	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+18-134	an3	46-quater-0-YM	31	0	46 quater-0 YM	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+18-135	an3	46-quater-0-YM	33	0	46 quater-0 YM	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+18-150	an3	46-quater-0-YV	0	0	46 quater-0 YV	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+18-151	an3	46-quater-0-YW-bis	0	0	46 quater-0 YW bis	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+18-152	an3	46-quater-0-YW-bis	1	0	46 quater-0 YW bis	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+18-157	an3	46-quater-0-YY	0	0	46 quater-0 YY	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+18-199	an3	46-quater-0-ZG	0	0	46 quater-0 ZG	AS	DF	definition	J. Qualification d'une personne, d'une activité ou d'un élément d'actif.
+18-220	an3	46-quater-0-ZJ-bis	2	0	46 quater-0 ZJ bis	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+18-237	an3	46-quater-0-ZM	0	0	46 quater-0 ZM	EF	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+18-238	an3	46-quater-0-ZM	0	329	46 quater-0 ZM	EF	RT	renvoi	Q2, les dispositions d’autres articles de l’annexe sont rendues applicables.
+19-7	an3	46-quater-0-ZY-decies	0	0	46 quater-0 ZY decies	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+19-13	an3	46-quater-0-ZY-quindecies	0	0	46 quater-0 ZY quindecies	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+19-29	an3	46-quater-0-ZY-ter	12	0	46 quater-0 ZY ter	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+19-30	an3	46-quater-0-ZY-ter	13	0	46 quater-0 ZY ter	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+19-31	an3	46-quater-0-ZY-ter	14	0	46 quater-0 ZY ter	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+19-32	an3	46-quater-0-ZY-terdecies	0	0	46 quater-0 ZY terdecies	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+19-77	an3	46-quater-0-ZZF	1	0	46 quater-0 ZZF	DF	PR	liste	A/G. Les États ou territoires sont désignés comme destinataires d’informations déjà déclarées.
+19-78	an3	46-quater-0-ZZF	4	0	46 quater-0 ZZF	DF	PR	liste	A/G. Les États ou territoires sont désignés comme destinataires d’informations déjà déclarées.
+19-79	an3	46-quater-0-ZZF	5	0	46 quater-0 ZZF	EF	PR	liste	A/G. La dérogation précise quelles informations déclarées sont adressées au destinataire du 3°.
+19-138	an3	46-quindecies-O	2	0	46 quindecies O	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+19-176	an3	46-ter-B	1	0	46 ter B	CD	AS	calcul	F. Décompte, prorata ou valorisation pour apprécier une condition.
+19-237	an3	49-H	2	0	49 H	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+20-47	an3	49-octies-D	0	0	49 octies D	EF	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+20-50	an3	49-quater	1	0	49 quater	EF	DF	liste	A/J. Sous « s’entendent », les I et II énumèrent les impositions visées par la révision selon la période.
+20-51	an3	49-quater	3	0	49 quater	EF	DF	liste	A/J. Sous « s’entendent », les I et II énumèrent les impositions visées par la révision selon la période.
+20-52	an3	49-quater	4	0	49 quater	EF	DF	liste	A/J. Sous « s’entendent », les I et II énumèrent les impositions visées par la révision selon la période.
+20-53	an3	49-quater	5	0	49 quater	EF	DF	liste	A/J. Sous « s’entendent », les I et II énumèrent les impositions visées par la révision selon la période.
+20-54	an3	49-quater	7	0	49 quater	EF	DF	liste	A/J. Sous « s’entendent », les I et II énumèrent les impositions visées par la révision selon la période.
+20-55	an3	49-quater	8	0	49 quater	EF	DF	liste	A/J. Sous « s’entendent », les I et II énumèrent les impositions visées par la révision selon la période.
+20-56	an3	49-quater	9	0	49 quater	EF	DF	liste	A/J. Sous « s’entendent », les I et II énumèrent les impositions visées par la révision selon la période.
+20-183	an3	49-septies-ZZB-bis	6	0	49 septies ZZB bis	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+21-40	an3	49-sexies	0	0	49 sexies	PR	RT	renvoi	Q2, les modalités sont intégralement renvoyées à un autre texte.
+21-72	an3	58-R	15	0	58 R	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+21-110	an3	72	22	181	72	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+21-141	an3	77	0	3	77	PR	OB	obligation	R2 c et R4 c, le redevable doit déclarer. Les précisions de forme ou de délai sont accessoires.
+21-175	an3	85	7	3	85	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+21-230	an3	89	10	0	89	CD	AS	calcul	F. Méthode d'actualisation et d'arrondi des plafonds.
+22-13	an3	95-C	1	0	95 C	PR	OB	obligation	Q7 et R4 c, le tiers doit communiquer, consigner ou formaliser l’information.
+22-21	an3	95-ter	11	0	95 ter	PR	OB	obligation	Q7 et R4 c, le tiers doit communiquer, consigner ou formaliser l’information.
+22-91	an3	98-bis	1	3	98 bis	PR	OB	obligation	Q7 et R4 c, le tiers doit communiquer, consigner ou formaliser l’information.
+22-127	an4	121-KC	0	121	121 KC	PR	RT	renvoi	Q2 et rappel v27, conformité technique à une instruction réglementaire.
+22-192	an4	126	1	0	126	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+22-196	an4	127	0	0	127	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-197	an4	127	0	225	127	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-198	an4	128	0	0	128	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-199	an4	128	1	0	128	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-202	an4	128	2	0	128	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-203	an4	128	2	193	128	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-204	an4	128	3	0	128	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+22-207	an4	128	5	0	128	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-210	an4	129	2	0	129	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+22-211	an4	129	3	0	129	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-212	an4	129	4	0	129	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-213	an4	129	4	414	129	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-217	an4	13-bis	0	0	13 bis	EF	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+22-226	an4	131	0	227	131	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-227	an4	131	0	383	131	PR	OB	obligation	Q7 et R7, la billetterie impose au professionnel un devoir de délivrance, de tenue ou de contrôle.
+22-233	an4	138	0	231	138	PR	OB	obligation	Q7 et rappel v26, le versement est expressément obligatoire pour le tiers.
+23-47	an4	152	8	0	152	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+23-104	an4	164-AQ	0	118	164 AQ	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+23-150	an4	164-Q	1	0	164 Q	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+23-159	an4	164-W	0	0	164 W	OB	RT	renvoi	Q2 et rappel v27, la phrase impose la seule conformité à une norme technique ou à des prescriptions externes.
+24-74	an4	202	0	0	202	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+24-124	an4	23-K	0	0	23 K	CD	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+24-127	an4	23-L	6	0	23 L	CD	EF	exoneration	E. La règle écartée est un avantage ou une dispense.
+24-158	an4	23-bis	1	255	23 bis	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+24-179	an4	29-E	0	0	29 E	PR	OB	obligation	Q7, le professionnel doit tenir, organiser ou conserver des registres ou une comptabilité sur place.
+24-182	an4	29-E	3	0	29 E	RV	RT	renvoi	B. Le devoir de conservation est déjà posé. Les modalités et les délais sont confiés à un autre texte.
+24-184	an4	29-F	0	152	29 F	PR	OB	obligation	Q7, le professionnel doit tenir, organiser ou conserver des registres ou une comptabilité sur place.
+25-46	cgi	102-ter	2	0	102 ter	CD	AS	calcul	F. Méthode d'actualisation et d'arrondi des plafonds.
+25-172	cgi	112	6	418	112	RV	PR	renvoi	R1 et R3, la principale décrit un acte administratif, le décret figure dans un complément.
+25-179	cgi	1126	1	0	1126	RV	EF	faculte	D. Champ d'une option ou d'une disposition, texte cité en complément.
+25-214	cgi	115	13	0	115	CD	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+25-225	cgi	115-quinquies	7	0	115 quinquies	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+26-64	cgi	123-bis	9	7	123 bis	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+26-190	cgi	1379	11	0	1379	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+26-191	cgi	1379	11	188	1379	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+26-207	cgi	1379-0-bis	25	295	1379-0 bis	EF	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+28-137	cgi	1406-bis	15	0	1406 bis	TX	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+29-70	cgi	1464-F	9	0	1464 F	PR	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+29-196	cgi	1467	2	0	1467	EX	AS	liste	A/E. L’élément retranche les biens de la base de cotisation foncière, sans exonérer du prélèvement.
+29-210	cgi	1468	10	0	1468	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+30-122	cgi	150-0-B-ter	8	1795	150-0 B ter	AS	DF	definition	J. Qualification d'une personne, d'une activité ou d'un élément d'actif.
+31-150	cgi	150-VM	10	0	150 VM	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+31-151	cgi	150-VM	13	4	150 VM	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+31-192	cgi	1504	9	243	1504	RV	PR	renvoi	R1 et R3, la principale décrit un acte administratif, le décret figure dans un complément.
+31-193	cgi	1504	10	551	1504	RV	PR	renvoi	R1 et R3, la principale décrit un acte administratif, le décret figure dans un complément.
+31-197	cgi	1504	15	0	1504	RV	PR	renvoi	R1 et R3, la principale décrit un acte administratif, le décret figure dans un complément.
+31-223	cgi	151-0	15	266	151-0	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+32-72	cgi	151-septies-A	8	7	151 septies A	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+32-92	cgi	151-septies-A	49	238	151 septies A	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+32-148	cgi	1518-A-quinquies	6	3	1518 A quinquies	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-149	cgi	1518-A-quinquies	7	0	1518 A quinquies	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-150	cgi	1518-A-quinquies	8	0	1518 A quinquies	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-153	cgi	1518-A-quinquies	13	3	1518 A quinquies	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-154	cgi	1518-A-quinquies	14	0	1518 A quinquies	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-155	cgi	1518-A-quinquies	15	0	1518 A quinquies	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-188	cgi	1518-quater	0	0	1518 quater	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-189	cgi	1518-quater	1	0	1518 quater	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-190	cgi	1518-quater	2	0	1518 quater	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-191	cgi	1518-quater	3	3	1518 quater	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-192	cgi	1518-quater	4	0	1518 quater	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-193	cgi	1518-quater	5	0	1518 quater	TX	AS	calcul	A et F. Rapport de neutralisation ou d'ajustement, avec ses deux termes.
+32-196	cgi	1518-ter	0	260	1518 ter	RV	PR	renvoi	R1 et R3, la principale décrit un acte administratif, le décret figure dans un complément.
+32-197	cgi	1518-ter	1	351	1518 ter	RV	PR	renvoi	R1 et R3, la principale décrit un acte administratif, le décret figure dans un complément.
+32-211	cgi	1519	136	0	1519	PR	AS	liste	A/F. Les deux listes répartissent le produit de la redevance minière entre collectivités.
+32-212	cgi	1519	137	0	1519	PR	AS	liste	A/F. Les deux listes répartissent le produit de la redevance minière entre collectivités.
+32-213	cgi	1519	138	0	1519	PR	AS	liste	A/F. Les deux listes répartissent le produit de la redevance minière entre collectivités.
+32-214	cgi	1519	139	0	1519	PR	AS	liste	A/F. Les deux listes répartissent le produit de la redevance minière entre collectivités.
+32-232	cgi	1519-A	8	60	1519 A	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+33-0	cgi	1519-B	8	55	1519 B	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+33-1	cgi	1519-B	8	202	1519 B	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+33-7	cgi	1519-C	2	805	1519 C	RV	PR	renvoi	R1 et R3, la principale décrit un acte administratif, le décret figure dans un complément.
+33-8	cgi	1519-C	4	0	1519 C	PR	AS	liste	A/F. Les fractions de 10 % et 5 % sont des affectations du produit de la taxe.
+33-9	cgi	1519-C	5	0	1519 C	PR	AS	liste	A/F. Les fractions de 10 % et 5 % sont des affectations du produit de la taxe.
+33-15	cgi	1519-D	8	0	1519 D	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+33-19	cgi	1519-E	5	0	1519 E	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+33-31	cgi	1519-G	16	0	1519 G	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+33-51	cgi	1519-HA	11	0	1519 HA	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+33-55	cgi	1519-HB	6	0	1519 HB	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+33-58	cgi	1519-I	8	4	1519 I	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+33-59	cgi	1519-I	9	0	1519 I	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+33-60	cgi	1519-I	10	0	1519 I	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+33-83	cgi	1522-bis	2	0	1522 bis	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+33-122	cgi	1530-bis	2	4	1530 bis	PR	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+33-193	cgi	156	10	3	156	EX	EF	liste	A et E. La liste écarte une règle sur les déficits, sans exonérer d'impôt.
+33-194	cgi	156	11	3	156	EX	EF	liste	A et E. La liste écarte une règle sur les déficits, sans exonérer d'impôt.
+34-52	cgi	1582	6	0	1582	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+34-58	cgi	1582	15	244	1582	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+34-68	cgi	1586	5	0	1586	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+34-94	cgi	1586-octies	14	422	1586 octies	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+34-108	cgi	1586-quater	13	0	1586 quater	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+34-126	cgi	1586-sexies	27	3	1586 sexies	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+34-127	cgi	1586-sexies	28	0	1586 sexies	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+34-128	cgi	1586-sexies	29	0	1586 sexies	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+34-152	cgi	1586-ter	6	3	1586 ter	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+34-196	cgi	1594-F-quinquies	9	0	1594 F quinquies	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+34-232	cgi	1595-bis	27	0	1595 bis	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-4	cgi	1599-quater-A	37	0	1599 quater A	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+35-10	cgi	1599-quater-A-bis	17	0	1599 quater A bis	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+35-14	cgi	1599-quater-B	13	0	1599 quater B	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+35-23	cgi	1599-quater-C	23	6	1599 quater C	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+35-24	cgi	1599-quater-C	24	320	1599 quater C	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-39	cgi	1599-sexies	2	0	1599 sexies	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+35-44	cgi	1600	0	220	1600	PR	AS	calcul	F. Part du produit à répartir ou calcul d'une compensation.
+35-50	cgi	1600	17	3	1600	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-52	cgi	1600	20	7	1600	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+35-53	cgi	1600	20	258	1600	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+35-54	cgi	1600	21	3	1600	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-81	cgi	1604	6	0	1604	PR	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+35-84	cgi	1604	7	4	1604	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-85	cgi	1604	9	0	1604	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-86	cgi	1604	10	0	1604	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-87	cgi	1604	11	0	1604	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-88	cgi	1604	12	178	1604	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-92	cgi	1605-nonies	1	0	1605 nonies	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-106	cgi	1607-bis	2	0	1607 bis	PR	RV	renvoi	R1, l’assemblée ou le conseil est habilité à fixer un produit distinct selon le territoire.
+35-112	cgi	1607-ter	1	0	1607 ter	PR	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+35-115	cgi	1607-ter	2	0	1607 ter	PR	RV	renvoi	R1, l’assemblée ou le conseil est habilité à fixer un produit distinct selon le territoire.
+35-119	cgi	1609-B	2	0	1609 B	PR	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+35-124	cgi	1609-C	1	0	1609 C	PR	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+35-127	cgi	1609-D	1	0	1609 D	PR	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+35-141	cgi	1609-I	3	0	1609 I	TX	AS	calcul	F. Rapport ou formule utilisant des paramètres déjà fixés.
+35-143	cgi	1609-duotricies	0	0	1609 duotricies	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+35-144	cgi	1609-duotricies	0	231	1609 duotricies	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+35-145	cgi	1609-nonies-C	6	0	1609 nonies C	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-146	cgi	1609-nonies-C	6	385	1609 nonies C	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+35-150	cgi	1609-nonies-C	22	5	1609 nonies C	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+35-194	cgi	1609-nonies-C	78	3	1609 nonies C	PR	AS	calcul	F. Part du produit à répartir ou calcul d'une compensation.
+35-208	cgi	1609-nonies-C	90	0	1609 nonies C	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+35-220	cgi	1609-quater	2	377	1609 quater	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+35-223	cgi	1609-quater	4	263	1609 quater	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+35-230	cgi	1609-quinquies-C	8	0	1609 quinquies C	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+35-238	cgi	1609-quinquies-C	14	0	1609 quinquies C	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+36-21	cgi	1609-quinvicies	15	0	1609 quinvicies	PR	RT	renvoi	Q2, les modalités sont intégralement renvoyées à un autre texte.
+36-36	cgi	1609-sexdecies-C	16	0	1609 sexdecies C	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-37	cgi	1609-sexdecies-C	16	177	1609 sexdecies C	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-38	cgi	1609-sexdecies-C	17	4	1609 sexdecies C	PR	AS	calcul	F. Affectation ou répartition du produit entre bénéficiaires.
+36-45	cgi	1609-sexvicies	8	0	1609 sexvicies	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-46	cgi	1609-sexvicies	9	0	1609 sexvicies	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-55	cgi	1609-tertricies	6	0	1609 tertricies	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-56	cgi	1609-tertricies	6	156	1609 tertricies	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-84	cgi	1613-quater	6	908	1613 quater	TX	AS	calcul	F. Règle d'arrondi d'une grandeur calculée.
+36-92	cgi	1613-quater	18	71	1613 quater	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-93	cgi	1613-quater	18	233	1613 quater	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-102	cgi	1613-ter	20	272	1613 ter	TX	AS	calcul	F. Règle d'arrondi d'une grandeur calculée.
+36-110	cgi	1613-ter	31	246	1613 ter	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-126	cgi	1622	5	0	1622	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-175	cgi	163-bis-G	25	284	163 bis G	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+36-177	cgi	163-bis-G	27	0	163 bis G	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+36-191	cgi	163-bis-H	16	0	163 bis H	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+36-235	cgi	1630	0	0	1630	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+36-236	cgi	1630	0	400	1630	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+37-6	cgi	1635-bis-AE	15	136	1635 bis AE	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+37-11	cgi	1635-bis-AF	2	112	1635 bis AF	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+37-13	cgi	1635-bis-AG	1	4	1635 bis AG	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+37-15	cgi	1635-bis-AG	2	112	1635 bis AG	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+37-17	cgi	1635-bis-AH	1	4	1635 bis AH	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+37-19	cgi	1635-bis-AH	2	112	1635 bis AH	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+37-38	cgi	1635-quater-D	6	298	1635 quater D	EF	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+37-63	cgi	1635-quater-I	6	0	1635 quater I	TX	CD	condition	D. L'abattement est subordonné aux règles relatives aux aides de minimis.
+37-64	cgi	1635-quater-I	7	0	1635 quater I	TX	CD	condition	D. L'abattement est subordonné aux règles relatives aux aides de minimis.
+37-65	cgi	1635-quater-I	8	5	1635 quater I	TX	AS	calcul	F. Règle d'arrondi d'une grandeur calculée.
+37-68	cgi	1635-quater-J	2	0	1635 quater J	EF	TX	liste	A/F. Le 2° fixe la valeur forfaitaire par emplacement d’habitation légère dans le barème.
+37-69	cgi	1635-quater-J	4	0	1635 quater J	PR	TX	liste	A/F. Le 4° fixe la valeur forfaitaire par éolienne dans le barème.
+37-72	cgi	1635-quater-K	1	0	1635 quater K	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+37-75	cgi	1635-quater-L	2	3	1635 quater L	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+37-77	cgi	1635-quater-L	4	3	1635 quater L	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+37-83	cgi	1635-quater-P	0	0	1635 quater P	PR	OB	obligation	R2 c et R4 c, le redevable doit déclarer. Les précisions de forme ou de délai sont accessoires.
+37-84	cgi	1635-quater-P	1	0	1635 quater P	PR	OB	obligation	R2 c et R4 c, le redevable doit déclarer. Les précisions de forme ou de délai sont accessoires.
+37-96	cgi	1635-sexies	5	0	1635 sexies	TX	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+37-102	cgi	1636-B-decies	0	0	1636 B decies	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+37-103	cgi	1636-B-decies	1	4	1636 B decies	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+37-104	cgi	1636-B-decies	4	197	1636 B decies	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+37-105	cgi	1636-B-decies	5	300	1636 B decies	TX	AS	calcul	F. Le calcul retient ou écarte des taux existants.
+37-106	cgi	1636-B-decies	5	610	1636 B decies	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+37-114	cgi	1636-B-decies	16	0	1636 B decies	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+37-115	cgi	1636-B-decies	16	448	1636 B decies	TX	AS	calcul	F. Le calcul retient ou écarte des taux existants.
+37-129	cgi	1636-B-sexies	0	8	1636 B sexies	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+37-141	cgi	1636-B-sexies	13	3	1636 B sexies	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+37-142	cgi	1636-B-sexies	14	3	1636 B sexies	TX	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+37-143	cgi	1636-B-sexies	15	12	1636 B sexies	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+37-145	cgi	1636-B-sexies	16	0	1636 B sexies	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+37-146	cgi	1636-B-sexies	17	3	1636 B sexies	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+37-148	cgi	1636-B-sexies	18	0	1636 B sexies	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+37-150	cgi	1636-B-sexies	20	3	1636 B sexies	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+37-153	cgi	1636-B-undecies	0	3	1636 B undecies	PR	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+37-166	cgi	1638	0	288	1638	EF	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+37-168	cgi	1638	0	759	1638	RV	DL	delai	H. La durée de la période est figée, sans délégation.
+37-176	cgi	1638-0-bis	3	302	1638-0 bis	EF	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+37-179	cgi	1638-0-bis	5	74	1638-0 bis	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+37-181	cgi	1638-0-bis	6	399	1638-0 bis	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+37-185	cgi	1638-0-bis	10	0	1638-0 bis	EF	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+37-186	cgi	1638-0-bis	10	136	1638-0 bis	EF	AS	calcul	F. Le calcul retient ou écarte des taux existants.
+37-189	cgi	1638-0-bis	12	399	1638-0 bis	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+37-192	cgi	1638-0-bis	14	373	1638-0 bis	TX	AS	calcul	F. Clé de répartition ou pondération des bases et des taux existants.
+37-193	cgi	1638-0-bis	15	0	1638-0 bis	TX	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+37-194	cgi	1638-0-bis	15	177	1638-0 bis	TX	AS	calcul	F. Le calcul retient ou écarte des taux existants.
+37-198	cgi	1638-0-bis	18	269	1638-0 bis	TX	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+37-213	cgi	1638-quater	9	0	1638 quater	TX	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+37-214	cgi	1638-quater	10	0	1638 quater	TX	AS	calcul	F. Le calcul retient ou écarte des taux existants.
+37-225	cgi	1638-quinquies	1	4	1638 quinquies	EF	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+37-226	cgi	1638-quinquies	1	92	1638 quinquies	EF	AS	calcul	F. Le calcul retient ou écarte des taux existants.
+38-40	cgi	1640-B	0	0	1640 B	OB	RV	renvoi	R1, les autorités désignées votent ou arrêtent le montant, le taux ou le produit de la taxe.
+38-140	cgi	1647-00-bis	3	0	1647-00 bis	OB	CD	condition	D. La phrase pose expressément un préalable pour obtenir l'avantage.
+39-33	cgi	1649-B	1	0	1649 B	RV	PR	renvoi	R1 et R4 d, la principale fixe la forme ou les modalités d’une formalité déjà prévue. Le renvoi est subordonné.
+39-45	cgi	1649-nonies-A	0	3	1649 nonies A	EF	SA	sanction	C. Inexécution sanctionnée par le retrait ou la reprise de l'avantage.
+39-46	cgi	1649-nonies-A	1	0	1649 nonies A	EF	PR	obligation	R3, la décision revient à une autorité administrative.
+39-55	cgi	1649-quater-B-bis	0	0	1649 quater B bis	RV	PR	renvoi	R1 et R4 d, la principale fixe la forme ou les modalités d’une formalité déjà prévue. Le renvoi est subordonné.
+39-61	cgi	1649-quater-B-quater	7	0	1649 quater B quater	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+39-62	cgi	1649-quater-B-quater	7	290	1649 quater B quater	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+39-63	cgi	1649-quater-B-quater	8	0	1649 quater B quater	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+39-80	cgi	1649-quinquies	2	3	1649 quinquies	OB	PR	obligation	R3, le devoir de délivrer, de renseigner, de calculer ou de publier incombe à l’administration.
+39-86	cgi	1649-ter	4	5	1649 ter	RV	PR	renvoi	R1 et R4 d, la principale fixe la forme ou les modalités d’une formalité déjà prévue. Le renvoi est subordonné.
+39-109	cgi	1650	3	0	1650	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-115	cgi	1650-A	2	0	1650 A	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-116	cgi	1650-A	7	3	1650 A	OB	RT	renvoi	Q2, la seule prescription est le respect des règles d’un autre article.
+39-119	cgi	1650-B	0	449	1650 B	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-120	cgi	1650-B	4	0	1650 B	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-121	cgi	1650-B	5	174	1650 B	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-124	cgi	1651	0	376	1651	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-135	cgi	1651-D	0	0	1651 D	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-136	cgi	1651-E	0	0	1651 E	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-137	cgi	1651-E	1	0	1651 E	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-138	cgi	1651-F	0	0	1651 F	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-142	cgi	1651-H	1	111	1651 H	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-143	cgi	1651-H	1	223	1651 H	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-144	cgi	1651-H	3	3	1651 H	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-152	cgi	1651-L-bis	2	0	1651 L bis	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-155	cgi	1653	0	0	1653	RT	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+39-156	cgi	1653-A	1	0	1653 A	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-160	cgi	1653-B	1	0	1653 B	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-161	cgi	1653-B	2	0	1653 B	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-165	cgi	1653-C	0	0	1653 C	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-166	cgi	1653-D	0	0	1653 D	OB	PR	obligation	R3, participation, information ou délibération d’un organe public.
+39-167	cgi	1653-D	5	0	1653 D	OB	PR	obligation	R3, participation, information ou délibération d’un organe public.
+39-168	cgi	1653-D	5	288	1653 D	OB	PR	obligation	R3, participation, information ou délibération d’un organe public.
+39-169	cgi	1653-D	7	4	1653 D	OB	RT	renvoi	Q2, la seule prescription est le respect des règles d’un autre article.
+39-172	cgi	1653-F	1	118	1653 F	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-173	cgi	1653-F	2	0	1653 F	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-174	cgi	1653-F	3	0	1653 F	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-175	cgi	1653-F	4	0	1653 F	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-176	cgi	1653-F	5	0	1653 F	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+39-179	cgi	1655	2	0	1655	EF	PR	obligation	R3, la décision revient à une autorité administrative.
+39-184	cgi	1655-quater	1	77	1655 quater	EF	PR	obligation	R3, la décision revient à une autorité administrative.
+39-191	cgi	1655-septies	17	0	1655 septies	RV	PR	renvoi	R1 et v4.1, la reconnaissance ou la désignation vise un cas particulier.
+39-192	cgi	1655-septies	19	4	1655 septies	OB	PR	obligation	R3, participation, information ou délibération d’un organe public.
+39-197	cgi	1655-sexies	3	153	1655 sexies	EF	RT	renvoi	Q2, les conséquences sont entièrement désignées par référence à une autre disposition.
+39-219	cgi	1663	0	3	1663	DL	FG	imposition	I. Date d'exigibilité de l'impôt ou des droits.
+39-226	cgi	1663-B	0	3	1663 B	PR	RT	renvoi	Q2, les modalités sont intégralement renvoyées à un autre texte.
+39-233	cgi	1663-C	5	3	1663 C	EF	PR	faculte	D. Demande à présenter à l'administration ou au comptable public.
+40-35	cgi	167	4	3	167	RT	EF	renvoi	Q2, l’extension vise des dispositions du même article.
+40-52	cgi	167-bis	27	0	167 bis	EF	PR	faculte	D. Demande à présenter à l'administration ou au comptable public.
+40-84	cgi	1671	2	0	1671	EX	EF	exoneration	E. Désignation d'un représentant ou autre devoir écarté.
+40-93	cgi	1671	10	0	1671	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+40-115	cgi	1679	0	0	1679	RV	OB	renvoi	R1 et Q7, le devoir de remise est posé dans la principale. Le décret est l’agent d’une relative.
+40-122	cgi	1679-decies	5	0	1679 decies	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+40-128	cgi	1679-octies	0	0	1679 octies	PR	RT	renvoi	Q2, les modalités sont intégralement renvoyées à un autre texte.
+40-147	cgi	1679-ter	0	0	1679 ter	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+40-158	cgi	168	67	0	168	TX	AS	liste	A/F. Le quintuple pondère la valeur du bateau à retenir dans la base forfaitaire de revenu.
+40-183	cgi	1681-quater-A	7	0	1681 quater A	PR	RT	renvoi	Q2, les modalités sont intégralement renvoyées à un autre texte.
+40-197	cgi	1681-ter	0	3	1681 ter	PR	RT	renvoi	Q2, les modalités sont intégralement renvoyées à un autre texte.
+40-199	cgi	1681-ter	3	108	1681 ter	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+40-202	cgi	1684	0	3	1684	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+40-206	cgi	1684	7	0	1684	RT	EF	renvoi	Q2, l’extension vise des dispositions du même article.
+40-207	cgi	1684	8	3	1684	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+40-219	cgi	1691	0	0	1691	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+40-220	cgi	1691	1	0	1691	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+40-221	cgi	1691-bis	0	0	1691 bis	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+40-222	cgi	1691-bis	1	0	1691 bis	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+40-223	cgi	1691-bis	3	0	1691 bis	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+41-11	cgi	1693-ter	6	0	1693 ter	OB	CD	liste	A/D. Le dépôt des déclarations figure parmi les conditions cumulatives d’accès du groupe à l’option.
+41-18	cgi	1693-ter	17	3	1693 ter	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+41-30	cgi	170	5	3	170	OB	PR	obligation	R3, le devoir de délivrer, de renseigner, de calculer ou de publier incombe à l’administration.
+41-34	cgi	170	8	0	170	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+41-36	cgi	170-bis	0	0	170 bis	RD	OB	liste	A/G. L’assujettissement porte sur la déclaration de revenus. La liste désigne qui doit déclarer.
+41-37	cgi	170-bis	4	0	170 bis	CD	OB	liste	A/G. Le 4° désigne des personnes astreintes à déclarer, même lorsque le revenu est faible.
+41-45	cgi	1702	0	0	1702	OB	PR	obligation	R3, la règle encadre directement un acte de l’administration.
+41-48	cgi	1702-bis	1	0	1702 bis	OB	PR	obligation	R3, le devoir de délivrer, de renseigner, de calculer ou de publier incombe à l’administration.
+41-53	cgi	1704	2	0	1704	OB	PR	obligation	R3, le devoir de délivrer, de renseigner, de calculer ou de publier incombe à l’administration.
+41-56	cgi	1708	0	0	1708	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+41-57	cgi	1708	1	0	1708	RV	PR	renvoi	R1 et R3, la principale décrit un acte administratif, le décret figure dans un complément.
+41-78	cgi	1717-bis	0	238	1717 bis	DL	FG	imposition	I. Date d'exigibilité de l'impôt ou des droits.
+41-83	cgi	1722-quater	0	0	1722 quater	EF	PR	faculte	D. Demande à présenter à l'administration ou au comptable public.
+41-84	cgi	1722-ter	0	0	1722 ter	EF	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+41-184	cgi	1731-A-bis	3	453	1731 A bis	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+42-61	cgi	1740-D	11	0	1740 D	OB	PR	obligation	R3, le devoir de délivrer, de renseigner, de calculer ou de publier incombe à l’administration.
+42-74	cgi	1741-A	8	0	1741 A	EF	PR	obligation	R3 et rappel v24, composition, compétence ou fonctionnement interne d’une commission ou d’un comité.
+42-80	cgi	1744	7	3	1744	RT	EF	renvoi	Q2 et rappel v27, la phrase écarte une prescription ou une condition.
+42-82	cgi	1745	0	0	1745	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+42-85	cgi	1746	2	3	1746	RT	EF	renvoi	Q2 et rappel v27, la phrase écarte une prescription ou une condition.
+42-87	cgi	1748	0	0	1748	RT	EF	renvoi	Q2 et rappel v27, la phrase écarte une prescription ou une condition.
+42-107	cgi	1754	12	3	1754	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+42-108	cgi	1754	14	3	1754	EF	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+42-179	cgi	1772	6	3	1772	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+42-191	cgi	1786	0	383	1786	OB	RD	imposition	I. Désignation des personnes solidairement tenues de l'impôt.
+42-223	cgi	1804-C	1	0	1804 C	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+42-233	cgi	182-A-bis	4	0	182 A bis	EF	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+43-83	cgi	194	58	0	194	AS	DF	definition	J. Qualification d'une personne, d'une activité ou d'un élément d'actif.
+43-98	cgi	195	6	271	195	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+43-103	cgi	196-A-bis	0	0	196 A bis	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+43-159	cgi	199-decies-E	4	1315	199 decies E	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+43-171	cgi	199-decies-G	0	0	199 decies G	EF	CD	condition	D. L'extension du régime est subordonnée à l'engagement de conservation.
+43-193	cgi	199-novovicies	1	0	199 novovicies	EF	CD	condition	D. L'extension du régime est subordonnée à l'engagement de conservation.
+43-224	cgi	199-novovicies	31	9	199 novovicies	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+44-12	cgi	199-novovicies	54	78	199 novovicies	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+44-42	cgi	199-septies	3	0	199 septies	EF	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+44-44	cgi	199-septvicies	0	8	199 septvicies	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+44-70	cgi	199-septvicies	34	78	199 septvicies	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+44-218	cgi	199-terdecies-0-A	18	167	199 terdecies-0 A	CD	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+44-237	cgi	199-terdecies-0-A	46	394	199 terdecies-0 A	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+44-238	cgi	199-terdecies-0-A	47	0	199 terdecies-0 A	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+45-0	cgi	199-terdecies-0-A	48	0	199 terdecies-0 A	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+45-2	cgi	199-terdecies-0-A	49	0	199 terdecies-0 A	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+45-11	cgi	199-terdecies-0-A	62	0	199 terdecies-0 A	EX	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+45-43	cgi	199-terdecies-0-AB	9	0	199 terdecies-0 AB	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+45-114	cgi	199-tervicies	32	78	199 tervicies	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+45-117	cgi	199-tervicies-A	2	0	199 tervicies A	EF	CD	condition	D. L'extension du régime est subordonnée à l'engagement de conservation.
+45-127	cgi	199-tervicies-A	12	78	199 tervicies A	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+45-144	cgi	199-tricies	21	3	199 tricies	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+45-148	cgi	199-tricies	26	0	199 tricies	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+45-185	cgi	199-undecies-A	37	408	199 undecies A	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+45-189	cgi	199-undecies-B	0	994	199 undecies B	CD	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+45-192	cgi	199-undecies-B	0	1535	199 undecies B	CD	AS	calcul	F. Périmètre du cumul, dénominateur, décompte ou pondération pour vérifier le seuil.
+45-199	cgi	199-undecies-B	15	662	199 undecies B	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+45-217	cgi	199-undecies-B	25	1080	199 undecies B	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+46-37	cgi	199-undecies-C	27	181	199 undecies C	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+46-71	cgi	199-unvicies	9	252	199 unvicies	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+46-161	cgi	200-quater	173	523	200 quater	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+46-169	cgi	200-quater-A	38	260	200 quater A	CD	AS	calcul	F. Méthode d'actualisation et d'arrondi des plafonds.
+46-180	cgi	200-quater-A	51	365	200 quater A	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+46-196	cgi	200-quater-C	16	540	200 quater C	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+46-223	cgi	200-quindecies	41	0	200 quindecies	EX	EF	liste	A et C. Cas où la reprise de l'avantage est écartée.
+46-224	cgi	200-quindecies	42	0	200 quindecies	EX	EF	liste	A et C. Cas où la reprise de l'avantage est écartée.
+46-225	cgi	200-quindecies	43	0	200 quindecies	EX	EF	liste	A et C. Cas où la reprise de l'avantage est écartée.
+47-44	cgi	204-E	0	0	204 E	TX	AS	calcul	F. Rapport ou formule utilisant des paramètres déjà fixés.
+47-59	cgi	204-H	1	0	204 H	TX	AS	calcul	F. Rapport ou formule utilisant des paramètres déjà fixés.
+47-62	cgi	204-H	4	3	204 H	TX	AS	calcul	F. Règle d'arrondi d'une grandeur calculée.
+47-76	cgi	204-H	150	0	204 H	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+47-111	cgi	204-N	0	0	204 N	OB	PR	obligation	R4 d, la prescription porte sur le mode de dépôt, le lieu ou le nombre d’exemplaires.
+47-205	cgi	208-C	8	0	208 C	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+47-211	cgi	208-C	16	133	208 C	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+48-25	cgi	209	30	0	209	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+48-29	cgi	209-0-A	6	386	209-0 A	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+48-35	cgi	209-0-A	8	928	209-0 A	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+48-42	cgi	209-0-B	2	0	209-0 B	CD	AS	calcul	F. Périmètre du cumul, dénominateur, décompte ou pondération pour vérifier le seuil.
+48-47	cgi	209-0-B	45	116	209-0 B	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+48-109	cgi	210-B	3	7	210 B	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+48-113	cgi	210-C	0	3	210 C	CD	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+48-236	cgi	217-octies	19	0	217 octies	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+50-21	cgi	220-octies	0	0	220 octies	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+50-83	cgi	220-septdecies	0	0	220 septdecies	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+50-86	cgi	220-septdecies	5	1002	220 septdecies	CD	AS	calcul	F. Périmètre du cumul, dénominateur, décompte ou pondération pour vérifier le seuil.
+50-198	cgi	221-bis	1	669	221 bis	PR	RT	renvoi	Q2 et rappel v23, le recouvrement, le contrôle ou le contentieux emprunte les règles d’une autre imposition.
+52-87	cgi	223-VU-bis	2	0	223 VU bis	TX	AS	calcul	F. Calcul ou ajustement d'un taux effectif ou d'une charge différée.
+52-113	cgi	223-VW-nonies	2	0	223 VW nonies	TX	AS	calcul	F. Calcul ou ajustement d'un taux effectif ou d'une charge différée.
+52-127	cgi	223-VY	0	0	223 VY	TX	AS	calcul	F. Calcul ou ajustement d'un taux effectif ou d'une charge différée.
+52-128	cgi	223-VY	1	0	223 VY	TX	AS	calcul	F. Rapport ou formule utilisant des paramètres déjà fixés.
+52-132	cgi	223-VY-quater	3	0	223 VY quater	TX	AS	calcul	F. Calcul ou ajustement d'un taux effectif ou d'une charge différée.
+52-133	cgi	223-VY-ter	0	0	223 VY ter	TX	AS	calcul	F. Calcul ou ajustement d'un taux effectif ou d'une charge différée.
+52-142	cgi	223-VZ-bis	4	0	223 VZ bis	TX	AS	calcul	F. Rapport ou formule utilisant des paramètres déjà fixés.
+52-209	cgi	223-WF	6	0	223 WF	TX	AS	calcul	F. Rapport ou formule utilisant des paramètres déjà fixés.
+52-229	cgi	223-WJ	1	0	223 WJ	CD	RD	liste	A/I. Le 1° complète la désignation des entités redevables de l’impôt complémentaire selon leur société mère.
+53-4	cgi	223-WL-bis	0	0	223 WL bis	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+53-5	cgi	223-WL-quater	0	0	223 WL quater	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+53-7	cgi	223-WL-ter	0	0	223 WL ter	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+53-63	cgi	223-WT-bis	0	0	223 WT bis	TX	AS	calcul	F. Calcul ou ajustement d'un taux effectif ou d'une charge différée.
+53-64	cgi	223-WT-bis	1	0	223 WT bis	TX	AS	calcul	F. Calcul ou ajustement d'un taux effectif ou d'une charge différée.
+53-101	cgi	223-WX-bis	6	0	223 WX bis	TX	AS	calcul	F. Rapport ou formule utilisant des paramètres déjà fixés.
+53-113	cgi	223-WX-ter	1	237	223 WX ter	DF	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+53-129	cgi	223-quinquies-A	1	0	223 quinquies A	EX	EF	exoneration	E. Désignation d'un représentant ou autre devoir écarté.
+53-150	cgi	223-sexies	11	0	223 sexies	PR	CD	condition	D. La phrase pose expressément un préalable pour obtenir l'avantage.
+53-165	cgi	224	14	0	224	TX	AS	liste	A/F. Le 1° détermine le terme de la différence en appliquant 20 % au revenu défini au II.
+54-42	cgi	235-ter-C	5	3	235 ter C	CD	AS	calcul	F. Périmètre du cumul, dénominateur, décompte ou pondération pour vérifier le seuil.
+54-45	cgi	235-ter-C	8	0	235 ter C	DF	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+55-52	cgi	238-bis	41	0	238 bis	CD	SA	sanction	C. Inexécution sanctionnée par le retrait ou la reprise de l'avantage.
+55-71	cgi	238-bis-0-I-ter	2	0	238 bis-0 I ter	CD	EF	liste	A/E. Les 1° et 3° écartent la rectification pour les cas énumérés, sans créer de dispense d’impôt.
+55-72	cgi	238-bis-0-I-ter	4	0	238 bis-0 I ter	CD	EF	liste	A/E. Les 1° et 3° écartent la rectification pour les cas énumérés, sans créer de dispense d’impôt.
+56-111	cgi	242-ter	7	0	242 ter	RV	PR	renvoi	R1 et R4 d, la principale fixe la forme ou les modalités d’une formalité déjà prévue. Le renvoi est subordonné.
+56-113	cgi	242-ter	12	0	242 ter	RV	PR	renvoi	R1 et R4 d, la principale fixe la forme ou les modalités d’une formalité déjà prévue. Le renvoi est subordonné.
+56-148	cgi	244-bis-A	40	0	244 bis A	EX	EF	exoneration	E. Désignation d'un représentant ou autre devoir écarté.
+56-155	cgi	244-bis-B	2	209	244 bis B	CD	AS	calcul	F. Périmètre du cumul, dénominateur, décompte ou pondération pour vérifier le seuil.
+56-237	cgi	244-quater-E	18	4	244 quater E	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+57-38	cgi	244-quater-I	70	0	244 quater I	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+57-48	cgi	244-quater-J	4	0	244 quater J	EX	EF	liste	A et E. L'élément complète une dispense de condition.
+57-49	cgi	244-quater-J	5	0	244 quater J	EX	EF	liste	A et E. L'élément complète une dispense de condition.
+57-50	cgi	244-quater-J	6	0	244 quater J	EX	EF	liste	A et E. L'élément complète une dispense de condition.
+57-117	cgi	244-quater-U	15	210	244 quater U	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+57-138	cgi	244-quater-U	43	97	244 quater U	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+57-145	cgi	244-quater-U	52	0	244 quater U	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+57-178	cgi	244-quater-W	25	0	244 quater W	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+57-197	cgi	244-quater-W	47	0	244 quater W	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+57-201	cgi	244-quater-W	51	0	244 quater W	EX	EF	liste	A et C. Cas où la reprise de l'avantage est écartée.
+57-205	cgi	244-quater-W	57	283	244 quater W	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+57-221	cgi	244-quater-X	9	97	244 quater X	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+58-52	cgi	244-quater-Y	60	0	244 quater Y	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+58-64	cgi	244-quater-Y	72	0	244 quater Y	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+58-65	cgi	244-quater-Y	73	0	244 quater Y	EX	EF	liste	A et C. Cas où la reprise de l'avantage est écartée.
+58-66	cgi	244-quater-Y	75	0	244 quater Y	EX	EF	liste	A et C. Cas où la reprise de l'avantage est écartée.
+58-74	cgi	244-quater-Y	84	0	244 quater Y	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+58-77	cgi	244-quater-Y	89	0	244 quater Y	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+58-113	cgi	256	27	3	256	DF	FG	imposition	I et J. Date de réalisation de la cession ou du transfert imposable.
+58-114	cgi	256	28	3	256	DF	EF	definition	J. Fiction négative de réalisation, sans date de fait générateur.
+58-115	cgi	256	29	3	256	DF	EF	definition	J. Fiction négative de réalisation, sans date de fait générateur.
+58-122	cgi	256	42	0	256	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+58-130	cgi	256-C	0	0	256 C	EF	PR	faculte	D. Demande à présenter à l'administration ou au comptable public.
+58-161	cgi	256-ter	1	0	256 ter	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+58-177	cgi	257-bis	0	0	257 bis	EX	EF	definition	J. Fiction négative de réalisation, sans date de fait générateur.
+59-0	cgi	260-A	6	0	260 A	RV	EF	faculte	D. Champ d'une option ou d'une disposition, texte cité en complément.
+59-14	cgi	261	51	0	261	CD	EF	condition	C. Perte du régime par simple franchissement d'un seuil.
+59-73	cgi	262-ter	2	0	262 ter	CD	EF	exoneration	E. La règle écartée est un avantage ou une dispense.
+59-74	cgi	262-ter	3	0	262 ter	CD	EF	exoneration	E. La règle écartée est un avantage ou une dispense.
+59-172	cgi	277-A	45	0	277 A	PR	OB	obligation	R4 d et R7, la phrase impose une pièce à joindre ou une mention précise dans un document.
+60-1	cgi	279	21	0	279	EX	EF	exoneration	E. Exclusion du taux réduit, la taxe subsiste.
+60-2	cgi	279	26	0	279	EX	EF	exoneration	E. Exclusion du taux réduit, la taxe subsiste.
+60-30	cgi	279-bis	7	0	279 bis	EX	EF	liste	A et E. Cas d'exclusion du taux réduit sous le même chapeau malgré les incises.
+60-104	cgi	286-sexies	6	0	286 sexies	CD	AS	calcul	F. Décompte, prorata ou valorisation pour apprécier une condition.
+60-108	cgi	286-sexies	20	3	286 sexies	EX	EF	exoneration	E. Désignation d'un représentant ou autre devoir écarté.
+60-152	cgi	289-0	0	0	289-0	OB	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+61-12	cgi	293-B-bis	0	0	293 B bis	EF	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+61-14	cgi	293-B-bis	3	3	293 B bis	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+61-15	cgi	293-B-bis	4	0	293 B bis	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+61-16	cgi	293-B-bis	6	4	293 B bis	FG	EF	delai	H. Fin d'application d'un régime aux situations énumérées.
+61-17	cgi	293-B-bis	7	0	293 B bis	FG	EF	delai	H. Fin d'application d'un régime aux situations énumérées.
+61-18	cgi	293-B-bis	8	0	293 B bis	FG	EF	delai	H. Fin d'application d'un régime aux situations énumérées.
+61-19	cgi	293-B-ter	0	0	293 B ter	OB	CD	condition	D. La phrase pose expressément un préalable pour obtenir l'avantage.
+61-29	cgi	293-BA	1	0	293 BA	CD	EF	liste	A/E. Le chapeau écarte la franchise de TVA. Les deux cas appliquent cette exclusion.
+61-30	cgi	293-BA	2	0	293 BA	CD	EF	liste	A/E. Le chapeau écarte la franchise de TVA. Les deux cas appliquent cette exclusion.
+61-81	cgi	298	23	0	298	EX	AS	liste	A/F. Le d) énumère des carburants dont la TVA reste non déductible. Il ne dispense pas de TVA.
+61-92	cgi	298-bis	11	0	298 bis	CD	EF	liste	A/I. Le 5° complète l’énumération des exploitants soumis de plein droit au régime simplifié.
+61-117	cgi	298-quinquies	4	0	298 quinquies	RV	CD	condition	B et D. Publication du décret exigée comme préalable à l'application.
+61-151	cgi	298-sexdecies-F	14	3	298 sexdecies F	OB	PR	obligation	R4 d, la seule fonction est de fixer le format de la déclaration.
+61-167	cgi	298-sexdecies-G	13	0	298 sexdecies G	PR	SA	liste	A/C. Motif d’exclusion administrative du régime pour manquement ou disparition d’une condition requise.
+61-168	cgi	298-sexdecies-G	14	0	298 sexdecies G	PR	SA	liste	A/C. Motif d’exclusion administrative du régime pour manquement ou disparition d’une condition requise.
+61-169	cgi	298-sexdecies-G	16	0	298 sexdecies G	PR	SA	liste	A/C. Motif d’exclusion administrative du régime pour manquement ou disparition d’une condition requise.
+61-189	cgi	298-sexdecies-H	11	280	298 sexdecies H	DF	FG	imposition	I. Le moment d'acceptation du paiement fixe celui de la livraison.
+61-191	cgi	298-sexdecies-H	19	0	298 sexdecies H	PR	SA	liste	A/C. Motif d’exclusion administrative du régime pour manquement ou disparition d’une condition requise.
+61-192	cgi	298-sexdecies-H	20	0	298 sexdecies H	PR	SA	liste	A/C. Motif d’exclusion administrative du régime pour manquement ou disparition d’une condition requise.
+61-193	cgi	298-sexdecies-H	21	0	298 sexdecies H	PR	SA	liste	A/C. Motif d’exclusion administrative du régime pour manquement ou disparition d’une condition requise.
+61-194	cgi	298-sexdecies-H	22	0	298 sexdecies H	PR	SA	liste	A/C. Motif d’exclusion administrative du régime pour manquement ou disparition d’une condition requise.
+61-195	cgi	298-sexdecies-H	23	0	298 sexdecies H	PR	SA	liste	A/C. Motif d’exclusion administrative du régime pour manquement ou disparition d’une condition requise.
+61-196	cgi	298-sexdecies-H	25	0	298 sexdecies H	PR	SA	liste	A/C. Motif d’exclusion administrative du régime pour manquement ou disparition d’une condition requise.
+61-202	cgi	298-sexdecies-H	33	4	298 sexdecies H	OB	PR	obligation	R4 d, la seule fonction est de fixer le format de la déclaration.
+62-11	cgi	299-quater	127	274	299 quater	TX	AS	calcul	F. Règle d'arrondi d'une grandeur calculée.
+62-46	cgi	300-bis	16	0	300 bis	TX	AS	calcul	F. Rapport ou formule utilisant des paramètres déjà fixés.
+62-54	cgi	300-bis	42	0	300 bis	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+62-129	cgi	302-Q	5	0	302 Q	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+62-180	cgi	302-bis-WC	12	0	302 bis WC	TX	RV	renvoi	R1, une autorité ou un acte détermine directement une norme générale dans les limites prévues.
+62-197	cgi	302-bis-ZA	6	5	302 bis ZA	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+62-237	cgi	302-septies-A-bis	8	4	302 septies A bis	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+62-238	cgi	302-septies-A-bis	9	77	302 septies A bis	CD	AS	calcul	F. Méthode d'actualisation et d'arrondi des plafonds.
+63-5	cgi	302-septies-A-ter-A	3	0	302 septies A ter A	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+63-16	cgi	31	17	448	31	EF	PR	faculte	D. Demande à présenter à l'administration ou au comptable public.
+63-21	cgi	31	22	0	31	EF	CD	condition	D. L'extension du régime est subordonnée à l'engagement de conservation.
+63-38	cgi	31	40	0	31	EF	CD	condition	D. L'extension du régime est subordonnée à l'engagement de conservation.
+63-44	cgi	31	43	0	31	DL	CD	condition	D. Le critère est la date limite d'achèvement des travaux éligibles.
+63-56	cgi	31	52	0	31	EF	CD	condition	D. L'extension du régime est subordonnée à l'engagement de conservation.
+63-65	cgi	31	58	0	31	DL	CD	condition	D. Le critère est la date limite d'achèvement des travaux éligibles.
+63-74	cgi	31	68	0	31	EF	CD	condition	D. L'extension du régime est subordonnée à l'engagement de conservation.
+63-81	cgi	31	72	0	31	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+63-91	cgi	31	81	0	31	EF	CD	condition	D. L'extension du régime est subordonnée à l'engagement de conservation.
+63-98	cgi	31	85	0	31	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+63-126	cgi	31	111	3	31	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+63-136	cgi	31	119	230	31	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+63-137	cgi	31	121	3	31	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+63-205	cgi	38	8	0	38	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+63-211	cgi	38	13	1072	38	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+63-223	cgi	38	29	0	38	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+63-239	cgi	38	48	0	38	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+64-10	cgi	38	62	0	38	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+64-32	cgi	38-bis	6	0	38 bis	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+64-37	cgi	38-bis-0-A	0	0	38 bis-0 A	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+64-39	cgi	38-bis-0-A	2	380	38 bis-0 A	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+64-44	cgi	38-bis-0-A-bis	10	0	38 bis-0 A bis	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+64-46	cgi	38-bis-0-A-bis	13	4	38 bis-0 A bis	DF	FG	imposition	I et J. Date de réalisation de la cession ou du transfert imposable.
+64-59	cgi	38-bis-B-bis	5	5	38 bis B bis	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+64-60	cgi	38-bis-B-bis	6	0	38 bis B bis	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+64-110	cgi	39	23	740	39	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+64-111	cgi	39	23	854	39	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+64-123	cgi	39	34	535	39	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+64-124	cgi	39	35	0	39	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+64-126	cgi	39	36	268	39	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+64-127	cgi	39	37	145	39	EX	EF	condition	A et E. Exception à la règle de réserve spéciale et ses deux cas.
+64-128	cgi	39	38	0	39	EX	EF	condition	A et E. Exception à la règle de réserve spéciale et ses deux cas.
+64-129	cgi	39	39	0	39	EX	EF	condition	A et E. Exception à la règle de réserve spéciale et ses deux cas.
+64-132	cgi	39	41	443	39	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+64-181	cgi	39	114	0	39	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+64-182	cgi	39	118	0	39	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+65-20	cgi	39-bis-A	12	3	39 bis A	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+65-34	cgi	39-decies	6	307	39 decies	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-39	cgi	39-decies	7	1075	39 decies	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-62	cgi	39-decies-A	21	0	39 decies A	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-80	cgi	39-decies-B	8	0	39 decies B	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-81	cgi	39-decies-B	8	215	39 decies B	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-82	cgi	39-decies-B	9	0	39 decies B	DL	CD	condition	D. L'acquisition est soumise à un acompte minimal et à un délai maximal.
+65-99	cgi	39-decies-C	12	0	39 decies C	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+65-117	cgi	39-decies-C-bis	12	0	39 decies C bis	AS	TX	calcul	F. Paramètre chiffré du barème ou plafond de la base admise.
+65-128	cgi	39-decies-D	1	0	39 decies D	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-136	cgi	39-decies-E	1	0	39 decies E	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-144	cgi	39-decies-F	4	0	39 decies F	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-157	cgi	39-decies-G	1	0	39 decies G	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-169	cgi	39-duodecies	10	3	39 duodecies	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+65-180	cgi	39-duodecies	28	0	39 duodecies	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-193	cgi	39-duodecies-A	5	188	39 duodecies A	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+65-194	cgi	39-duodecies-A	12	3	39 duodecies A	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-197	cgi	39-novodecies	1	3	39 novodecies	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-211	cgi	39-octies-A	14	0	39 octies A	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+65-232	cgi	39-octies-D	15	4	39 octies D	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+66-35	cgi	39-quinquies-F	3	0	39 quinquies F	EF	CD	condition	D. L'ouverture du droit dépend d'une condition expressément posée.
+66-41	cgi	39-quinquies-FC	1	4	39 quinquies FC	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+66-113	cgi	41	10	9	41	DL	EF	faculte	D. Champ d'une option ou d'une disposition, texte cité en complément.
+66-155	cgi	44-octies-A	1	0	44 octies A	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+66-163	cgi	44-octies-A	7	577	44 octies A	CD	AS	calcul	F. Périmètre du cumul, dénominateur, décompte ou pondération pour vérifier le seuil.
+66-176	cgi	44-octies-A	19	467	44 octies A	CD	AS	calcul	F. Décompte, prorata ou valorisation pour apprécier une condition.
+66-193	cgi	44-octies-B	12	0	44 octies B	CD	EF	liste	A/E. La liste écarte l’exonération en cas de reprise ou de restructuration. Les définitions incidentes restent DF.
+66-196	cgi	44-octies-B	14	0	44 octies B	CD	EF	liste	A/E. La liste écarte l’exonération en cas de reprise ou de restructuration. Les définitions incidentes restent DF.
+66-198	cgi	44-octies-B	15	0	44 octies B	CD	EF	liste	A/E. La liste écarte l’exonération en cas de reprise ou de restructuration. Les définitions incidentes restent DF.
+66-208	cgi	44-quaterdecies	4	148	44 quaterdecies	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+66-214	cgi	44-quaterdecies	11	0	44 quaterdecies	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+66-232	cgi	44-quindecies	13	0	44 quindecies	CD	EF	liste	A/E. La liste écarte l’exonération en cas de reprise ou de restructuration. Les définitions incidentes restent DF.
+66-233	cgi	44-quindecies	15	0	44 quindecies	CD	EF	liste	A/E. La liste écarte l’exonération en cas de reprise ou de restructuration. Les définitions incidentes restent DF.
+67-12	cgi	44-quindecies-A	30	504	44 quindecies A	RV	AS	calcul	F. Rapport ou formule utilisant des paramètres déjà fixés.
+67-20	cgi	44-quindecies-A	41	0	44 quindecies A	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+67-22	cgi	44-quindecies-A	44	0	44 quindecies A	CD	EF	liste	A/E. La liste écarte l’exonération en cas de reprise ou de restructuration. Les définitions incidentes restent DF.
+67-24	cgi	44-quindecies-A	46	0	44 quindecies A	CD	EF	liste	A/E. La liste écarte l’exonération en cas de reprise ou de restructuration. Les définitions incidentes restent DF.
+67-59	cgi	44-sexdecies	22	275	44 sexdecies	CD	AS	calcul	F. Décompte, prorata ou valorisation pour apprécier une condition.
+67-62	cgi	44-sexies	0	941	44 sexies	CD	AS	calcul	F. Périmètre du cumul, dénominateur, décompte ou pondération pour vérifier le seuil.
+67-64	cgi	44-sexies	2	0	44 sexies	DF	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+67-76	cgi	44-sexies-0-A	1	294	44 sexies-0 A	CD	AS	calcul	F. Périmètre du cumul, dénominateur, décompte ou pondération pour vérifier le seuil.
+67-122	cgi	50-0	6	205	50-0	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+67-123	cgi	50-0	7	0	50-0	CD	AS	calcul	F. Méthode d'actualisation et d'arrondi des plafonds.
+67-138	cgi	53-A	3	0	53 A	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+67-145	cgi	54-quater	1	0	54 quater	RV	NR	renvoi	Grille NR. La note invite à consulter des annexes sans énoncer ni rendre applicable une règle.
+67-154	cgi	568	1	0	568	TX	RV	renvoi	R1, une autorité ou un acte réglementaire détermine directement une norme générale.
+67-202	cgi	64-bis	4	150	64 bis	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+67-217	cgi	647	4	4	647	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+67-223	cgi	653	0	0	653	OB	PR	obligation	R4 d, la prescription porte sur le mode de dépôt, le lieu ou le nombre d’exemplaires.
+67-231	cgi	662	0	0	662	FG	EF	liste	A/I. Les actes passibles des droits d’enregistrement délimitent le champ, sans fixer de date d’exigibilité.
+67-232	cgi	662	1	0	662	FG	EF	liste	A/I. Les actes passibles des droits d’enregistrement délimitent le champ, sans fixer de date d’exigibilité.
+68-39	cgi	71	2	0	71	CD	AS	calcul	F. Méthode d'actualisation et d'arrondi des plafonds.
+68-66	cgi	72-F	1	0	72 F	AS	CD	condition	D. La déduction dérogatoire dépend expressément du versement dans le temps imparti.
+68-79	cgi	724	5	0	724	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+68-83	cgi	725	3	0	725	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+68-113	cgi	73	13	0	73	DF	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+68-130	cgi	73	35	5	73	EX	EF	definition	J. Continuité fiscale, l'opération ne vaut pas cessation d'activité.
+68-131	cgi	73	36	0	73	EX	EF	definition	J. Continuité fiscale, l'opération ne vaut pas cessation d'activité.
+68-132	cgi	73	37	0	73	EX	EF	definition	J. Continuité fiscale, l'opération ne vaut pas cessation d'activité.
+68-133	cgi	73	38	4	73	EF	RT	renvoi	Q2, application positive de dispositions extérieures à l’article. Le complément en précise le champ.
+68-143	cgi	73-A	8	0	73 A	EX	EF	definition	J. Continuité fiscale, l'opération ne vaut pas cessation d'activité.
+68-144	cgi	73-A	9	0	73 A	EX	EF	definition	J. Continuité fiscale, l'opération ne vaut pas cessation d'activité.
+68-149	cgi	73-B	1	0	73 B	DL	PR	faculte	D. Demande à présenter à l'administration ou au comptable public.
+68-157	cgi	73-D	3	0	73 D	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+68-178	cgi	74	4	3	74	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+68-185	cgi	743-bis	1	0	743 bis	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+68-202	cgi	75-0-A	3	390	75-0 A	CD	AS	calcul	F. Décompte, prorata ou valorisation pour apprécier une condition.
+68-204	cgi	75-0-A	7	0	75-0 A	EX	EF	definition	J. Continuité fiscale, l'opération ne vaut pas cessation d'activité.
+68-206	cgi	75-0-A	8	0	75-0 A	EX	EF	definition	J. Continuité fiscale, l'opération ne vaut pas cessation d'activité.
+68-222	cgi	75-0-C	11	3	75-0 C	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+69-5	cgi	754-A	0	0	754 A	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+69-6	cgi	754-A	1	0	754 A	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+69-28	cgi	761	1	0	761	DF	AS	definition	J et F. Le montant réputé ou l'ordre d'affectation entre dans le calcul.
+69-44	cgi	766	1	0	766	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+69-124	cgi	787-B	32	7	787 B	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+69-125	cgi	787-B	33	0	787 B	EX	EF	liste	A et C. Cas où la reprise de l'avantage est écartée.
+69-127	cgi	787-B	36	3	787 B	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+69-128	cgi	787-B	40	0	787 B	EX	EF	exoneration	D. Extension de la règle de maintien de l'avantage aux apports.
+69-130	cgi	787-B	41	644	787 B	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+69-131	cgi	787-B	42	0	787 B	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+69-132	cgi	787-B	44	0	787 B	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+69-136	cgi	787-C	4	0	787 C	EX	EF	exoneration	C et E. Maintien de l'avantage par exception à sa reprise.
+69-140	cgi	788-bis	0	0	788 bis	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+69-153	cgi	790-A-bis	7	4	790 A bis	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+69-216	cgi	793	50	0	793	CD	EF	definition	J. Présomption que le critère, le seuil ou l'engagement est satisfait.
+69-225	cgi	793-bis	4	0	793 bis	CD	EF	exoneration	E. La règle écartée est un avantage ou une dispense.
+69-230	cgi	795	1	0	795	EF	EX	liste	A/E. Le 1° énumère des dons et legs exonérés de droits de mutation à titre gratuit.
+69-233	cgi	795-0-A	1	4	795-0 A	CD	EF	exoneration	E. La règle écartée est un avantage ou une dispense.
+70-12	cgi	796-bis	3	5	796 bis	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+70-23	cgi	8-quinquies	1	0	8 quinquies	RV	RT	renvoi	Q2 et rappel v27, les statuts sont tenus de respecter une norme préexistante.
+70-37	cgi	80-nonies	1	0	80 nonies	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+70-84	cgi	81	21	0	81	AS	EX	liste	A/E. Le 8° affranchit une fraction des indemnités et certaines prestations. Le pourcentage borne l’exonération.
+70-86	cgi	81	50	0	81	TX	EX	liste	A/E. Le plafond accessoire ne change pas la fonction de l’élément sous « Sont affranchis de l’impôt ».
+70-87	cgi	81	51	0	81	TX	EX	liste	A/E. Le plafond accessoire ne change pas la fonction de l’élément sous « Sont affranchis de l’impôt ».
+70-90	cgi	81	57	0	81	EF	EX	liste	A/E. Le 18° ter complète la liste des sommes affranchies de l’impôt.
+70-91	cgi	81	58	0	81	TX	EX	liste	A/E. Le plafond accessoire ne change pas la fonction de l’élément sous « Sont affranchis de l’impôt ».
+70-94	cgi	81	64	0	81	TX	EX	liste	A/E. Le plafond accessoire ne change pas la fonction de l’élément sous « Sont affranchis de l’impôt ».
+70-162	cgi	849	0	258	849	OB	PR	obligation	R4 d, la prescription porte sur le mode de dépôt, le lieu ou le nombre d’exemplaires.
+71-18	cgi	93	11	7	93	EF	PR	faculte	D. Demande à présenter à l'administration ou au comptable public.
+71-21	cgi	93	13	7	93	EF	PR	faculte	D. Demande à présenter à l'administration ou au comptable public.
+71-46	cgi	93-A	5	4	93 A	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+71-51	cgi	93-B	3	0	93 B	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+71-57	cgi	93-quater	13	3	93 quater	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+71-59	cgi	93-quater	14	318	93 quater	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+71-79	cgi	964	4	0	964	DL	EF	delai	H. Champ temporel d'une règle, sans échéance d'un acte à accomplir.
+71-90	cgi	965	10	0	965	EX	PR	obligation	R3, la règle interdit un rehaussement à l’administration.
+71-91	cgi	965	11	0	965	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+71-106	cgi	973	8	0	973	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+71-107	cgi	973	9	0	973	CD	EF	condition	E. Inapplication d'une disposition, même si la circonstance comporte un seuil.
+71-125	cgi	975	12	0	975	EF	CD	liste	A/D. La participation au pacte est l’un des trois critères de dispense du seuil de détention.
+71-149	cgi	978	12	0	978	CD	SA	sanction	C. Inexécution sanctionnée par le retrait ou la reprise de l'avantage.
+71-183	cgi	990-F	1	240	990 F	OB	PR	obligation	R4 d, la phrase indique le lieu de dépôt de la déclaration.
+71-187	cgi	990-FA	1	0	990 FA	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+71-217	cgi	990-J	1	4	990 J	EF	EX	exoneration	E. Le prélèvement lui-même est écarté pour les trusts visés.
+71-218	cgi	990-J	5	0	990 J	EF	EX	liste	A/E. Le prélèvement lui-même n’est pas dû sur les actifs énumérés.
+71-219	cgi	990-J	7	0	990 J	EF	EX	liste	A/E. Le prélèvement lui-même n’est pas dû sur les actifs énumérés.
+72-60	an4	4-octies	2	87	4 octies	CD	AS	calcul	F. Périmètre du cumul, dénominateur, décompte ou pondération pour vérifier le seuil.
+72-81	an4	41-quater	3	0	41 quater	OB	RT	renvoi	B. Le devoir de conservation est déjà posé. Les modalités et les délais sont confiés à un autre texte.
+73-175	an4	50-octies	38	0	50 octies	CD	EF	exoneration	E. La règle écartée est un avantage ou une dispense.
+73-194	an4	50-septies	6	335	50 septies	EX	EF	exoneration	E. Dispense d'une condition, d'un engagement ou d'une justification.
+73-196	an4	50-sexies-B	1	4	50 sexies B	OB	RT	renvoi	Q2 et rappel v27, la phrase impose la seule conformité à une norme technique ou à des prescriptions externes.
+75-41	an4	93-H-quater-D	5	0	93 H quater D	OB	PR	obligation	R4 b ou d, demande d’attestation ou modalités de dépôt d’un état déjà prévu.
+B3-6	an4	56-AC	0	132	56 AC	DF	AS	definition	J et F. Définition d'une grandeur servant à l'évaluation ou au calcul.
+B3-27	cgi	1609-sexdecies-C	5	3	1609 sexdecies C	DF	EF	definition	J. Fiction d'acte accompli, de transmission ou de situation juridique.
+B3-63	cgi	1663	4	334	1663	DL	FG	imposition	I. Date d'exigibilité de l'impôt ou des droits.
+B3-93	an3	382-0-C	0	0	382-0 C	RV	PR	renvoi	R1 et R4 d, la principale fixe la forme ou les modalités d’une formalité déjà prévue. Le renvoi est subordonné.
+B3-130	cgi	302-bis-XA	2	0	302 bis XA	EF	FG	liste	A/I. Le 2° précise les denrées dont l’importation déclenche la perception de la redevance.
+B3-140	an4	50-duodecies	635	0	50 duodecies	CD	EX	liste	A/E. La ligne 90-28 désigne des compteurs dont l’importation est admise en franchise de TVA.
+B3-142	an2	371-L	4	0	371 L	CD	EF	liste	A/E. Le c) dispense de la condition d’adhésion lors d’un retrait ou non-renouvellement d’agrément.
+B3-146	cgi	151-nonies	0	0	151 nonies	AS	DF	definition	J. Qualification d'une personne, d'une activité ou d'un élément d'actif.
+B3-157	cgi	219	29	0	219	TX	AS	calcul	F. Quote-part de frais et charges intégrée au résultat.
+B3-191	cgi	168	7	0	168	TX	AS	liste	A/F. Le tableau évalue la base forfaitaire à cinq fois la valeur locative cadastrale, comme pour les résidences secondaires.
+B3-194	cgi	1727	2	3	1727	SA	EX	liste	A/E. Le 1 du II écarte l’intérêt de retard lorsque le contribuable indique expressément ses motifs.

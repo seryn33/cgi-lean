@@ -1,0 +1,9 @@
+Contrôle aveugle v24 : 60 règles du CGI et de l'annexe IV, ordre mélangé, sans aucun type.
+Lire GUIDE_v2_v3_v4_v5.txt (guide v2, précisions v3, v4, v4.1, v5, v5.1 et v5.2, rappels v17 à v23), puis typer chaque ligne de pages_p00.txt à pages_p02.txt (format « rang|article|citation »).
+Le texte entre crochets « [chapeau de liste : …] » et « [alinéa précédent : …] » est du contexte, seule la suite est à typer.
+Écrire etiquettes_lecteur.txt : 6 lignes, une par paquet de 10 rangs, avec ancrage : « 0 article@mots / article@mots / article@mots: XX XX … » (10 codes), « 10 …: … », … « 50 …: … ».
+Ancrage : les trois ancres désignent les rangs N, N+5 et N+9 du paquet ; « article » est recopié exactement de la 2e colonne de la page, « mots » sont les premiers mots (4 à 8) de la citation à typer de ce rang (après les crochets), recopiés exactement et sans deux-points ni séquence « / » isolée. Une ancre fausse fait rejeter la ligne entière (protection contre les décalages).
+Codes : TX taux, EX exonération, AS assiette, RD redevable, FG fait générateur, OB obligation, DL délai, PR procédure, SA sanction, DF définition,
+RV renvoi, RT renvoi à un autre texte, CD condition, EF effet, NR pas de règle.
+Ambiguïté réelle après application du guide : « XX~YY », XX étant le choix principal. Une seule étiquette principale par règle.
+Ne rien consulter d'autre que ce dossier (en particulier aucun fichier data/rules_reading_direct_*, work_l4v9/*_labels.txt, ni work_l4v12 à work_l4v24 hors work_l4v24/controle_aveugle/, ni work_l4v23/relecture/, ni la correspondance).

@@ -1,0 +1,97 @@
+{
+ "population": 18348,
+ "v7": {
+  "correct": 124,
+  "sample": 200,
+  "precision": 0.62,
+  "ic95_wilson": [
+   0.551,
+   0.684
+  ],
+  "non_stricte": {
+   "correct": 124,
+   "precision": 0.62
+  },
+  "par_source": {
+   "modele": {
+    "n": 167,
+    "correct": 93
+   },
+   "priorite_guide_v2": {
+    "n": 33,
+    "correct": 31
+   }
+  }
+ },
+ "v6_meme_echantillon": {
+  "correct": 115,
+  "sample": 200,
+  "precision": 0.575,
+  "ic95_wilson": [
+   0.506,
+   0.641
+  ],
+  "non_stricte": {
+   "correct": 115,
+   "precision": 0.575
+  }
+ },
+ "v5_meme_echantillon": {
+  "correct": 92,
+  "sample": 200,
+  "precision": 0.46,
+  "ic95_wilson": [
+   0.392,
+   0.529
+  ],
+  "non_stricte": {
+   "correct": 103,
+   "precision": 0.515
+  }
+ },
+ "lues_sans_regle": 0,
+ "confusions_v7": [
+  [
+   "effet",
+   "assiette",
+   8
+  ],
+  [
+   "condition",
+   "taux",
+   4
+  ],
+  [
+   "procedure",
+   "obligation",
+   4
+  ],
+  [
+   "condition",
+   "obligation",
+   3
+  ],
+  [
+   "condition",
+   "effet",
+   3
+  ],
+  [
+   "condition",
+   "delai",
+   3
+  ],
+  [
+   "obligation",
+   "condition",
+   2
+  ],
+  [
+   "taux",
+   "procedure",
+   2
+  ]
+ ],
+ "protocole": "tirage après gel du guide v2 et des priorités (commit 19a129d), lecture à l'aveugle, paquets de 10 contrôlés",
+ "note_gel": "résultat figé au commit 81ef125 (modèle v7 du commit c474944) : le modèle v8 a appris sur ces 200 lectures, il ne peut plus être mesuré sur cette graine"
+}

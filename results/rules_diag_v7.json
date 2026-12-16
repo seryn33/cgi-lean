@@ -1,0 +1,139 @@
+{
+ "echantillon": "graine 2027",
+ "n": 200,
+ "rupture_alignement": 159,
+ "accord_classifieur_ou_v5": {
+  "sans_decalage": 102,
+  "avec_decalage_apres_rupture": 122
+ },
+ "fenetres": {
+  "0-19": {
+   "sans_decalage": 17,
+   "decale_moins_1": 2
+  },
+  "20-39": {
+   "sans_decalage": 10,
+   "decale_moins_1": 1
+  },
+  "40-59": {
+   "sans_decalage": 7,
+   "decale_moins_1": 5
+  },
+  "60-79": {
+   "sans_decalage": 9,
+   "decale_moins_1": 1
+  },
+  "80-99": {
+   "sans_decalage": 12,
+   "decale_moins_1": 2
+  },
+  "100-119": {
+   "sans_decalage": 16,
+   "decale_moins_1": 4
+  },
+  "120-139": {
+   "sans_decalage": 17,
+   "decale_moins_1": 1
+  },
+  "140-159": {
+   "sans_decalage": 9,
+   "decale_moins_1": 4
+  },
+  "160-179": {
+   "sans_decalage": 4,
+   "decale_moins_1": 12
+  },
+  "180-199": {
+   "sans_decalage": 1,
+   "decale_moins_1": 13
+  }
+ },
+ "apres_rupture": {
+  "n": 41,
+  "classifieur_etiquette_meme_rang": 5,
+  "classifieur_etiquette_rang_precedent": 23
+ },
+ "avant_rupture": {
+  "n": 159,
+  "classifieur_correct": 92,
+  "v5_correct": 72
+ },
+ "confusions_avant_rupture": [
+  [
+   "assiette",
+   "effet",
+   4
+  ],
+  [
+   "effet",
+   "obligation",
+   3
+  ],
+  [
+   "assiette",
+   "condition",
+   3
+  ],
+  [
+   "effet",
+   "assiette",
+   3
+  ],
+  [
+   "definition",
+   "procedure",
+   3
+  ],
+  [
+   "effet",
+   "condition",
+   3
+  ],
+  [
+   "assiette",
+   "taux",
+   3
+  ],
+  [
+   "condition",
+   "taux",
+   3
+  ],
+  [
+   "effet",
+   "exoneration",
+   2
+  ],
+  [
+   "delai",
+   "obligation",
+   2
+  ],
+  [
+   "condition",
+   "definition",
+   2
+  ],
+  [
+   "assiette",
+   "exoneration",
+   2
+  ],
+  [
+   "condition",
+   "obligation",
+   2
+  ],
+  [
+   "assiette",
+   "obligation",
+   2
+  ],
+  [
+   "procedure",
+   "assiette",
+   2
+  ]
+ ],
+ "conclusion": "Une étiquette a été omise lors de la transcription vers le rang 159 : les étiquettes suivantes sont décalées d'un rang. La mesure 97/200 est invalide. Elle n'est pas corrigée après coup (l'échantillon a été vu) : une nouvelle mesure est faite sur une graine neuve, avec un contrôle d'alignement intégré (étiquettes par paquets de 10 avec rang de départ et clé de citation)."
+}

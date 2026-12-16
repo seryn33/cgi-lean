@@ -1,0 +1,493 @@
+{
+ "graine": 91117,
+ "lots": [
+  "08",
+  "09",
+  "10",
+  "11",
+  "15"
+ ],
+ "note": "aucun type ici ; ne pas transmettre au lecteur",
+ "regles": [
+  {
+   "rang": 0,
+   "code": "an2",
+   "stem": "74-0-G",
+   "article": "74-0 G",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 1,
+   "code": "an2",
+   "stem": "74-SC",
+   "article": "74 SC",
+   "unit": 3,
+   "start": 273
+  },
+  {
+   "rang": 2,
+   "code": "an2",
+   "stem": "42",
+   "article": "42",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 3,
+   "code": "an2",
+   "stem": "81",
+   "article": "81",
+   "unit": 1,
+   "start": 3
+  },
+  {
+   "rang": 4,
+   "code": "an3",
+   "stem": "111-quater-P",
+   "article": "111 quater P",
+   "unit": 28,
+   "start": 0
+  },
+  {
+   "rang": 5,
+   "code": "an3",
+   "stem": "211-A",
+   "article": "211 A",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 6,
+   "code": "an2",
+   "stem": "50-bis",
+   "article": "50 bis",
+   "unit": 1,
+   "start": 4
+  },
+  {
+   "rang": 7,
+   "code": "an3",
+   "stem": "2-octodecies-B",
+   "article": "2 octodecies B",
+   "unit": 6,
+   "start": 0
+  },
+  {
+   "rang": 8,
+   "code": "an2",
+   "stem": "396-septies",
+   "article": "396 septies",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 9,
+   "code": "an3",
+   "stem": "39-F",
+   "article": "39 F",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 10,
+   "code": "an3",
+   "stem": "39-C",
+   "article": "39 C",
+   "unit": 4,
+   "start": 0
+  },
+  {
+   "rang": 11,
+   "code": "an3",
+   "stem": "2-vicies",
+   "article": "2 vicies",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 12,
+   "code": "an3",
+   "stem": "265",
+   "article": "265",
+   "unit": 11,
+   "start": 3
+  },
+  {
+   "rang": 13,
+   "code": "an2",
+   "stem": "74-S-septies",
+   "article": "74 S septies",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 14,
+   "code": "an2",
+   "stem": "74-0-F",
+   "article": "74-0 F",
+   "unit": 5,
+   "start": 0
+  },
+  {
+   "rang": 15,
+   "code": "an3",
+   "stem": "2-terdecies-D",
+   "article": "2 terdecies D",
+   "unit": 52,
+   "start": 0
+  },
+  {
+   "rang": 16,
+   "code": "an3",
+   "stem": "383-0",
+   "article": "383-0",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 17,
+   "code": "an2",
+   "stem": "50-bis",
+   "article": "50 bis",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 18,
+   "code": "an2",
+   "stem": "396-C",
+   "article": "396 C",
+   "unit": 5,
+   "start": 0
+  },
+  {
+   "rang": 19,
+   "code": "an3",
+   "stem": "383-bis",
+   "article": "383 bis",
+   "unit": 0,
+   "start": 3
+  },
+  {
+   "rang": 20,
+   "code": "an3",
+   "stem": "2-terdecies-H",
+   "article": "2 terdecies H",
+   "unit": 2,
+   "start": 0
+  },
+  {
+   "rang": 21,
+   "code": "an3",
+   "stem": "40-A",
+   "article": "40 A",
+   "unit": 18,
+   "start": 0
+  },
+  {
+   "rang": 22,
+   "code": "an3",
+   "stem": "10-nonies",
+   "article": "10 nonies",
+   "unit": 0,
+   "start": 3
+  },
+  {
+   "rang": 23,
+   "code": "an3",
+   "stem": "2-terdecies-H",
+   "article": "2 terdecies H",
+   "unit": 14,
+   "start": 3
+  },
+  {
+   "rang": 24,
+   "code": "an3",
+   "stem": "2-undecies",
+   "article": "2 undecies",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 25,
+   "code": "an3",
+   "stem": "211-AC",
+   "article": "211 AC",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 26,
+   "code": "an3",
+   "stem": "38-sexdecies-O",
+   "article": "38 sexdecies O",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 27,
+   "code": "an3",
+   "stem": "111-quater-N",
+   "article": "111 quater N",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 28,
+   "code": "an3",
+   "stem": "2-duodecies",
+   "article": "2 duodecies",
+   "unit": 41,
+   "start": 0
+  },
+  {
+   "rang": 29,
+   "code": "an2",
+   "stem": "81",
+   "article": "81",
+   "unit": 0,
+   "start": 3
+  },
+  {
+   "rang": 30,
+   "code": "an2",
+   "stem": "38-bis",
+   "article": "38 bis",
+   "unit": 2,
+   "start": 4
+  },
+  {
+   "rang": 31,
+   "code": "an3",
+   "stem": "2-terdecies-D",
+   "article": "2 terdecies D",
+   "unit": 4,
+   "start": 44
+  },
+  {
+   "rang": 32,
+   "code": "an2",
+   "stem": "371-ter-H",
+   "article": "371 ter H",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 33,
+   "code": "an3",
+   "stem": "406-A27",
+   "article": "406 A 27",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 34,
+   "code": "an3",
+   "stem": "266-bis",
+   "article": "266 bis",
+   "unit": 4,
+   "start": 0
+  },
+  {
+   "rang": 35,
+   "code": "an2",
+   "stem": "371-ter-S",
+   "article": "371 ter S",
+   "unit": 5,
+   "start": 3
+  },
+  {
+   "rang": 36,
+   "code": "an2",
+   "stem": "50-ter",
+   "article": "50 ter",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 37,
+   "code": "an3",
+   "stem": "281-H",
+   "article": "281 H",
+   "unit": 5,
+   "start": 0
+  },
+  {
+   "rang": 38,
+   "code": "an3",
+   "stem": "111-M",
+   "article": "111 M",
+   "unit": 1,
+   "start": 98
+  },
+  {
+   "rang": 39,
+   "code": "an2",
+   "stem": "396-C",
+   "article": "396 C",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 40,
+   "code": "an2",
+   "stem": "384-A-bis",
+   "article": "384 A bis",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 41,
+   "code": "an2",
+   "stem": "95-U",
+   "article": "95 U",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 42,
+   "code": "an3",
+   "stem": "111-0-D",
+   "article": "111-0 D",
+   "unit": 1,
+   "start": 203
+  },
+  {
+   "rang": 43,
+   "code": "an3",
+   "stem": "405-D",
+   "article": "405 D",
+   "unit": 5,
+   "start": 0
+  },
+  {
+   "rang": 44,
+   "code": "an3",
+   "stem": "111-0-E",
+   "article": "111-0 E",
+   "unit": 8,
+   "start": 3
+  },
+  {
+   "rang": 45,
+   "code": "an3",
+   "stem": "280-A",
+   "article": "280 A",
+   "unit": 6,
+   "start": 0
+  },
+  {
+   "rang": 46,
+   "code": "an3",
+   "stem": "2-octodecies-A",
+   "article": "2 octodecies A",
+   "unit": 1,
+   "start": 4
+  },
+  {
+   "rang": 47,
+   "code": "an2",
+   "stem": "91-bis",
+   "article": "91 bis",
+   "unit": 13,
+   "start": 0
+  },
+  {
+   "rang": 48,
+   "code": "an2",
+   "stem": "50-undecies",
+   "article": "50 undecies",
+   "unit": 1,
+   "start": 3
+  },
+  {
+   "rang": 49,
+   "code": "an3",
+   "stem": "10-septies",
+   "article": "10 septies",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 50,
+   "code": "an3",
+   "stem": "10-GA",
+   "article": "10 GA",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 51,
+   "code": "an3",
+   "stem": "10-GA-ter",
+   "article": "10 GA ter",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 52,
+   "code": "an3",
+   "stem": "281-E",
+   "article": "281 E",
+   "unit": 0,
+   "start": 5
+  },
+  {
+   "rang": 53,
+   "code": "an3",
+   "stem": "2-terdecies-F",
+   "article": "2 terdecies F",
+   "unit": 31,
+   "start": 4
+  },
+  {
+   "rang": 54,
+   "code": "an3",
+   "stem": "40-A",
+   "article": "40 A",
+   "unit": 16,
+   "start": 0
+  },
+  {
+   "rang": 55,
+   "code": "an3",
+   "stem": "2-C",
+   "article": "2 C",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 56,
+   "code": "an3",
+   "stem": "111-0-D",
+   "article": "111-0 D",
+   "unit": 6,
+   "start": 0
+  },
+  {
+   "rang": 57,
+   "code": "an2",
+   "stem": "384-A-ter",
+   "article": "384 A ter",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 58,
+   "code": "an2",
+   "stem": "373",
+   "article": "373",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 59,
+   "code": "an3",
+   "stem": "2-terdecies-D",
+   "article": "2 terdecies D",
+   "unit": 0,
+   "start": 5
+  }
+ ]
+}

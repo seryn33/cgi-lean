@@ -1,0 +1,11 @@
+Contrôle aveugle v29 du CGI et des annexes I à IV
+Lire GUIDE_v6.txt en entier puis les trois pages dans l'ordre des rangs.
+Chaque ligne suit le format « rang|article|contexte ⟦citation⟧ texte à typer ».
+Seule la citation après ⟦citation⟧ reçoit une étiquette.
+Les crochets donnent du contexte extrait du même article. Dans ce contexte,
+le signe « │ » sépare les colonnes d'un tableau.
+Les indices signés indiquent la distance en alinéas. Les mentions « avant »
+et « après » appartiennent au même alinéa que la citation.
+Vérifier si un chapeau régit vraiment la citation ou si celle-ci formule
+une règle autonome. La proximité et la numérotation seules ne suffisent pas.
+Ne consulter que les fichiers de ce dossier. Suivre FORMAT_REPONSE.txt.

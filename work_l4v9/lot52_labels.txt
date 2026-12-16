@@ -1,0 +1,25 @@
+# Lot 52, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 223 VM ter@Lorsqu'une entité constitutive est située dans / 223 VN bis@I.-Lorsqu'une entité mère ultime n'a pas / 223 VO@b) Pris en compte dans le: EF CD DF DL CD AS AS AS DF DF
+10 223 VO@c) Ou imputables aux fluctuations du / 223 VO decies@L'éventuel montant résiduel de plus-value nette / 223 VO duodecies@1° Dans le cadre d'une procédure: DF DF DF DF AS AS AS AS EF CD
+20 223 VO duodecies@2° En application d'un accord conclu / 223 VO nonies@La valeur d'un actif ou d'un / 223 VO octies@Sur option exercée par l'entité constitutive: CD CD DL DL AS AS EF DL AS AS
+30 223 VO octies@Lorsque l'option de souscription ou d'achat / 223 VO quater@Les crédits d'impôt non qualifiés ne / 223 VO quaterdecies@En cas de renonciation, une nouvelle: AS AS DL DL AS AS AS CD DL DL
+40 223 VO quindecies@La renonciation ne peut porter sur / 223 VO septies@Le montant comptabilisé en diminution des / 223 VO undecies@Sur option exercée par l'entité constitutive: CD AS CD CD CD AS AS DF DL AS
+50 223 VP@le résultat net d'une entité constitutive / 223 VP quinquies@Pour la détermination du résultat qualifié / 223 VQ bis@Lorsqu'une entité constitutive est un établissement: DF DF DF DF DF AS AS AS AS AS
+60 223 VQ quater@Sous réserve de l'article 223 VQ / 223 VR@Le premier alinéa ne s'applique pas / 223 VR sexies@Les articles 223 VR ter à: AS CD AS AS AS EF AS AS AS EF
+70 223 VR ter@Lorsqu'une entité constitutive qui est une / 223 VT bis@L'entité constitutive qui ne retient pas / 223 VT quater@Par dérogation, sur option formulée par: AS DF AS AS DF EF DL AS AS AS
+80 223 VT quater@Au titre des exercices ultérieurs à / 223 VU@une catégorie de passifs d'impôts différés / 223 VU octies@3° La législation de l'Etat ou: AS AS AS AS DF DF AS AS CD CD
+90 223 VU octies@Le montant de la charge d'impôt / 223 VU septies@- Par dérogation au second alinéa / 223 VU sexies@L'exercice de l'option prévue au présent: AS AS AS AS EX EX EF AS AS CD
+100 223 VU sexies@Le solde injustifié d'une catégorie de / 223 VV@Sur option formulée par l'entité constitutive / 223 VV bis@1° Le résultat du produit du: AS AS AS AS AS AS EF AS AS AS
+110 223 VV quinquies@Lorsque l'entité mère ultime est une / 223 VW nonies@Cette option est valable pour une / 223 VW sexies@Le présent article ne s'applique pas: AS EF AS AS TX DL AS DF TX EF
+120 223 VX@-Sur option de l'entité constitutive déclarante, / 223 VX ter@Lorsqu'une charge d'impôt différé a été / 223 VY bis@Le montant corrigé des impôts couverts: AS CD EF AS AS AS AS AS AS AS
+130 223 VY quater@Lorsque, au titre d'un exercice, il / 223 VZ@Ne sont pas considérés comme des / 223 VZ bis@I. - Sur option de l'entité: AS AS AS AS DF DF DF DF CD EX
+140 223 VZ bis@1° La somme des chiffres d'affaires / 223 VZ bis@un dispositif en application duquel une / 223 VZ bis@Toutefois, lorsqu'un dispositif engendrant une double: CD CD AS TX OB DF DF DF DF AS
+150 223 VZ bis@Les corrections prévues au présent B / 223 VZ quater@L'article 223 VZ bis s'applique aux / 223 VZ septies@2° Aux groupes à entités mères: EF AS AS EF CD RT AS AS EF EF
+160 223 VZ sexies@L'article 223 VZ bis s'applique aux / 223 W@Les droits mentionnés aux c et / 223 WA bis@La part de la déduction afférente: RT RT RT AS CD EF AS EF EF AS
+170 223 WA bis@Toutefois cette réduction proportionnelle peut ne / 223 WA quater@Lorsque le résultat qualifié d'un établissement / 223 WA ter@La part de la déduction afférente: AS AS AS AS AS AS AS AS AS AS
+180 223 WA ter@Toutefois, cette part peut inclure l'excédent / 223 WB quater@Lorsque l'impôt complémentaire d'un groupe d'entreprises / 223 WC quater@Lorsqu'un impôt complémentaire additionnel est affecté: AS AS FG AS TX AS AS FG AS DF
+190 223 WC ter@L'affectation est effectuée au prorata, pour / 223 WD bis@L'option est formulée sur la déclaration / 223 WE bis@Pour la détermination du taux effectif: AS AS EX CD CD DL EF AS DF AS
+200 223 WE bis@Le groupe d'entreprises multinationales ou le / 223 WF@Il est déterminé conformément aux sections / 223 WF@Le taux effectif d'imposition individuel d'une: AS AS AS EX AS RT RT RT RD AS
+210 223 WF@A défaut de désignation d'une entité / 223 WF bis@- Par dérogation aux II et / 223 WH@Au titre d'un exercice, l'impôt complémentaire: RD RD RD RT RD AS RD EF EF AS
+220 223 WH bis@I.-Le montant de l'imposition minimale dont / 223 WH ter@1° L'entité mère établit des états / 223 WJ@1° Située dans un Etat ou: AS EX CD CD AS CD CD AS RD RD
+230 223 WK@1° Nul lorsque toutes les participations / 223 WK bis@1° Dans le cas d'un établissement / 223 WK ter@Dans cette hypothèse, le montant d'impôt: EX AS AS AS AS AS AS AS AS AS

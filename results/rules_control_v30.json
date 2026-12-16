@@ -1,0 +1,171 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 51,
+  "n": 60,
+  "taux": 0.85,
+  "ic95": [
+   0.739,
+   0.919
+  ]
+ },
+ "accord_compatible": {
+  "k": 53,
+  "n": 60,
+  "taux": 0.883,
+  "ic95": [
+   0.778,
+   0.942
+  ]
+ },
+ "methode_ic95": "Wilson",
+ "non_ambigus": {
+  "n": 56,
+  "k": 50
+ },
+ "ambigus": {
+  "n": 4,
+  "compatible": 3,
+  "strict": 1
+ },
+ "desaccords": [
+  {
+   "rang": 1,
+   "article": "41 I bis",
+   "groupe": "annexes",
+   "premiere": "condition",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true,
+   "compatible": false
+  },
+  {
+   "rang": 7,
+   "article": "1018 A",
+   "groupe": "CGI",
+   "premiere": "procedure",
+   "seconde": "renvoi_texte",
+   "alternative": "procedure",
+   "ambigu": true,
+   "compatible": true
+  },
+  {
+   "rang": 23,
+   "article": "1050",
+   "groupe": "CGI",
+   "premiere": "condition",
+   "seconde": "taux",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 35,
+   "article": "64 bis",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "delai",
+   "alternative": "effet",
+   "ambigu": true,
+   "compatible": true
+  },
+  {
+   "rang": 36,
+   "article": "244 quater Y",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "exoneration",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 37,
+   "article": "333 H",
+   "groupe": "annexes",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 43,
+   "article": "204 M",
+   "groupe": "CGI",
+   "premiere": "taux",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 45,
+   "article": "223 A",
+   "groupe": "CGI",
+   "premiere": "condition",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 49,
+   "article": "1599 quater E",
+   "groupe": "CGI",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  }
+ ],
+ "par_groupe": {
+  "CGI": {
+   "n": 45,
+   "k": 38,
+   "compatible": 40,
+   "accord_global": {
+    "k": 38,
+    "n": 45,
+    "taux": 0.844,
+    "ic95": [
+     0.712,
+     0.923
+    ]
+   },
+   "accord_compatible": {
+    "k": 40,
+    "n": 45,
+    "taux": 0.889,
+    "ic95": [
+     0.765,
+     0.952
+    ]
+   }
+  },
+  "annexes": {
+   "n": 15,
+   "k": 13,
+   "compatible": 13,
+   "accord_global": {
+    "k": 13,
+    "n": 15,
+    "taux": 0.867,
+    "ic95": [
+     0.621,
+     0.963
+    ]
+   },
+   "accord_compatible": {
+    "k": 13,
+    "n": 15,
+    "taux": 0.867,
+    "ic95": [
+     0.621,
+     0.963
+    ]
+   }
+  }
+ }
+}

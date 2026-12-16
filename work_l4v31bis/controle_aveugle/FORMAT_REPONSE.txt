@@ -1,0 +1,14 @@
+Déposer v31-reponses.txt en UTF-8, sans titre ni explications.
+Écrire six lignes de dix codes chacune, dans l'ordre des paquets
+0, 10, 20, 30, 40 et 50, selon ce schéma
+
+N article@mots / article@mots / article@mots: XX XX XX XX XX XX XX XX XX XX
+
+Les trois ancres correspondent aux rangs N, N+5 et N+9.
+Recopier exactement la deuxième colonne pour « article » puis, après @,
+les 4 à 8 mots initiaux de la citation après ⟦citation⟧, ponctuation et
+numérotation comprises. Compter les éléments séparés par des espaces.
+Si la citation est plus courte, la recopier en entier.
+Une ancre erronée entraîne le rejet de la réponse.
+Remplacer chaque XX par un code du guide, dans l'ordre des rangs.
+En cas d'ambiguïté réelle, écrire XX~YY avec le choix principal à gauche.

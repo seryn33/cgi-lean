@@ -1,0 +1,25 @@
+# Lot 30 (CGI), lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17, v18 et v19, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue (lecture v20, 08/12/2026 soir)
+0 1478@Lorsque l'organisme se livrait / 148@Les dispositions qui précèdent / 1496@La valeur locative des locaux affectés: EF RD EX CD EF EF AS AS EF AS
+10 1496@La valeur locative des locaux de référence / 1496@Soit le loyer réel / 1496@Toutefois, si ce loyer: AS AS AS AS AS AS AS RV EF AS
+20 1496@Lorsqu'un local cesse / 1498@La valeur locative de chaque propriété bâtie ou fraction de propriété bâtie mentionnée au I / 1498@Les tarifs par mètre carré: AS EF AS AS RV AS AS AS AS AS
+30 1498@La surface pondérée d'un local / 1498 bis@La liste des informations / 1499@b) 33,33 %: AS AS EX AS OB RV AS AS AS AS
+40 1499@ces catégories d'établissements / 1499-00 A@Les dispositions du présent article sont applicables / 15@Cette exonération s'applique également: RV AS EF EF AS/RT EF OB AS EX EF
+50 150-0 A@Sous réserve des dispositions propres / 150-0 A@a) Au gain net réalisé depuis / 150-0 A@Le présent 2 n'est pas applicable: EF FG FG AS EF EF AS EX EF EF
+60 150-0 A@Au gain net réalisé depuis l'ouverture / 150-0 A@-au moins 1 % / 150-0 A@Aux gains nets réalisés et aux distributions: EF EF EF EF CD CD CD RV EF EF
+70 150-0 A@1° Le bénéficiaire établit / 150-0 A@Cette disposition n'est pas applicable si, à la date de la cession ou du rachat / 150-0 A@A la cession des titres acquis: CD CD EF EF EX EF EF EF EF EX
+80 150-0 A@Le gain net réalisé à l'occasion / 150-0 B@Ces dispositions sont également applicables / 150-0 B quater@Le bénéfice du report: AS EF EX EF EF CD CD CD CD CD
+90 150-0 B quater@B. – Le contribuable verse / 150-0 B quater@V. – La plus-value est définitivement exonérée / 150-0 B quinquies@Toutefois, pour la détermination: CD AS CD SA EF EX EF AS AS AS
+100 150-0 B quinquies@Toutefois, par dérogation / 150-0 B quinquies@En cas de retrait de titres / 150-0 B quinquies@Le gain de clôture: AS AS EF EX AS AS AS EX AS AS
+110 150-0 B quinquies@Dans ce cas / 150-0 B ter@Ces dispositions sont également applicables / 150-0 B ter@Par chaque engagement: RT AS EF AS EF CD EF CD CD CD
+120 150-0 B ter@Dans ce même délai de cinq ans / 150-0 B ter@Lorsque le produit de la cession est réinvesti / 150-0 B ter@A défaut, le report d'imposition prend fin au titre de l'année au cours de laquelle le nouveau délai: CD CD DF CD SA CD AS SA DL SA
+130 150-0 B ter@De même, en cas de réinvestissement / 150-0 B ter@Ce délai est porté à onze ans / 150-0 B ter@Le 1° du présent II ne s'applique pas: SA DL EF SA AS DL AS SA AS EF
+140 150-0 B ter@Le report d'imposition est subordonné / 150-0 B ter@Le contribuable est présumé / 150-0 B ter@Lorsque les titres apportés: CD AS DF DF DF DF DF EF OB EF
+150 150-0 B ter@Il est également mis fin / 150-0 C@b) Le produit de la cession / 150-0 C@e) Le capital: EF EF CD CD CD CD CD CD CD CD
+160 150-0 C@Pour la détermination de ce pourcentage / 150-0 C@Lorsque les titres reçus dans les cas / 150-0 D@A.-L'abattement mentionné au 1 est égal: AS EF CD CD EF EF AS AS EF AS
+170 150-0 D@a) 50 % du montant / 150-0 D@Ce quota doit être respecté au plus tard lors de la clôture de l'exercice suivant celui de la constitution du fonds / 150-0 D@A.-Le taux de l'abattement: AS AS CD EF CD CD EF EF CD AS
+180 150-0 D@1° 50 % de leur montant / 150-0 D@2° Aux distributions mentionnées / 150-0 D@4° En cas de cession à titre onéreux: AS AS CD CD CD EF AS AS AS AS
+190 150-0 D@a) Lorsque les actions, parts, droits ou titres ont été acquis / 150-0 D@– lorsque les actions, parts, droits ou titres n'ont pas / 150-0 D@Pour les distributions mentionnées: AS AS AS AS AS AS AS AS AS AS
+200 150-0 D@Pour l'application du dernier alinéa / 150-0 D@Pour ces droits / 150-0 D@Le gain net réalisé depuis l'ouverture: AS AS AS AS AS AS AS AS AS AS
+210 150-0 D@Le prix d'acquisition des titres acquis en vertu / 150-0 D@Pour le calcul des gains nets / 150-0 D@Les pertes constatées: AS AS AS AS AS AS AS AS AS AS
+220 150-0 D@Par exception aux dispositions / 150-0 D@Par voie de réclamation / 150-0 D ter@Le bénéfice de l'abattement fixe: AS SA EF SA AS PR AS AS AS CD
+230 150-0 D ter@1° La cession porte / 150-0 D ter@c) Elle est soumise / 150-0 D ter@L'abattement fixe mentionné au 1 du I du présent article est porté: CD CD CD CD CD CD CD CD CD AS

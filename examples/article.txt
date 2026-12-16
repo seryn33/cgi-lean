@@ -1,0 +1,4 @@
+HIE-01-0002 Au 13/12/2026, le renvoi de l’article 286 I de l’annexe II du CGI vers l’article 302 D du CGI n’a pas de cible en vigueur dans le corpus.
+HIE-01-0003 Au 13/12/2026, le renvoi de l’article 286 I de l’annexe II du CGI vers l’article 407 du CGI n’a pas de cible en vigueur dans le corpus.
+HIE-01-0004 Au 13/12/2026, le renvoi de l’article 286 I de l’annexe II du CGI vers l’article 302 M ter du CGI n’a pas de cible en vigueur dans le corpus.
+REF-01-0128 Au 13/12/2026, le renvoi de l’article 286 I de l’annexe II du CGI vers l’article 614 du CGI n’a pas de cible en vigueur dans le corpus.

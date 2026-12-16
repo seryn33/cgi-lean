@@ -1,0 +1,74 @@
+{
+ "controle": "v18",
+ "graine": 272828,
+ "lots": [
+  "27",
+  "28"
+ ],
+ "code": "CGI (taxes foncières, taxes sur les logements vacants et résidences secondaires, régime mère-fille, CFE)",
+ "accord_strict": "56/60 = 93,3 % (IC 95 % 84,1 à 97,4 %)",
+ "avec_alternative": "58/60",
+ "decalage_pm1": [
+  12,
+  11
+ ],
+ "desaccords": [
+  {
+   "rang": 8,
+   "article": "1418",
+   "premiere": "effet",
+   "lecteur": "exoneration",
+   "texte": "Sont dispensés de cette déclaration les propriétaires ... pour lesquels aucun changement ... n'est intervenu",
+   "verdict": "lecteur",
+   "motif": "rappel v19 : une dispense relève de EX (Q4) ; rappel déjà écrit avant la lecture du lot28 mais non appliqué",
+   "correction": "EF vers EX"
+  },
+  {
+   "rang": 10,
+   "article": "1398",
+   "premiere": "effet",
+   "lecteur": "exoneration (alternative effet)",
+   "texte": "les agriculteurs sinistrés non assurés ... bénéficient des dégrèvements prévus au présent article",
+   "verdict": "lecteur",
+   "motif": "ordre de décision v2 : exonération avant effet ; la phrase étend un allègement à une catégorie de contribuables",
+   "correction": "EF vers EX"
+  },
+  {
+   "rang": 25,
+   "article": "1406 bis",
+   "premiere": "assiette",
+   "lecteur": "condition (alternative effet)",
+   "texte": "2° Deux années lorsque le logement est situé dans une commune ne remplissant pas la condition prévue au 1°",
+   "verdict": "lecteur",
+   "motif": "guide v2 condition / taux : un nombre qui dit QUOI est imposé (durée de vacance) est une condition, pas un élément de calcul",
+   "correction": "AS vers CD, et 1° de la même liste (rang 130 du lot28) par famille"
+  },
+  {
+   "rang": 36,
+   "article": "1451",
+   "premiere": "effet",
+   "lecteur": "sanction (alternative effet)",
+   "texte": "... constate un franchissement de seuil d'effectif ... cette circonstance lui fait perdre le bénéfice de cette exonération",
+   "verdict": "ambigu",
+   "motif": "perte du bénéfice par franchissement de seuil, sans manquement : sortie du champ (EF) plutôt que déchéance (SA) ; le lecteur donne EF en alternative ; même lecture gardée au lot29 (1464 E)",
+   "correction": "aucune"
+  }
+ ],
+ "bilan": {
+  "lecteur_juste": 3,
+  "premiere_lecture_juste": 0,
+  "ambigu": 1
+ },
+ "familles": {
+  "dispense": "1 (rang 8)",
+  "extension_d_allegement": "1 (rang 10)",
+  "nombre_de_champ_condition_contre_assiette": "1 (rang 25)",
+  "perte_de_benefice_effet_contre_sanction": "1 (rang 36, ambigu)"
+ },
+ "decision": "aucune règle nouvelle ni rappel nouveau : les trois cas relèvent de règles écrites (rappel v19 dispense, ordre v2, guide v2 condition / taux). 4 corrections tracées (3 du contrôle, 1 de la même liste). Les 7 « est dispensé » typés EF dans les annexes lues avant v19 ne sont pas corrigés sans contrôle (pas de sur-ajustement), signalés ici.",
+ "reserve": "60 règles, lots 27-28 surtout taxe foncière et CFE : la mesure ne vaut pas pour les articles d'impôt sur le revenu ou d'enregistrement ; le prochain contrôle est tiré hors taxe foncière.",
+ "comparaison": {
+  "v17": 0.733,
+  "v18": 0.933
+ }
+}

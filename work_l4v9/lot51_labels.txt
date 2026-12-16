@@ -1,0 +1,25 @@
+# Lot 51, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 223 A bis@– Les règles prévues aux articles / 223 B@Lorsque les titres mentionnés à la / 223 B@Celui-ci est également minoré du montant: RT AS AS AS AS AS AS AS AS AS
+10 223 B@L'avantage consenti entre des sociétés du / 223 B@c. Si les titres cédés à / 223 B bis@– Le résultat mentionné au 2°: AS AS AS EF EF EF TX TX AS AS
+20 223 B bis@4° La somme algébrique des gains / 223 B bis@Les charges financières nettes afférentes aux / 223 B bis@V. – Les charges financières nettes: AS AS AS AS EF TX TX TX AS CD
+30 223 B bis@Le 3 du III de l'article / 223 B bis@Par exception au I, lorsque le / 223 B bis@Lorsque le groupe remplit les conditions: CD AS AS DF AS TX TX AS AS EF
+40 223 B bis@Pour l'application du 1 du présent / 223 B bis@– Un décret fixe les obligations / 223 C@Le déficit ainsi imputé ne peut: DF AS AS AS AS RV RT TX AS AS
+50 223 D@Les dispositions de l'article 39 quindecies / 223 D@Lorsque, en application du deuxième alinéa / 223 E@Le présent alinéa ne s'applique pas: RT CD AS AS AS AS AS AS AS EF
+60 223 F@La fraction de la plus-value ou / 223 F@Les dispositions de cet article ne / 223 G@Par exception aux dispositions de l'article: AS EF EF AS AS EF AS AS EF AS
+70 223 H@La société mère du groupe soumet / 223 H@Par dérogation, ce rapport peut être / 223 I@b) La quote-part de déficits qui: TX AS AS AS AS AS AS AS AS AS
+80 223 I@c) Les charges financières nettes non / 223 I@Pour l'application de la limite prévue / 223 I@c) Les déficits, les charges financières: AS AS AS AS AS AS AS AS CD CD
+90 223 I@L'agrément n'est pas requis lorsque les / 223 L@c) Lorsqu'une société soumise à l'impôt / 223 L@Les quatre premiers alinéas du présent: EF CD RT AS AS EF EF EF OB EF
+100 223 L@1° Lorsqu'une société soumise à l'impôt / 223 L@Cette option est accompagnée du document / 223 L@Si le pourcentage de détention de: EF EF CD RD DL OB EF OB EF EF
+110 223 L@2° Lorsque le capital d'une entité / 223 L@Elle est subordonnée à l'exercice, par / 223 L@Cette option est accompagnée du document: EF EF EF EF OB CD OB EF EF OB
+120 223 L@La durée du premier exercice des / 223 L@Le groupe de la société mère / 223 L@La durée du premier exercice des: EF EF DL OB EF EF EF DL OB EF
+130 223 L@L'option mentionnée au deuxième alinéa du / 223 N@Dans ce cas, la cotisation totale / 223 O@les dispositions de l'article 199 ter: OB EF EF OB AS AS OB AS RT RT
+140 223 O@les dispositions de l'article 220 F / 223 O@les dispositions de l'article 220 M / 223 O@Des crédits d'impôt dégagés par chaque: RT RT RT RT RT RT RT RT RT RT
+150 223 O@l'article 220 T s'applique à la / 223 O@l'article 220 Z quater s'applique à / 223 R@Les deuxième et troisième alinéas de: RT RT RT RT RT RT RT RT AS EF
+160 223 R@Il en est de même en / 223 S@Lorsqu'une personne morale, autre que la / 223 S@Les dispositions prévues à la présente: EF AS EF EF EF EF AS EF AS EF
+170 223 T@Lorsque les titres d'une société membre / 223 VK@Lorsqu'un avantage en impôt répond à / 223 VK@Pour l'application du présent 3° bis,: CD AS DF DF DF DF DF CD CD DF
+180 223 VK@un avantage en impôt pouvant être / 223 VK@b) Une entité détenue à 95 / 223 VK@Une telle entité n'est toutefois pas: DF DF DF DF CD DF DF DF DF DF
+190 223 VK@Aux fins de la présente définition, / 223 VK@b) La législation de l'Etat ou / 223 VK@Aux fins de la présente définition,: DF DF DF DF EF CD DF DF DF DF
+200 223 VK@a) Une installation d'affaires ou un / 223 VK@a) Les états financiers établis par / 223 VK@f) L'entité, le dispositif ou leur: DF DF DF DF DF DF DF DF CD CD
+210 223 VK@b) Ou une entité qui dispose / 223 VK@Un siège est réputé détenir les / 223 VK@un régime fiscal des sociétés étrangères: DF DF DF DF CD DF DF DF DF DF
+220 223 VK@45° Taux minimum d'imposition / 223 VL bis@2° Une entité détenue à 95 / 223 VL ter@En cas de renonciation, une nouvelle: DF TX DF RD CD EX EX EF DL DL
+230 223 VM@I.-Pour l'application du présent chapitre, une / 223 VM bis@3° Du c dudit 20°, est / 223 VM quinquies@Lorsque, à la suite de l'application: EF EF DF EF EF EF DF EF DF DF

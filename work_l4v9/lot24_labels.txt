@@ -1,0 +1,25 @@
+# Lot 24, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2 et rappels v17, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue
+0 18 bis@Lorsque l'indice / 18 bis@Pour l'application des a et b / 18 bis@Pompes à chaleur géothermiques eau: AS AS CD CD CD AS CD CD CD AS
+10 18 bis@Pompes à chaleur géothermiques sol / 18 bis@L'échangeur présente / 18 bis@Les modalités d'abandon: AS AS DF EF DF CD CD EF CD CD
+20 18 bis@Les modalités de réalisation / 18 bis@b) L'audit énergétique précise / 18 bis@b) L'auditeur réalise: PR OB OB OB OB OB OB OB OB PR
+30 18 bis@e) L'audit énergétique comprend la modélisation / 18 ter@Pour l'application du a / 188-0 I@I. – Le prélèvement: OB OB OB AS AS CD CD DF PR PR
+40 188-0 I@1° A la recette / 188 D@(1) Ces dispositions / 188 I@Le prélèvement opéré: PR PR RV PR DL EF OB OB PR PR
+50 188 I@Ces dispositions ne sont pas / 188 L@Le prélèvement prévu / 190@En complément: EF PR PR PR PR PR EF PR OB EF
+60 191@A compter de la réception / 196 A@A l'appui / 198 septies@Les receveurs: OB OB PR OB OB OB EF PR PR PR
+70 199@Sous réserve / 204@En échange du chèque / 212@3° A statuer: EF PR PR EF OB PR PR RV PR PR
+80 212@Les agents exerçant / 213@d) Dans la limite de 20 000 / 215@4° Aux agents de catégorie C: PR PR PR PR PR PR PR PR PR PR
+90 215@Les directeurs régionaux / 216@En matière gracieuse / 217@c) Sur une demande: PR PR PR PR PR PR PR PR PR PR
+100 217@Un agent délégataire relevant de la direction générale des douanes / 218@c) Aux contrôleurs / 219@dans la limite de 5 000: PR PR PR PR PR PR PR PR PR PR
+110 219@Par dérogation aux dispositions de l'article 213, le directeur mentionné / 23 D@Les sociétés qui / 23 G@Les déclarations prévues: PR PR PR PR OB OB OB OB EX PR
+120 23 H@L'état que / 23 L@Sont dispensés / 23 L bis@Les coefficients de réévaluation applicables: OB OB PR EF EF EX EX EF TX TX
+130 23 L decies@Les coordonnées bancaires / 23 L octies@g) Lorsque le montant / 23 L quinquies@Sont prises en compte: PR EF OB EF OB OB OB OB DF AS
+140 23 L septies@Les éléments d'identification / 23 L undecies@Le total annuel / 23 M quinquies@Les opérations: OB OB OB PR CD CD CD DF DF DF
+150 23 M sexies@Les activités / 23 P@Achats fermes / 23 ter@Le lieu d'imposition: CD DF DF CD DF DF AS AS EF PR
+160 23 ter@Si l'application / 29 A@La liste des biens / 29 A@Graisses et huiles: PR EX EX PR DF DF DF DF DF DF
+170 29 B@Il est statué / 29 C@Pour les régimes suspensifs / 29 E@Les registres visés: PR PR PR OB OB OB OB OB OB OB
+180 29 E@Ils doivent être / 29 F@Si l'administration / 30-0 B@lorsqu'ils ont une vitesse: OB OB RT OB OB PR OB TX TX CD
+190 30-0 C@Les ascenseurs / 30-0 D@a) Des parois opaques / 30-0 D@e) Par l'installation de protections: TX CD CD CD TX TX TX TX TX TX
+200 30-0 D@2° Les équipements / 30-0 D@7° Les brasseurs / 30-0 D bis@L'isolation thermique des parois opaques: TX TX TX TX TX TX TX DF CD CD
+210 30-0 D bis@La résistance thermique (R) / 30-0 D bis@3° Doubles-fenêtres / 30-0 D bis@a) La surface ajourée: AS EF CD CD CD CD AS CD AS CD
+220 30-0 D nonies@Les prestations d'entretien / 30-0 D octies@Les brasseurs / 30-0 D quater@Est réputée satisfaire cette exigence de rapport: CD CD CD CD CD DF CD CD CD EF
+230 30-0 D quater@Est réputée satisfaire cette exigence de puissance / 30-0 D septies@Les appareils permettant / 30-0 D ter@Les équipements de chauffage: EF CD EF CD CD DF DF DF DF DF

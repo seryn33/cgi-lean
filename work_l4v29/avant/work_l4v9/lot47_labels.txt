@@ -1,0 +1,25 @@
+# Lot 47, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 200 undecies@Pour ce calcul, le coût d'une / 201@Les contribuables doivent, dans un délai / 201@Pour la détermination du bénéfice réel,: TX TX TX AS TX DL DL DL DL RT
+10 201@Si les contribuables imposés d'après leur / 202@Il est calculé au dernier taux / 202@lorsqu'il s'agit de la cessation de: PR DL EF DL AS TX DL DL DL DL
+20 202@Les contribuables sont tenus de faire / 202 quater@I. – Par dérogation aux dispositions / 202 ter@I. L'impôt sur le revenu est: DL PR EF DL EF AS EF AS CD RT
+30 202 ter@Toutefois, en l'absence de création d'une / 204@Toutefois, les revenus dont la disposition / 204 B@Sous réserve des dérogations prévues à: EX OB DL RV AS AS PR PR EF EF
+40 204 C@1° Les pensions alimentaires, les revenus / 204 E@Le prélèvement peut être modifié sur / 204 G@Elle est déterminée pour chaque catégorie: EF EF EF EX TX PR TX AS AS AS
+50 204 G@Lorsque les bénéfices industriels et commerciaux / 204 G@6° Pour la détermination des bénéfices / 204 H@Pour le calcul du premier terme: AS AS AS AS AS AS AS AS AS TX
+60 204 H@L'impôt sur le revenu et les / 204 H@– Par dérogation au I, le / 204 H@Pour les salaires versés au titre: TX TX TX PR PR TX CD TX TX TX
+70 204 H@Par dérogation au I du présent / 204 H@Ce complément est calculé et versé / 204 I@1° Dans les cas mentionnés au: TX TX DL DL OB DL PR PR TX TX
+80 204 I@2° Dans le cas mentionné au / 204 J@Toutefois, quand un changement de situation / 204 J@Dans le cas prévu au 4°: TX DL TX DL DL CD DL OB AS AS
+90 204 J@1° Lorsque le prélèvement dont le / 204 J@1° Le taux modulé calculé dans / 204 L@Lorsque l'un des membres du foyer: TX TX TX TX TX DL AS PR AS PR
+100 204 L@Cette demande est prise en compte / 204 M@Toutefois, les revenus pris en compte / 204 M@Le taux de prélèvement qui en: DL AS AS TX TX TX TX TX DL DL
+110 204 M@Il cesse de s'appliquer au plus / 205 B@a) Un paiement effectué au titre / 205 B@tout droit à un transfert de: DL OB EF DF EF DF DF DF DF DF
+120 205 B@une personne qui est tenue d'effectuer / 205 B@toute entité ou tout dispositif qui / 205 B@c) Une entité dans laquelle une: DF DF DF DF DF DF DF DF DF DF
+130 205 B@N'est pas considéré comme un dispositif / 205 B@b) Lorsque l'investisseur est établi dans / 205 B@Lorsque cette neutralisation n'est que partielle,: DF DF AS AS AS AS EF AS AS AS
+140 205 B@Les revenus attribués à l'établissement d'une / 205 D@Cette déduction est toutefois admise en / 206@Celles relevant du régime prévu à: AS EX AS EF EF AS AS EF RT EF
+150 206@Cette option entraîne l'application auxdites sociétés / 206@3° Un décret en Conseil d'Etat / 206@Les caisses d'épargne et de prévoyance: EF EF DF EF EF RV EF RV EF EF
+160 207@Sont exonérés de l'impôt sur les / 207@Pour l'application des dispositions du premier / 207@Les activités mentionnées à l'article L.: EX EX EX EX EX EF EF EF EF EX
+170 207@les produits engendrés par les locaux / 207@Les résultats sont déterminés selon les / 208@Ces sociétés cesseront de bénéficier des: EX EX EF EF EX AS EF EX EX EX
+180 208@2° Les sociétés ayant pour objet / 208@100 % pour les exercices clos / 208@Ils sont retenus pour le calcul: EX AS AS AS AS AS CD EX EX AS
+190 208@25 % de leur montant en / 208@5° Les organismes de jardins familiaux / 208 C@Le capital ou les droits de: AS AS AS AS CD EX EX EX DF CD
+200 208 C@Le capital et les droits de / 208 C@Pour l'application des présentes dispositions, les / 208 C@La détention de 10 % du: CD CD EX CD EF DF DF EX AS CD
+210 208 C@Ce prélèvement est acquitté spontanément au / 208 C@Si la société d'investissements immobiliers cotée / 208 C@Par exception au 2 de l'article: DL PR AS EX EF SA SA SA EX TX
+220 208 C@Les plus-values latentes autres que celles / 208 C bis@– En cas d'absorption d'une société / 208 D@Elles sont nouvelles au sens de: AS CD RT CD OB EX TX EX CD CD
+230 208 D@L'associé d'une société unipersonnelle d'investissement à / 208 septies@Pour la détermination de leurs résultats / 208 ter B@I. - Les organismes qui reçoivent: CD CD CD EX CD RT EX RT EF EX

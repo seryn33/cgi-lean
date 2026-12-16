@@ -1,0 +1,17 @@
+# Python 3.14.3, versions du rejeu de référence
+pandas==3.0.1
+pyarrow==23.0.1
+xlsxwriter==3.2.9
+openpyxl==3.1.5
+# Dépendances de pandas et d'openpyxl
+numpy==2.4.2
+python-dateutil==2.9.0.post0
+six==1.17.0
+et_xmlfile==2.0.0
+# Validation du schéma des fiches lorsque le catalogue est intégré
+jsonschema==4.26.0
+jsonschema-specifications==2025.9.1
+referencing==0.36.2
+attrs==25.4.0
+rpds-py==0.30.0
+typing_extensions==4.15.0

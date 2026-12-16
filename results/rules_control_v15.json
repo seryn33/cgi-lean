@@ -1,0 +1,180 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 41,
+  "n": 60,
+  "taux": 0.683,
+  "ic95": [
+   0.558,
+   0.787
+  ]
+ },
+ "non_ambigus": {
+  "k": 28,
+  "n": 37
+ },
+ "ambigus": {
+  "n": 23,
+  "strict": 13,
+  "compatible": 15
+ },
+ "desaccords": [
+  {
+   "rang": 0,
+   "article": "74",
+   "premiere": "effet",
+   "seconde": "condition",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 3,
+   "article": "85 C",
+   "premiere": "definition",
+   "seconde": "sanction",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 4,
+   "article": "73 H",
+   "premiere": "definition",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 9,
+   "article": "73 A",
+   "premiere": "effet",
+   "seconde": "condition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 18,
+   "article": "85 bis",
+   "premiere": "definition",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 20,
+   "article": "96 J",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 21,
+   "article": "74",
+   "premiere": "effet",
+   "seconde": "exoneration",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 22,
+   "article": "85 E",
+   "premiere": "effet",
+   "seconde": "procedure",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 30,
+   "article": "95 B",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 34,
+   "article": "85 E",
+   "premiere": "obligation",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 38,
+   "article": "72",
+   "premiere": "effet",
+   "seconde": "condition",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 42,
+   "article": "72",
+   "premiere": "effet",
+   "seconde": "condition",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 43,
+   "article": "14",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 46,
+   "article": "121 KJ",
+   "premiere": "delai",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 49,
+   "article": "9",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 50,
+   "article": "89",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 51,
+   "article": "87",
+   "premiere": "condition",
+   "seconde": "taux",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 57,
+   "article": "85 A",
+   "premiere": "sanction",
+   "seconde": "delai",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 58,
+   "article": "84 B",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": "obligation",
+   "ambigu": true
+  }
+ ],
+ "comparaison": {
+  "v10": 0.667,
+  "v11_borne_haute": 0.967
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes"
+}

@@ -1,0 +1,11 @@
+.lake/
+__pycache__/
+*.olean
+results/tmp/
+.venv/
+data/legi_articles.json
+data/rules.json
+data/units.json
+results/rules.*
+results/units.*
+review/*.html

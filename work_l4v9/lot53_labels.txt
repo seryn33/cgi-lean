@@ -1,0 +1,25 @@
+# Lot 53, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 223 WK ter@-Lorsque le I est applicable, le / 223 WL quater@En cas de scission d'un groupe / 223 WM@A l'exception de l'actif d'impôt différé: AS EF DF DF EF EF CD EF AS AS
+10 223 WM@Pour l'application de l'article 223 VU / 223 WN quater@Par dérogation aux articles 223 WN / 223 WO@toute entité dont les titres sont: AS DF CD EF CD AS AS AS AS DF
+20 223 WO@N'est pas considérée comme une coentreprise / 223 WP@b) Les entités mères ultimes exercent / 223 WP septies@Les entités mères du groupe d'entreprises: DF DF AS CD CD CD CD DF RD OB
+30 223 WP sexies@Les entités constitutives du groupe d'entreprises / 223 WQ bis@1° Le détenteur est imposable sur / 223 WQ bis@-La perte qualifiée d'une entité mentionnée: RD EF EF EF AS CD AS CD CD AS
+40 223 WQ bis@-Le montant des impôts couverts d'une / 223 WR bis@1° Le bénéficiaire des dividendes est / 223 WR bis@-Les impôts couverts de l'entité mère: AS DF DF EF AS CD CD EF AS AS
+50 223 WR bis@V.-Lorsque l'entité mère ultime détient une / 223 WS quater@Le produit du montant résiduel de / 223 WS septies@2° Le bénéfice qualifié net pour: AS EF DL AS AS AS AS AS AS AS
+60 223 WS ter@Lorsqu'une option est exercée conformément à / 223 WT quater@L'impôt complémentaire de l'entité d'investissement ou / 223 WT quinquies@Aux fins du présent paragraphe, la: OB AS AS AS AS AS TX AS RT AS
+70 223 WU@Sur option de l'entité constitutive déclarante, / 223 WU ter@En cas de renonciation, la plus / 223 WV bis@Le produit du montant de cette: DF CD CD DL DL AS CD AS AS AS
+80 223 WV bis@Le résultat qualifié d'une entité d'investissement / 223 WV quinquies@Le produit de ce bénéfice qualifié / 223 WW@L'administration peut demander à l'entité constitutive: AS DF DL DL AS AS OB OB OB PR
+90 223 WW@- L'entité constitutive, la coentreprise ou / 223 WX bis@I.-Pour la détermination du taux effectif / 223 WX bis@Les actifs et les passifs d'impôts: OB RV EX AS AS AS TX AS AS AS
+100 223 WX bis@B.-Lorsque le taux d'imposition appliqué pour / 223 WX bis@-Par dérogation au I, les actifs / 223 WX quater@- Par dérogation au 2° de: TX AS AS AS AS AS AS AS AS AS
+110 223 WX quater@Un tel montant ne peut être / 223 WX ter@1° Le produit du taux minimum / 223 WX ter@Dans cette situation, le II n'est: CD AS AS EF AS AS AS AS AS EF
+120 223 WY@I.-Une entité mère ultime, ou une / 223 bis@Pour bénéficier des dispositions de l'article / 223 quinquies A@Toutefois, l'obligation de désigner un représentant: EX EX DF CD DF CD OB EF OB EF
+130 223 quinquies B@1° Dont le chiffre d'affaires annuel / 223 quinquies B@Cet état indique la nature et / 223 quinquies C@a) Si elle a été désignée: CD CD OB OB OB OB OB CD OB CD
+140 223 quinquies C@b) Si elle ne peut démontrer / 223 sexies@Toutefois si, au titre de l'année / 223 sexies@Toutefois, en cas d'option au titre: CD PR RV EF RT AS CD CD AS EF
+150 223 sexies@Le bénéfice du présent 2 est / 224@I. - Il est institué une / 224@5° Des produits imposés au taux: CD DL AS AS OB EF AS AS AS AS
+160 224@Pour la détermination du revenu mentionné / 224@1° Le montant résultant de l'application / 224@V. - Toutefois, lorsque le revenu: AS AS AS AS AS AS AS AS AS AS
+170 224@- La contribution est déclarée, contrôlée / 231@L'assiette de la taxe due par / 231@Les rémunérations payées par l'Etat sur: RT TX AS EF RD AS AS AS RD EX
+180 231@Le taux de la taxe sur / 231@Un décret en Conseil d'Etat fixera, / 231 A@Les rémunérations versées par l'employeur membre: TX TX EF RV RV RV RV TX CD EX
+190 231 bis D@Conformément aux dispositions des articles L. / 231 bis P@Les rémunérations versées par un particulier / 231 bis Q@– Le I du présent article: EX EX EX EX EX EX EF EX AS RT
+200 231 bis R@Les rémunérations versées aux enseignants des / 231 quater@- Sont soumises à la taxe / 231 quater@4° Pour les surfaces de stationnement,: EX EX EX EX EF RD RD EF EF EF
+210 231 quater@7° Les locaux et aires des / 231 quater@2° Les tarifs au mètre carré / 231 ter@I. – Une taxe annuelle sur: EX EX CD EF TX TX OB RT RT EF
+220 231 ter@– Sont soumises à la taxe / 231 ter@– Pour l'appréciation du caractère immédiat, / 231 ter@– Les tarifs sont applicables dans: RD RD EF EF EF AS EX EX SA TX
+230 231 ter@les communes de l'unité urbaine de / 231 ter@Les tarifs au mètre carré sont / 232@Un décret fixe la liste des: TX TX TX TX TX TX RT AS EF RV

@@ -1,0 +1,25 @@
+# Lot 17, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1, chapeau de liste en contexte (heuristique v14), types masqués, ancrage rangs 0/5/9
+0 41 tervicies K / 415 / 416 E: PR OB EF EF RD RD RD AS RD EF
+10 416 bis / 42 / 43 bis: CD PR DL PR OB OB OB OB PR EF
+20 43 bis / 45 / 46-0 B bis: DF OB DF DF OB PR RV PR AS AS
+30 46-0 B bis / 46 AG duodecies / 46 AG duodecies: AS AS OB CD CD CD CD AS DF CD
+40 46 AG nonies / 46 AG octies / 46 AG quaterdecies: OB DL OB OB OB DL DL OB OB OB
+50 46 AG quaterdecies / 46 AG quaterdecies / 46 AG quaterdecies: OB OB CD OB OB OB OB OB DL DL
+60 46 AG quaterdecies / 46 AG quindecies / 46 AG quindecies: OB DL OB CD CD CD CD CD DL CD
+70 46 AG quindecies / 46 AG quindecies / 46 AG quindecies: CD CD CD DL AS PR CD CD CD CD
+80 46 AG quindecies / 46 AG sexdecies / 46 AG sexdecies: CD OB PR CD CD CD CD CD CD CD
+90 46 AG sexdecies / 46 AG sexdecies / 46 AG sexies: CD CD AS AS AS AS TX DF DF DF
+100 46 AG sexies / 46 AG terdecies / 46 AGD: EF DF CD CD DF DF DF DF OB OB
+110 46 AGD / 46 AGE / 46 AGF: OB OB OB OB RT OB OB OB OB CD
+120 46 AGF / 46 AGF quinquies / 46 AGF sexies: OB OB OB OB CD OB OB OB OB DF
+130 46 AGF sexies / 46 AGG bis / 46 AGI: EF OB OB OB CD EF OB CD DL OB
+140 46 AGI / 46 AGI / 46 AGK: OB OB OB OB OB OB OB OB OB CD
+150 46 AGL / 46 AGL / 46 AI bis: OB OB OB OB OB RT OB OB EF OB
+160 46 AI bis / 46 AI bis / 46 AI bis A: OB OB OB OB OB OB OB OB OB CD
+170 46 AI bis B / 46 AI bis B / 46 AI bis B: CD CD CD AS AS OB OB OB AS CD
+180 46 AI bis B / 46 AI quinquies / 46 AI quinquies-0 B: DF OB CD OB OB OB OB OB CD RT
+190 46 AI quinquies A / 46 AI septies / 46 AI sexies: CD DL OB OB OB OB OB OB OB OB
+200 46 AI sexies / 46 AI ter / 46 AI ter: OB CD OB OB OB OB DL OB OB OB
+210 46 AI ter / 46 AW ter / 46 AW ter: DL PR PR OB RT PR PR DL DL DL
+220 46 AW ter / 46 AZA duodecies / 46 AZA nonies: SA PR EF CD OB CD OB OB DL OB
+230 46 AZA nonies / 46 AZA nonies / 46 AZA octies: OB OB OB OB OB OB OB RT DF DF

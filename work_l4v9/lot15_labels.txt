@@ -1,0 +1,25 @@
+# Lot 15, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5, chapeau de liste en contexte, types masqués, ancrage rangs 0/5/9
+0 38 sexdecies O / 38 sexdecies Q / 38 sexdecies RB: AS AS AS AS RT DL OB OB OB OB
+10 38 sexdecies RB bis / 38 sexdecies U / 38 sexdecies V: OB PR PR PR PR OB OB AS OB OB
+20 38 sexdecies W / 38 ter / 38 undecies: OB AS DF DF DF DF EF RT EF EF
+30 380 / 381 A bis / 381 K: OB DL DL OB DL OB OB DL DL OB
+40 381 K / 381 S / 381 S bis: OB OB RT DL PR OB RV EF PR OB
+50 381 S bis / 381 ter / 382-0 C: DL OB DL EF AS DL OB PR DL EF
+60 382-0 C bis / 382-0 C quater / 382-0 C sexies: DL DL DL AS DL DL DL DL PR AS
+70 382-0 C sexies / 382 B / 382 D: AS DL DL DL EF RD PR DL DL PR
+80 382 D / 383-0 / 383-0 quinquies: PR PR DL DL PR OB DL PR EF EF
+90 383-0 quinquies / 384 A ter / 384 quinquies A: DL RT RD AS DL PR RT OB OB PR
+100 385 / 387 / 39: RD AS EF DL AS RD RD EF OB OB
+110 39 / 39 / 39-0 A bis: OB OB OB OB OB OB OB OB OB OB
+120 39-0 A bis / 39 B / 39 C: OB OB OB OB PR PR PR OB OB OB
+130 39 C / 39 D / 39 G: OB DL DL DL DL PR PR PR PR OB
+140 390 / 397 A / 399: RD CD CD CD DL DL PR OB PR DL
+150 4 / 40 A / 40 A: CD CD CD CD OB OB OB OB OB OB
+160 40 A / 401 / 403: PR CD CD OB DL TX TX DL DL SA
+170 403 / 404 A / 404 B: SA SA SA SA EF EF DL DL DL AS
+180 404 B / 404 B / 404 D: AS RT CD DL SA DL DL DL DL SA
+190 404 E / 404 GA / 404 GD: DL SA AS OB EF EF DL DL TX SA
+200 404 GD / 405 D / 405 D: AS CD SA PR DL DL DL DL DL OB
+210 405 G / 405 H / 406: PR PR CD OB PR OB PR PR RT OB
+220 406 / 406 A 15 / 406 duodecies: DL PR RT PR PR PR PR EF DL DF
+230 406 terdecies / 406 terdecies / 41-0 A: PR EF EF EF EF EF DF DF DF DF

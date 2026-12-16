@@ -1,0 +1,82 @@
+-- Fraîcheur LEGI 2026-12-13T21:27:49
+import CgiLean.R.Idx
+set_option maxRecDepth 200000
+namespace CgiLean.R.Lpf009
+open CgiLean CgiLean.R
+def ok : List Ref := [
+  { srcCode := .lpf, src := 5924538280765959478, tgtCode := .lpf, tgts := [327360195906], words := "article L. 80 B" },
+  { srcCode := .lpf, src := 23142727659367729, tgtCode := .lpf, tgts := [327360195909], words := "article L. 80 E" },
+  { srcCode := .lpf, src := 23142727659433265, tgtCode := .lpf, tgts := [327360195910], words := "articles L. 80 F à L. 80 H" },
+  { srcCode := .lpf, src := 23142727659433265, tgtCode := .lpf, tgts := [327360195912], words := "articles L. 80 F à L. 80 H" },
+  { srcCode := .lpf, src := 23142727659433266, tgtCode := .lpf, tgts := [23142727659433265], words := "article R. 80 F-1" },
+  { srcCode := .lpf, src := 23142727659433267, tgtCode := .lpf, tgts := [83774145703234], words := "article L. 102 B" },
+  { srcCode := .lpf, src := 23142727659760945, tgtCode := .lpf, tgts := [327360195915], words := "articles L. 80 K et L. 80 L" },
+  { srcCode := .lpf, src := 23142727659760945, tgtCode := .lpf, tgts := [327360195916], words := "articles L. 80 K et L. 80 L" },
+  { srcCode := .lpf, src := 23142727660088625, tgtCode := .lpf, tgts := [327360195920], words := "article L. 80 P" },
+  { srcCode := .lpf, src := 23142727660088625, tgtCode := .lpf, tgts := [327360195920], words := "article L. 80 P" },
+  { srcCode := .lpf, src := 23142727660088625, tgtCode := .lpf, tgts := [327360195920], words := "article L. 80 P" },
+  { srcCode := .lpf, src := 23142727660088625, tgtCode := .lpf, tgts := [327360195920], words := "article L. 80 P" },
+  { srcCode := .lpf, src := 23142727660088625, tgtCode := .cgi, tgts := [3546365045508303219], words := "article 1788 bis" },
+  { srcCode := .lpf, src := 23142727660088625, tgtCode := .lpf, tgts := [327360195920], words := "article L. 80 P" },
+  { srcCode := .lpf, src := 353130065201, tgtCode := .lpf, tgts := [4995121], words := "article L. 81" },
+  { srcCode := .lpf, src := 353130065203, tgtCode := .lpf, tgts := [4995121], words := "article L. 81" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [4995121], words := "article L. 81" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [327360326979], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [4995123], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [4995124], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [4995125], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [21453899272564034], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [327360523585], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [4995127], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [4995376], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [4995378], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [4995381], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [327377366344], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 353130065205, tgtCode := .lpf, tgts := [1278292017], words := "articles L. 82 C, L. 83, L. 84, L. 85, L. 85-0 B, L. 85 A, L. 87, L. 90, L. 92, L. 95, L. 96 H, L. 101" },
+  { srcCode := .lpf, src := 23142731954072881, tgtCode := .lpf, tgts := [327360261441], words := "article L. 81-A" },
+  { srcCode := .lpf, src := 23142731954072881, tgtCode := .lpf, tgts := [327360261441], words := "article L. 81-A" },
+  { srcCode := .lpf, src := 353130327345, tgtCode := .lpf, tgts := [4995125], words := "article L. 85" },
+  { srcCode := .lpf, src := 353130458417, tgtCode := .an3, tgts := [1058581545684176889154148504907078], words := "article 41 sexdecies F" },
+  { srcCode := .lpf, src := 353130458418, tgtCode := .lpf, tgts := [353130458417], words := "article R. 87-1" },
+  { srcCode := .lpf, src := 353130458418, tgtCode := .cgi, tgts := [255521850887080492803980531867004226], words := "article 163 quinquies B" },
+  { srcCode := .lpf, src := 353130458419, tgtCode := .lpf, tgts := [353130458417], words := "article R. 87-1" },
+  { srcCode := .lpf, src := 5924826352812371249, tgtCode := .cgi, tgts := [13850754896127346], words := "article 150 ter" },
+  { srcCode := .lpf, src := 23143852940733745, tgtCode := .cgi, tgts := [255521850887080492803980531867004228], words := "article 163 quinquies D" },
+  { srcCode := .lpf, src := 23143852940930353, tgtCode := .lpf, tgts := [327377366343], words := "article L. 96 G" },
+  { srcCode := .lpf, src := 23143852940930355, tgtCode := .lpf, tgts := [327377366343], words := "article L. 96 G" },
+  { srcCode := .lpf, src := 23143852940930356, tgtCode := .lpf, tgts := [327377366343], words := "article L. 96 G" },
+  { srcCode := .lpf, src := 23143852940930356, tgtCode := .lpf, tgts := [327377366343], words := "article L. 96 G" },
+  { srcCode := .lpf, src := 23143852940930357, tgtCode := .lpf, tgts := [327377366343], words := "article L. 96 G" },
+  { srcCode := .lpf, src := 23143852940930357, tgtCode := .lpf, tgts := [23143852940930354], words := "article R* 96 G-2" },
+  { srcCode := .lpf, src := 23143852940930358, tgtCode := .lpf, tgts := [327377366343], words := "article L. 96 G" },
+  { srcCode := .lpf, src := 23143852940930359, tgtCode := .lpf, tgts := [327377366343], words := "article L. 96 G" },
+  { srcCode := .lpf, src := 23143852940930359, tgtCode := .lpf, tgts := [327377366343], words := "article L. 96 G" },
+  { srcCode := .lpf, src := 353147235633, tgtCode := .lpf, tgts := [4995383], words := "article L. 97" },
+  { srcCode := .lpf, src := 353147235634, tgtCode := .lpf, tgts := [4995383], words := "article L. 97" },
+  { srcCode := .lpf, src := 23143861530537265, tgtCode := .lpf, tgts := [327377497410], words := "article L. 98 B" },
+  { srcCode := .lpf, src := 23143861530537266, tgtCode := .lpf, tgts := [327377497410], words := "article L. 98 B" },
+  { srcCode := .lpf, src := 23143861530537267, tgtCode := .lpf, tgts := [327377497410], words := "article L. 98 B" },
+  { srcCode := .lpf, src := 23143861530537268, tgtCode := .lpf, tgts := [23143861530537267], words := "article R* 98 B-3" },
+  { srcCode := .lpf, src := 23143861530537268, tgtCode := .lpf, tgts := [90375645048113], words := "articles R* 288-1 à R* 288-3" },
+  { srcCode := .lpf, src := 23143861530537268, tgtCode := .lpf, tgts := [90375645048115], words := "articles R* 288-1 à R* 288-3" },
+  { srcCode := .lpf, src := 23143861530602801, tgtCode := .lpf, tgts := [327377497411], words := "article L. 98 C" },
+  { srcCode := .lpf, src := 23143861530602801, tgtCode := .cgi, tgts := [211345812784], words := "article 151-0" },
+  { srcCode := .lpf, src := 23143861530668337, tgtCode := .lpf, tgts := [327377497412], words := "article L. 98 D" },
+  { srcCode := .lpf, src := 23143861530668337, tgtCode := .lpf, tgts := [327377497412], words := "article L. 98 D" },
+  { srcCode := .lpf, src := 23143861530668337, tgtCode := .cgi, tgts := [3899889732165666246856215717235], words := "article 199 sexdecies" },
+  { srcCode := .lpf, src := 23143861530668337, tgtCode := .lpf, tgts := [327377497412], words := "article L. 98 D" },
+  { srcCode := .lpf, src := 23143861530668337, tgtCode := .lpf, tgts := [327377497412], words := "article L. 98 D" },
+  { srcCode := .lpf, src := 23143861530668337, tgtCode := .lpf, tgts := [327377497412], words := "article L. 98 D" },
+  { srcCode := .lpf, src := 23143861530668337, tgtCode := .cgi, tgts := [3899889732165666246856215717235], words := "article 199 sexdecies" },
+  { srcCode := .lpf, src := 23143861530668337, tgtCode := .lpf, tgts := [327377497412], words := "article L. 98 D" },
+  { srcCode := .lpf, src := 23143861530668337, tgtCode := .lpf, tgts := [327377497412], words := "article L. 98 D" },
+  { srcCode := .lpf, src := 23143861530668338, tgtCode := .lpf, tgts := [23143861530602801], words := "articles R* 98 C-1 et R* 98 D-1" },
+  { srcCode := .lpf, src := 23143861530668338, tgtCode := .lpf, tgts := [23143861530668337], words := "articles R* 98 C-1 et R* 98 D-1" }]
+def missing : List Ref := [
+]
+/-- Chaque renvoi de `ok` part d'un article en vigueur et vise un article qui existe et est en vigueur. -/
+theorem ok_resolve : ok.all (fun r => (idx r.srcCode).mem r.src && r.tgts.all (fun k => (idx r.tgtCode).mem k)) = true := by decide +kernel
+/-- Chaque renvoi de `missing` part d'un article en vigueur et aucune écriture de la désignation citée
+  ne correspond à un article en vigueur du code visé (défaut REF-01 prouvé sur la structure lue). -/
+theorem missing_absent : missing.all (fun r => (idx r.srcCode).mem r.src && r.tgts.all (fun k => !(ali r.tgtCode).mem k)) = true := by decide +kernel
+end CgiLean.R.Lpf009

@@ -1,0 +1,51 @@
+# Lot 75 relu règle par règle le 09/12/2026 (Modèle de langage), vue v17, guide v2 + v3 à v5.2 + rappels v17 à v23. Saisie manuelle, un rang par ligne.
+0 OB  # élément du contenu du cahier des charges (R9)
+1 SA  # suspension de l'agrément pour manquement (R8)
+2 OB  # contenu du dossier (R4 d)
+3 PR  # la direction peut se faire présenter (R3)
+4 DL  # agrément pour cinq ans (R12)
+5 OB  # le cahier des charges comprend (R4 d)
+6 OB  # élément du contenu (R9)
+7 SA  # suspension pour manquement (R8)
+8 SA  # élément de « L'agrément est retiré : » (R8, R9)
+9 SA
+10 CD  # bornes de la contribution employeur (seuil, R11 bis)
+11 AS  # barème forfaitaire des frais (calcul d'un montant)
+12 AS  # majoration de 20 % des frais (R10)
+13 DL  # déposée au plus tard le 10 (rappel v17)
+14 DL
+15 DL
+16 EF  # les organismes peuvent offrir (R13)
+17 DF  # les placements comprennent (R11)
+18 RT  # dispositions de l'art. 245 ann. III s'appliquent (Q2)
+19 PR  # service désigné pour recevoir les déclarations
+20 EF  # utilisation autorisée (faculté)
+21 OB
+22 OB  # élément (R9)
+23 EF  # les usagers peuvent (R13)
+24 OB
+25 OB  # élément (R9)
+26 PR  # paiement de la remise par l'administration
+27 EX  # aucune pièce demandée (dispense, rappel v19)
+28 OB
+29 OB
+30 OB
+31 EF  # considérées comme résidentes (fiction de lieu, rappel v19/v21)
+32 PR  # autorisations accordées par l'administration
+33 PR  # peuvent obtenir des autorisations (rappel v19)
+34 OB  # la demande doit comporter l'engagement (R7)
+35 OB  # élément de l'engagement (R9)
+36 OB
+37 OB
+38 OB
+39 OB  # registre présenté en février au visa (R2 c)
+40 DL  # versement dans les vingt premiers jours (acte posé ailleurs, rappel v17)
+41 PR  # v29, voir relabels_v29.txt (75-41)
+42 OB
+43 OB
+44 OB
+45 OB
+46 OB  # élément de l'engagement (R9)
+47 OB
+48 OB  # « il faut en outre que » : contenu de l'engagement, sans « pour bénéficier » (R7)
+49 OB

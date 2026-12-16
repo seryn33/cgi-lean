@@ -1,0 +1,114 @@
+{
+ "controle": "v16, graine 172324, lots 23 et 24, annexe IV, lecteur séparé neuf",
+ "resultat": "50/60 = 83,3 % (IC 95 % 72,0 à 90,7 %), non ambigus 29/32, ambigus 28 (strict 21, compatible 27), 56/60 avec l'alternative ; ±1 : 15 et 19, étiquettes alignées",
+ "desaccords": [
+  {
+   "rang": 8,
+   "article": "164 FG",
+   "premiere": "PR",
+   "lecteur": "OB",
+   "verdict": "premiere",
+   "motif": "R3 : le responsable du traitement est l'administration (traitement de la DGFiP) ; sa diligence envers ses agents est une procédure administrative"
+  },
+  {
+   "rang": 37,
+   "article": "164 FG",
+   "premiere": "PR",
+   "lecteur": "OB",
+   "verdict": "ambigu",
+   "motif": "journaux protégés et effacés après cinq ans : R3 (acteur administratif) donne PR, R2 d (durée) pourrait donner DL ; OB défendable si l'on lit une obligation de sécurité ; pas de correction"
+  },
+  {
+   "rang": 40,
+   "article": "150",
+   "premiere": "PR",
+   "lecteur": "OB~PR",
+   "verdict": "compatible",
+   "motif": "R4 d : modalité (en présence des joueurs, par un croupier) : PR"
+  },
+  {
+   "rang": 59,
+   "article": "188 C",
+   "premiere": "PR",
+   "lecteur": "OB~PR",
+   "verdict": "compatible",
+   "motif": "R4 d : lieu de versement : PR"
+  },
+  {
+   "rang": 17,
+   "article": "145",
+   "premiere": "OB",
+   "lecteur": "RT~OB",
+   "verdict": "lecteur",
+   "motif": "guide v2, question 2 : rend applicables les prescriptions d'autres articles : RT ; corrigé lot23 rang 0"
+  },
+  {
+   "rang": 20,
+   "article": "30-0 C",
+   "premiere": "DF",
+   "lecteur": "TX~DF",
+   "verdict": "lecteur",
+   "motif": "guide v2, question 5 : les listes d'opérations soumises à un taux réduit sont des taux ; corrigé"
+  },
+  {
+   "rang": 48,
+   "article": "30-0 B",
+   "premiere": "DF",
+   "lecteur": "TX~DF",
+   "verdict": "lecteur",
+   "motif": "guide v2, question 5 : les listes d'opérations soumises à un taux réduit sont des taux ; corrigé"
+  },
+  {
+   "rang": 46,
+   "article": "24 A",
+   "premiere": "DF",
+   "lecteur": "EX~DF",
+   "verdict": "lecteur",
+   "motif": "guide v2, question 4 : liste d'opérations exonérées (262 du CGI) : EX ; corrigé lot24 rang 161"
+  },
+  {
+   "rang": 21,
+   "article": "151",
+   "premiere": "PR",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "motif": "R13 : faculté ouverte aux cercles, même soumise à autorisation ; corrigé lot23 rang 37"
+  },
+  {
+   "rang": 53,
+   "article": "164 R",
+   "premiere": "PR",
+   "lecteur": "EF~CD",
+   "verdict": "lecteur",
+   "motif": "effet de l'agrément (personnel, incessible sans accord) ; corrigé lot23 rang 151"
+  }
+ ],
+ "familles": {
+  "liste d'un taux réduit ou d'une exonération (TX ou EX contre DF)": [
+   20,
+   46,
+   48
+  ],
+  "renvoi à d'autres articles (RT contre OB)": [
+   17
+  ],
+  "faculté ou effet contre procédure (R13)": [
+   21,
+   53
+  ],
+  "procédure contre obligation (R3, R4 d)": [
+   8,
+   37,
+   40,
+   59
+  ]
+ },
+ "bilan": {
+  "premiere_juste": 1,
+  "lecteur_juste": 6,
+  "compatibles_ou_ambigus": 3
+ },
+ "decision_guide": "aucune règle nouvelle ; trois rappels v18 qui redisent le guide v2 (R13 avant R3 pour une faculté du redevable ; question 5 : listes d'un taux réduit = TX ; question 4 : listes exonérées = EX ; question 2 : RT pour un autre article, EF pour le même article). Les erreurs viennent de la première lecture, qui avait oublié les questions 2, 4 et 5 du guide v2.",
+ "limite": "annexe IV seulement (45 articles) ; ne dit rien du CGI lui-même ni des annexes II et III ; 83,3 % sur 60 règles, IC 72,0 à 90,7 %",
+ "corrections": "work_l4v18/relabels_v18.txt : 6 règles du contrôle (lot23 0, 37, 151 ; lot24 161, 188, 190) et 17 par famille (lot24 187, 194 à 206 ; lot21 215 ; lot16 8 et 16)"
+}

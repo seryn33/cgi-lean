@@ -1,0 +1,123 @@
+{
+ "controle": "v14, graine 120817, lecteur séparé neuf",
+ "resultat": {
+  "strict": "48/60",
+  "taux": 0.8,
+  "ic95": [
+   0.682,
+   0.882
+  ],
+  "non_ambigus": "43/44",
+  "ambigus": {
+   "n": 16,
+   "strict": 5,
+   "compatible": 9
+  },
+  "avec_alternative": "52/60",
+  "decalage_pm1": [
+   12,
+   14
+  ]
+ },
+ "limite": "57 règles sur 60 viennent des articles 46 et 49 de l'annexe III (lots 17 à 20) : échantillon peu varié",
+ "desaccords": [
+  {
+   "rang": 29,
+   "article": "49 ZA",
+   "premiere": "DF",
+   "lecteur": "AS~DF",
+   "famille": "grandeur servant à apprécier une condition, formulée « s'entend de » (conflit R11 / R11 bis)",
+   "decision": "v5.2 R11 ter : AS ; corrigé"
+  },
+  {
+   "rang": 32,
+   "article": "46 quater-0 ZF",
+   "premiere": "DF",
+   "lecteur": "AS~DF",
+   "famille": "idem (« est considérée comme détenant »)",
+   "decision": "v5.2 R11 ter : AS ; corrigé"
+  },
+  {
+   "rang": 20,
+   "article": "49 quater",
+   "premiere": "EF",
+   "lecteur": "DF~AS",
+   "famille": "« s'entendent : » suivi d'une liste",
+   "decision": "erreur d'application de R11 : DF ; corrigé"
+  },
+  {
+   "rang": 31,
+   "article": "46 C",
+   "premiere": "EF",
+   "lecteur": "AS~OB",
+   "famille": "élément d'une liste sous un chapeau de déclaration",
+   "decision": "erreur d'application de R9 : OB ; corrigé"
+  },
+  {
+   "rang": 3,
+   "article": "416",
+   "premiere": "RD",
+   "lecteur": "EF~PR",
+   "famille": "frais supportés par le Trésor",
+   "decision": "rappel : RD réservé à la personne tenue de l'impôt ; isolé, non corrigé faute de règle (EF ou PR selon lecture)"
+  },
+  {
+   "rang": 9,
+   "article": "49 septies YC",
+   "premiere": "PR",
+   "lecteur": "OB~PR",
+   "famille": "lieu de dépôt (R4)",
+   "decision": "compatible ; aucune précision"
+  },
+  {
+   "rang": 16,
+   "article": "46 AG terdecies",
+   "premiere": "CD",
+   "lecteur": "TX",
+   "famille": "majoration d'une limite de surface",
+   "decision": "isolé"
+  },
+  {
+   "rang": 17,
+   "article": "49 septies ZZ bis",
+   "premiere": "AS",
+   "lecteur": "EF~TX",
+   "famille": "taux de calcul applicable à une période",
+   "decision": "isolé"
+  },
+  {
+   "rang": 23,
+   "article": "46 quater-0 ZZF",
+   "premiere": "DF",
+   "lecteur": "PR~EF",
+   "famille": "attribution du destinataire d'information",
+   "decision": "isolé"
+  },
+  {
+   "rang": 27,
+   "article": "46 AW ter",
+   "premiere": "DL",
+   "lecteur": "EF~DL",
+   "famille": "validité de l'agrément (R12)",
+   "decision": "compatible ; aucune précision"
+  },
+  {
+   "rang": 28,
+   "article": "46 AG sexdecies",
+   "premiere": "CD",
+   "lecteur": "AS~TX",
+   "famille": "fraction en pourcentage d'un coût",
+   "decision": "isolé ; proche de R11 bis, non tranché sur un seul cas"
+  },
+  {
+   "rang": 49,
+   "article": "49 septies ZZ",
+   "premiere": "EF",
+   "lecteur": "SA~CD",
+   "famille": "reversement conditionnel d'un crédit",
+   "decision": "isolé"
+  }
+ ],
+ "decision_guide": "une seule précision (v5.2, R11 ter) pour le seul motif récurrent (2 désaccords, et 3 cas déjà rencontrés hors contrôle) ; rappels d'application sans nouvelle règle ; pas de sur-ajustement",
+ "corrections": "work_l4v14/relabels_v16.txt : 10 règles hors contrôle (DF vers AS) et 4 règles du contrôle v14 ; les 180 règles des contrôles v12, v13 et v14 sont exclues de tout tirage futur"
+}

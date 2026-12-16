@@ -1,0 +1,65 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 56,
+  "n": 60,
+  "taux": 0.933,
+  "ic95": [
+   0.841,
+   0.974
+  ]
+ },
+ "non_ambigus": {
+  "k": 36,
+  "n": 37
+ },
+ "ambigus": {
+  "n": 23,
+  "strict": 20,
+  "compatible": 22
+ },
+ "desaccords": [
+  {
+   "rang": 8,
+   "article": "1418",
+   "premiere": "effet",
+   "seconde": "exoneration",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 10,
+   "article": "1398",
+   "premiere": "effet",
+   "seconde": "exoneration",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 25,
+   "article": "1406 bis",
+   "premiere": "assiette",
+   "seconde": "condition",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 36,
+   "article": "1451",
+   "premiere": "effet",
+   "seconde": "sanction",
+   "alternative": "effet",
+   "ambigu": true
+  }
+ ],
+ "comparaison": {
+  "v12": 0.667,
+  "v13": 0.817,
+  "v14": 0.8,
+  "v15": 0.683,
+  "v16": 0.833,
+  "v17": 0.733
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes",
+ "premieres_lectures_modifiees_depuis_tirage": []
+}

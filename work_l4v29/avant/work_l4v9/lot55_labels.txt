@@ -1,0 +1,25 @@
+# Lot 55, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 238@Lorsque les sociétés de personnes mentionnées / 238@Par dérogation au premier alinéa du / 238@a) Le rapport mentionné au 1: EF AS AS AS AS AS AS AS CD CD
+10 238@L'agrément est valable pour une période / 238-0 A@La liste des Etats et territoires / 238-0 A@Elles cessent de s'appliquer à la: DL AS AS OB DF RV CD PR EF EF
+20 238 A@Les intérêts, arrérages et autres produits / 238 bis@a) D'œuvres ou d'organismes d'intérêt général / 238 bis@e) D'organismes publics ou privés, y: AS DF AS EF EF CD EF EF RV CD
+30 238 bis@Cette disposition ne s'applique pas aux / 238 bis@Les dirigeants ou les membres du / 238 bis@Lorsque le don en nature prend: EF CD EF CD CD CD EF EF AS AS
+40 238 bis@Pour l'ensemble des versements effectués au / 238 bis@Lorsque cette limite est dépassée au / 238 bis@Un organisme ayant pour objet exclusif: TX TX RV AS TX AS TX CD CD CD
+50 238 bis@Les fédérations ou unions d'organismes ayant / 238 bis@Le bénéfice de la réduction d'impôt / 238 bis@Les versements effectués au titre du: CD RV CD RV EF CD OB DL AS AS
+60 238 bis-0 A@Les entreprises imposées à l'impôt sur / 238 bis-0 I@Un état qui mentionne la nature, / 238 bis-0 I bis@En cas de rachat des valeurs: TX PR TX RV AS OB CD AS AS AS
+70 238 bis-0 I ter@Cette rectification n'est pas applicable lorsque / 238 bis AB@L'entreprise peut constituer une provision pour / 238 bis GD@La contribution prévue par l'article L.: EF CD CD AS SA AS AS EX AS AS
+80 238 bis HE@Pour l'établissement de l'impôt sur le / 238 bis HG@son titulaire ne jouit d'aucun droit / 238 bis HG@Le financement par ces contrats de: AS CD CD CD CD CD CD CD CD CD
+90 238 bis HG@Le montant des versements mentionnés au / 238 bis HI@Les sociétés définies à l'article 238 / 238 bis HO@Pour l'établissement de l'impôt sur le: CD CD CD CD AS EF AS RT SA AS
+100 238 bis HP@Par dérogation au premier alinéa, les / 238 bis HP@Les sociétés anonymes visées au premier / 238 bis HQ@Les sociétés définies à l'article 238: CD CD CD OB CD CD CD OB CD EF
+110 238 bis HR@I. – En cas de non-respect / 238 bis HU@Un décret fixe les modalités d'application / 238 bis HW@Dans ce second cas, le producteur: SA RT SA RT SA RV AS CD CD CD
+120 238 bis HW@Les actions de la société agréée / 238 bis HX@Les sociétés définies à l'article 238 / 238 bis I@I. - Les personnes physiques ou: CD CD CD CD CD EF RT SA RV EF
+130 238 bis I@Il peut être procédé à cette / 238 bis J@par fractions annuelles dont chacune est / 238 bis J@Le taux et les modalités de: DL OB RV AS RV AS AS AS AS RV
+140 238 bis J@V. - Un décret en Conseil / 238 bis K@Si les droits en cause sont / 238 bis M@Les sociétés en participation doivent, pour: RV AS AS CD AS AS AS AS AS OB
+150 238 decies@Toutefois, en cas de décès de / 238 decies@En tout état de cause, l'imposition / 238 octies A@I. – Les plus-values réalisées par: FG DL FG FG FG DL EF DF RT EX
+160 238 octies A@– L'application du I est subordonnée / 238 octies C@c) En cas de versement d'une / 238 quater B@I. – Les profits ou les: CD EX EX SA AS CD FG FG DF AS
+170 238 quater B@La réintégration des plus-values est effectuée / 238 quater B@Ces dispositions s'appliquent aux droits afférents / 238 quater F@Lorsque les droits du constituant représentatifs: AS AS CD AS AS EF RV AS RT AS
+180 238 quater H@Lorsque la détermination du régime d'imposition / 238 quater J@– Les dispositions de l'article 238 / 238 quater K@3° Les éléments autres que les: AS AS FG EF EF EF CD AS CD CD
+190 238 quater K@A défaut, le profit correspondant à / 238 quater N@Lorsque le constituant d'une fiducie définie / 238 quater Q@1° Si le titulaire des droits: AS AS EF RV OB AS RD RD AS AS
+200 238 quater Q@2° Si le titulaire des droits / 238 quindecies@1 L'activité doit avoir été exercée / 238 quindecies@Pour l'application du présent d, le: AS EX EX EX AS CD CD CD CD CD
+210 238 quindecies@3 En cas de transmission à / 238 quindecies@Pour la détermination des seuils mentionnés / 238 quindecies@Pour l'application des dispositions prévues au: CD DF EX EX AS AS EF CD SA DF
+220 238 quindecies@– La transmission d'une activité qui / 238 septies A@I. - Lorsqu'une personne acquiert le / 238 septies A@Les dispositions du II s'appliquent également: EF CD AS CD EF AS EF EF EF EF
+230 238 septies A@- Les dispositions du présent article / 238 septies B@Pour les emprunts ou titres ainsi / 238 septies B@Chaque annuité est imposable annuellement et,: EF AS EF AS EF AS EF AS AS EF

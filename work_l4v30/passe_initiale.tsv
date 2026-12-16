@@ -1,0 +1,258 @@
+12	0	CD	La formalité est subordonnée à une mention expresse.
+12	1	DL	La demande couvre au plus douze mois par client.
+12	3	OB	La liste énonce les mentions de l’acte, dont les références de l’exonération.
+12	5	OB	Justifier l’immatriculation exige de communiquer le numéro unique.
+12	6	EF	Le titulaire peut se faire remplacer par un tiers désigné.
+12	10	PR	La convention déjà prévue est conclue entre les signataires habilités.
+12	11	EF	L’exception au non-paiement du droit inclut le changement de stockage.
+12	12	AS	La source d’évaluation est le bilan du dernier exercice clos.
+12	14	AS	Les 99 % mesurent l’abattement sur la valeur ajoutée.
+12	15	DF~EF	La rubrique c) décrit un ajout, mais la page omet le chapeau fiscal du tableau.
+12	21	EF	Faculté autonome de réduire la cotisation d’adhésion.
+12	22	OB~EF	La détention en entrepôt s’impose au passif, avec un régime suspensif indissociable.
+12	25	AS~DF	Le rattachement au secteur d’évaluation dépend du loyer moyen, à la frontière du classement.
+12	40	AS	Emplois et investissement nets des suppressions de la période.
+12	48	SA	Le bureau irrégulier justifie le retrait d’agrément.
+12	49	SA	Les condamnations motivent la résiliation de la convention.
+12	50	CD~EF	Le tableau Smax semble poser des seuils, mais seul le champ temporel est explicite.
+12	51	SA	L’établissement irrégulier justifie la résiliation.
+12	52	OB	Les artisans doivent justifier l’inscription, le bénéfice est évoqué dans l’alinéa voisin.
+12	58	EF	Le chapeau dispense d’une condition pour l’exercice de signature.
+13	4	EF	Le tableau désigne les viandes auxquelles s’applique la redevance.
+13	17	AS	Le pourcentage de participation se mesure à la clôture ou fin décembre.
+13	21	PR	La déclaration déjà requise est déposée au service désigné pour Monaco.
+13	31	AS	Le coefficient calculé est arrondi puis borné.
+13	33	EX	Aucune pénalité de retard n’est exigible.
+13	34	EX	L’exonération s’applique à une fraction calculée des surfaces.
+13	41	AS	Le taux de rétrocession résulte du rapport de deux montants.
+13	42	CD~EF	Trois ans semblent requis pour accéder à la dispense, formulée comme un refus.
+13	46	OB	Inscription des parts au registre ou en comptabilité imposée avec date.
+13	48	AS	Deux corrections de la valeur au numérateur.
+13	59	CD	Les loyers maximaux par zone donnent son objet au chapeau neutre.
+14	3	EF	Les frais accessoires pèsent sur les collectivités ou le Trésor.
+14	9	PR	La déclaration est déjà prescrite, restent le comptable destinataire et le relevé joint.
+14	16	TX~AS	Le tableau borne la surface selon les occupants, la ligne décrit une majoration sans sa valeur.
+14	17	TX	Le taux calculé ailleurs est affecté aux offres d’un trimestre.
+14	20	DF	Les types d’impositions à réviser sont énumérés par période.
+14	23	PR	L’État destinataire reçoit la totalité des informations déclarées.
+14	27	EF	L’agrément en cours conserve ses effets malgré le refus, sans changement du terme.
+14	28	AS	La fraction du coût de construction dépend de l’équipement.
+14	29	AS	Le taux de pauvreté mesure une part de population.
+14	31	RT	Les articles 38 et 39 fournissent toute la méthode de détermination.
+14	32	AS~EF	La détention à 95 % est comptée intégralement pour le produit des taux, par une fiction.
+14	49	SA	Le dépassement du seuil déclenche le reversement d’un crédit reçu.
+15	0	OB	La phrase autonome impose de produire la certification de sortie.
+15	3	SA	L’inexécution des devoirs motive la fermeture administrative.
+15	4	OB	Le prestataire doit joindre attestations et factures à sa comptabilité.
+15	9	CD	L’attestation est requise expressément pour bénéficier de l’exonération.
+15	18	OB	La phrase autonome enjoint au prestataire une comptabilité distincte.
+15	20	OB	Le texte attribue la souscription de l’état à l’assujetti ou à son représentant.
+15	21	EX	Les livraisons sont directement exonérées sous condition documentaire.
+15	22	PR	L’administration peut exiger le placement en locaux agréés.
+15	30	OB~EF	Le mandat s’applique obligatoirement au paiement, à la frontière du simple champ du mandat.
+15	34	EF	Les assujettis peuvent utiliser aussi les biens pris dans l’Union.
+15	38	EF	Dérogation autorisant un autre mode d’appréciation de la qualité journalistique.
+15	42	CD	Les ouvrages énumérés font partie du critère négatif d’accès.
+15	43	OB	Le relevé à adresser doit couvrir les coupons et les sommes énumérées.
+15	46	OB	Le régisseur doit adresser une fiche détaillée, avec délai.
+15	49	EF	L’entreprise peut choisir le calcul de la limite, dont la formule vient après.
+15	50	AS	La surface privative est augmentée de deux quotes-parts.
+15	51	AS~TX	Le prix entre dans le calcul d’un plafond, mais les montants fixés forment aussi un tarif.
+15	57	PR	Point de départ du délai de décision tacite du service.
+15	58	EF	Un tiers mandaté est autorisé à remplacer l’association.
+16	8	OB~PR	Le responsable doit informer ses agents, la page ne précise pas son statut public ou privé.
+16	17	RT	Les prescriptions obligatoires sont intégralement empruntées aux articles 127 à 129.
+16	20	TX	Liste du matériel soumis au taux réduit de TVA.
+16	21	EF	Faculté de remplacer les carnets par un appareil.
+16	37	OB~PR	La protection puis l’effacement s’imposent, le responsable n’est pas identifié sur la page.
+16	40	PR	Seules les modalités du prélèvement, intervenant et présence, sont fixées.
+16	46	DF	Le texte identifie les transports internationaux de la liste sans préciser leur régime.
+16	48	TX	La liste désigne les équipements au taux réduit.
+16	53	PR	Agrément accordé à titre personnel au constructeur.
+16	59	OB	Le présent prescrit aux personnes morales le versement de l’impôt.
+17	6	PR	Les contribuables demandent une prise en compte sur cinq ans.
+17	10	RT	Le I d’un autre article est rendu invocable pour les mutations.
+17	12	PR	La société peut demander une nouvelle liquidation.
+17	23	AS	Les bénéfices résultent de la différence de deux moyennes.
+17	27	EX	Demande expresse de dispense de prélèvement.
+17	29	OB	La taxe auparavant non perçue doit être acquittée lors de la radiation.
+17	30	EF	La transformation emporte les effets de la répartition, sans texte emprunté.
+17	34	DF	Les réserves et sommes énumérées sont exclues de la notion d’apport.
+17	37	EF~FG	La donation est réputée réalisée après acceptation, sans exigibilité explicite.
+17	38	PR	Le bénéficiaire peut obtenir le remboursement de la retenue.
+17	42	OB	Interdiction d’utiliser ces contrats sans visa préalable.
+17	43	AS~EF	L’application est restreinte au montant normal des intérêts, sans chiffrage autonome.
+17	45	AS	Le chapeau classe les produits dans les revenus.
+17	50	AS	Les amortissements sont exclus des revenus distribués.
+17	52	EF	Présomption de localisation au domicile du souscripteur.
+17	54	AS	Les recettes du groupement sont comptées au prorata des droits.
+18	8	EX	Dispense expresse de déclaration si rien ne change.
+18	10	EX	Extension du dégrèvement aux agriculteurs non assurés.
+18	25	CD	Le chapeau demande une durée minimale de vacance de deux ans.
+18	36	EF	Le seuil d’effectif franchi entraîne la sortie sans manquement.
+19	2	OB~CD	Le versement est prescrit avec délai, le chapeau qui régit A et B est absent.
+19	9	EF	Exclusion de la cession du champ de dispositions internes.
+19	11	FG	Le retrait ou transfert à l’étranger met fin au report.
+19	16	EF	Les gains de cession sont soumis à l’impôt sur le revenu.
+19	20	AS	Le prix d’acquisition prend la valeur à une date déterminée.
+19	26	SA	Le manquement aux conditions déclenche la perte du report.
+19	27	EF	Le chapeau proche étend les dispositions aux gains et distributions.
+19	45	PR	Établissement rectificatif de l’imposition au nom du redevable légal.
+19	48	EX	L’exonération s’étend aux locaux des exploitants.
+19	52	EX	L’exonération s’étend aux créations et reprises sous seuil.
+19	57	CD	L’extension exige expressément une soulte de 10 % au plus.
+22	1	EF	La transformation n’emporte pas les conséquences de la cessation.
+22	8	AS	Déductibilité bornée par le maximum de deux montants calculés.
+22	18	CD	Seuils d’effectif et de population pour participer à la répartition.
+22	25	AS	La moitié du produit est allouée aux communes littorales.
+22	27	EF	Les dégrèvements déjà accordés restent à la charge de la commune.
+22	28	AS	Date de référence pour actualiser les valeurs locatives.
+22	29	AS	La moitié de la moins-value est comptée dans une phrase autonome.
+22	30	RT~AS	La révision emprunte les modalités d’un autre barème sans nommer son texte.
+22	35	AS	La limite résulte d’une somme de deux produits plafonnée.
+22	38	AS	Les plus-values réduisent à due concurrence les réintégrations.
+22	41	PR	Remboursement des sommes perçues après annulation ou défaut d’exploitation.
+22	51	DL	Mois après la cession pour le dépôt déjà prescrit.
+22	57	RT	Régime de contrôle et de recouvrement emprunté à la taxe foncière.
+23	0	SA	La conservation défaillante entraîne la reprise des déductions.
+23	2	RD	L’auteur de la livraison occasionnelle est désigné comme assujetti.
+23	3	RD	Le fournisseur est désigné pour acquitter la taxe, avec délai accessoire.
+23	5	OB	Le b) détaille les mentions de la déclaration de stocks.
+23	6	EF	Maintien des avantages et immunités préexistants.
+23	7	RT	L’article 220 Z s’applique à la somme, indépendamment de la liste.
+23	8	EX	Le tableau range les instruments parmi les produits en franchise.
+23	9	EX	Le tableau range la céramique parmi les matériels en franchise.
+23	11	DF	Définition de l’opérateur intermédiaire dans la chaîne.
+23	15	EF	Le texte présume une condition remplie.
+23	17	EX	La laine de bois complète la liste des importations en franchise.
+23	20	EF	Fiction du lieu de l’établissement stable.
+23	21	EF	Le chapeau exclut les transmissions aux adoptés visés.
+23	22	DF	Le caractère remboursable décrit la notion d’impôt non qualifié.
+23	23	OB	La circulation impose un document électronique, le décret est en complément.
+23	24	EF	La réduction proportionnelle peut être écartée.
+23	25	PR	Le lieu de dépôt des déclarations est seul précisé.
+23	26	OB	La plateforme doit convertir la facture si nécessaire.
+23	29	PR	Le lieu d’apposition des timbres est précisé.
+23	30	PR	Seul le canal de transmission des données est fixé.
+23	31	TX	Les échanges sont soumis à un droit de 5 %.
+23	32	EX	Octroi explicite d’une exonération partielle.
+23	33	OB	La base et la devise figurent au registre.
+23	34	EF	Les personnes visées peuvent dresser l’inventaire.
+23	36	EX	Les machines figurent dans le tableau de franchise.
+23	38	EF	Les capsules remplacent le document.
+23	39	SA	Le fait de solliciter un visa irrégulier est expressément sanctionné.
+23	40	CD	Le lieu d’établissement fait partie des conditions cumulatives.
+23	44	RV	Le directeur peut réviser une valeur générale par décision.
+23	45	DF	Le sous-code 1.2.5 désigne un type de carburant.
+23	46	EF	Les cessions constatées à l’étranger sont soumises au droit, sous réserve d’imputation.
+23	48	CD	L’accès au statut de société mère exige des accords joints.
+23	51	FG~AS	Le complément est dû pour l’exercice du recalcul, entre exigibilité et rattachement.
+23	52	EF	Le remplacement du registre par un contrat ou des fiches est autorisé.
+23	53	EX~AS	La fraction des transmissions semble exonérée, le chapeau est absent.
+23	54	DF	Le texte caractérise un type de crédit transférable.
+23	59	FG	La nouvelle destination rend la taxe exigible.
+24	4	EF	La condition de dépendance est écartée.
+24	7	OB	Une production de documents après changement de régime est prescrite avec délai.
+24	8	RT	Le recouvrement emprunte le régime de TVA.
+24	10	AS	La fraction de profit retenue est limitée par une différence de valeurs.
+24	11	EF	L’usage de cartes d’entrée est autorisé.
+24	12	RD	Les propriétaires sont responsables des sommes de taxe dues.
+24	13	PR	La liste énonce les vérifications de l’audit de conformité.
+24	14	PR	Paiement autorisé par remise d’objets et d’immeubles.
+24	17	OB	La demande doit ventiler les acquisitions, le tableau des codes vient ensuite.
+24	24	PR	Composition de la commission de détermination de valeur.
+24	26	AS	Date d’appréciation de la composition de l’actif.
+24	30	AS	Périmètre des financements à additionner pour vérifier le plafond.
+24	32	EF	Le chapeau répute la location située en France.
+24	33	DL	L’échéance du quota déjà fixé est le quarante-huitième mois.
+24	37	EX	Les organes de transmission relèvent du tableau de franchise.
+24	40	EX	Les personnes visées sont exonérées des droits de mutation.
+24	41	EF	La franchise est écartée pour les opérations de la liste.
+24	46	PR	Seul le canal électronique de la déclaration prévue est imposé.
+24	47	PR	La taxe est perçue, le décret n’intervient que dans la relative.
+24	49	CD	Le b) dépend de la condition interne à la définition.
+24	50	RT	Le calcul du bénéfice est entièrement renvoyé à une autre sous-section.
+24	58	PR	Demande du conjoint pour reprendre le dispositif.
+24	59	EF	Le chapeau pose une fiction de lieu de livraison.
+25	3	AS~EF	La réintégration de sortie précise la somme à ajouter aux résultats.
+25	5	EX	Les balances sensibles relèvent du tableau de franchise.
+25	10	EX	Les articles en étain relèvent du tableau de franchise.
+25	12	SA	La reprise renvoie à la perte du taux réduit avec intérêt de retard.
+25	14	PR	Conformité au modèle matériel d’une déclaration déjà prescrite.
+25	15	EX	Les parties et poids figurent au tableau de franchise.
+25	18	EX	Les véhicules non automobiles relèvent du tableau de franchise.
+25	23	EX	La taxe ne s’applique pas aux rachats visés.
+25	24	TX~EX	La ligne fixe un plafond isolé sous un chapeau accordant l’exonération.
+25	27	EX	L’importation en franchise est autorisée.
+25	29	EX	Le tableau vise les produits électriques en franchise.
+25	37	EX	Le tableau vise les articles en bois en franchise.
+25	46	DF	Le texte décrit la composition d’un dispositif transfrontière.
+25	48	EF	Extension interne du I aux cas de fin de la fiducie.
+25	49	EF	L’article externe est déclaré inapplicable.
+25	50	PR~SA	L’administration exclut sur présomption de cessation, sans manquement explicite.
+25	54	PR	Paiement par acomptes semestriels autorisé.
+25	56	PR	Demande du conjoint pour reprendre le dispositif.
+26	0	EF	Fiction de disparition du groupe à la clôture.
+26	2	DL	Fenêtre de transmission des données déjà prévue.
+26	3	AS	Le plafonnement dépend de la valeur ajoutée sans borne chiffrée.
+26	6	EX	Les droits de mutation ne s’appliquent pas aux dons visés.
+26	11	PR	Libre choix du service d’enregistrement.
+26	13	EF	L’exclusion vise les dispositions, sans dispense de taxe nommée.
+26	15	DL~OB	Le chapeau introduit les dates d’arrivée, mais la prescription de transmission n’est pas visible ailleurs.
+26	17	RT	Les critères de réhabilitation sont intégralement empruntés au I sexies externe.
+26	24	EX	L’entrepositaire bénéficie expressément d’une exonération de droits.
+26	29	EX~EF	Décharge de responsabilité de la caution, sans mention explicite du paiement.
+26	34	PR	Le paiement selon des déclarations trimestrielles ou mensuelles est autorisé.
+26	50	FG	La donation est un événement d’expiration du sursis.
+26	51	AS	Les rémunérations sont classées en traitements et salaires.
+26	52	CD	Le b) est une condition cumulative de la définition.
+26	56	OB~DL	La modification semble déclencher une déclaration, l’antécédent de la reprise manque.
+26	59	SA	Une amende de 5 % sanctionne la régularisation tardive.
+27	3	TX	Extension du taux réduit de 5,5 % aux opérations visées.
+27	6	EF	Le chapeau écarte une règle interne de calcul.
+27	7	CD	Le a) reprend les conditions cumulatives de l’organisation.
+27	8	AS	Date d’évaluation des charges de famille.
+27	11	OB	Date des données qui doivent figurer dans l’état récapitulatif.
+27	14	OB	Forme nominative des actions imposée sans critère explicite d’accès.
+27	22	CD	Seuil de poids requis pour la déduction, avec période accessoire.
+27	23	AS	Décompte de la limite par objet, an et bénéficiaire.
+27	27	RT	La description obligatoire des capsules vient entièrement d’un autre article.
+27	32	EF	Les dispositions de reprise sont écartées en cas de transmission.
+27	33	DL~OB	Le délai de déclaration paraît central, mais le devoir antérieur ne figure pas sur la page.
+27	40	RT	Conformité obligatoire au cahier des charges annexé à l’arrêté.
+27	51	FG	La perte de l’éligibilité déclenche l’impôt.
+27	52	RD	Le contribuable est nommé comme personne imposable.
+27	53	EF	Le chapeau soumet les locaux commerciaux à la taxe.
+27	54	CD	Le f) complète les conditions cumulatives du fonds.
+28	0	RV	Un arrêté définit les justifications par une prescription autonome.
+28	1	RT	Application positive des articles 210 A et 210 B.
+28	4	PR	Le rehaussement est un acte de contrôle ici écarté.
+28	5	EF	Champ temporel des exercices visés par les dispositions.
+28	10	AS	Décompte des salariés à temps partiel au prorata.
+28	17	EF	La remise en cause écartée maintient l’avantage.
+28	26	AS	Produit des paramètres et calcul du coefficient par différence.
+28	27	EF	L’article entier est étendu aux détenteurs de capsules.
+28	34	AS	La reprise vise l’écart de valeur inclus au résultat imposable.
+28	37	EF	Le transfert est réputé ne pas avoir lieu.
+28	38	AS	L’année du paiement détermine l’imputation du crédit.
+28	41	OB	Les employeurs doivent remettre les sommes, le décret reste en relative.
+28	43	DF	Le sous-code 5.1 désigne des frais de voyage.
+28	45	RT	Les conséquences de la révocation sont empruntées à l’article 221.
+28	56	OB	Obligation de conserver le registre au lieu de détention.
+28	58	CD	L’admission en déduction exige expressément un versement sous délai.
+29	8	CD	La sous-liste fixe un seuil de recettes.
+29	19	RT	Toute la méthode d’évaluation est empruntée à l’article 1498.
+29	22	EF	Les sociétés déjà agréées peuvent déroger à la règle de placement.
+29	23	EX	La limitation porte sur l’exonération elle-même, même au prorata.
+29	25	AS	Le chapeau neutre ouvre sur une moyenne de taux puis un cumul.
+29	29	AS	Évaluation du loyer de référence à partir d’observatoires.
+29	30	FG	La cession ou le rachat date la fin du report.
+29	31	AS	Le prix de revient minoré donne la base nette de déduction.
+29	35	EX	L’abattement est accordé avant la phrase qui le chiffre.
+29	37	EF	Faculté locale de percevoir la taxe d’aménagement.
+29	39	AS	Le r) ouvre par un poste d’imputation avant la proposition de renvoi.
+29	40	DL	La durée de l’exonération est portée à vingt-cinq ans.
+29	45	EX	Les parts sont exonérées à concurrence d’une fraction.
+29	51	FG	La perte de titres met fin au report en proportion.
+29	54	EF	Le fiduciaire obtient les informations, droit du destinataire.
+29	58	OB	Les montants déclenchent le devoir de fournir le relevé.

@@ -1,0 +1,176 @@
+Guide de lecture L4 v7 | CGI et annexes I à IV
+
+Une citation, un code principal. Lire les mots après ⟦citation⟧. Les crochets
+servent uniquement à compléter le sens. Consigner le rang et vérifier l'article.
+Ne consulter que l'énoncé. Les exemples ci-dessous sont des exemples de langue.
+
+Préparation obligatoire, dans cet ordre
+
+A. La citation contient-elle plusieurs prescriptions indépendantes ? Garder
+celle qui ouvre la citation. Une relative, un complément, une réserve, un
+« si » ou « lorsque » en tête ne sont pas la prescription. Repérer le sujet,
+le verbe directeur et son objet. Garder la restriction qui commande ce verbe.
+Exemple, dans « le taux fixé par décret est doublé », retenir « est doublé ».
+
+B. Manque-t-il un prédicat ? Pour « il en est de même », remonter les reprises.
+Pour un élément de liste ou de tableau, lire le chapeau qui pose la question
+à laquelle répond l'élément. Remonter les chapeaux neutres. Pour un chapeau
+neutre (« pour l'application de… », « lorsque… »), lire l'élément d'ouverture.
+Un numéro, un deux-points voisin ou un verbe dans l'élément ne décident rien
+à eux seuls. Une prescription autonome reprend le parcours pour elle-même.
+
+C. L'élément complète-t-il une liste gouvernée ? Appliquer les questions au
+prédicat rétabli. Conserver l'objet exact du niveau le plus proche. Ainsi
+« sont exonérés » gouverne les biens, « taux réduit » les opérations, « doit
+indiquer » les mentions même si elles décrivent une exonération. Une liste
+interne de critères, y compris les valeurs d'un seuil de recettes, a pour
+objet l'accès. Un seuil qui déclenche une déclaration garde pour objet le
+devoir. Une nomenclature de codes dans une demande décrit des rubriques.
+Une ligne de tableau reste soumise à l'en-tête fiscal visible. Ne pas inventer
+d'en-tête. Une phrase détachée de calcul ne reprend pas l'objet de la liste.
+
+Parcours obligatoire
+
+Poser Q01 à Q15 dans l'ordre. Dès un oui, inscrire le code et arrêter.
+« Non » signifie que l'indice manque ou que le contre-exemple s'applique.
+Un mot cité dans l'explication d'une autre règle ne suffit jamais.
+
+Q01 NR | La cible est-elle dépourvue de prescription, même après B et C ?
+Titre isolé, abrogation, renvoi de consultation ou références seules. Contre-
+exemple, des noms de biens sous un régime fiscal reprennent ce régime.
+
+Q02 RV | Un acte ou une autorité reçoit-il le pouvoir de poser une norme ?
+Décret, arrêté, ministre, conseil ou délibération qui fixe, détermine, vote
+ou précise la règle générale, y compris au passif. Contre-exemples, décret
+dans une relative, décision individuelle, simple faculté locale de percevoir
+une taxe sans acte normatif. Une homologation individuelle relève de Q12.
+
+Q03 RT | Une règle extérieure fournit-elle à elle seule le contenu applicable ?
+« Les dispositions de l'article… s'appliquent », « se conformer aux prescriptions
+de… », « régi comme », « selon les règles de… », conséquences empruntées.
+Une valeur déterminée par application d'un autre article, sans opération
+locale, donne RT. Idem si l'article s'applique à une somme déjà nommée.
+Contre-exemples, calcul local même avec paramètres cités, simple identification
+ou réserve, exclusion d'un article, reprise interne au même article. Un modèle
+matériel de formulaire relève de Q12. Une condition propre ajoutée se juge
+sur son contenu si le verbe porte sur la condition.
+
+Q04 SA | La règle punit-elle un manquement ou retire-t-elle un avantage acquis ?
+Amende, pénalité, intérêt de retard encouru, reprise, retrait, déchéance,
+résiliation pour défaut, reversement si une condition cesse d'être remplie.
+Inclure les motifs de retrait, même décidé par le service. Contre-exemples,
+contrôle ou forme de décision, dispense de pénalité, calcul seul de l'intérêt,
+sortie ordinaire ou réintégration de sortie, maintien quand la reprise est écartée.
+
+Q05 FG | La règle fixe-t-elle l'événement ou l'instant qui rend l'impôt dû ?
+« Fait générateur », « exigible à », date de réalisation fiscale, fin du
+sursis ou du report d'imposition, y compris ses causes et fractions en liste.
+Contre-exemples, date pour payer, année d'imputation, report d'un déficit,
+fin d'un régime, entrée en vigueur ou seule soumission à l'impôt.
+
+Q06 RD | Désigne-t-elle la personne tenue à l'impôt ?
+« Redevable », « assujetti », « dû par », « responsable du paiement »,
+solidarité fiscale, personne imposable nommément désignée. Contre-exemples,
+frais imputés à une collectivité, opération taxable, mention du payeur dans
+une modalité de versement. Si l'événement d'exigibilité est fixé, voir Q05.
+
+Q07 EX | L'acte accorde-t-il, étend-il ou limite-t-il un allégement nommé ?
+Exonération, franchise, dégrèvement, abattement accordé, dispense d'impôt,
+d'amende, de déclaration ou de paiement, demande de cette dispense. Inclure
+« la taxe ne s'applique pas », « sont exonérés à concurrence de », même si la
+fraction est calculée. L'octroi explicite reste EX avec une condition accessoire.
+Contre-exemples, critère isolé d'accès, durée seule, calcul seul de la quotité,
+poste écarté de l'assiette, dispense d'une autre formalité, refus ou suppression
+d'une exonération. Regarder ce qui disparaît, impôt ou avantage.
+
+Q08 CD | La phrase impose-t-elle un critère d'accès ou de maintien ?
+« Pour bénéficier », « subordonné à », « à condition que », « seulement si »,
+« conditions cumulatives », condition de déduction, engagement ou clause des
+statuts exigés, durée minimale requise, seuil de ressources, de loyer, de
+détention ou d'effectif pour être admis. Inclure une pièce expressément requise
+pour accéder au régime. Contre-exemples, devoir de fournir le relevé dès un
+seuil, appréciation chiffrée de la grandeur, « peut… si… » sans restriction
+expresse d'accès, présomption que la condition est remplie, dispense de critère.
+
+Q09 TX | Fixe-t-elle la valeur du taux ou du tarif appliqué, ou une borne ?
+Taux du prélèvement, tarif fixe, barème, opération soumise à un taux nommé,
+montant forfaitaire de l'avantage ou plafond chiffré de la base admise ou
+de l'avantage. Contre-exemples, seuil d'accès, formule de plafond, partage
+du produit, pondération, prorata, arrondi ou calcul d'un coefficient. Le taux
+d'un abattement sur la base est une quotité de calcul, voir Q13.
+
+Q10 DL | Fixe-t-elle une échéance ou une durée comme prescription centrale ?
+« Le délai court », « avant le », date d'un acte déjà prescrit, durée même
+prorogée d'une exonération, option, convention, accréditation, mandat ou
+engagement, reconduction, période couverte par une demande. L'échéance seule
+prime sur le lieu ou le canal. Contre-exemples, devoir créé avec sa date,
+délai de décision du service, durée minimale d'accès, fait taxable, date de
+référence des données ou du calcul, exercices auxquels le régime s'applique.
+
+Q11 OB | Un particulier ou un tiers doit-il agir, s'abstenir ou renseigner ?
+« Est tenu de », « doit », présent prescriptif ou passif créant le devoir de
+déclarer, joindre, justifier, tenir, conserver sur place, informer, produire,
+transmettre ou payer, même assorti d'un délai. Inclure interdiction expresse,
+contenu d'une pièce, date des données à y inscrire, seuil déclenchant le devoir.
+Contre-exemples, action du service, modalités seules d'un acte déjà prévu,
+simple choix de payer par acomptes, permission de remplacer une pièce.
+
+Q12 PR | S'agit-il d'une opération administrative ou d'une modalité d'acte ?
+Acte individuel du service, contrôle, agrément, commission, délai du service,
+effet de son silence, recours, demande ou restitution, établissement, perception,
+recouvrement, paiement par acomptes. Pour un acte prévu, forme, lieu de dépôt,
+modèle, exemplaires, signature, destinataire ou canal seuls. Contre-exemples,
+création du devoir, faculté de fond du contribuable ou de la collectivité,
+habilitation générale, droit d'obtenir des informations, frais à la charge
+d'une collectivité. L'autorisation de payer selon une modalité reste PR.
+
+Q13 AS | La règle construit-elle une base ou une grandeur, ou l'impute-t-elle ?
+Poste inclus, exclu ou déductible, catégorie de revenus, valeur, loyer apprécié
+par tous moyens, date de référence, calcul d'effectif ou de ratio, répartition,
+produit, somme, coefficient, fraction, quotité d'abattement, pondération,
+arrondi, montant minoré, créance, excédent, report de déficit, imputation
+et son année. Inclure « s'entend de » pour une grandeur. Une extension qui
+chiffre effectivement la base nette donne AS. Contre-exemples, ouverture
+du droit seule, plafond chiffré seul, abattement accordé, exonération partielle.
+
+Q14 DF | La phrase définit-elle une notion ou une nomenclature ?
+« On entend par », « est assimilé à », qualification ou description d'une
+personne, d'un bien, d'une activité, rubriques codées. Contre-exemples,
+grandeur calculée, catégorie de revenus, conditions cumulatives internes,
+présomption de lieu, d'acte accompli ou de condition satisfaite.
+
+Q15 EF | Reste-t-il un changement de droit, de champ ou de statut ?
+Exiger un acte positif identifiable. Institution ou champ matériel ou temporel
+d'un régime, extension globale interne, exclusion d'une disposition, retrait
+d'une condition, maintien ou sortie ordinaire, permission ou choix de fond,
+substitution autorisée, droit acquis, transfert de charge, fiction de lieu,
+d'acte ou de condition. Contre-exemples, « peut demander » au service,
+fin du report d'imposition, montant à déduire, énoncé incomplet. EF ne sert
+jamais à combler un manque d'information.
+
+Priorités par paire
+
+Chaque ligne signifie que le code de gauche prime chacun de ceux de droite
+si les deux descriptions restent applicables après les exclusions ci-dessus.
+Pour toute autre paire, le numéro le plus bas prime dans les mêmes conditions.
+
+NR > EX CD OB
+RV > PR EF OB
+RT > EF AS OB DL PR CD
+SA > PR EF DF DL OB AS EX
+FG > AS OB CD DL EF RD
+RD > AS EF OB
+EX > EF DF AS CD TX PR
+CD > AS EF OB DF TX PR DL
+TX > AS DF EF
+DL > OB EF AS PR
+OB > PR AS DF EF
+PR > EF AS DF
+AS > EF DF
+DF > EF
+
+En cas de contexte absent ou de deux rattachements encore défendables, refaire
+A à C. Signaler le doute réel par XX~YY, code le mieux étayé à gauche. Si
+aucune question ne suffit, signaler les deux hypothèses les mieux étayées.
+Seul le code de gauche compte pour l'accord strict. Respecter les ancres et
+les paquets du fichier de réponse.

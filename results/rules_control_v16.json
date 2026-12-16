@@ -1,0 +1,111 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 50,
+  "n": 60,
+  "taux": 0.833,
+  "ic95": [
+   0.72,
+   0.907
+  ]
+ },
+ "non_ambigus": {
+  "k": 29,
+  "n": 32
+ },
+ "ambigus": {
+  "n": 28,
+  "strict": 21,
+  "compatible": 27
+ },
+ "desaccords": [
+  {
+   "rang": 8,
+   "article": "164 FG",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 17,
+   "article": "145",
+   "premiere": "obligation",
+   "seconde": "renvoi_texte",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 20,
+   "article": "30-0 C",
+   "premiere": "definition",
+   "seconde": "taux",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 21,
+   "article": "151",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 37,
+   "article": "164 FG",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 40,
+   "article": "150",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 46,
+   "article": "24 A",
+   "premiere": "definition",
+   "seconde": "exoneration",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 48,
+   "article": "30-0 B",
+   "premiere": "definition",
+   "seconde": "taux",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 53,
+   "article": "164 R",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 59,
+   "article": "188 C",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": "procedure",
+   "ambigu": true
+  }
+ ],
+ "comparaison": {
+  "v12": 0.667,
+  "v13": 0.817,
+  "v14": 0.8,
+  "v15": 0.683
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes",
+ "premieres_lectures_modifiees_depuis_tirage": []
+}

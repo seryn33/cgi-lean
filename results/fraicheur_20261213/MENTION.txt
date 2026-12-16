@@ -1,0 +1,1 @@
+Les XML LEGI de la DILA sont à jour au 2026-12-13T21:27:49 (Licence Ouverte 2.0). Les identifiants historiques sont rapprochés du corpus lexifina/france-law e43e5b33f9. Voir LICENSE pour le code et LICENSE-DATA pour les données produites, Prompt ID (Samuel De Queiroz).

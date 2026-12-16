@@ -1,0 +1,371 @@
+{
+ "controle": "v23",
+ "graine": 407575,
+ "lots": [
+  "40",
+  "75"
+ ],
+ "code": "CGI (IS, TVA, droits d'enregistrement) et annexe IV",
+ "accord_strict": "23/60 = 38,3 % (IC 95 % 27,1 à 51,0 %)",
+ "non_ambigus": "15/40",
+ "ambigus": "20 (strict 8, compatible 10)",
+ "par_groupe": {
+  "IS": "8/18",
+  "TVA": "9/16",
+  "droits_enregistrement": "4/11",
+  "annexe_IV": "2/15"
+ },
+ "premiere_vs_lecteur_assiette": {
+  "premiere_AS": "44/60",
+  "lecteur_AS": "12/60"
+ },
+ "decalage_pm1": {
+  "moins_1": 8,
+  "plus_1": 9,
+  "note": "trop bas pour un décalage systématique de rang ; les désaccords sont de typage"
+ },
+ "desaccords": [
+  {
+   "rang": 0,
+   "article": "217 undecies",
+   "premiere": "OB",
+   "lecteur": "SA~AS",
+   "verdict": "lecteur",
+   "motif": "réintégration des déductions en cas de cession = reprise d'avantage (sanction, Q3), pas une obligation déclarative générique"
+  },
+  {
+   "rang": 2,
+   "article": "298 sexies",
+   "premiere": "AS",
+   "lecteur": "RD~DF",
+   "verdict": "lecteur",
+   "motif": "« Est considérée comme assujettie » désigne qui est assujetti (redevable, Q8) ; DF en secondaire"
+  },
+  {
+   "rang": 3,
+   "article": "298 quaterdecies",
+   "premiere": "AS",
+   "lecteur": "RD~DL",
+   "verdict": "lecteur",
+   "motif": "« est acquittée par le fournisseur » = redevable ; délai en secondaire"
+  },
+  {
+   "rang": 5,
+   "article": "50-00 G",
+   "premiere": "AS",
+   "lecteur": "OB",
+   "verdict": "lecteur",
+   "motif": "élément d'une liste d'obligations / modalités pour entrepositaires, pas un calcul de base"
+  },
+  {
+   "rang": 6,
+   "article": "50 octies C",
+   "premiere": "AS",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "motif": "maintien des exonérations internationales = effet (régime rendu applicable / non écarté)"
+  },
+  {
+   "rang": 7,
+   "article": "223 O",
+   "premiere": "EF",
+   "lecteur": "RT",
+   "verdict": "lecteur",
+   "motif": "« l'article 220 Z s'applique à … » rend applicables les dispositions d'un autre article (Q2 avant effet)"
+  },
+  {
+   "rang": 8,
+   "article": "50 duodecies",
+   "premiere": "AS",
+   "lecteur": "DF",
+   "verdict": "lecteur",
+   "motif": "nomenclature de produits = définition"
+  },
+  {
+   "rang": 9,
+   "article": "50 undecies",
+   "premiere": "AS",
+   "lecteur": "DF",
+   "verdict": "lecteur",
+   "motif": "nomenclature de produits = définition"
+  },
+  {
+   "rang": 11,
+   "article": "262 ter",
+   "premiere": "AS",
+   "lecteur": "DF",
+   "verdict": "lecteur",
+   "motif": "« est considéré comme un opérateur intermédiaire » = définition (Q11)"
+  },
+  {
+   "rang": 15,
+   "article": "223 VK",
+   "premiere": "AS",
+   "lecteur": "EF~CD",
+   "verdict": "lecteur",
+   "motif": "présomption qu'une condition est remplie = effet (fiction) ; CD en secondaire"
+  },
+  {
+   "rang": 17,
+   "article": "50 duodecies",
+   "premiere": "AS",
+   "lecteur": "DF",
+   "verdict": "lecteur",
+   "motif": "nomenclature = définition"
+  },
+  {
+   "rang": 20,
+   "article": "223 VM bis",
+   "premiere": "AS",
+   "lecteur": "EF~DF",
+   "verdict": "lecteur",
+   "motif": "« est réputé être situé » = fiction de lieu = effet (rappel v19)"
+  },
+  {
+   "rang": 21,
+   "article": "786",
+   "premiere": "AS",
+   "lecteur": "EF~EX",
+   "verdict": "lecteur",
+   "motif": "élément d'une liste de personnes pour un régime favorable de droits ; fonction de la liste = exonération / effet, pas assiette"
+  },
+  {
+   "rang": 22,
+   "article": "223 VK",
+   "premiere": "AS",
+   "lecteur": "DF",
+   "verdict": "lecteur",
+   "motif": "fragment définissant un type d'avantage en impôt = définition"
+  },
+  {
+   "rang": 23,
+   "article": "302 M",
+   "premiere": "AS",
+   "lecteur": "OB~PR",
+   "verdict": "lecteur",
+   "motif": "circulation sous couvert d'un document = obligation (ou procédure de circulation) ; pas assiette"
+  },
+  {
+   "rang": 24,
+   "article": "223 WA bis",
+   "premiere": "AS",
+   "lecteur": "EF~AS",
+   "verdict": "lecteur",
+   "motif": "« peut ne pas être appliquée » = faculté (effet) ; AS en alternatif"
+  },
+  {
+   "rang": 25,
+   "article": "653",
+   "premiere": "AS",
+   "lecteur": "PR",
+   "verdict": "lecteur",
+   "motif": "déclarations à faire au service des impôts de la situation des biens = lieu/destinataire d'un dépôt (procédure, v3)"
+  },
+  {
+   "rang": 26,
+   "article": "41 septies C",
+   "premiere": "AS",
+   "lecteur": "OB",
+   "verdict": "lecteur",
+   "motif": "la plateforme convertit la facture = devoir opérationnel"
+  },
+  {
+   "rang": 29,
+   "article": "93 H quinquies",
+   "premiere": "AS",
+   "lecteur": "PR",
+   "verdict": "lecteur",
+   "motif": "timbre collé sur la première page = forme du paiement (procédure)"
+  },
+  {
+   "rang": 30,
+   "article": "41 septies O",
+   "premiere": "AS",
+   "lecteur": "OB~PR",
+   "verdict": "lecteur",
+   "motif": "transmission des données de paiement = obligation"
+  },
+  {
+   "rang": 31,
+   "article": "684",
+   "premiere": "AS",
+   "lecteur": "TX",
+   "verdict": "lecteur",
+   "motif": "droit d'enregistrement de 5 % = taux (Q5)"
+  },
+  {
+   "rang": 32,
+   "article": "787 B",
+   "premiere": "AS",
+   "lecteur": "EF~RT",
+   "verdict": "lecteur",
+   "motif": "« l'exonération partielle est accordée » = effet (champ de l'avantage)"
+  },
+  {
+   "rang": 33,
+   "article": "41 quinquies B",
+   "premiere": "AS",
+   "lecteur": "OB",
+   "verdict": "lecteur",
+   "motif": "mention « la base d'imposition » dans une liste de mentions à porter = obligation (fonction de la liste)"
+  },
+  {
+   "rang": 34,
+   "article": "764",
+   "premiere": "AS",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "motif": "« peuvent être dressés » = faculté (effet)"
+  },
+  {
+   "rang": 36,
+   "article": "50 undecies",
+   "premiere": "AS",
+   "lecteur": "DF",
+   "verdict": "lecteur",
+   "motif": "nomenclature = définition"
+  },
+  {
+   "rang": 38,
+   "article": "54-0 A",
+   "premiere": "AS",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "motif": "substitution de document = effet"
+  },
+  {
+   "rang": 39,
+   "article": "262-0 bis",
+   "premiere": "AS",
+   "lecteur": "SA",
+   "verdict": "lecteur",
+   "motif": "« est sanctionné » = sanction (Q3)"
+  },
+  {
+   "rang": 40,
+   "article": "220 sexdecies",
+   "premiere": "AS",
+   "lecteur": "CD",
+   "verdict": "lecteur",
+   "motif": "élément d'une liste de conditions d'éligibilité = condition"
+  },
+  {
+   "rang": 44,
+   "article": "298",
+   "premiere": "AS",
+   "lecteur": "PR~AS",
+   "verdict": "lecteur",
+   "motif": "révision de la valeur par décision du directeur général des douanes = acte d'administration (procédure)"
+  },
+  {
+   "rang": 45,
+   "article": "41 undecies",
+   "premiere": "AS",
+   "lecteur": "DF",
+   "verdict": "lecteur",
+   "motif": "nomenclature de biocarburant = définition"
+  },
+  {
+   "rang": 46,
+   "article": "718 bis",
+   "premiere": "RD",
+   "lecteur": "AS",
+   "verdict": "ambigu",
+   "motif": "« les cessions … sont soumises au droit d'enregistrement » institue le champ (effet) plus qu'un redevable ou une assiette ; ni RD ni AS ne sont le meilleur type ; EF serait attendu"
+  },
+  {
+   "rang": 48,
+   "article": "223 A",
+   "premiere": "AS",
+   "lecteur": "OB~CD",
+   "verdict": "lecteur",
+   "motif": "« une société doit accompagner son option » = obligation"
+  },
+  {
+   "rang": 51,
+   "article": "223 WC",
+   "premiere": "AS",
+   "lecteur": "FG",
+   "verdict": "lecteur",
+   "motif": "« est dû au titre de l'exercice » = exigibilité (fait générateur, Q9)"
+  },
+  {
+   "rang": 52,
+   "article": "56 J septdecies",
+   "premiere": "AS",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "motif": "registre « peut être remplacé » = faculté (effet)"
+  },
+  {
+   "rang": 53,
+   "article": "793",
+   "premiere": "AS",
+   "lecteur": "EX",
+   "verdict": "lecteur",
+   "motif": "successions exonérées à concurrence des trois-quarts = exonération (Q4)"
+  },
+  {
+   "rang": 54,
+   "article": "223 VK",
+   "premiere": "AS",
+   "lecteur": "DF",
+   "verdict": "lecteur",
+   "motif": "définition d'un avantage en impôt = définition"
+  },
+  {
+   "rang": 59,
+   "article": "299 quinquies",
+   "premiere": "DL",
+   "lecteur": "FG",
+   "verdict": "lecteur",
+   "motif": "proposition principale « la taxe est exigible » = fait générateur ; le « au plus tard » est secondaire"
+  }
+ ],
+ "bilan": {
+  "lecteur_juste": 35,
+  "premiere_juste": 0,
+  "ambigus": 2,
+  "note": "sur 37 désaccords : 35 où le lecteur suit le guide, 0 où la première lecture (souvent AS par défaut) tient, 2 ambigus. 33/37 ont une première lecture en assiette."
+ },
+ "diagnostic": "La première lecture des lots contrôlés (40-75) sur-étiquette l'assiette : 44/60 dans l'échantillon, contre 12/60 pour le lecteur. Les confusions AS→DF (nomenclatures annexe IV), AS→OB, AS→EF, AS→TX, AS→PR, AS→SA, AS→CD, AS→FG dominent. Ce n'est pas un décalage de rang (±1 donne seulement 8 et 9 accords).",
+ "echantillon_soigne": {
+  "lot36": "5 règles : 3/5 justes au guide (EF, DF, FG) ; 1 PR devrait être RT (« recouvrée … comme la TVA ») ; 1 PR d'organe social plutôt OB. Lecture encore soignée, pas de défaut AS.",
+  "lot37": "5 règles : 5/5 justes (OB, EF, RV, TX, TX). Lecture soignée.",
+  "lot38": "5 règles : 3/5 justes ; 2 AS douteuses (crypto-utilisateurs, procédures de réduction de taux). Transition.",
+  "lot39": "5 règles : 3/5 justes ; 2 AS à tort (OB/PR). Début de dégradation.",
+  "lot50": "5 règles : 0/5 justes au guide (EF, RV, CD manqués, AS/RD par défaut). Lecture dégradée.",
+  "lot72": "5 règles : 0/5 justes (nomenclatures DF, mentions OB). Lecture dégradée."
+ },
+ "lots_touches": {
+  "debut_degradation": "lot 38 (transition), nette à partir du lot 40",
+  "lots_a_relire": "38 à 75",
+  "n_regles": 8930,
+  "detail": "lots 38-74 : 37×240 = 8 880 ; lot 75 : 50 ; total 8 930. Lots 36-37 : à ne pas relire en masse (échantillon soigné OK). Option plus stricte : seulement 40-75 = 8 450 règles.",
+  "part_assiette": "lots 1-37 : 8 à 33 % (lot 30 à 42 %) ; lot 38 : 47 % ; lot 39 : 54 % ; lots 40-75 : 19 à 88 %, surtout 60 à 80 % (sauf lots 41-42 riches en SA/amendes)."
+ },
+ "cause": {
+  "constat": "À partir du lot 40 (et massivement des lots 47 à 75), les étiquettes coïncident avec un script heuristique local label_lot.py : mots-clés courts puis return 'AS' par défaut. Match labels∩script : lot36 37 %, lot37 26 %, lot38 60 %, lot39 66 %, lot40 84 %, lot47 et lots 50-75 : 100 %.",
+  "methode": "attribution en masse par script (heuristiques + défaut assiette), pas une lecture règle par règle au guide. Les en-têtes des labels affirment pourtant « lecture directe de production, guide v2… ».",
+  "preuves": [
+   "fichier label_lot.py encore présent (défaut AS)",
+   "égalité byte-à-byte des codes labels et du script pour lots 47,50,55,60,70,72,75",
+   "part d'assiette et chute de diversité des types",
+   "37 désaccords dont 33 AS en première lecture"
+  ],
+  "lots_38_39": "transition : heuristiques plus lourdes, match script 60-66 %, part AS déjà élevée ; pas encore le script figé à 100 %."
+ },
+ "methode_proposee": {
+  "principe": "relire au guide v2+v3+v4+v5+rappels v23, règle par règle, avec vue v17 et ancrage article@mots ; interdire tout script à défaut AS",
+  "ordre": [
+   "1. Corriger d'abord les 35 règles du contrôle v23 où le lecteur a raison (trace relabels)",
+   "2. Relire les lots 40-75 (priorité annexe IV puis lots à AS>65 %)",
+   "3. Relire les lots 38-39 (transition)",
+   "4. Contrôle aveugle v24 sur un nouvel échantillon des lots relus"
+  ],
+  "volume": "8 930 règles (38-75) ou 8 450 (40-75) ; cadence réaliste par lots de 240 avec détection de décalage",
+  "ne_pas_faire": "ne pas réappliquer le script ; ne pas se fier à la part d'assiette seule pour « corriger » sans lecture"
+ },
+ "decision": "Ne pas relire encore en masse dans ce commit. Tracer l'analyse, mettre à jour le PRD (quantité ≠ justesse), préparer la relecture.",
+ "limite": "analyse après mesure du lecteur séparé ; l'échantillon soigné (30 règles hors contrôle) est du rédacteur de l'analyse, distinct du lecteur du contrôle"
+}

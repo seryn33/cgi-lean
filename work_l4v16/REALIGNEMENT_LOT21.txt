@@ -1,0 +1,22 @@
+Réalignement du lot21 (v17, 8 décembre 2026)
+
+Constat : en analysant les 19 désaccords du contrôle aveugle v15, 9 désaccords du lot21 (rangs de contrôle 3, 4, 9, 18, 34, 42, 50, 57 et une partie de 0)
+portaient sur des règles dont la première étiquette correspondait au texte de la règle suivante. Cause : pendant la lecture, la vue du lot était
+affichée par tranches tronquées ; deux lignes n'ont pas été vues (rangs 103 et 174) et les étiquettes suivantes ont été posées un rang trop tôt,
+jusqu'à une ligne revue deux fois (rangs 156 et 232) qui a resynchronisé la suite. L'ancrage 0/5/9 ne l'a pas détecté : les articles d'ancrage
+étaient recopiés depuis les clés et non relus, et l'article se répète dans ces zones (72, 73, 85, 85 A à 85 F, 89).
+
+Correction mécanique, sans relecture des types : étiquettes des rangs 103 à 155 déplacées vers 104 à 156, et 174 à 231 vers 175 à 232 ;
+rangs 103 (72, « a) Porter l'indication du nom … de l'imprimeur », élément de la liste « Pour bénéficier … doivent : » : CD, R9) et
+174 (85, « Cette demande peut également être déposée … par la personne qui souhaite gérer le régime » : PR, R4 b) lus. 61 étiquettes changées
+(work_l4v16/realignement_lot21.json, avant/après ; jsonl d'avant : work_l4v16/rules_reading_direct_lot21_avant_v17.jsonl).
+
+Contrôle des autres lots : work_l4v16/detect_shift.py compare, par fenêtres de 20 règles, l'accord des étiquettes avec le typage v8 au rang même
+et décalé d'un rang. Seul le lot21 sortait (15 fenêtres, rangs 96 à 158) ; aucune fenêtre après réalignement ; aucun autre lot (01 à 22).
+Limite : le détecteur n'a pas vu la seconde zone (rangs 174 à 232, étiquettes très homogènes) ; il ne prouve pas l'absence de décalage.
+
+Prévention à partir du lot23 : ancrage « article@premiers mots » recopié de la vue par le lecteur et vérifié par tools/rules_direct.py ingest
+(obligatoire à partir du lot23) ; vue sans troncature de ligne, citation jusqu'à 380 caractères, lue par tranches de 40 règles.
+
+Mesure : la mesure officielle du contrôle v15 reste 41/60 (results/rules_control_v15.json). Après réalignement, le même échantillon donne 50/60
+(results/rules_control_v15_apres_realignement.json), mesure a posteriori et non indépendante.

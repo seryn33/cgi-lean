@@ -1,0 +1,6 @@
+0 212 bis@Il tient compte des déductions pour l'assiette / 50 duodecies@Balances sensibles à un poids de 5 cg / 881 E@Si la contribution recalculée sur la base: AS SA RT EF DF DF PR TX TX PR
+10 50 undecies@Articles de ménage, d'hygiène, d'économie domestique / 50 duodecies@Parties et poids des appareils de la position / 1651 L@Lorsque des rehaussements fondés sur les mêmes motifs: DF RT EF DL PR DF EX AS DF PR
+20 209 quater D@Les bénéfices placés sous le régime de l'exonération / 39@Par exception aux dispositions du premier alinéa / 50 duodecies@Produits de ces positions destinés à la construction: AS CD TX EF~EX EX AS CD EX OB DF
+30 293 B ter@4° L'assujetti a fait savoir ou l'on peut / 44 quindecies A@Les exonérations ne s'appliquent pas aux créations / 286 quater@Tout façonnier doit tenir un registre spécial: PR SA TX DL AS EF EF DF PR OB
+40 223 WA ter@La part de la déduction afférente aux actifs corporels / 54-0 D@Les couleurs du fond et de ces indications / 774 bis@Pour la liquidation des droits dus lors de la succession: AS AS AS RT OB OB EF CD EF EF
+50 298 sexdecies F@Ou si l'administration peut présumer, par d'autres moyens / 1649 ter B@-L'opérateur de plateforme qui justifie annuellement / 74@La remise de 0,50 % concédée aux usagers: SA~PR DL OB PR PR EX PR TX AS PR

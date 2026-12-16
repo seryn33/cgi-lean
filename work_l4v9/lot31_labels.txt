@@ -1,0 +1,25 @@
+# Lot 31 (CGI), lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v21, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue (lecture v21, 08/12/2026 soir)
+0 150-0 D ter@L'abattement fixe mentionné au A du présent II bis / 150-0 D ter@L'abattement fixe mentionné au I ne s'applique pas / 150-0 D ter@Lorsque l'une des conditions prévues aux 3° ou 7°: CD CD CD CD CD EF EF SA SA SA
+10 150-0 D ter@Par dérogation, si le contrat / 150 A bis@Il en est de même lorsque l'échange / 150 A bis@A compter du 1er janvier 2000, lorsque les titres reçus: SA SA AS OB AS EF EF EF EF EF
+20 150 U@Sous réserve des dispositions propres aux bénéfices industriels et commerciaux, aux bénéfices agricoles / 150 U@L'exonération est applicable à la fraction / 150 U@a) Au plus tard le 31 décembre: EF EF EX EX EX EF SA EX EF EF
+30 150 U@b) Sans condition de délai / 150 U@En cas de cession d'un bien détenu en indivision / 150 U@En cas de fusion de sociétés: EF EX AS EX AS AS AS CD AS EF
+40 150 U@Le non-respect de cet engagement par la société absorbante / 150 U@Le bénéfice de l'exonération est subordonné / 150 U@9° Au titre de la cession: SA EF SA EF AS CD SA SA EF EX
+50 150 U@Cette amende n'est pas due / 150 U@Le I ne s'applique pas aux partages / 150 UA@2° Aux meubles: SA SA EF SA EX EX DF EF EX EX
+60 150 UB@Les gains nets retirés de cessions à titre onéreux de droits sociaux / 150 UC@Les dispositions du I de l'article 150 UB s'appliquent / 150 VA@Lorsqu'un bien est cédé contre une rente: EF CD EF EF RT RT RT RT AS AS
+70 150 VA@Le prix de cession est majoré / 150 VB@Lorsqu'un bien a été acquis moyennant / 150 VB@En cas de cession d'un bien ou droit mentionné aux articles 150 U à 150 UC, reçu: AS AS AS AS AS AS AS AS AS AS
+80 150 VB@2° Des frais afférents à l'acquisition à titre gratuit / 150 VC@La plus-value brute réalisée sur les biens ou droits mentionnés aux articles 150 U / 150 VC@Pour l'application des abattements: AS AS AS AS AS AS AS AS AS AS
+90 150 VC@1° En cas de cession de biens ou droits réalisée par une fiducie / 150 VE@1° Soit de terrains / 150 VE@Le taux de l'abattement prévu au A du I est de: AS AS AS AS AS EX CD CD CD AS
+100 150 VE@1° 60 % / 150 VE@En cas de manquement aux engagements mentionnés au II / 150 VF@En cas de cession d'un bien ou d'un droit mentionné aux articles 150 U et 150 UB: AS AS AS CD EF SA EF SA EF RD
+110 150 VF@L'impôt sur le revenu afférent à la plus-value dû par les associés / 150 VG@4° Dans les autres cas / 150 VG@5° Pour les cessions mentionnées au a: PR RD PR AS EF PR PR PR PR PR
+120 150 VG@Lorsque la plus-value est exonérée en application du II / 150 VH@Il est fait application, le cas échéant / 150 VH bis@Les personnes réalisant des cessions: EX OB OB PR OB RT RT EF EF EX
+130 150 VH bis@Le prix de cession est réduit / 150 VH ter@L'article 150 VI du présent code / 150 VJ@L'exportateur doit pouvoir justifier: AS AS AS AS OB RT EF EX EX CD
+140 150 VK@Elle est due, sous leur responsabilité / 150 VM@Toutefois, lorsqu'il est assujetti / 150 VM@3° Pour les autres cessions: RD TX FG EF OB OB OB OB OB OB
+150 150 VM@1° Pour les cessions réalisées avec la participation d'un intermédiaire ou / 150 ter@Par dérogation au 1 / 1500@Toutefois, dans les deux cas: RT RT AS AS AS TX EF RV DF DF
+160 1500@Pour l'appréciation du seuil / 1501@Des modalités particulières d'évaluation / 1501@2 725,79 €: AS EF OB AS AS RV EF TX TX TX
+170 1501@cette somme est augmentée / 1501 bis@Pour l'application des articles 1498 et 1499 dans les ports / 1501 bis@Lorsque des quais et terre-pleins: TX TX TX TX TX TX TX TX TX AS
+180 1502@Pour chaque révision des évaluations / 1503@Dans les trois mois qui suivent l'affichage / 1504@A compter de la réception: OB EX OB PR PR PR PR PR PR PR
+190 1504@Cet avis est réputé favorable / 1504@Lorsque les décisions relatives aux tarifs / 1504@Les nouveaux secteurs: PR PR PR PR EF PR PR PR PR EF
+200 1505@Il en est de même / 1509@La valeur locative des propriétés non bâties / 1509@Ces dispositions ne sont pas applicables: PR PR PR AS DF AS AS PR PR EF
+210 1509@Leur valeur locative / 151-0@2° 1,7 % / 151-0@Elle cesse toutefois: AS EF CD CD TX TX EX DL EF EF
+220 151-0@1° Au titre de l'année civile / 151 decies@Les sommes attribuées / 151 nonies@Un décret précise le contenu des obligations: EF EF AS RT EF AS AS EF EF RV
+230 151 nonies@L'article 151 septies / 151 nonies@a) En cas de transmission / 151 octies@L'imposition des plus-values afférentes: EF EX EF EX EF EF OB RV EF EF

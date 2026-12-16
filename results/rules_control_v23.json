@@ -1,0 +1,387 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 23,
+  "n": 60,
+  "taux": 0.383,
+  "ic95": [
+   0.271,
+   0.51
+  ]
+ },
+ "non_ambigus": {
+  "k": 15,
+  "n": 40
+ },
+ "ambigus": {
+  "n": 20,
+  "strict": 8,
+  "compatible": 10
+ },
+ "desaccords": [
+  {
+   "rang": 0,
+   "article": "217 undecies",
+   "groupe": "IS",
+   "premiere": "obligation",
+   "seconde": "sanction",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 2,
+   "article": "298 sexies",
+   "groupe": "TVA",
+   "premiere": "assiette",
+   "seconde": "redevable",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 3,
+   "article": "298 quaterdecies",
+   "groupe": "TVA",
+   "premiere": "assiette",
+   "seconde": "redevable",
+   "alternative": "delai",
+   "ambigu": true
+  },
+  {
+   "rang": 5,
+   "article": "50-00 G",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 6,
+   "article": "50 octies C",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 7,
+   "article": "223 O",
+   "groupe": "IS",
+   "premiere": "effet",
+   "seconde": "renvoi_texte",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 8,
+   "article": "50 duodecies",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 9,
+   "article": "50 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 11,
+   "article": "262 ter",
+   "groupe": "TVA",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 15,
+   "article": "223 VK",
+   "groupe": "IS",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 17,
+   "article": "50 duodecies",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 20,
+   "article": "223 VM bis",
+   "groupe": "IS",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 21,
+   "article": "786",
+   "groupe": "droits_enregistrement",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "exoneration",
+   "ambigu": true
+  },
+  {
+   "rang": 22,
+   "article": "223 VK",
+   "groupe": "IS",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 23,
+   "article": "302 M",
+   "groupe": "TVA",
+   "premiere": "assiette",
+   "seconde": "obligation",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 24,
+   "article": "223 WA bis",
+   "groupe": "IS",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 25,
+   "article": "653",
+   "groupe": "droits_enregistrement",
+   "premiere": "assiette",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 26,
+   "article": "41 septies C",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 29,
+   "article": "93 H quinquies",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 30,
+   "article": "41 septies O",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "obligation",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 31,
+   "article": "684",
+   "groupe": "droits_enregistrement",
+   "premiere": "assiette",
+   "seconde": "taux",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 32,
+   "article": "787 B",
+   "groupe": "droits_enregistrement",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "renvoi_texte",
+   "ambigu": true
+  },
+  {
+   "rang": 33,
+   "article": "41 quinquies B",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 34,
+   "article": "764",
+   "groupe": "droits_enregistrement",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 36,
+   "article": "50 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 38,
+   "article": "54-0 A",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 39,
+   "article": "262-0 bis",
+   "groupe": "TVA",
+   "premiere": "assiette",
+   "seconde": "sanction",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 40,
+   "article": "220 sexdecies",
+   "groupe": "IS",
+   "premiere": "assiette",
+   "seconde": "condition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 44,
+   "article": "298",
+   "groupe": "TVA",
+   "premiere": "assiette",
+   "seconde": "procedure",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 45,
+   "article": "41 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 46,
+   "article": "718 bis",
+   "groupe": "droits_enregistrement",
+   "premiere": "redevable",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 48,
+   "article": "223 A",
+   "groupe": "IS",
+   "premiere": "assiette",
+   "seconde": "obligation",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 51,
+   "article": "223 WC",
+   "groupe": "IS",
+   "premiere": "assiette",
+   "seconde": "fait_generateur",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 52,
+   "article": "56 J septdecies",
+   "groupe": "annexe_IV",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 53,
+   "article": "793",
+   "groupe": "droits_enregistrement",
+   "premiere": "assiette",
+   "seconde": "exoneration",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 54,
+   "article": "223 VK",
+   "groupe": "IS",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 59,
+   "article": "299 quinquies",
+   "groupe": "TVA",
+   "premiere": "delai",
+   "seconde": "fait_generateur",
+   "alternative": null,
+   "ambigu": false
+  }
+ ],
+ "par_groupe": {
+  "IS": {
+   "k": 8,
+   "n": 18
+  },
+  "TVA": {
+   "k": 9,
+   "n": 16
+  },
+  "droits_enregistrement": {
+   "k": 4,
+   "n": 11
+  },
+  "annexe_IV": {
+   "k": 2,
+   "n": 15
+  }
+ },
+ "comparaison": {
+  "v12": 0.667,
+  "v13": 0.817,
+  "v14": 0.8,
+  "v15": 0.683,
+  "v16": 0.833,
+  "v17": 0.733,
+  "v18": 0.933,
+  "v19": 0.817,
+  "v22": 0.783
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes",
+ "premieres_lectures_modifiees_depuis_tirage": []
+}

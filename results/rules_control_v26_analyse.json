@@ -1,0 +1,625 @@
+{
+ "controle": "v26",
+ "graine": 680589,
+ "lots": [
+  "38",
+  "75"
+ ],
+ "code": "CGI et annexe IV",
+ "commit_controle": "750bff4",
+ "accord_strict": "44/60 = 73,3 % (IC 95 % 61,0 à 82,9 %)",
+ "compatible": "45/60",
+ "par_groupe": {
+  "CGI": "33/45 strict, 33/45 compatible",
+  "annexe_IV": "11/15 strict, 12/15 compatible"
+ },
+ "bilan": {
+  "premiere_juste": 5,
+  "lecteur_juste": 9,
+  "ambigus": 1,
+  "aucun_des_deux": 1,
+  "note": "sur 16 désaccords : 5 où la première lecture tient (rangs 2, 15, 17, 52, 56), 9 où le lecteur suit le guide (0, 6, 11, 13, 24, 29, 34, 51, 59), 1 ambigu réel (3), 1 où les deux se trompent (50 : FG selon R9). Les rangs 2, 15 et 17 sont de confiance moyenne."
+ },
+ "accord_apres_analyse": {
+  "relecture_juste_ou_tenue": "49/60 = 81,7 % (IC 95 % 70,1 à 89,4) ; estimation de l'analyste, pas une mesure indépendante",
+  "avec_ambigus": "50/60 = 83,3 % (IC 95 % 72,0 à 90,7)",
+  "strict_hors_pages_incompletes": "44/57 = 77,2 % (IC 95 % 64,8 à 86,2) : les rangs 50, 52 et 56 (page sans chapeau ou sans antécédent) sont écartés",
+  "note": "relecture juste ou tenue = 44 accords stricts + 5 désaccords où la première lecture est juste. Le rang 2 est déjà dans les 45 compatibles. Pour comparaison, la même estimation donnait 85,0 % en v25 (51/60) et 68,3 % en v24 : le gain par rapport à v25 n'est pas établi (81,7 % contre 85,0 %, intervalles qui se recouvrent largement)."
+ },
+ "desaccords": [
+  {
+   "rang": 0,
+   "lot": "51",
+   "n_lot": 113,
+   "article": "223 L",
+   "groupe": "CGI",
+   "premiere": "DF",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "R11 (« est réputé », « vaut » : conséquence juridique = effet ; DF seulement pour la qualification d'une notion), rappels v19 et v24 (fiction : EF)",
+   "motif": "« le premier groupe est considéré comme cessant d'exister à la date de clôture de l'exercice qui précède … » : ce n'est pas la définition d'une notion mais une fiction qui fixe à quelle date un groupe cesse d'exister, avec ses conséquences (réintégrations, option de l'article 223 S). Même construction à 223 L n125 (« Le groupe … est considéré comme cessant d'exister ») typée DF aussi.",
+   "artefact_page": false,
+   "confiance": "haute"
+  },
+  {
+   "rang": 2,
+   "lot": "72",
+   "n_lot": 158,
+   "article": "41 septies M",
+   "groupe": "annexe_IV",
+   "premiere": "DL",
+   "lecteur": "OB",
+   "verdict": "premiere",
+   "type_selon_guide": "DL",
+   "regle_guide": "R2 b (acte posé ailleurs : délai) contre R2 c (la phrase crée le devoir et y joint le délai) ; R9 (l'élément prend le type du chapeau)",
+   "motif": "Élément 4° d'une liste dont le chapeau est « Pour l'application de l'article 242 nonies O …, les données … doivent parvenir à l'administration : ». Le devoir de transmettre les données est posé ailleurs (41 septies L n153 et n154, OB ; 242 nonies O de l'annexe II) et 41 septies M ne fixe que les fenêtres de réception (« entre le 25 et le 30 du mois suivant … »), comme les trois autres éléments (n156, n157, n155 DL). Le lecteur a noté lui-même OB~DL. Défendable des deux côtés à cause de « doivent parvenir » ; je garde DL car l'ouverture « Pour l'application de l'article 242 nonies O » désigne le devoir comme posé dans cet article.",
+   "artefact_page": false,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 3,
+   "lot": "38",
+   "n_lot": 148,
+   "article": "1647 B sexies",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "AS",
+   "verdict": "ambigu",
+   "type_selon_guide": "EX~AS (EF possible)",
+   "regle_guide": "guide v2 Q4 (dégrèvement) contre Q12 (calcul de l'impôt) et précisions v3 (l'existence d'un avantage est EF, le calcul de son montant AS)",
+   "motif": "« Sur demande du redevable …, la contribution économique territoriale de chaque entreprise est plafonnée en fonction de sa valeur ajoutée » : la phrase institue le plafonnement (dégrèvement de l'excédent : Q4), mais elle dit aussi comment l'impôt est borné par la valeur ajoutée (calcul : Q12). Aucune règle écrite ne départage : trois lectures suivent une règle (EX, AS, EF). Voisines : n149 AS (a, mode de calcul de la valeur ajoutée), n150 TX (taux de plafonnement), n151 EF. Rien à corriger.",
+   "artefact_page": false,
+   "confiance": "faible"
+  },
+  {
+   "rang": 6,
+   "lot": "69",
+   "n_lot": 18,
+   "article": "757 C",
+   "groupe": "CGI",
+   "premiere": "EF",
+   "lecteur": "EX",
+   "verdict": "lecteur",
+   "type_selon_guide": "EX",
+   "regle_guide": "rappels restes v24 et v25 (un impôt écarté pour une catégorie de cas : EX ; EF pour une exonération, un avantage, une condition ou une règle de calcul écartés)",
+   "motif": "« Les droits de mutation à titre gratuit ne s'appliquent pas aux dons pris en compte pour la détermination de l'avantage fiscal prévu à l'article 978 » : c'est l'impôt lui-même (droits de mutation à titre gratuit) qui est écarté pour une catégorie de dons. Seul cas du balayage où un impôt écarté est typé EF (les trois autres EF trouvés écartent une réduction ou un crédit d'impôt, donc un avantage : EF juste).",
+   "artefact_page": false,
+   "confiance": "haute"
+  },
+  {
+   "rang": 11,
+   "lot": "67",
+   "n_lot": 224,
+   "article": "654",
+   "groupe": "CGI",
+   "premiere": "OB",
+   "lecteur": "PR",
+   "verdict": "lecteur",
+   "type_selon_guide": "PR (EF~PR)",
+   "regle_guide": "R4 d (la phrase fixe seulement le lieu d'un dépôt posé ailleurs : PR), rappel v13 (21 40 A, lieu de dépôt : PR)",
+   "motif": "« Les actes sous signature privée … et les actes passés en pays étrangers peuvent être enregistrés dans tous les services des impôts indistinctement » : le devoir de faire enregistrer est posé aux articles 650 à 653 (n221 à n223, OB) ; celui-ci ne dit que où la formalité peut être donnée. Ce n'est pas un devoir (« peuvent »). PR par la règle du lieu ; EF (faculté impersonnelle, R13) serait la seule autre lecture défendable, pas OB.",
+   "artefact_page": false,
+   "confiance": "haute"
+  },
+  {
+   "rang": 13,
+   "lot": "60",
+   "n_lot": 34,
+   "article": "281 quater",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "R9 (chapeau d'exception « ne sont pas applicables : » : effet pour le chapeau et chaque élément), rappel restes v24 (une règle de calcul ou un avantage écartés : EF)",
+   "motif": "« Ces dispositions ne s'appliquent pas aux recettes provenant : » écarte le taux réduit de 2,10 % posé à n32 pour certaines recettes ; l'impôt n'est pas écarté (la recette reste imposée au taux normal ou à un autre taux réduit). L'élément c. (n35, « De la vente de billets imposée au taux réduit de 5,5 % … ») prend le type du chapeau : EF. Même motif à 279 bis n25 et n26 (« Les taux réduits … ne s'appliquent pas : ») typés EX.",
+   "artefact_page": false,
+   "confiance": "haute"
+  },
+  {
+   "rang": 15,
+   "lot": "72",
+   "n_lot": 155,
+   "article": "41 septies M",
+   "groupe": "annexe_IV",
+   "premiere": "DL",
+   "lecteur": "OB",
+   "verdict": "premiere",
+   "type_selon_guide": "DL",
+   "regle_guide": "R2 b, même raisonnement que le rang 2",
+   "motif": "Chapeau « Pour l'application de l'article 242 nonies O …, les données … doivent parvenir à l'administration : » suivi de dates de réception (1° à 4°). Le devoir de transmettre est posé en 41 septies L ; le chapeau annonce les délais. Pas d'ambiguïté notée par le lecteur, mais c'est la même question que le rang 2 : si le guide décidait que « doivent parvenir » crée le devoir (R2 c), les deux rangs et leurs 4 éléments passeraient en OB ; je ne le lis pas ainsi car la phrase s'appuie sur l'article qui pose le devoir.",
+   "artefact_page": false,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 17,
+   "lot": "58",
+   "n_lot": 10,
+   "article": "244 quater Y",
+   "groupe": "CGI",
+   "premiere": "RT",
+   "lecteur": "EF",
+   "verdict": "premiere",
+   "type_selon_guide": "RT",
+   "regle_guide": "guide v2 Q2 (renvoi_texte si la phrase se borne à rendre applicables les dispositions d'un AUTRE article ou texte), avant Q10 (condition) et Q14 (effet par défaut)",
+   "motif": "« Pour les investissements afférents à l'acquisition de friches … (I sexies de l'article 199 undecies B), la réduction d'impôt s'applique sous réserve du respect des conditions prévues au même I sexies » : les conditions sont celles d'un AUTRE article, simplement rendues applicables. Même forme que n8 et n9 (RT, début de phrase maintenant montré au lecteur). Le lecteur a pris « la réduction s'applique » (champ d'un avantage, précisions v3). La famille n'est pas homogène : 217 undecies n33 et 244 quater W n162 sont CD, 244 quater W n161 RT : à aligner (voir balayages).",
+   "artefact_page": false,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 24,
+   "lot": "73",
+   "n_lot": 7,
+   "article": "50-0 K",
+   "groupe": "annexe_IV",
+   "premiere": "TX",
+   "lecteur": "EX",
+   "verdict": "lecteur",
+   "type_selon_guide": "EX",
+   "regle_guide": "guide v2 Q4 avant Q5 (la proposition principale exonère), rappels v24 et v25 (un plafond sur une exonération reste EX)",
+   "motif": "« l'entrepositaire agréé bénéficie d'une exonération de droits dans la limite des taux annuels suivants : » : la proposition principale accorde une exonération ; les taux annuels sont dans la liste qui suit, qui plafonne l'avantage. Q4 passe avant Q5. Même phrase à 50-0 L n8 typée TX.",
+   "artefact_page": false,
+   "confiance": "haute"
+  },
+  {
+   "rang": 29,
+   "lot": "62",
+   "n_lot": 118,
+   "article": "302 P",
+   "groupe": "CGI",
+   "premiere": "CD",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF (EX défendable)",
+   "regle_guide": "guide v2 Q10 (une condition s'écrit « subordonné à », « à condition que », « ne peut être accordé que si ») ; Q14 effet par défaut",
+   "motif": "« … l'entrepositaire agréé ou l'expéditeur enregistré et leur caution solidaire sont déchargés de leur responsabilité par l'obtention de l'accusé de réception ou du rapport d'exportation » : la phrase prononce la décharge (conséquence) ; la mention de l'accusé est le moyen, pas une formule de condition du guide. CD n'est pas tenable. EF est le défaut ; EX est possible si on voit dans la décharge une dispense de paiement de l'accise (comme 1736 n209 et n210, « déchargées de toute responsabilité », EX), à trancher dans la famille. Même cas à 302 P n119.",
+   "artefact_page": false,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 34,
+   "lot": "41",
+   "n_lot": 2,
+   "article": "1693 bis",
+   "groupe": "CGI",
+   "premiere": "EF",
+   "lecteur": "PR",
+   "verdict": "lecteur",
+   "type_selon_guide": "PR (EF~PR)",
+   "regle_guide": "guide v2 Q7 (le mode de paiement relève de la procédure), rappels v24 (1716 bis) et v25 (« autorisés à acquitter par acomptes »), R13 règles des options",
+   "motif": "« les exploitants agricoles peuvent, sur option quinquennale de leur part, acquitter l'impôt au vu de déclarations trimestrielles ou mensuelles » : ce que l'option ouvre est un mode d'acquittement (périodicité des déclarations et des paiements). La règle spéciale du mode de paiement passe avant la faculté générale R13 (rappel v24, 1716 bis) ; n3 (nouveaux assujettis autorisés à acquitter par acomptes) est PR depuis v25. L'incohérence interne de l'article (n2 EF, n3 PR) disparaît avec PR.",
+   "artefact_page": false,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 50,
+   "lot": "40",
+   "n_lot": 57,
+   "article": "167 bis",
+   "groupe": "CGI",
+   "premiere": "CD",
+   "lecteur": "EF~AS",
+   "verdict": "aucun",
+   "type_selon_guide": "FG",
+   "regle_guide": "R9 / R6 (un élément prend le type de son chapeau), guide v2 Q9 (exigibilité)",
+   "motif": "1° de « b) La donation de : », lui-même élément de « VII. – 1. Les sursis de paiement prévus aux IV et V expirent au moment où intervient l'un des événements suivants : » (n54 FG, a) n55 FG). Les éléments de la liste sont des événements qui rendent l'impôt exigible : FG. La première lecture a typé l'élément par son contenu (« lorsque … sauf s'il démontre … » : CD), ce que R9 interdit. Le lecteur n'avait que « b) La donation de : » (le chapeau supérieur n'était pas montré) et a typé par le contenu (EF~AS). Les deux se trompent ; ce n'est pas un ambigu. Même défaut à n58 (3° de « 1 bis … s'entendent : », typé CD, chapeau de définition : DF).",
+   "artefact_page": true,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 51,
+   "lot": "70",
+   "n_lot": 27,
+   "article": "80",
+   "groupe": "CGI",
+   "premiere": "DF",
+   "lecteur": "AS",
+   "verdict": "lecteur",
+   "type_selon_guide": "AS",
+   "regle_guide": "guide v2 Q11 (le rattachement à une catégorie de revenus relève de l'assiette), R11 (rattachement à une catégorie : assiette), rappel v19 (« sont considérés comme revenus [d'une catégorie] » reste AS)",
+   "motif": "« Sont également imposées comme des traitements et salaires les rémunérations perçues par les dirigeants d'organismes … » : rattachement de revenus à la catégorie des traitements et salaires, donc assiette. Aucune notion n'est définie. Le même raisonnement vaut pour les trois autres alinéas de l'article 80 (n25, n26, n28, tous DF) et pour d'autres articles de catégories de revenus (34, 63).",
+   "artefact_page": false,
+   "confiance": "haute"
+  },
+  {
+   "rang": 52,
+   "lot": "51",
+   "n_lot": 195,
+   "article": "223 VK",
+   "groupe": "CGI",
+   "premiere": "DF",
+   "lecteur": "CD",
+   "verdict": "premiere",
+   "type_selon_guide": "DF",
+   "regle_guide": "R9 (élément du chapeau), R11 ; restes v25 223 WN n12 (critère d'une définition : DF)",
+   "motif": "b) de « 14° bis Entité hybride : une entité constitutive qui remplit les conditions cumulatives suivantes : » : critère de la définition de l'entité hybride, DF comme 223 WN n12 gardé DF. Le lecteur ne voyait pas le chapeau : la recherche de chapeau s'arrête sur l'alinéa sans marque « Cette condition est présumée remplie … » (u55) placé entre a) et b), et il a typé la proposition seule (CD).",
+   "artefact_page": true,
+   "confiance": "haute"
+  },
+  {
+   "rang": 56,
+   "lot": "72",
+   "n_lot": 40,
+   "article": "35 (annexe IV)",
+   "groupe": "annexe_IV",
+   "premiere": "OB",
+   "lecteur": "NR~EF",
+   "verdict": "premiere",
+   "type_selon_guide": "OB",
+   "regle_guide": "R9 (sans chapeau visible on type la proposition elle-même ; avec chapeau, le type du chapeau), R7, guide v2 Q7",
+   "motif": "Voir rang_56 : élément réel de la liste « Il en est ainsi notamment : » (u1) du u0 « Les déclarations … doivent être souscrites … lors de toute modification substantielle des conditions d'exercice de leur activité » ; il se lit u0 + « lors de toute modification de la forme juridique de l'entreprise ». Le lecteur n'a eu ni le chapeau ni l'alinéa précédent, donc a posé NR~EF.",
+   "artefact_page": true,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 59,
+   "lot": "54",
+   "n_lot": 24,
+   "article": "235 quater",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "SA",
+   "verdict": "lecteur",
+   "type_selon_guide": "SA",
+   "regle_guide": "guide v2 Q3 (sanction : amende, majoration) avant Q4 (exonération)",
+   "motif": "« Le fait, pour le bénéficiaire, de satisfaire à ses obligations déclaratives à la suite de la mise en demeure … entraîne l'application d'une amende, due par le bénéficiaire, égale à 5 % des impositions placées en report » : le verbe principal est « entraîne l'application d'une amende » ; c'est la conséquence d'un manquement (déclaration tardive après mise en demeure), à la place de la fin du report (n23 et u9 « entraîne la fin du report »). La première lecture a vu un allègement (EX) ; Q3 passe avant Q4. Balayage : plus de 20 phrases « entraîne / donne lieu à l'application d'une amende ou majoration » dans le lot 41 sont toutes SA, celle-ci est la seule autre.",
+   "artefact_page": false,
+   "confiance": "haute"
+  }
+ ],
+ "confusions_premiere_vers_lecteur": {
+  "DF→EF": 1,
+  "DF→AS": 1,
+  "DF→CD": 1,
+  "EF→EX": 1,
+  "EX→EF": 1,
+  "EX→AS": 1,
+  "EX→SA": 1,
+  "OB→PR": 1,
+  "TX→EX": 1,
+  "CD→EF": 1,
+  "EF→PR": 1,
+  "DL→OB": 2,
+  "RT→EF": 1,
+  "OB→(NR~EF)": 1,
+  "CD→(EF~AS)": 1
+ },
+ "motifs_recurrents": [
+  {
+   "motif": "« ne s'applique pas / n'est pas applicable » : la distinction impôt écarté (EX) et avantage ou règle écartés (EF) appliquée dans les deux sens",
+   "rangs": [
+    6,
+    13
+   ],
+   "n": 2,
+   "verdicts": "lecteur 2",
+   "sens": "757 C (droits de mutation écartés) typé EF au lieu de EX ; 281 quater (taux réduit écarté) typé EX au lieu de EF. Le rappel v24 existe ; le balayage trouve 14 autres règles EX dans les lots 60 à 70 qui écartent une règle ou un article (voir balayages)."
+  },
+  {
+   "motif": "qualification ou rattachement typé DF à la place de EF ou AS",
+   "rangs": [
+    0,
+    51
+   ],
+   "n": 2,
+   "verdicts": "lecteur 2",
+   "sens": "« est considéré comme cessant d'exister » (fiction avec effets : EF) et « sont imposées comme traitements et salaires » (rattachement à une catégorie : AS) lus comme des définitions. DF reste pour la notion définie ; le guide v2 Q11 et R11 le disent déjà."
+  },
+  {
+   "motif": "élément de liste typé par son contenu au lieu du chapeau (R9)",
+   "rangs": [
+    50,
+    52
+   ],
+   "n": 2,
+   "verdicts": "52 première, 50 aucun",
+   "sens": "Le rang 50 est un élément de liste d'événements (FG) typé CD ; le rang 52 est un critère de définition typé CD par le lecteur. Dans les deux cas c'est la page qui cachait le chapeau (voir contexte_ajoute), mais la première lecture n'a tenu que sur 52."
+  },
+  {
+   "motif": "type de la phrase tiré de l'effet recherché ou du moyen, non du verbe principal",
+   "rangs": [
+    24,
+    29,
+    59
+   ],
+   "n": 3,
+   "verdicts": "lecteur 3",
+   "sens": "50-0 K (« bénéficie d'une exonération » typé TX à cause des taux de la liste), 302 P (décharge de responsabilité typée CD à cause de « par l'obtention de »), 235 quater (« entraîne une amende » typé EX parce que la phrase allège). Le guide demande le verbe principal (Q3, Q4 avant Q5 et Q10)."
+  },
+  {
+   "motif": "lieu, mode ou périodicité d'un acte typé OB ou EF au lieu de PR",
+   "rangs": [
+    11,
+    34
+   ],
+   "n": 2,
+   "verdicts": "lecteur 2",
+   "sens": "654 (lieu de l'enregistrement) et 1693 bis (option de déclarations trimestrielles ou mensuelles : mode d'acquittement). R4 d et Q7. La famille des modes de paiement du lot 40 recoupe ce motif (voir balayages)."
+  },
+  {
+   "motif": "délai contre obligation quand le chapeau dit « doivent parvenir »",
+   "rangs": [
+    2,
+    15
+   ],
+   "n": 2,
+   "verdicts": "première 2 (confiance moyenne)",
+   "sens": "Question de lecture réelle (R2 b contre R2 c) : à confirmer lors de la revue ou par une ligne du guide si on veut que le lecteur suive."
+  },
+  {
+   "motif": "page incomplète (liste dans la liste, alinéa sans marque intercalé, élément sans marque)",
+   "rangs": [
+    50,
+    52,
+    56
+   ],
+   "n": 3,
+   "verdicts": "première 2, aucun 1",
+   "sens": "Défauts nouveaux de la construction des pages (voir contexte_ajoute)."
+  }
+ ],
+ "contexte_ajoute": {
+  "conclusion": "Oui pour les deux défauts relevés en v25 : plus aucun désaccord dû à un chapeau éloigné ou à un début de phrase manquant. Les 6 listes d'importation en franchise de l'annexe IV (50 duodecies, 50 undecies) ne sont pas tirées cette fois ; l'annexe IV passe de 8/15 à 11/15 strict (12/15 compatible), ce qui est cohérent avec l'effet du chapeau montré, mais l'échantillon ne contient aucune liste éloignée à tester : le gain n'est pas prouvé sur ce cas. Le rang 17 montre bien le début de phrase et le désaccord qui reste est un vrai désaccord de lecture, pas de page.",
+  "limites": [
+   "Liste dans la liste (rang 50, 167 bis) : quand l'alinéa précédent se termine par « : » et est lui-même un élément de liste, chapeau_v26 renvoie cet alinéa, que le filtre « ch != prev » supprime ensuite comme doublon de l'alinéa précédent ; le chapeau supérieur (« Les sursis … expirent au moment où intervient l'un des événements suivants : ») n'est jamais montré.",
+   "Alinéa sans marque intercalé (rang 52, 223 VK) : la recherche en remontée s'arrête sur « Cette condition est présumée remplie … » (pas de marque, ne finit pas par « : »), donc le chapeau « 14° bis Entité hybride : … conditions cumulatives suivantes : » n'est pas trouvé.",
+   "Élément sans marque (rang 56, annexe IV 35) : « Lors de toute modification … » n'a pas de marque de liste, donc la fonction renvoie un chapeau vide, et l'alinéa précédent (« Lors de l'ouverture d'un établissement … ; ») ne se termine pas par « : » : le lecteur n'a eu aucun contexte."
+  ],
+  "desaccords_dus_a_la_page": [
+   50,
+   52,
+   56
+  ],
+  "proposition_v27": "Pour chaque élément, montrer toujours le plus proche alinéa terminé par « : » dans les 6 alinéas qui précèdent (sans tenir compte des marques), et, s'il est lui-même un élément de liste, le chapeau supérieur ; ne plus filtrer le chapeau quand il est aussi l'alinéa précédent mais qu'il est lui-même un élément. À valider avant de relire un contrôle v27 ; rien n'a été modifié dans tools/."
+ },
+ "rang_56": {
+  "question": "La ligne « Lors de toute modification de la forme juridique de l'entreprise. » est-elle une vraie règle ou un fragment mal découpé ?",
+  "reponse": "Vraie règle de liste, découpe correcte, mais règle non autonome. L'article 35 de l'annexe IV a 4 alinéas : u0 « Les déclarations prévues aux 1° et 2° du I de l'article 286 … doivent être souscrites par les redevables … lors de toute modification substantielle des conditions d'exercice de leur activité. » ; u1 « Il en est ainsi notamment : » ; u2 « Lors de l'ouverture d'un établissement secondaire … ; » ; u3 « Lors de toute modification de la forme juridique de l'entreprise. ». La ligne est le deuxième exemple de la liste annoncée par u1 : sans verbe, elle se lit avec u0. Ce n'est pas un fragment issu d'une coupure en milieu de phrase (la coupure suit l'alinéa du texte officiel).",
+  "type_selon_guide": "OB par R9 (type du chapeau, qui reprend le devoir de souscrire de u0). NR~EF du lecteur vient de ce qu'il n'a eu aucun contexte (page vide : voir limites). NR ne s'applique pas : la ligne prescrit, par son chapeau.",
+  "fragilites": [
+   "La ligne n'ajoute pas de devoir : elle illustre u0, donc c'est un doublon de prescription (un lecteur qui compterait les devoirs distincts ne la retiendrait pas).",
+   "Asymétrie d'extraction : le premier exemple u2 n'est pas lu en lecture directe ; seule sa deuxième phrase (« Dans ce cas déclaration doit en être faite également au service … », start 84) existe dans rules.json (basis lecture), alors que u3 est lu en lecture directe (lot 72 n40). À signaler, sans correction."
+  ],
+  "decision": "première lecture tenue, OB gardé ; ambigu compté côté première"
+ },
+ "corrections_proposees": [
+  {
+   "lot": "51",
+   "n": 113,
+   "rang": 0,
+   "article": "223 L f)",
+   "actuel": "DF",
+   "propose": "EF",
+   "raison": "fiction avec effets (« est considéré comme cessant d'exister à la date de … »), R11, rappel v19 ; à faire avec n125 (même article, même phrase, DF)"
+  },
+  {
+   "lot": "51",
+   "n": 125,
+   "rang": null,
+   "article": "223 L",
+   "actuel": "DF",
+   "propose": "EF",
+   "raison": "voisine du rang 0 : « Le groupe de la société mère … est considéré comme cessant d'exister à la date de clôture … » ; à relire avec le rang 0"
+  },
+  {
+   "lot": "69",
+   "n": 18,
+   "rang": 6,
+   "article": "757 C",
+   "actuel": "EF",
+   "propose": "EX",
+   "raison": "l'impôt (droits de mutation à titre gratuit) est écarté pour une catégorie de dons (rappels v24 et v25)"
+  },
+  {
+   "lot": "67",
+   "n": 224,
+   "rang": 11,
+   "article": "654",
+   "actuel": "OB",
+   "propose": "PR",
+   "raison": "lieu de la formalité d'enregistrement, devoir posé en 650 à 653 (R4 d) ; relire 655 n225 et n226 (« ne peuvent être exécutés … qu'après avoir été enregistrés », OB, sans doute CD ou OB selon Q10)"
+  },
+  {
+   "lot": "60",
+   "n": 34,
+   "rang": 13,
+   "article": "281 quater",
+   "actuel": "EX",
+   "propose": "EF",
+   "raison": "chapeau d'exception qui écarte un taux réduit (R9, rappel v24) ; avec l'élément c. n35 (EX → EF)"
+  },
+  {
+   "lot": "60",
+   "n": 35,
+   "rang": null,
+   "article": "281 quater c.",
+   "actuel": "EX",
+   "propose": "EF",
+   "raison": "élément du chapeau n34 (R9)"
+  },
+  {
+   "lot": "73",
+   "n": 7,
+   "rang": 24,
+   "article": "50-0 K",
+   "actuel": "TX",
+   "propose": "EX",
+   "raison": "la phrase principale accorde une exonération (Q4 avant Q5) ; avec 50-0 L n8 (TX → EX, même phrase)"
+  },
+  {
+   "lot": "73",
+   "n": 8,
+   "rang": null,
+   "article": "50-0 L",
+   "actuel": "TX",
+   "propose": "EX",
+   "raison": "même phrase que n7 ; à lire pour confirmer"
+  },
+  {
+   "lot": "62",
+   "n": 118,
+   "rang": 29,
+   "article": "302 P",
+   "actuel": "CD",
+   "propose": "EF",
+   "raison": "aucune formule de condition du guide ; décharge de responsabilité (EF, ou EX à trancher avec 1736 n209 et n210) ; avec n119 (CD, même forme)"
+  },
+  {
+   "lot": "62",
+   "n": 119,
+   "rang": null,
+   "article": "302 P",
+   "actuel": "CD",
+   "propose": "EF",
+   "raison": "voisine du rang 29, même construction (document administratif d'accompagnement)"
+  },
+  {
+   "lot": "41",
+   "n": 2,
+   "rang": 34,
+   "article": "1693 bis",
+   "actuel": "EF",
+   "propose": "PR",
+   "raison": "option de déclarations trimestrielles ou mensuelles = mode d'acquittement (Q7, rappels v24 et v25) ; cohérent avec n3 PR"
+  },
+  {
+   "lot": "70",
+   "n": 27,
+   "rang": 51,
+   "article": "80",
+   "actuel": "DF",
+   "propose": "AS",
+   "raison": "rattachement à une catégorie de revenus (Q11) ; avec n25, n26 et n28 (DF, même article, même motif)"
+  },
+  {
+   "lot": "70",
+   "n": 25,
+   "rang": null,
+   "article": "80",
+   "actuel": "DF",
+   "propose": "AS",
+   "raison": "voisine du rang 51 (« sont considérés comme des salaires »)"
+  },
+  {
+   "lot": "70",
+   "n": 26,
+   "rang": null,
+   "article": "80",
+   "actuel": "DF",
+   "propose": "AS",
+   "raison": "voisine du rang 51"
+  },
+  {
+   "lot": "70",
+   "n": 28,
+   "rang": null,
+   "article": "80",
+   "actuel": "DF",
+   "propose": "AS",
+   "raison": "voisine du rang 51 (« Sont également imposées comme des traitements et salaires les indemnités … »)"
+  },
+  {
+   "lot": "54",
+   "n": 24,
+   "rang": 59,
+   "article": "235 quater",
+   "actuel": "EX",
+   "propose": "SA",
+   "raison": "« entraîne l'application d'une amende » (Q3)"
+  },
+  {
+   "lot": "40",
+   "n": 57,
+   "rang": 50,
+   "article": "167 bis",
+   "actuel": "CD",
+   "propose": "FG",
+   "raison": "élément de la liste d'événements qui font expirer le sursis (R9) ; n55 a) est déjà FG"
+  },
+  {
+   "lot": "40",
+   "n": 58,
+   "rang": null,
+   "article": "167 bis",
+   "actuel": "CD",
+   "propose": "DF",
+   "raison": "3° de « 1 bis. … s'entendent : » (R9, R11) ; à relire avec le rang 50"
+  }
+ ],
+ "rangs_sans_correction": {
+  "2 et 15": "DL gardé (R2 b) ; confirmer la lecture de « doivent parvenir » et, si le guide veut OB, changer 41 septies M n155 à n158 ensemble",
+  "3": "ambigu, rien à changer",
+  "17": "RT gardé ; aligner 217 undecies n33 et 244 quater W n162 (CD) sur RT si la décision est RT",
+  "52": "DF gardé",
+  "56": "OB gardé"
+ },
+ "balayages_proposes": [
+  {
+   "famille": "« ne s'applique pas / n'est pas applicable » typé EX hors impôt",
+   "regle": "rappels v24 et v25, R9",
+   "cibles": "60:n25 et n26 (279 bis, taux réduits écartés), 60:n54 (283), 60:n159 (289 A, premier alinéa : obligation d'accréditation écartée) et ses éléments, 60:n184 et n185 (289 bis), 60:n193 (290), 60:n197 (290 A), 61:n82 (298), 62:n76 (300 bis X), 63:n212 et n213 (38), 70:n13 (796 bis, délai), 70:n64 (806 III, comparer avec n66 EF)",
+   "proposition": "relire chacune avec son article : EX seulement si un impôt, une amende ou un paiement est écarté ; EF si c'est une règle, un avantage, un délai, une obligation ; la lecture règle par règle dira si 281 quater est isolé"
+  },
+  {
+   "famille": "DF pour un rattachement à une catégorie de revenus (« sont considérés comme [salaires, bénéfices …] », « sont imposées comme »)",
+   "regle": "guide v2 Q11, R11, rappel v19",
+   "cibles": "63:n182 (34, bénéfices industriels et commerciaux), 67:n180, n183, n185 (63, bénéfices de l'exploitation agricole), 70:n25 à n28 (80) ; 58:n127 (256 A) à lire (personnes, sans doute DF)",
+   "proposition": "relire les 8 règles ; changer en AS celles qui rattachent des revenus à une catégorie"
+  },
+  {
+   "famille": "DF pour une fiction (« est réputé », « est considéré comme cessant d'exister ») dont la conséquence est un effet",
+   "regle": "R11 (conséquence juridique : effet), rappels v19 et v24",
+   "cibles": "51:n125 (223 L), 48:n32 (209-0 A « est réputé avoir été pris »), 55:n239 (238 septies B « est réputée avoir été perçue à la date »), 53:n213 (231 quater « réputé respecté »), 58:n93 (248 C), 51:n215 (223 VK « réputé détenir »), 54:n59 (235 ter C « réputée constituer une seule personne »), 53:n47 (223 WR bis), 46:n83 et 55:n27 (condition « réputée remplie »)",
+   "proposition": "relire les 10 : fiction avec effets (EF) ou qualification d'une notion (DF) ; les autres « est considéré comme » de la liste du détecteur (« est considéré comme transfrontière », « à jour de leurs obligations », etc.) sont de vraies qualifications"
+  },
+  {
+   "famille": "mode de paiement imposé du lot 40 (famille signalée dans results/rules_corrections_v25_restes.json)",
+   "regle": "guide v2 Q7, rappels v24 (1716 bis) et v25 (acomptes), 1671 n91 déjà PR",
+   "cibles": "1679 decies n119 (« est acquitté par télérèglement »), 1681 quinquies n185 (« sont acquittés par virement directement opéré … »), 1681 septies n187 et n189, 1681 sexies n191, n192, n193 : tous OB ; à garder OB si lus ainsi : 1681 septies n188 (« également obligatoire »), 1681 sexies n194 (« ne peuvent pas être acquittées par virement », interdiction), 1738 (SA)",
+   "proposition": "OUI, la famille recoupe un motif : le rang 34 (1693 bis, PR par Q7). Relire les 7 règles qui fixent seulement le mode (« sont acquittés par … ») ; attendre PR par Q7 et le rappel v25, OB seulement si la phrase dit « doit », « est tenu » ou « obligatoire »"
+  },
+  {
+   "famille": "élément de liste dans une liste (sous-liste dont l'alinéa de tête se termine par « : ») typé par son contenu",
+   "regle": "R9, R6",
+   "cibles": "167 bis n57 et n58 (lot 40) ; autres cas à trouver par détecteur : élément marqué 1°, a), - dont l'alinéa précédent est un élément se terminant par « : », avec type différent de celui du chapeau supérieur",
+   "proposition": "construire un détecteur (sans typer) sur les lots 38 à 75, lire chaque couple chapeau supérieur / élément"
+  },
+  {
+   "famille": "« sous réserve du respect des conditions prévues à … » (renvoi aux conditions d'un autre article)",
+   "regle": "guide v2 Q2 avant Q10",
+   "cibles": "49:n33 (217 undecies CD), 57:n161 (244 quater W RT), 57:n162 (244 quater W CD), 58:n8, n9, n10 (244 quater Y RT)",
+   "proposition": "relire les 6 et aligner sur RT si la lecture Q2 est confirmée ; sinon sur CD (autre sens, à décider avant)"
+  },
+  {
+   "famille": "« sont déchargés de leur responsabilité / de toute responsabilité »",
+   "regle": "Q10, Q14, rappel restes v24 (paiement écarté : EX)",
+   "cibles": "62:n118 et n119 (302 P CD), 41:n209 et n210 (1736 EX)",
+   "proposition": "relire les 4 ensemble pour un seul type (EF ou EX)"
+  },
+  {
+   "famille": "lieu de la formalité d'enregistrement",
+   "regle": "R4 d",
+   "cibles": "67:n224, n225, n226 (654, 655), n227 (658 PR déjà)",
+   "proposition": "relire n225 et n226 en même temps que le rang 11"
+  },
+  {
+   "famille": "sanction typée autre que SA : « entraîne / donne lieu à l'application d'une amende ou majoration »",
+   "regle": "Q3",
+   "cibles": "plus de 20 règles du lot 41 et 42 (1729 à 1738) toutes SA",
+   "proposition": "aucun balayage à faire, le rang 59 est isolé"
+  }
+ ],
+ "rappels_de_guide_proposes": [
+  "« est considéré comme cessant d'exister à la date de … », « est réputé avoir été pris / perçu à la date de … » : fiction avec effets, EF (R11, rappel v19) ; DF reste pour la qualification d'une notion.",
+  "« Sont [également] imposées comme des traitements et salaires / considérées comme des salaires … » : rattachement à une catégorie de revenus, AS (Q11).",
+  "« Ces dispositions ne s'appliquent pas aux recettes provenant : » (chapeau qui écarte un taux réduit ou un régime posé juste avant) : EF pour le chapeau et chaque élément (R9, rappel v24) ; EX seulement si l'impôt est écarté.",
+  "« bénéficie d'une exonération … dans la limite des taux annuels suivants : » : EX (Q4 avant Q5), les taux de la liste n'y changent rien (rappels v24 et v25).",
+  "« sont déchargés de leur responsabilité par l'obtention de … » : EF (pas de formule de condition du guide) ; à trancher avec EX si la décharge vaut dispense de paiement.",
+  "« peuvent, sur option, acquitter l'impôt au vu de déclarations trimestrielles ou mensuelles » : mode d'acquittement, PR (Q7, rappel v24 1716 bis).",
+  "Élément de sous-liste : il prend le type du chapeau de la liste supérieure (« les sursis expirent au moment où intervient l'un des événements suivants : a) … b) La donation de : 1° … » : FG), jamais celui de son propre contenu (R9).",
+  "Pour une phrase du type « Pour l'application de l'article X, les données … doivent parvenir à l'administration : [dates] » dont le devoir est posé à l'article visé : DL (R2 b) ; l'écrire si la décision est confirmée (cas ambigu entre R2 b et R2 c, rangs 2 et 15)."
+ ],
+ "decision": "Rien d'appliqué : aucune étiquette, aucune donnée, aucun guide ni aucun outil modifiés. 18 corrections de rang ou de voisines et 9 balayages sont à valider avant tout relabel. Les rappels de guide ne créent pas de règle nouvelle ; la seule question réellement ouverte est R2 b contre R2 c (rangs 2 et 15) et, pour le rang 3, le plafonnement (EX, AS ou EF).",
+ "limite": "analyse faite par un seul rédacteur (Modèle de langage), règle par règle, à partir de la page du lecteur (work_l4v26/controle_aveugle/pages_p0*.txt), de l'article du corpus (alinéas voisins, chapeau de liste) et des lectures des lots voisins ; verdicts non relus par un second lecteur ; les recherches par expression régulière (find.py, hors dépôt) servent seulement à trouver des voisines et n'ont posé aucune étiquette ; les verdicts des rangs 2, 15, 17, 29 et 34 sont de confiance moyenne, celui du rang 3 est faible ; l'estimation d'accord suppose que la première lecture est juste sur ses 5 cas et ne vaut pas mesure."
+}

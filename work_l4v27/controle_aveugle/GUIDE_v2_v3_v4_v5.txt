@@ -1,0 +1,244 @@
+Guide de lecture L4, version 2 (Modèle de langage, 08/12/2026, 16 h 30), fixé AVANT les lectures v7 et AVANT le tirage de l'échantillon à l'aveugle v7.
+Remplace la version 1 (data/rules_reading_guide.txt, conservée) pour toutes les lectures v7.
+
+Pourquoi une version 2 (diagnostic, results/rules_diag_v7.json) :
+1. La mesure graine 2027 est invalide : une étiquette omise au rang 159 décale les 41 suivantes.
+2. La version 1 listait 16 types sans ordre de priorité : une même phrase pouvait recevoir condition, assiette ou effet selon le lecteur
+   (« Lorsque … l'article 206 est applicable », « Les dépenses sont comprises dans l'assiette dans la limite de 30 € »).
+3. Les éléments d'énumération (« c) Les montants hors taxes… ») étaient typés selon leur contenu propre au lieu de la fonction de la liste.
+
+Règle de décision (type principal unique) :
+On isole la proposition principale (on ignore « Lorsque », « Si », « Sous réserve de », « Pour l'application de », « Par dérogation à »).
+Pour un élément d'énumération ou une phrase qui complète une liste, on type la fonction de la liste annoncée par l'introduction
+(liste de mentions d'une déclaration : obligation ; liste de conditions : condition ; liste de biens exonérés : exoneration ; nomenclature : definition).
+On applique ensuite les questions dans l'ordre ; le premier « oui » donne le type principal.
+ 1 renvoi          : le sujet ou l'agent est un décret, un arrêté, un ministre, une délibération ou une autorité qui FIXE, PRÉCISE ou DÉTERMINE
+                     (« Un arrêté fixe les taux » est un renvoi, pas un taux).
+ 2 renvoi_texte    : la phrase se borne à rendre applicables d'autres dispositions (« Les dispositions de l'article X s'appliquent »).
+                     Renvoi_texte si les dispositions visées sont d'un AUTRE article ou texte et sont rendues applicables (« L'article 281 F s'appliquent en cas de … »).
+                     Effet si elles sont écartées (« ne sont pas applicables ») ou si ce sont les dispositions du même article (« Les dispositions du premier alinéa s'appliquent aux … »).
+ 3 sanction        : amende, majoration, intérêt de retard, pénalité, déchéance, reprise ou reversement d'un avantage,
+                     retour au régime de droit commun à titre de conséquence d'un manquement.
+ 4 exoneration     : exonère, exclut de l'impôt ou du champ, abattement, réduction de base, dégrèvement, franchise (« ne sont pas soumis »).
+ 5 taux            : la proposition principale fixe un nombre qui entre dans le calcul : taux, tarif, montant, plafond de base ou d'avantage, barème, coefficient ;
+                     un seuil d'éligibilité (« doit être au moins égal à 75 % ») est une condition ; les listes d'opérations soumises à un taux réduit sont des taux.
+ 6 delai           : la proposition principale fixe une date, un délai, une durée ou une période pour une obligation ou une option posée ailleurs
+                     (« L'option doit être notifiée au plus tard le … », « doivent être faites dans le même délai ») ; si la phrase crée elle-même l'obligation
+                     et y joint un délai (« Le redevable déclare, au plus tard le … »), c'est une obligation (délai en type secondaire).
+ 7 obligation      : impose un devoir (« doit », « est tenu », déclarer, déposer, joindre, conserver, justifier, mentions d'une déclaration ou d'un document à produire).
+                     Le contenu exigé d'un contrat, d'un engagement ou d'une convention dont dépend un régime est une condition. Le mode de paiement relève de la procédure.
+ 8 redevable       : désigne qui doit l'impôt (« est redevable », « est due par », « sont assujettis »).
+ 9 fait_generateur : fixe le fait générateur ou l'exigibilité.
+10 condition       : pose une condition d'un régime (« est subordonné à », « à condition que », « ne peut être accordé que si », éléments d'une liste de conditions).
+11 definition      : définit un terme, une catégorie, une nomenclature (« s'entend », « sont considérés comme », « comprend », « Catégorie 4 : … ») ;
+                     Le rattachement à une catégorie de revenus (« sont considérés comme bénéfices agricoles ») relève de l'assiette.
+                     « comprend » appliqué à un montant (prix, base, revenu, chiffre d'affaires) relève de l'assiette.
+12 assiette        : base imposable, ce qui est compris ou exclu de la base sans exonération, évaluation, calcul de la base, de l'impôt ou du résultat,
+                     rattachement à une catégorie de revenus, imputation.
+13 procedure       : actes, organes et procédures de l'administration ou des commissions (établissement, recouvrement, contrôle, contentieux, agrément délivré, certification).
+14 effet           : défaut : accorde un droit ou une faculté (« peut »), rend un régime applicable ou inapplicable, institue un impôt, toute autre prescription.
+
+Types secondaires : le lecteur peut noter au plus un type secondaire (champ « aussi ») quand la phrase porte nettement deux fonctions ;
+il n'entre PAS dans la mesure stricte, qui compare uniquement le type principal. Une mesure « principal ou secondaire » est rapportée à part, signalée comme non stricte.
+Sans règle : « NR » si la subdivision ne prescrit rien (titre, liste de références, texte abrogé).
+
+Contrôle d'alignement : les étiquettes sont saisies par paquets de 10, chaque paquet commence par son rang ; un paquet qui n'a pas 10 étiquettes est rejeté.
+
+Précisions v3 (08/12/2026, écrites après l'analyse des confusions des lectures v7 et AVANT le tirage à l'aveugle suivant ; l'ordre de décision est inchangé)
+ effet / assiette   : l'existence ou le champ d'un avantage ou d'un régime (« ouvre droit », « peuvent bénéficier », « s'applique également à »,
+                      « s'applique aux exercices ouverts à compter de ») est un effet ; le calcul de son montant, son imputation, l'emploi de l'excédent,
+                      la créance sur l'État, l'étalement sur plusieurs années, la prise en compte ou non d'un élément, l'imposition « dans les conditions
+                      de droit commun » relèvent de l'assiette ; la demande et le paiement d'une restitution relèvent de la procédure.
+ condition / taux   : un nombre qui sert à dire QUI ou QUOI est éligible (plafond de ressources ou de loyer, effectif, pourcentage de détention,
+                      performance technique, élément d'une liste de conditions) est une condition ; un nombre qui sert à CALCULER l'impôt ou l'avantage
+                      (taux, tarif, plafond de l'avantage « ne peut excéder X € », coefficient, fraction) est un taux.
+ procedure / obligation : quand le sujet est l'administration ou un de ses organes ou agents (administration, service, directeur, commission,
+                      président, comité, ministre), c'est une procédure, même avec « doit » ; quand le sujet est le contribuable ou un tiers,
+                      c'est une obligation ; une phrase qui fixe seulement le lieu, le destinataire ou la forme d'un dépôt prévu ailleurs est une procédure.
+
+
+Précisions v4 du guide de lecture L4 (Modèle de langage, 08/12/2026, 18 h 40), à lire avec data/rules_reading_guide_v2.txt (guide v2 et précisions v3, inchangés).
+Écrites après la mesure de contrôle v10 (results/rules_control_v10.json, 20 désaccords sur 60) et AVANT toute relecture des lots 05 à 07 et tout nouveau contrôle.
+Elles ne changent ni la mesure (type principal unique, comparaison stricte), ni l'ordre général des questions 1 à 14 : elles disent comment répondre
+aux questions 1, 6, 7, 10 et 13 dans les quatre zones de désaccord relevées. Un cas reste « ambigu » seulement si, après ces règles, deux réponses restent possibles.
+
+Ordre de décision dans les zones délai / procédure / condition / renvoi / obligation (appliquer dans cet ordre, le premier oui l'emporte) :
+
+R1 Renvoi seulement si l'arrêté, le décret, le ministre ou l'autorité est le SUJET ou l'AGENT du verbe principal
+   (« Un arrêté fixe … », « Les modalités sont fixées par arrêté », « La liste est déterminée par décret »).
+   Si l'arrêté figure dans un complément (« des contrôles précisés par arrêté », « des limites fixées par décret », « dans les conditions fixées par arrêté »,
+   « conforme au modèle fixé par l'administration »), on type la proposition principale.
+   Désaccords v10 : 242 nonies N « les plateformes agréées procèdent à des contrôles de conformité précisés par arrêté » : obligation (pas renvoi, pas procédure) ;
+   140 nonies « les montants … ne peuvent excéder des limites fixées par décret » : condition.
+
+R2 Date, délai, durée. Si la proposition principale fixe seulement une date, un délai ou une durée :
+   a) l'acteur est l'administration ou un de ses organes (délai d'instruction, de décision, de remboursement, de notification) : procédure ;
+      Désaccord v10 : 242-0 Y « le service des impôts doit procéder au remboursement … dans un délai de dix jours » : procédure.
+   b) l'acte du contribuable ou du tiers est posé ailleurs (déclaration, option, renonciation, demande, dépôt prévus par un autre article ou alinéa) : délai,
+      même si la phrase en fixe aussi la forme, le lieu ou le destinataire (le délai passe avant la procédure dans l'ordre général) ;
+      Désaccord v10 : 260 I « La renonciation à cette option est formulée par lettre recommandée adressée au service … deux mois au moins avant l'expiration » : délai.
+   c) la phrase crée elle-même le devoir et y joint le délai (« il en informe … au plus tard trois mois avant ») : obligation ;
+      Désaccord v10 : 202 O « Si l'opérateur souhaite cesser son activité, il en informe le directeur … au plus tard trois mois avant » : obligation.
+   d) durée d'une option, d'une convention, d'un agrément, d'un engagement ou d'une période de reconduction : délai, quel que soit l'auteur.
+
+R3 Acteur administratif. Sujet = administration, service, comptable, directeur, ministre agissant comme administration, commission, comité, bureau de garantie,
+   organisme public chargé de la formalité : procédure, même avec « doit » ou « est tenu ».
+
+R4 Contribuable ou tiers. Sujet = contribuable, redevable, entreprise, plateforme, prestataire, établissement payeur, notaire, gérant, intermédiaire :
+   a) « Pour bénéficier de [régime, exonération, réduction, déduction] » + justifier / joindre / produire / s'engager : condition ;
+   b) « Pour obtenir [un acte de l'administration : agrément, attestation, certificat, rescrit] » + demande : procédure ;
+      Désaccord v10 : 202 A « Pour obtenir l'attestation …, les personnes … souscrivent une demande sur un imprimé » : procédure ;
+   c) sinon, transmettre, déclarer, informer, tenir, conserver, joindre, mentionner : obligation, même si le destinataire est l'administration ;
+      Désaccord v10 : 242 unvicies « Le prestataire … transmet les informations … à la direction générale des finances publiques » : obligation ;
+   d) une phrase qui fixe SEULEMENT la forme, le lieu, le destinataire, le nombre d'exemplaires, la signature ou le modèle d'un dépôt prévu ailleurs : procédure ;
+      le CONTENU exigé (mentions, pièces jointes) : obligation ;
+      Désaccord v10 : 1 B « l'option … doit comporter la date d'acquisition … ainsi que l'identité et l'adresse » : obligation (contenu).
+
+R5 Contenu d'un contrat, d'une convention, d'un engagement, d'un avis ou d'une procédure de sélection dont dépend un régime : condition.
+   Désaccord v10 : 171 BL « Le choix du cocontractant est effectué en application de critères objectifs … » : condition.
+
+R6 Chapeau de liste (« Pour l'application du … : », « La déclaration comporte : ») : on type la fonction de la liste annoncée (règle du guide v2), pas NR ;
+   NR reste réservé aux titres, listes de références sans prescription et textes abrogés.
+
+Notation des ambiguïtés (inchangée) : « XX~YY » quand, après R1 à R6, deux types restent défendables ; XX est le choix principal noté avant toute comparaison.
+
+Précision v4.1 de R1 (Modèle de langage, 08/12/2026, 18 h 55), écrite avant la relecture des lots 08 à 11 et le tirage du contrôle aveugle v12 ; elle explicite la pratique déjà suivie aux lots 12 et 13 :
+R1 ne vise que les actes qui posent une norme générale (décret, arrêté réglementaire, ministre ou autorité qui « fixe », « définit », « détermine », « précise »
+une liste, un modèle, des modalités, un taux, des zones). Une décision individuelle (agrément, autorisation, répartition entre communes réglée par arrêté
+préfectoral, retrait, notification, arrêté d'homologation de prix d'un produit, arrêté pris pour un agrément donné) n'est pas un renvoi : elle relève de R3 (procédure).
+Exemples : 321 « la répartition est réglée par arrêté du préfet rendu sur les propositions du directeur » : procédure ; 321 « L'arrêté préfectoral ou ministériel fixe
+notamment les conditions de l'attribution … » : renvoi (l'arrêté fixe des conditions générales) ; 344 K « Les arrêtés prévus au II de l'article 1649 nonies sont pris
+… lorsqu'il s'agit d'agrément » : procédure (compétence pour une décision individuelle).
+
+
+Précisions v5 du guide de lecture L4 (Modèle de langage, 08/12/2026, 19 h 10), à lire avec le guide v2, les précisions v3 et v4/v4.1.
+Écrites après le contrôle aveugle v12 (lecteur séparé, graine 80803 : 40/60 = 66,7 %, non ambigus 25/31, 29 ambiguïtés notées ; results/rules_control_v12.json).
+Choix : TRANCHER dans le guide (pas de type secondaire systématique). La mesure reste stricte : un seul type principal par règle, comparé tel quel.
+Ordre : ces règles s'appliquent après R1 à R6 et les remplacent en cas de conflit. Exemples entre parenthèses : rang du contrôle v12, article, type retenu.
+
+R7 Justifications, pièces, mentions (remplace R4a). Condition SEULEMENT si la phrase elle-même dit « pour bénéficier », « est subordonné à », « à condition que »,
+   « n'est applicable que si » ; le contexte (chapeau, alinéa précédent, article) ne suffit pas. Sinon, fournir, joindre, justifier, produire, mentionner,
+   comporter, accompagner : obligation. (0 317 B « l'accomplissement de la formalité est subordonné à … » : condition ; 3 317 B, 5 331, 52 330, 53 371 bis B : obligation ;
+   33 315 et 44 315 terdecies « Pour bénéficier de l'exonération …, le redevable doit adresser … » : condition.)
+R8 Sanction. Retrait, résiliation, exclusion, non-renouvellement, caducité, déchéance ou reprise décidés pour un manquement ou parce que les conditions ne sont plus
+   remplies : sanction, y compris le chapeau « peut résilier : » et chaque motif énuméré. La forme et la notification de la décision : procédure.
+   (48 371 V, 49 371 bis H, 51 371 bis H : sanction.)
+R9 Éléments de liste. Un élément prend le type de son chapeau (R6). Chapeau d'exception (« cette condition n'est pas exigée : », « ne sont pas applicables : ») : effet
+   pour le chapeau et chaque élément. Seuils ou valeurs par période sous un chapeau de critères : condition. Sans chapeau visible ni alinéa précédent : on type
+   la proposition elle-même ; NR seulement si elle ne prescrit rien. Les pages de lecture donnent désormais le chapeau de liste en contexte.
+   (58 371 bis L : effet ; 50 310-0 H : condition ; 11 et 15 326 quater, liste des modifications soumises au droit réduit ou exonérées : type du chapeau.)
+R10 Assiette ou taux. Le pourcentage d'un abattement, d'une réfaction, d'une décote, d'une répartition ou d'une pondération : assiette.
+   Taux : seulement le taux appliqué à la base pour calculer l'impôt, ou le montant fixe de l'impôt. (14 344 quindecies 99 % d'abattement : assiette.)
+R11 Assiette, effet, définition. « s'entend de », « on entend », « on distingue », « est considéré comme » (qualification) : définition.
+   Calcul d'une valeur, d'une base, d'une valeur locative, d'une répartition entre collectivités, rattachement à un secteur ou une catégorie d'évaluation : assiette.
+   Conséquence juridique (« est réputé », « vaut », « produit ses effets », « réintègre », « ne s'applique pas ») : effet.
+   (25 337 rattachement à un secteur : assiette ; 29 319, 59 318 B : assiette ; 16 324 E, 34 337 : définition ; 31 286 S « réintègrent » : effet ; 55 313 BJ « est considéré comme non timbré » : effet.)
+R12 Durée ou procédure. R2a (procédure) vise seulement le délai laissé à l'administration pour agir ou décider, et les effets de son silence.
+   Une période ou une durée (période couverte par une demande, validité, mandat) : délai, même si l'administration est en cause. (1 344 H : délai ; 28 371 T : procédure.)
+R13 Faculté. « peut » ouvrant un choix au contribuable ou à un tiers (déposer par un tiers, regrouper, s'appuyer sur un prestataire) : effet ;
+   sauf une demande adressée à l'administration (procédure) ou une option (règles des options : forme procédure, durée délai). (6 344 G duodecies : effet.)
+R14 Convention ou statuts dont dépend un régime : parties, objet, clauses, cotisations : condition (extension de R5). (10 32 C bis, 21 371 QA, 47 371 QA : condition.)
+
+Précision v5.1 (Modèle de langage, 08/12/2026, après le contrôle aveugle v13 : 49/60 = 81,7 %, 11 désaccords ; results/rules_control_v13.json).
+Une seule précision, car une seule famille revient (5 désaccords sur 11) ; les 6 autres désaccords sont des cas isolés ou des erreurs d'application de règles existantes, sans changement du guide.
+R11 bis Calcul servant à apprécier une condition. La règle qui dit comment calculer une proportion, un ratio, un numérateur ou dénominateur, une moyenne, un coefficient, un arrondi
+   ou la fraction d'un prix exonérée : assiette (règle de calcul), même si le résultat sert ensuite à vérifier une condition ou à borner un avantage.
+   Condition : seulement la phrase qui fixe le seuil à atteindre ou à ne pas dépasser (« la proportion doit être au moins de 10 % », « les plafonds sont fixés à … »).
+   (v13 : 17 50 bis, 31 2 terdecies D « le coefficient est arrondi … et ne peut excéder 1,2 », 34 266 bis, 41 95 U « le taux de rétrocession est calculé par le rapport », 48 50 undecies : assiette.)
+Rappels d'application, sans changement : R7 (46 2 octodecies A, inscription en compte sans « pour bénéficier » dans la phrase : obligation) ; R6/R9 (59 2 terdecies D, chapeau neutre
+   « Pour l'application de … : » : type de la liste, ici condition) ; R4 (21 40 A, lieu de dépôt : procédure).
+
+Précision v5.2 (v16, 8 décembre 2026, après le contrôle aveugle v14 relu par un lecteur séparé, graine 120817)
+R11 ter (ordre entre R11 et R11 bis) : quand « s'entend de », « est considéré comme » ou « est égal à » porte sur une grandeur
+qui sert à apprécier une condition ou à calculer un montant (taux, part, pourcentage, proportion, moyenne, effectif, nombre,
+montant, chiffre d'affaires, détention du capital), R11 bis l'emporte : assiette (AS). La définition (DF) reste pour les
+personnes, biens, opérations, activités et notions (« les salariés s'entendent de… », « les travaux de réhabilitation s'entendent de… »).
+Exemples du contrôle v14 : « le taux de pauvreté … s'entend de la part de la population … » → AS ; « pour cette appréciation, la
+société qui détient 95 % au moins du capital … est considérée comme détenant ce capital en totalité » → AS.
+Rappels d'application (pas de nouvelle règle) : élément d'une liste dont le chapeau est une déclaration à remettre → OB (R9) ;
+« … s'entendent : » suivi d'une liste de notions → DF (R11) ; frais supportés par le Trésor ou une collectivité : pas un redevable,
+RD réservé à la personne tenue de l'impôt.
+
+Rappels après le contrôle aveugle v15 (v17, 8 décembre 2026 ; pas de nouvelle règle, application des règles existantes)
+- R2 c : la phrase crée elle-même le devoir et y joint le délai (« Dans un délai de cinq jours …, chaque régisseur adresse … une fiche ») : obligation.
+  Délai seulement si l'acte est posé ailleurs (« dépose cette déclaration avant le 1er juillet »).
+- R3 : l'administration ou le service sujet (« l'administration peut exiger », « peut refuser de conclure ») : procédure.
+- R4 d : le contenu exigé d'un relevé, d'un état ou d'une déclaration (« concernent : », « contient », « indique ») : obligation.
+- R13 : faculté du contribuable ou d'un tiers sans demande à l'administration (« les entreprises peuvent calculer », « l'attestation peut être émise par un tiers mandaté ») : effet.
+- Lire la citation entière avant de typer : une phrase tronquée cache souvent le verbe principal (« sont exonérées … à condition que »).
+
+Rappels après le contrôle aveugle v16 (v18, aucune règle nouvelle ; ces rappels redisent le guide v2)
+- R13 avant R3 : une faculté ouverte au redevable reste EF même si elle est soumise à l'autorisation de l'administration (« peuvent être autorisés à »). R3 s'applique quand l'acteur qui agit est l'administration.
+- Guide v2, question 5 : « les listes d'opérations soumises à un taux réduit sont des taux » ; le chapeau et les éléments d'une telle liste sont TX, même quand la phrase dit « sont les suivants ». Une liste d'opérations exonérées ou exclues est EX (question 4). Les questions 4 et 5 passent avant la définition (question 11).
+- Guide v2, question 2 : une phrase qui se borne à rendre applicables les dispositions d'un AUTRE article (« sont tenus de se conformer aux prescriptions des articles 127 à 129 ») est RT ; si ce sont les dispositions du même article (« Les dispositions du I s'appliquent à … »), c'est EF.
+
+Rappels après le contrôle aveugle v17 sur le CGI lui-même (v19, aucune règle nouvelle ; ces rappels redisent R13, R11, R11 bis, les précisions v3 et le guide v2)
+- R13, exception déjà écrite : « peut demander que … », « peut demander, par voie de réclamation, … », « peut obtenir le remboursement » ou une nouvelle liquidation est une demande adressée à l'administration : PR. « peut demander à être dispensé » : EX (question 4 avant la procédure).
+  Le rappel v18 (« peuvent être autorisés à » reste EF) ne vise que la faculté d'AGIR du redevable, pas une demande.
+- Précisions v3 : la phrase qui dit comment se calcule la base sous une option (« être déterminés en retranchant … la moyenne ») est AS ; « il est tenu compte de … » pour un seuil est AS (R11 bis).
+- R11 : « entraîne les mêmes conséquences fiscales que », « sont réputés situés » : EF ; « ne sont pas considérés comme des apports » qualifie une notion : DF ; « sont considérés comme revenus [d'une catégorie] » reste AS (guide v2, question 11).
+- Ordre des questions : « n'est considérée comme réalisée qu'après » fixe la réalisation, FG (question 9) avant CD (question 10) ; « Le I de l'article 1056 peut être invoqué » rend applicable un autre article : RT (question 2).
+
+Après le contrôle aveugle v18 sur le CGI (v20, 08/12/2026) : aucune règle nouvelle. Trois désaccords sur quatre relèvent de règles déjà écrites : dispense d'une déclaration ou d'un paiement = EX (rappel v19) ; « bénéficient des dégrèvements … au même titre » = EX (exonération avant effet) ; durée ou nombre qui dit quels biens sont imposés = CD (guide v2, condition / taux). Perte d'un avantage par franchissement de seuil sans manquement : EF (ambigu avec SA, non tranché).
+
+Rappels après le contrôle aveugle v19 sur le CGI hors taxe foncière (v21, 08/12/2026) : aucune règle nouvelle, redites du guide v2 et des précisions v3.
+- « s'applique également à », « est également applicable à », « bénéficient … au même titre » : champ d'un avantage = EF (précisions v3), même quand l'avantage est une exonération. La note v20 qui classait « bénéficient des dégrèvements … au même titre » en EX est retirée. Avec « à condition que » dans la même phrase, la question 10 (CD) reste possible : noter EF~CD ou CD~EF.
+- Élément d'une liste : type de la fonction de la liste, jamais du contenu de l'élément. « Les dispositions du I sont applicables : a) Au gain net … » = EF ; « La plus-value en report est imposée au nom du donataire … : 1° En cas de cession … » = AS (imposition dans les conditions de droit commun) ; « Les dispositions du I ne s'appliquent pas : … » = EX.
+- « Les gains nets … sont soumis à l'impôt sur le revenu » : champ de l'impôt = EF ; « le gain net s'entend de », « le prix d'acquisition est réputé égal à » : calcul d'un montant = AS (le rappel v19 « réputés situés = EF » ne vise que les fictions de lieu ou de qualité).
+- « l'imposition est établie au profit de l'Etat », « est établie au nom de » par l'administration : procédure (question 13), sauf désignation du redevable (« est établie au nom des personnes qui exercent l'activité » = RD).
+
+Rappels après le contrôle aveugle v22 sur le CGI (v23, 08/12/2026) : aucune règle nouvelle, redites du guide v2 et des précisions v3.
+- Répartition ou affectation du produit d'une taxe entre communes, EPCI ou organismes (« X % sont affectés », « sont répartis », « ne sont pas comprises dans cette répartition ») : assiette (composition de la répartition), pas procédure. La procédure reste pour l'établissement, le recouvrement, le contrôle, le contentieux, l'agrément.
+- « Le contrôle, le recouvrement, le contentieux, les garanties et les sanctions … sont régis comme en matière de … » : renvoi_texte (question 2 avant procédure).
+- Redite v3 : demande ou paiement d'une restitution / d'un remboursement de sommes perçues = procédure, pas sanction.
+
+Rappels après le contrôle aveugle v24 sur les lots 38 à 75 relus (v24, 09/12/2026) : aucune règle nouvelle, redites du guide v2, des précisions v3 et des règles R4 d, R9, R11 bis, R13 déjà écrites.
+- Dispense de condition (« la condition … n'est pas exigée lorsque … ») : EF ; EX reste réservé à l'exonération d'impôt et à la dispense d'une déclaration ou d'un paiement (R9, rappel v19). Redit, car 3 désaccords sur 5 de la famille exonération / effet du contrôle v24 en viennent.
+- Fiction de lieu « réputé (ne pas) se situer en France » : EF, y compris pour chaque élément de la liste qui suit (rappel v19, R9).
+- Forme seule d'un dépôt prévu ailleurs (« … est souscrite par voie électronique ») : PR (R4 d, précisions v3).
+- « il est tenu compte de … » pour apprécier un seuil, un plafond ou une condition : AS (R11 bis, rappel v19).
+- Faculté impersonnelle (« il peut être fait usage de ») : EF (R13) ; composition d'une commission : PR (guide v2 question 13, R3).
+- Application des règles écrites aux trois ambiguïtés du contrôle : mode de paiement par remise d'œuvres d'art (1716 bis) : PR, car le guide v2 range le mode de paiement dans la procédure et cette règle spéciale passe avant la faculté générale R13 ; « doit, dans un délai de …, produire les déclarations qu'il est normalement tenu de souscrire » (202 ter) : OB, la phrase crée le devoir et y joint le délai (R2 c, rappel v17) ; « peut demander la reprise à son profit … du dispositif » (31) : PR, demande adressée à l'administration (R13 exception, rappel v19).
+
+Rappel après la relecture des restes v24 (09/12/2026) : aucune règle nouvelle, redite du guide v2 (questions 2 et 4), de R9, R11 et du rappel v24.
+- Phrase isolée « n'est pas applicable », « ne s'applique pas », « n'est pas exigé(e) », « est dispensé(e) de » : regarder ce qu'elle écarte. Un impôt, un prélèvement, une amende ou un paiement écartés pour une catégorie de cas (exclusion du champ, dispense de paiement) : EX. Une exonération, un avantage, une condition, un agrément, un délai ou une règle de calcul écartés : EF. La dispense d'une condition, agrément préalable compris, reste EF.
+- Élément d'une liste de revenus ou de biens affranchis (« Sont affranchis de l'impôt : », prestations, allocations « à concurrence de … ») : EX, même avec un plafond en euros ; les cas où une exonération tombe (« sauf : », seuils de détention) : CD.
+
+Rappels après l'analyse du contrôle aveugle v25 (v25, 09/12/2026) : aucune règle nouvelle, redites du guide v2, des précisions v3, de R4 d, R8, R9, R11 et des rappels v19, v20, v21 et v24.
+- Élément d'une liste de biens importés, reçus ou livrés en franchise, ou de donations exonérées « à concurrence de » : il prend le type de son chapeau, EX (R9, guide v2 introduction ; rappel v24 : un plafond en euros sur un élément de liste d'exonération reste EX). La nomenclature ne fait que désigner les biens : DF seulement si le chapeau lui-même définit des notions. « Les assujettis sont autorisés à recevoir ou à importer en franchise de la taxe » : EX (question 4 avant R13).
+- Chapeau « La taxe n'est pas applicable : » : EX pour le chapeau et chaque élément (rappels v21 et v24 : un impôt écarté pour une catégorie de cas) ; la lettre de R9 sur « ne sont pas applicables » vise une condition ou un avantage écartés.
+- « est conforme aux modèles », « est établie conformément au modèle », « est transmise au service … » : forme ou destinataire d'un dépôt posé ailleurs, PR (précisions v3, R4 d) ; OB seulement si la phrase crée le devoir de souscrire, joindre, fournir ou mentionner.
+- « autorisés à acquitter par acomptes », « peut modifier ou diminuer le montant des acomptes » (en remettant une déclaration au comptable) : mode de paiement, PR (guide v2 question 7).
+- Retrait ou résiliation d'un agrément ou d'une accréditation, exclusion d'un régime, décidés par l'administration pour un manquement ou parce que les conditions ne sont plus remplies : SA pour la phrase et pour chaque motif énuméré (R8, question 3) ; la forme et la notification restent PR, les modalités fixées par décret RV.
+- « doit réintégrer » à la sortie d'un régime sans manquement posé (208 C) : EF (R11, « réintègre » : effet ; rappel v20, perte d'un avantage sans manquement : EF). SA reste pour la reprise décidée pour un manquement (question 3, R8).
+- « Les dispositions du I s'appliquent également » (même article) : EF ; « l'article 784 ne s'applique pas à … » (disposition écartée) : EF (question 2, rappel v21).
+- « peut demander la reprise à son profit … du dispositif » (conjoint survivant, article 31) : PR, demande adressée à l'administration (R13, exception, rappel v19).
+
+Rappels après la relecture des restes v25 (09/12/2026) : aucune règle nouvelle, redites du guide v2 (questions 2 et 7), de R4 d, R7, R11, R13 et des rappels v19, v24 et v25.
+- « Cette attestation doit comporter l'engagement de … » : contenu exigé d'une pièce, OB (R7, R4 d), sauf si la phrase elle-même dit « pour bénéficier » (alors CD) ; la condition est posée par la phrase qui exige l'attestation, pas par celle qui en fixe le contenu.
+- « La taxe est acquittée … au moyen d'acomptes dont le nombre ne peut excéder trois » : mode de paiement, PR (guide v2 question 7, rappel v25).
+- « Ce relevé est transmis par … au service … selon les mêmes modalités » : destinataire et modalités du dépôt d'un relevé dont l'établissement est posé ailleurs, PR (rappel v25).
+- « peut demander la reprise à son profit … du bénéfice de la réduction » (conjoint survivant, articles 199 decies E, G, I, 199 sexvicies, 199 undecies A et 31) : PR, jamais EF ni EX (R13, exception, rappel v25).
+- « n'est pas applicable » qui écarte une règle de calcul ou une condition précédente (« Ces dispositions ne sont pas applicables lorsque … », « le premier alinéa du présent a n'est pas applicable ») : EF, même quand la phrase suit un élément de liste de définition ou de calcul (R11 « ne s'applique pas », rappel v24).
+
+Rappels après la relecture des corrections et balayages v26 (09/12/2026) : aucune règle nouvelle, redites du guide v2 (questions 2, 4, 7, 10, 11), de R4 d, R9, R11, R13 et des rappels v19, v21, v24 et v25.
+- Fiction avec conséquence (« est considéré comme cessant d'exister à la date de … », « est réputé avoir été pris / perçu / respecté », « la condition … est réputée remplie ») : EF (R11, rappel v19) ; DF reste pour la qualification d'une notion ou d'une personne, et AS pour « réputé égal à » un montant.
+- « Sont considérés comme [salaires, bénéfices industriels et commerciaux, bénéfices de l'exploitation agricole] », « sont imposées comme des traitements et salaires », « ces bénéfices comprennent » : rattachement à une catégorie de revenus, AS (guide v2 question 11, rappel v19).
+- « ne s'applique pas / n'est pas applicable » : EX seulement si un impôt, un prélèvement, une amende ou un paiement est écarté (y compris la responsabilité de paiement dont on est « déchargé ») ; EF si ce sont un taux réduit, un avantage, une obligation, un délai ou une règle de calcul qui sont écartés (rappel v24 ; R9 pour le chapeau et chaque élément).
+- « bénéficie d'une exonération … dans la limite des taux annuels suivants » : EX (question 4 avant question 5).
+- Lieu de la formalité d'enregistrement (« peuvent être enregistrés dans tous les services des impôts ») : PR, la règle du lieu passe avant la faculté R13 (R4 d, précisions v3).
+- Mode de paiement (« sont acquittés par télérèglement, par virement, par prélèvements », option d'acquitter par déclarations trimestrielles) : PR (question 7, rappels v24 et v25) ; OB seulement avec « doit », « est tenu », « obligatoire » ou une interdiction (« ne peuvent pas être acquittées par »).
+- « s'applique sous réserve du respect des conditions prévues à [un autre article] » : RT (question 2 avant question 10).
+- Élément d'une sous-liste : type du chapeau supérieur, par exemple b) « La donation de : » sous « Les sursis expirent au moment où intervient l'un des événements suivants : » = FG, et 3° d'un « s'entendent : » = DF (R9, R11, rappel v21).
+- « entraîne l'application d'une amende » : SA (question 3).
+- « Pour l'application de l'article X, les données … doivent parvenir à l'administration : » suivi de dates, quand le devoir de transmettre est posé ailleurs : DL pour le chapeau et chaque élément (question 6, R2 b) ; OB seulement si la phrase crée elle-même le devoir (R2 c).
+
+Rappels après la relecture des restes v26 (09/12/2026) : aucune règle nouvelle, redites du guide v2 (questions 4, 6, 10, 14), de R2 b, R4 d, R7, R9, R11 ter, R13 et des rappels v21, v24, v25 et v26.
+- « Cette option est accompagnée du document mentionné … », « L'option comporte l'indication de la durée de cet exercice » : pièce à joindre ou contenu exigé d'une option déjà posée, OB (R4 d, R7) ; CD seulement si la phrase elle-même dit « pour bénéficier », « subordonné à », « à condition que ».
+- « La durée du premier exercice … peut être inférieure ou supérieure à douze mois » : faculté qui déroge à la durée normale d'un exercice, EF (R13) ; ce n'est ni une condition ni la durée d'une option, d'un agrément ou d'une convention (R2 d).
+- « Dans cette situation, l'option prévue à l'article X est exercée au plus tard à l'expiration du délai prévu … » : option posée ailleurs, la phrase ne fait que fixer le délai, DL (R2 b), même avec un « si » initial qui ouvre la phrase ; « Si le pourcentage est encore atteint …, cette personne morale peut constituer un groupe » : faculté, EF (R13).
+- Élément d'une liste « Sont exonérés des droits de mutation à titre gratuit : » (« 3° les parts … à concurrence des trois-quarts … », « les immeubles … lors de leur première transmission ») : EX, même avec « à concurrence de », « à condition : » ou « sous réserve de l'article 793 bis » (R9, rappels v24 et v25) ; les éléments a) b) qui suivent un chapeau « à condition : » restent CD, car leur chapeau immédiat annonce des conditions.
+- « Les conditions de ressources … ne sont pas applicables », « La condition de cinq ans n'est pas opposable en cas de décès » : condition écartée, EF (rappel v24) ; EX seulement pour un impôt, un prélèvement, une amende ou un paiement écartés.
+- « Une société qui détient 50 % au moins des droits … est considérée comme détenant ces droits en totalité » : part de détention servant à apprécier le contrôle, AS (R11 ter) ; « est réputée constituer une seule personne », « est réputée former une seule société » (assimilation de personnes sans grandeur) : DF ; « la condition de détention … est présumée satisfaite » : EF (rappel v26 « réputée remplie »).
+- Élément d'une liste de conditions dont le chapeau immédiat dit « satisfait aux conditions suivantes », « l'une au moins des conditions suivantes est remplie » : CD, même si l'élément parle de tenir un registre ou de communiquer un document (R9) ; le rappel « élément de sous-liste : type du chapeau supérieur » vise les chapeaux neutres (« La donation de : », « s'entendent : »), pas un chapeau qui annonce lui-même des conditions.
+- « Cette interdiction / obligation / condition s'applique également à … » (même article) : extension d'une règle déjà posée, elle garde le type de la règle étendue (interdiction ou obligation : OB, condition : CD) ; EF seulement quand la phrase étend le champ d'un avantage ou d'un régime (précisions v3, rappel v21). Ambiguïté OB~EF ou CD~EF possible.

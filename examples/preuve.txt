@@ -1,0 +1,6 @@
+HIE-01-0002 CgiLean/Catalogue.lean
+CgiLean.Catalogue.hie_01_0002 :
+  (CgiLean.Catalogue.source 20261213 20190608 29990101 CgiLean.Code.an2 "286-I" &&
+      CgiLean.Catalogue.absent 20261213 CgiLean.Code.cgi "302-D") =
+    true
+'CgiLean.Catalogue.hie_01_0002' depends on axioms: [propext, Classical.choice, Quot.sound]

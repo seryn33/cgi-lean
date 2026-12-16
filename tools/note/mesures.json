@@ -1,0 +1,184 @@
+[
+  {
+    "version": 30,
+    "guide": 7,
+    "source_guide": "data/rules_reading_guide_v7.txt",
+    "graine": 699463305,
+    "articles": 58,
+    "eligibles": 16973,
+    "groupes": {
+      "annexes": {
+        "n": 15,
+        "strict": 13,
+        "compatible": 13
+      },
+      "CGI": {
+        "n": 45,
+        "strict": 38,
+        "compatible": 40
+      }
+    },
+    "classes": [
+      {
+        "reference": "condition",
+        "lecture": "effet",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "condition",
+        "lecture": "obligation",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "condition",
+        "lecture": "taux",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "effet",
+        "lecture": "delai",
+        "n": 1,
+        "compatibles": 1
+      },
+      {
+        "reference": "effet",
+        "lecture": "exoneration",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "obligation",
+        "lecture": "procedure",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "procedure",
+        "lecture": "effet",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "procedure",
+        "lecture": "renvoi_texte",
+        "n": 1,
+        "compatibles": 1
+      },
+      {
+        "reference": "taux",
+        "lecture": "effet",
+        "n": 1,
+        "compatibles": 0
+      }
+    ],
+    "ambigus": {
+      "n": 4,
+      "strict": 1,
+      "compatible": 3
+    },
+    "empreintes": {
+      "resultat_v30.json": "1490bb801e8b455ee5e2fabf588e21b99cc2f19faf23606610758e07ef274968",
+      "correspondance_v30.json": "945006aadca36463589f4767cc48398e23e54fc9ee04bfafd9e2d7bd8400af97"
+    }
+  },
+  {
+    "version": 31,
+    "guide": 8,
+    "source_guide": "work_l4v31bis/controle_aveugle/GUIDE_v8.txt",
+    "graine": 611156711,
+    "articles": 56,
+    "eligibles": 16913,
+    "groupes": {
+      "CGI": {
+        "n": 45,
+        "strict": 36,
+        "compatible": 38
+      },
+      "annexes": {
+        "n": 15,
+        "strict": 12,
+        "compatible": 12
+      }
+    },
+    "classes": [
+      {
+        "reference": "condition",
+        "lecture": "assiette",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "condition",
+        "lecture": "definition",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "condition",
+        "lecture": "delai",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "condition",
+        "lecture": "obligation",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "definition",
+        "lecture": "effet",
+        "n": 1,
+        "compatibles": 1
+      },
+      {
+        "reference": "delai",
+        "lecture": "procedure",
+        "n": 1,
+        "compatibles": 1
+      },
+      {
+        "reference": "effet",
+        "lecture": "assiette",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "effet",
+        "lecture": "obligation",
+        "n": 2,
+        "compatibles": 0
+      },
+      {
+        "reference": "exoneration",
+        "lecture": "condition",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "obligation",
+        "lecture": "redevable",
+        "n": 1,
+        "compatibles": 0
+      },
+      {
+        "reference": "sanction",
+        "lecture": "obligation",
+        "n": 1,
+        "compatibles": 0
+      }
+    ],
+    "ambigus": {
+      "n": 4,
+      "strict": 0,
+      "compatible": 2
+    },
+    "empreintes": {
+      "resultat_v31.json": "c41fb96f2513e97e35bd1b45ac76ceb2a46564082fe51efa0a5ba296c80e6a89",
+      "correspondance_v31.json": "044eb1d31464e0735bcc97f0ba065bd1f90b70d289498d9231971c566874f0e1"
+    }
+  }
+]

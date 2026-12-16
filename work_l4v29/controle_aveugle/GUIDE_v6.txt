@@ -1,0 +1,182 @@
+Guide de lecture L4, v6 du 14/12/2026
+CGI et annexes I à IV
+
+But
+Donner un seul type principal à la citation. Le contexte sert à retrouver
+le sujet, l'acte et l'objet. Ne pas typer le contexte. Ce guide rassemble
+l'ordre v2, les précisions v3 à v5.2 du 08/12 et les rappels des 08 et
+09/12/2026. Les décisions ci-dessous départagent les cas restés ouverts.
+Les formulations entre guillemets sont des indices de langue, pas des
+solutions d'articles. Aucune autre documentation n'est nécessaire.
+
+Mode de lecture
+1. Lire la citation entière, sa rubrique et ses voisins. Repérer le verbe
+   principal et ce qu'il change. Écarter provisoirement les incises, les
+   réserves, les simples références et les subordonnées de circonstance.
+   Une exigence expresse pour bénéficier du régime reste décisive.
+2. Rétablir les mots manquants d'une liste ou d'une reprise. Appliquer le
+   rappel A avant la grille. Pour plusieurs phrases indépendantes, classer
+   la prescription qui ouvre la citation. Une précision ultérieure la
+   complète. Pour deux fonctions indissociables, suivre les priorités.
+3. Parcourir la grille de haut en bas. Les rappels B à K précisent quand
+   répondre oui. Ils priment sur un indice isolé. En cas d'ambiguïté
+   persistante, écrire XX~YY avec le choix principal à gauche et une seule
+   alternative distincte. L'accord strict porte sur le choix de gauche.
+
+Grille des codes
+NR  Sans règle. Titre seul, texte abrogé, renvoi de consultation, suite
+    de références sans prescription. Vérifier d'abord le rappel A.
+RV  Renvoi réglementaire. Charge un acte ou une autorité de poser une
+    norme générale.
+RT  Renvoi à un texte. Emprunte positivement une règle extérieure.
+SA  Sanction. Attache une pénalité ou la perte d'un avantage à un manquement.
+EX  Exonération. Affranchit d'un impôt ou accorde une dispense fiscale.
+TX  Taux. Fixe un paramètre du prélèvement ou un plafond de l'avantage.
+DL  Délai. Date d'un acte déjà prescrit ou durée de validité.
+OB  Obligation. Crée un devoir pour une personne ou impose le contenu d'une
+    pièce. Vérifier les exceptions de B, G et H.
+RD  Redevable. Désigne la personne qui supporte l'impôt.
+FG  Fait générateur. Fixe la réalisation du fait taxable ou l'exigibilité.
+CD  Condition. Exige un critère d'accès, de maintien ou d'éligibilité.
+DF  Définition. Donne le sens d'une notion ou une nomenclature.
+AS  Assiette. Détermine la base, la valeur, le calcul ou l'imputation.
+PR  Procédure. Organise l'action administrative, la formalité ou le paiement.
+EF  Effet. Institue, étend ou écarte un régime, accorde une faculté,
+    emporte une conséquence juridique. Choix résiduel pour une prescription.
+
+Rappels d'application et arbitrages du 14/12/2026
+
+A. Listes, tableaux et reprises (R6, R9)
+Lire le chapeau qui régit réellement la cible. Une puce, un numéro ou la
+proximité d'un deux-points ne suffisent pas. L'élément qui répond à la
+question ouverte par le chapeau reprend sa fonction, même avec un verbe
+ou un chiffre propre. Si la citation ouvre une prescription indépendante
+ou développe le calcul après le critère, la typer pour elle-même.
+Une liste de mentions obligatoires donne OB, de motifs de retrait SA, de
+redevables RD, de biens exonérés ou en franchise EX, d'opérations à taux
+réduit TX, de critères CD. Une nomenclature de codes et rubriques donne
+DF, y compris dans une demande. L'acte de renseigner la demande donne OB.
+Sous-liste neutre : remonter au chapeau utile. Une sous-liste qui annonce
+expressément des conditions, des exigences ou des critères prend CD pour
+ses éléments, même dans une définition ou une exonération. Le chapeau
+garde sa fonction propre. Une liste de caractéristiques descriptives
+reste DF. Un chapeau introductif neutre se lit avec la suite, selon ce
+qu'elle prescrit. Pour une liste hétérogène, retenir la fonction de
+l'élément d'ouverture et signaler l'autre si nécessaire.
+« Il en est de même » reprend le prédicat omis, en remontant les reprises
+successives. Si le contexte manque, se limiter au sens visible et signaler
+l'ambiguïté. Ne jamais inventer un chapeau.
+
+B. Renvois (R1 et R1 révisée)
+RV exige que l'acte, le ministre, la délibération ou l'autorité fixe,
+précise, détermine ou définisse la règle générale comme sujet ou agent
+du verbe principal, y compris au passif. Une décision individuelle,
+l'homologation d'un prix ou une notification relève de PR. Un décret cité
+dans un complément ou une relative laisse la priorité au verbe principal.
+RT si un autre article ou texte fournit à lui seul la règle applicable,
+les conséquences empruntées, les normes de conformité ou le régime de
+recouvrement et de contentieux. La mention d'un article pour identifier
+un objet ou une réserve ne suffit pas. L'application d'une subdivision
+du même article relève de EF, sous réserve de la reprise précise d'un
+devoir, d'un critère ou d'un calcul. Une exclusion relève de E.
+
+C. Manquement ou conséquence (R8)
+Amende, pénalité, intérêt de retard encouru, majoration punitive,
+déchéance, reprise, reversement ou retrait pour manquement ou disparition
+d'une condition requise donnent SA. La forme de la décision, les pouvoirs
+de contrôle et l'interdiction faite au service de rehausser donnent PR.
+Le calcul de l'intérêt donne AS. La sortie ordinaire d'un régime, la
+réintégration à cette sortie, la perte automatique par simple franchissement
+de seuil sans manquement et le maintien exceptionnel d'un avantage quand
+une reprise est écartée donnent EF. La dispense d'amende donne EX.
+
+D. Seuil, condition ou faculté (R5, R7, R13, R14)
+Qui est admis ? Un seuil de ressources, de loyer, d'effectif, de détention
+ou de performance donne CD, même avec « doit » ou un nombre. Idem pour
+une durée minimale à satisfaire et les clauses d'une convention, de
+statuts, d'un engagement ou d'une sélection dont dépend un régime.
+« Pour bénéficier », « subordonné à », « à condition que », « seulement
+si » ou une restriction équivalente posée dans la phrase donnent CD pour
+la condition d'accès, y compris pour produire une pièce ou admettre une
+déduction sous condition expresse avec plafond accessoire. Une exonération
+directement prononcée reste EX. Un simple « si » initial n'impose pas CD.
+Un droit, un choix, une autorisation ouverte au contribuable, même soumise
+à accord, ou une extension du bénéfice d'un régime donnent EF. Demande à
+l'administration, restitution demandée ou payée et mode de paiement donnent
+PR. Demander la dispense d’une déclaration ou d’un paiement reste EX.
+L'extension d'une obligation ou condition nommée conserve OB ou CD.
+L'extension globale d'un article sans reprise d'un devoir précis donne EF.
+
+E. Objet de l'exclusion
+EX si la règle écarte l'impôt, un prélèvement, une amende, une majoration
+ou la responsabilité du paiement, accorde une franchise, un dégrèvement,
+un abattement, une dispense de déclaration ou de paiement. Un élément
+exonéré à concurrence d'un montant reste EX.
+EF si elle écarte une condition, un agrément, un engagement, une formalité
+autre que la déclaration ou le paiement, un avantage, un taux réduit, une
+obligation, un délai ou une règle de calcul. Regarder ce qui disparaît.
+L'exclusion d'un poste de la base sans affranchir de l'impôt relève de AS.
+
+F. Calcul, tarif, plafond (R10, R11 bis et ter)
+Combien vaut le paramètre ? TX pour le taux appliqué, le tarif, le montant
+fixe, le barème et la limite chiffrée de la base admise ou de l'avantage.
+Comment calculer ? AS pour le produit de paramètres déjà fixés, la formule
+d'un coefficient, un prorata, une moyenne, un arrondi, une fraction de
+prix, une pondération, la quotité d'abattement ou la répartition du produit
+entre collectivités. Le décompte d'un effectif ou le calcul d'un ratio
+reste AS même s'il sert ensuite à vérifier un seuil CD. Distinguer la
+valeur calculée du critère lui-même.
+AS pour la composition de la base, le rattachement à une catégorie de
+revenus, l'évaluation, la déductibilité, le report, la créance, l'excédent
+et l'année d'imputation d'un crédit. L'ouverture du droit seul donne EF.
+
+G. Obligation ou procédure (R2 à R4, R7)
+Administration, service, commission, comité ou agent public agissant dans
+sa mission : PR, même avec « doit ». Inclure composition, agrément,
+contrôle, établissement, recouvrement, contentieux et délai de décision.
+Contribuable ou tiers qui doit déclarer, transmettre, tenir, conserver
+sur place, informer, justifier, joindre, produire ou mentionner : OB, même
+si le destinataire est l'administration. Lire D si la phrase pose une
+condition expresse. Distinguer le contenu d'une attestation OB des clauses
+d'un engagement dont dépend un régime CD.
+Seulement forme, modèle, signature, lieu de dépôt, nombre d'exemplaires,
+destinataire ou canal d'un acte prévu ailleurs : PR. Mode de paiement,
+y compris acomptes et ajustement demandé : PR. Injonction explicite de
+payer ou interdiction expresse d'un moyen de paiement : OB.
+
+H. Temps (R2, R12)
+Acte déjà posé, dont la phrase fixe l'échéance, même avec lieu ou forme :
+DL. Si la phrase crée le devoir et précise aussi quand agir, OB, y compris
+au passif. Délai de l'administration ou effet de son silence : PR.
+Validité d'une option, convention, accréditation, durée d'un engagement,
+mandat, reconduction ou période couverte par une demande : DL. Faculté de
+déroger à une durée ordinaire : EF. Date de référence du calcul : AS.
+Date des données à faire figurer dans une pièce : OB.
+Les exercices, contrats ou opérations auxquels une règle commence ou cesse
+de s'appliquer délimitent son champ temporel : EF. Un renvoi positif à un
+autre article reste RT. L'échéance d'un acte à accomplir reste DL.
+
+I. Personne, événement, champ
+RD désigne qui est redevable, assujetti ou tenu au paiement. Des frais
+supportés par une collectivité ne désignent pas un redevable. Le fait
+générateur, l'instant d'une réalisation fiscalement déterminante, de
+l'exigibilité ou de la fin d'un sursis donnent FG. L'institution d'un
+impôt ou la soumission d'une opération à l'impôt donne EF, même si des
+compléments nomment le bénéficiaire ou le montant. Une commission
+instituée relève de PR. Une liste gouvernée par un chapeau relève de A.
+
+J. Définition ou fiction (R11)
+DF si la phrase qualifie une personne, un bien, une opération ou une
+activité, assimile des personnes ou décrit une notion. AS si elle définit
+une grandeur de calcul, y compris avec « s'entend », « est réputé égal »
+ou « est considéré comme ». Une présomption de condition satisfaite ou de
+seuil atteint, une fiction de lieu ou d'acte accompli ou non, un effet
+juridique attaché à une démarche donnent EF. Si la phrase fixe le jour
+de réalisation d'un événement fiscal, FG prime.
+
+K. Alignement et autonomie du lecteur
+Relever le rang et l'article avant de saisir chaque code. Vérifier à chaque
+paquet les ancres demandées, le nombre de réponses et l'ordre des rangs.
+Suivre le format de réponse livré avec les pages. Ne consulter que
+l'énoncé. Une alternative rend l'accord compatible si elle retrouve le
+type de référence, sans modifier l'accord strict.

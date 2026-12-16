@@ -1,0 +1,562 @@
+{
+ "graine": 313233,
+ "lots": [
+  "31",
+  "32",
+  "33"
+ ],
+ "composition": {
+  "ir": 15,
+  "plus-values": 25,
+  "impots_locaux": 20
+ },
+ "articles": 42,
+ "empreintes": {
+  "31": "e501dcb896857340f535060e1042ced3b8b7895ebc73b9c7472259011f5f70c7",
+  "32": "b47f4777accadfb40fa330eac79082aaeaa7931a7825499c50ff9608edd570d1",
+  "33": "74bfede61d14c12114ef202664f5c133f9238892a79ca55d0c2133dddd66c00c"
+ },
+ "note": "aucun type ici ; ne pas transmettre au lecteur",
+ "regles": [
+  {
+   "rang": 0,
+   "code": "cgi",
+   "stem": "156",
+   "article": "156",
+   "unit": 17,
+   "start": 0,
+   "groupe": "ir"
+  },
+  {
+   "rang": 1,
+   "code": "cgi",
+   "stem": "151-octies-C",
+   "article": "151 octies C",
+   "unit": 0,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 2,
+   "code": "cgi",
+   "stem": "1530-bis",
+   "article": "1530 bis",
+   "unit": 11,
+   "start": 0,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 3,
+   "code": "cgi",
+   "stem": "150-VG",
+   "article": "150 VG",
+   "unit": 13,
+   "start": 281,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 4,
+   "code": "cgi",
+   "stem": "1502",
+   "article": "1502",
+   "unit": 1,
+   "start": 0,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 5,
+   "code": "cgi",
+   "stem": "1501-bis",
+   "article": "1501 bis",
+   "unit": 3,
+   "start": 0,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 6,
+   "code": "cgi",
+   "stem": "150-VE",
+   "article": "150 VE",
+   "unit": 8,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 7,
+   "code": "cgi",
+   "stem": "151-nonies",
+   "article": "151 nonies",
+   "unit": 9,
+   "start": 3,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 8,
+   "code": "cgi",
+   "stem": "154-bis-0-A",
+   "article": "154 bis-0 A",
+   "unit": 2,
+   "start": 0,
+   "groupe": "ir"
+  },
+  {
+   "rang": 9,
+   "code": "cgi",
+   "stem": "150-U",
+   "article": "150 U",
+   "unit": 5,
+   "start": 328,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 10,
+   "code": "cgi",
+   "stem": "150-VM",
+   "article": "150 VM",
+   "unit": 13,
+   "start": 4,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 11,
+   "code": "cgi",
+   "stem": "150-VF",
+   "article": "150 VF",
+   "unit": 4,
+   "start": 8,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 12,
+   "code": "cgi",
+   "stem": "151-octies",
+   "article": "151 octies",
+   "unit": 10,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 13,
+   "code": "cgi",
+   "stem": "150-0-D-ter",
+   "article": "150-0 D ter",
+   "unit": 26,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 14,
+   "code": "cgi",
+   "stem": "151-septies-A",
+   "article": "151 septies A",
+   "unit": 32,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 15,
+   "code": "cgi",
+   "stem": "151-octies-B",
+   "article": "151 octies B",
+   "unit": 2,
+   "start": 4,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 16,
+   "code": "cgi",
+   "stem": "151-sexies",
+   "article": "151 sexies",
+   "unit": 1,
+   "start": 4,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 17,
+   "code": "cgi",
+   "stem": "150-0-D-ter",
+   "article": "150-0 D ter",
+   "unit": 37,
+   "start": 284,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 18,
+   "code": "cgi",
+   "stem": "1519",
+   "article": "1519",
+   "unit": 142,
+   "start": 293,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 19,
+   "code": "cgi",
+   "stem": "1521",
+   "article": "1521",
+   "unit": 8,
+   "start": 7,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 20,
+   "code": "cgi",
+   "stem": "150-VB",
+   "article": "150 VB",
+   "unit": 8,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 21,
+   "code": "cgi",
+   "stem": "154-bis-A",
+   "article": "154 bis A",
+   "unit": 0,
+   "start": 0,
+   "groupe": "ir"
+  },
+  {
+   "rang": 22,
+   "code": "cgi",
+   "stem": "157",
+   "article": "157",
+   "unit": 38,
+   "start": 0,
+   "groupe": "ir"
+  },
+  {
+   "rang": 23,
+   "code": "cgi",
+   "stem": "156",
+   "article": "156",
+   "unit": 30,
+   "start": 8,
+   "groupe": "ir"
+  },
+  {
+   "rang": 24,
+   "code": "cgi",
+   "stem": "1518-B",
+   "article": "1518 B",
+   "unit": 6,
+   "start": 0,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 25,
+   "code": "cgi",
+   "stem": "1519-C",
+   "article": "1519 C",
+   "unit": 1,
+   "start": 0,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 26,
+   "code": "cgi",
+   "stem": "1518-A-quinquies",
+   "article": "1518 A quinquies",
+   "unit": 17,
+   "start": 4,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 27,
+   "code": "cgi",
+   "stem": "1530-bis",
+   "article": "1530 bis",
+   "unit": 25,
+   "start": 5,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 28,
+   "code": "cgi",
+   "stem": "1518",
+   "article": "1518",
+   "unit": 5,
+   "start": 205,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 29,
+   "code": "cgi",
+   "stem": "155-B",
+   "article": "155 B",
+   "unit": 10,
+   "start": 387,
+   "groupe": "ir"
+  },
+  {
+   "rang": 30,
+   "code": "cgi",
+   "stem": "156",
+   "article": "156",
+   "unit": 4,
+   "start": 0,
+   "groupe": "ir"
+  },
+  {
+   "rang": 31,
+   "code": "cgi",
+   "stem": "150-U",
+   "article": "150 U",
+   "unit": 2,
+   "start": 4,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 32,
+   "code": "cgi",
+   "stem": "1519-H",
+   "article": "1519 H",
+   "unit": 2,
+   "start": 2074,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 33,
+   "code": "cgi",
+   "stem": "154-bis",
+   "article": "154 bis",
+   "unit": 7,
+   "start": 0,
+   "groupe": "ir"
+  },
+  {
+   "rang": 34,
+   "code": "cgi",
+   "stem": "1519-HB",
+   "article": "1519 HB",
+   "unit": 2,
+   "start": 121,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 35,
+   "code": "cgi",
+   "stem": "154-bis",
+   "article": "154 bis",
+   "unit": 8,
+   "start": 0,
+   "groupe": "ir"
+  },
+  {
+   "rang": 36,
+   "code": "cgi",
+   "stem": "150-U",
+   "article": "150 U",
+   "unit": 33,
+   "start": 5,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 37,
+   "code": "cgi",
+   "stem": "150-VG",
+   "article": "150 VG",
+   "unit": 14,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 38,
+   "code": "cgi",
+   "stem": "151-octies-D",
+   "article": "151 octies D",
+   "unit": 2,
+   "start": 503,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 39,
+   "code": "cgi",
+   "stem": "1518-A-quater",
+   "article": "1518 A quater",
+   "unit": 2,
+   "start": 4,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 40,
+   "code": "cgi",
+   "stem": "154-quinquies",
+   "article": "154 quinquies",
+   "unit": 1,
+   "start": 4,
+   "groupe": "ir"
+  },
+  {
+   "rang": 41,
+   "code": "cgi",
+   "stem": "1509",
+   "article": "1509",
+   "unit": 6,
+   "start": 0,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 42,
+   "code": "cgi",
+   "stem": "155",
+   "article": "155",
+   "unit": 10,
+   "start": 3,
+   "groupe": "ir"
+  },
+  {
+   "rang": 43,
+   "code": "cgi",
+   "stem": "150-VA",
+   "article": "150 VA",
+   "unit": 0,
+   "start": 86,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 44,
+   "code": "cgi",
+   "stem": "150-VH",
+   "article": "150 VH",
+   "unit": 3,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 45,
+   "code": "cgi",
+   "stem": "1518-B",
+   "article": "1518 B",
+   "unit": 9,
+   "start": 3,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 46,
+   "code": "cgi",
+   "stem": "151-septies",
+   "article": "151 septies",
+   "unit": 6,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 47,
+   "code": "cgi",
+   "stem": "1522-bis",
+   "article": "1522 bis",
+   "unit": 0,
+   "start": 0,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 48,
+   "code": "cgi",
+   "stem": "1522-bis",
+   "article": "1522 bis",
+   "unit": 2,
+   "start": 221,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 49,
+   "code": "cgi",
+   "stem": "155",
+   "article": "155",
+   "unit": 9,
+   "start": 0,
+   "groupe": "ir"
+  },
+  {
+   "rang": 50,
+   "code": "cgi",
+   "stem": "1518-A-ter",
+   "article": "1518 A ter",
+   "unit": 2,
+   "start": 260,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 51,
+   "code": "cgi",
+   "stem": "150-VG",
+   "article": "150 VG",
+   "unit": 5,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 52,
+   "code": "cgi",
+   "stem": "150-VE",
+   "article": "150 VE",
+   "unit": 9,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 53,
+   "code": "cgi",
+   "stem": "151-sexies",
+   "article": "151 sexies",
+   "unit": 2,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 54,
+   "code": "cgi",
+   "stem": "1519",
+   "article": "1519",
+   "unit": 0,
+   "start": 0,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 55,
+   "code": "cgi",
+   "stem": "157",
+   "article": "157",
+   "unit": 10,
+   "start": 211,
+   "groupe": "ir"
+  },
+  {
+   "rang": 56,
+   "code": "cgi",
+   "stem": "156-bis",
+   "article": "156 bis",
+   "unit": 2,
+   "start": 0,
+   "groupe": "ir"
+  },
+  {
+   "rang": 57,
+   "code": "cgi",
+   "stem": "1530",
+   "article": "1530",
+   "unit": 9,
+   "start": 5,
+   "groupe": "impots_locaux"
+  },
+  {
+   "rang": 58,
+   "code": "cgi",
+   "stem": "150-VE",
+   "article": "150 VE",
+   "unit": 4,
+   "start": 0,
+   "groupe": "plus-values"
+  },
+  {
+   "rang": 59,
+   "code": "cgi",
+   "stem": "156-bis",
+   "article": "156 bis",
+   "unit": 6,
+   "start": 247,
+   "groupe": "ir"
+  }
+ ]
+}

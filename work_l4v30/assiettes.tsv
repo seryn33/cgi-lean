@@ -1,0 +1,301 @@
+R370	AS	Le taux intermédiaire est calculé par interpolation selon l’effectif.
+02-98	AS	Le quota se mesure sur la situation nette après déduction des participations indiquées.
+R408	AS	Le calcul du quota conserve les titres à leur valeur d’acquisition.
+02-99	AS	Le calcul du quota conserve les titres à leur valeur nette comptable.
+R410	AS	Le calcul du quota conserve les titres à leur valeur nette comptable.
+04-11	AS	Le calcul des ressources limite la prise en compte des sommes entre organismes.
+05-226	AS	L’exercice clos avant l’acquisition fournit les données de référence.
+06-134	AS	Les locaux désignés sont écartés du calcul de la taxe d’aménagement.
+06-148	AS	Le versement détermine par équivalence le montant de la participation.
+10-72	EF	La saisie ou l’exportation n’ouvre pas droit au remboursement de la redevance.
+10-192	AS	La variation est mesurée entre les deux dates de référence.
+11-13	AS	Le chapeau introduit les montants retenus pour apprécier les conditions de location.
+11-22	AS	Les ressources retenues pour le calcul sont celles du sous-locataire.
+11-41	RT	L’indexation des plafonds emprunte ses modalités à l’article 46 AG duodecies.
+11-89	AS	La décote sur le loyer de marché varie selon le type de location.
+11-90	AS	La décote sur le loyer de marché varie selon le type de location.
+R4277	AS	La décote sur le loyer de marché varie selon le type de location.
+11-97	RT	Les plafonds de ressources sont repris de l’article 2 terdecies G.
+R4295	CD	Le plafond annuel de ressources conditionne l’accès aux logements conventionnés.
+R4354	RT	L’indexation des plafonds emprunte ses modalités aux articles désignés.
+11-101	AS	Le chapeau introduit les montants retenus pour apprécier les conditions de location.
+R4651	OB	Le chapeau impose l’indication en chiffres du montant global des droits.
+12-165	AS	La clôture de l’exercice fixe la date de référence des investissements.
+R5511	AS	La présence d’un ascenseur corrige la surface pondérée des immeubles collectifs.
+R5886	EF	L’opérateur est libéré de la transmission de certains renseignements.
+13-194	EF	L’opérateur est libéré de la transmission de certains renseignements.
+13-195	EF	L’opérateur est libéré de la transmission de certains renseignements.
+R6270	EX	Dispense du paiement des acomptes sous le seuil de 3 000 €.
+R7253	AS	Les frais et taxes supportés complètent la liste des coûts d’acquisition.
+R7447	AS	Les revenus du couple sont classés en revenus communs.
+R7485	AS	La révision est proportionnelle à la variation maximale des indices moyens.
+R7487	AS	La révision est proportionnelle à la variation maximale des indices moyens.
+17-38	AS	Les ressources du locataire sont les revenus nets de frais de l’année de référence.
+19-109	TX	Le montant forfaitaire par véhicule est fixé à 20 000 €.
+22-166	CD	La nécessité de l’investissement pour la reconversion conditionne l’accès à l’exonération.
+22-172	EX	L’exonération peut être limitée à une fraction de la valeur locative.
+72-3	AS	L’efficacité énergétique retenue exclut le dispositif de régulation.
+72-10	AS	Le coefficient est obtenu par interpolation linéaire entre deux valeurs.
+R11686	AS	Les conditions climatiques moyennes servent de référence à la mesure des efficacités.
+R11840	EF	La production des renseignements relatifs à certains frais est écartée.
+73-165	EF	Le chapeau refuse l’exonération aux biens d’investissement désignés.
+73-168	EX	La franchise est accordée pour les biens sous les plafonds par voyageur.
+73-174	EX	La franchise couvre expressément les assortiments au sein d’une catégorie.
+73-175	CD	La franchise exige un âge minimal de dix-sept ans.
+73-178	EX	La franchise est accordée pour les biens sous les plafonds par voyageur.
+74-171	AS	Le crédit de stock est révisé proportionnellement à la variation du prix moyen.
+74-202	EF	La formalité supprimée est la tenue du registre des ouvrages neufs.
+75-27	EF	Le payeur peut se passer des justificatifs lorsque les renseignements sont connus.
+R14976	AS	Le pourcentage résulte du produit des taux de détention successifs.
+26-120	AS	Les primes françaises délimitent le montant comparé au seuil de 150 000 €.
+R15165	FG	La distribution par l’organisme absorbant déclenche l’imposition des sommes.
+26-205	AS	Le chapeau répartit les fractions du produit de l’imposition entre collectivités.
+26-206	AS	Le chapeau répartit les fractions du produit de l’imposition entre collectivités.
+26-220	EX	L’exonération est étendue aux immeubles des groupements de coopération sanitaire.
+R15286	CD	Le maintien de l’exonération exige une part des recettes accessoires inférieure ou égale à 10 %.
+27-126	EX	Les constructions locatives ultramarines visées bénéficient de l’exonération.
+R15502	AS	La compensation est minorée au moyen de l’écart entre montants annuels.
+27-190	EX	L’abattement couvre les logements des propriétaires signataires du contrat de ville.
+27-220	EX	À défaut d’option, l’abattement est accordé à l’expiration du régime antérieur.
+28-39	EX	Le dégrèvement est expressément accordé sur réclamation.
+28-42	EX	Le dégrèvement est expressément accordé sur réclamation.
+R16005	EF	Le chapeau supprime l’exonération pour ces coopératives agricoles.
+28-232	EX	L’exonération vise aussi les coopératives issues d’une transformation.
+29-110	EX	L’exonération est appliquée aux investissements initiaux désignés.
+29-111	EX	L’exonération est appliquée aux investissements initiaux désignés.
+29-97	EX	L’exonération est étendue aux créations ou reprises dans les petites communes.
+R16365	AS	Les bases corses sont multipliées par un coefficient de 0,75.
+30-82	EF	La règle écarte le I pour certains partages successoraux ou conjugaux.
+R16585	AS	Les droits du donataire sont appréciés à la date de la transmission.
+30-183	AS	La clôture de l’exercice fixe la date d’appréciation de la taille de l’entreprise.
+31-50	EX	L’amende est écartée en cas de licenciement, invalidité ou décès.
+31-51	EX	Les circonstances exceptionnelles dispensent du paiement de l’amende.
+31-55	EF	La règle écarte le I pour certains partages successoraux ou conjugaux.
+31-114	EX	L’abattement est étendu aux cessions de parts liées aux peuplements forestiers.
+31-181	EF	L’alinéa visé est écarté pour les redevables à raison de ces biens.
+32-107	EX	Le dégrèvement est accordé rétroactivement après décision favorable.
+R17428	AS	La valeur locative minimale est calculée selon la valeur antérieure à l’opération.
+33-174	EX	La règle borne explicitement la fraction de rémunération exonérée sur option.
+33-216	EF	La disposition interne est écartée pour les immeubles des sociétés civiles visées.
+R18038	AS	Le chapeau exclut ces postes de la détermination du revenu net global.
+33-228	AS	Le chapeau exclut ces postes de la détermination du revenu net global.
+R18042	EF	Le bénéfice de l’exonération est refusé pour ces placements.
+33-231	AS	Le chapeau exclut ces postes de la détermination du revenu net global.
+33-232	AS	Le chapeau exclut ces postes de la détermination du revenu net global.
+33-234	AS	Le chapeau exclut ces postes de la détermination du revenu net global.
+34-0	TX	Le montant forfaitaire à déduire est fixé en euros selon la tranche de revenu.
+34-1	TX	Le montant forfaitaire à déduire est fixé en euros selon la tranche de revenu.
+34-16	EX	Le résultat net employé à compenser le déficit est déclaré non imposable.
+34-23	TX	L’abattement comporte une borne basse chiffrée à 454 €.
+34-209	TX	Le montant de l’abattement est borné et fixé par tranches de 7 600 €.
+35-151	AS	Le plafond du taux est calculé par pondération des bases communales.
+R18885	AS	L’écart entre taux est résorbé par fractions annuelles.
+R18886	AS	L’écart entre taux est résorbé par fractions annuelles.
+36-220	EX	L’exonération est étendue aux fonds de placement à risques visés.
+37-51	EX	Les exonérations locales sont étendues à une autre part de la taxe d’aménagement.
+37-52	EX	Les exonérations locales sont étendues à une autre part de la taxe d’aménagement.
+37-60	EX	Le chapeau accorde un abattement de 50 % pour les locaux énumérés.
+37-61	EX	Le chapeau accorde un abattement de 50 % pour les locaux énumérés.
+37-62	EX	Le chapeau accorde un abattement de 50 % pour les locaux énumérés.
+R19565	AS	Le taux moyen résulte d’une somme pondérée par les bases des taxes.
+37-180	AS	Le plafond du taux est calculé par pondération des bases communales.
+37-184	AS	Le plafond du taux est calculé par pondération des bases communales.
+37-188	AS	Le plafond du taux est calculé par pondération des bases communales.
+37-191	AS	Le plafond du taux est calculé par pondération des bases communales.
+37-200	AS	L’écart entre taux est résorbé par fractions annuelles.
+R19874	AS	Les taux de référence sont multipliés par le coefficient indiqué.
+R19875	AS	Les taux de référence sont multipliés par le coefficient indiqué.
+R19933	AS	Les taux de référence sont corrigés par les coefficients indiqués.
+R19934	AS	Les taux de référence sont corrigés par les coefficients indiqués.
+R19935	AS	Les taux de référence sont corrigés par les coefficients indiqués.
+39-97	EF	Le chapeau écarte le I pour certains utilisateurs de plateforme.
+40-33	EX	L’entreprise peut se dispenser du paiement de nouveaux versements.
+R20877	AS	La décote est calculée sur la différence entre 2 040 € et l’impôt.
+R21320	EX	La majoration fiscale est expressément écartée.
+42-11	EX	La majoration fiscale est expressément écartée.
+R21811	AS	Les limites de tranche sont ajustées à la période de versement.
+43-99	AS	Le nombre de parts est augmenté pour calculer le quotient familial.
+R21997	AS	Le nombre de parts est augmenté pour calculer le quotient familial.
+45-191	AS	Le chiffre d’affaires retenu est celui du locataire ou du crédit-preneur.
+46-7	AS	La règle identifie l’entreprise au niveau de laquelle les investissements sont totalisés.
+R23089	AS	Seule une fraction de la réduction est comptée pour le plafonnement.
+46-101	AS	Le montant brut des revenus est multiplié par 1,25.
+46-168	AS	La variation est mesurée entre les deux dates de référence.
+47-1	AS	Le plafond du crédit d’impôt est multiplié par le nombre d’associés.
+47-60	AS	L’année des revenus retenus dépend de la date des versements.
+47-68	AS	Les limites de tranche sont ajustées à la période de versement.
+47-149	EX	Les sociétés civiles visées ne sont pas passibles de l’impôt sous les seuils.
+47-152	AS	Le chapeau classe les revenus mobiliers dans les revenus patrimoniaux.
+R23818	RD	Les fondations sont désignées comme assujetties pour les plus-values en report.
+47-172	EX	L’exonération est étendue aux sociétés d’économie mixte et aux groupements visés.
+47-214	AS	Le bénéfice distribuable détermine la somme à réintégrer à la sortie du régime.
+B3-160	EX	L’exonération est limitée aux sociétés créées avant juillet 2008.
+47-239	AS	Les intérêts visés sont exclus des revenus imposables.
+B3-22	AS	Le pourcentage résulte du produit des taux de détention successifs.
+49-22	AS	Le chiffre d’affaires retenu est celui du locataire ou du crédit-preneur.
+49-95	EX	Le résultat net employé à compenser le déficit est déclaré non imposable.
+R24601	AS	Les immeubles affectés à l’exploitation sont exclus du calcul de prépondérance.
+49-137	AS	Le calcul du seuil de 5 % inclut les titres des fonds agissant de concert.
+R24848	AS	Le plafond cumulé de rémunération est calculé par fractions du coût de production.
+R24849	AS	Le plafond cumulé de rémunération est calculé par fractions du coût de production.
+50-45	AS	Le plafond cumulé de rémunération est calculé par fractions du coût de production.
+50-46	AS	Le plafond cumulé de rémunération est calculé par fractions du coût de production.
+50-128	AS	Le plafond cumulé de rémunération est calculé par fractions du coût de production.
+50-129	AS	Le plafond cumulé de rémunération est calculé par fractions du coût de production.
+50-130	AS	Le plafond cumulé de rémunération est calculé par fractions du coût de production.
+50-217	AS	Les titres visés sont exclus du calcul du taux de détention dans la limite de 10 %.
+51-48	EX	Le résultat net employé à compenser le déficit est déclaré non imposable.
+R25619	CD	L’admission de la norme comptable de substitution exige les conditions annoncées.
+52-94	EF	La mesure écarte la régularisation des passifs d’impôts différés.
+52-95	EF	La mesure écarte la régularisation des passifs d’impôts différés.
+53-137	OB	Le seuil de chiffre d’affaires déclenche la déclaration pays par pays.
+53-196	EX	L’exonération est étendue à l’emploi de plusieurs salariés à domicile.
+54-43	AS	Une détention d’au moins 50 % est comptée en totalité.
+55-20	CD	La déduction exige la preuve de dépenses réelles et non excessives.
+55-76	EX	Les versements liés aux entreprises de presse sont exempts de tous impôts.
+R27212	EX	L’amende est écartée en cas de licenciement, invalidité ou décès.
+R27438	AS	La condition est appréciée à l’ouverture de l’exercice de prise d’effet de l’option.
+R27486	AS	Les locataires visés sont dispensés de réintégrer les sommes au résultat.
+56-94	EX	La demande porte sur une dispense des prélèvements.
+57-68	AS	L’adhésion est appréciée au 31 décembre de l’année des dépenses.
+R27896	AS	Le plafond du crédit d’impôt est multiplié par le nombre d’associés.
+R28832	AS	Les valeurs retenues comprennent les frais et taxes hors TVA et prélèvements additionnels.
+59-234	CD	La qualification de quartier prioritaire ancien exige des conditions cumulatives.
+59-238	AS	La règle fixe au 31 décembre 2024 la date de référence du contrat de ville.
+60-20	EF	La condition de localisation est écartée pour les résidences-services.
+60-53	AS	La déclaration mensuelle ou trimestrielle délimite le calcul du pourcentage.
+60-116	EF	La formalité supprimée est l’identification individuelle des assujettis.
+60-117	EF	La formalité supprimée est l’identification individuelle des assujettis.
+60-118	EF	La formalité supprimée est l’identification individuelle des assujettis.
+61-11	AS	Le chapeau introduit les opérations comptées pour les plafonds.
+61-65	EF	La méthode de calcul ne confère aucun droit à restitution.
+61-67	AS	La TVA des opérations visées n’est pas déductible pour les revendeurs.
+61-84	EX	La déclaration prévue à l’article 287 est expressément écartée avant l’obligation annuelle.
+61-94	AS	La limite de recettes du groupement est calculée selon le nombre d’associés.
+61-130	AS	Le chapeau et ses postes désignent la TVA déductible sur les achats d’or.
+61-131	AS	Le chapeau et ses postes désignent la TVA déductible sur les achats d’or.
+61-132	AS	Le chapeau et ses postes désignent la TVA déductible sur les achats d’or.
+61-210	AS	La contre-valeur est appréciée selon les cours de conversion d’octobre.
+61-221	AS	La contre-valeur est appréciée selon les cours de conversion d’octobre.
+62-94	EF	L’obligation de prendre la qualité d’entrepositaire agréé est écartée.
+R30356	EF	Les personnes publiques sont libérées de la caution ou de la consignation.
+62-144	AS	Les montants et seuils sont ajustés au prorata du temps.
+63-183	AS	Les rémunérations à la part des pêcheurs sont classées en salaires.
+64-30	AS	La rémunération est classée en revenu de créance.
+64-41	AS	La rémunération est classée en revenu de créance.
+64-162	AS	La fraction du prix excédant la limite est écartée pour le calcul de l’amortissement.
+64-163	TX	Le plafond chiffré du prix admis en amortissement varie selon les émissions.
+64-164	TX	Le plafond chiffré du prix admis en amortissement varie selon les émissions.
+64-165	TX	Le plafond chiffré du prix admis en amortissement varie selon les émissions.
+64-203	AS	Les matériels énumérés complètent la liste gouvernée par les coefficients d’amortissement.
+65-50	AS	La quotité déductible varie selon le poids du véhicule.
+65-51	AS	La quotité déductible varie selon le poids du véhicule.
+65-52	AS	La quotité déductible varie selon le poids du véhicule.
+65-58	AS	La quotité de déduction sur la valeur du véhicule varie selon son poids.
+65-59	AS	La quotité de déduction sur la valeur du véhicule varie selon son poids.
+65-60	AS	La quotité de déduction sur la valeur du véhicule varie selon son poids.
+65-69	AS	La quotité déductible varie selon le poids du véhicule.
+65-235	AS	La règle fixe l’exercice de référence pour apprécier les critères de taille.
+66-19	EX	Le résultat net employé à compenser le déficit est déclaré non imposable.
+66-137	EX	L’exonération est accordée aux activités non sédentaires sous conditions locales.
+R31867	EF	Le franchissement du seuil d’effectif met fin à l’exonération de plein droit.
+66-187	EF	Le franchissement du seuil d’effectif met fin à l’exonération de plein droit.
+66-194	EX	L’exonération s’applique par exception aux reprises ou restructurations familiales visées.
+66-197	EX	L’exonération s’applique par exception aux reprises ou restructurations familiales visées.
+R31962	AS	La fraction imposable suit le chiffre d’affaires réalisé hors des zones.
+67-17	RT	La mesure de l’effectif est entièrement empruntée à l’article L. 130-1.
+R32017	EF	Le franchissement du seuil d’effectif met fin à l’exonération de plein droit.
+R32029	EX	L’exonération s’applique par exception aux reprises ou restructurations familiales visées.
+R32032	EX	L’exonération s’applique par exception aux reprises ou restructurations familiales visées.
+R32046	CD	Le classement en zone prioritaire exige des critères régionaux cumulatifs.
+67-74	CD	La qualification de jeune entreprise innovante exige des conditions simultanées.
+R32149	AS	La fraction imposable des bénéfices passe du tiers aux deux tiers après exonération.
+67-184	AS	La prépondérance est mesurée en masse pour chaque produit.
+R32339	AS	Les recettes agricoles sont construites par ajout et exclusion de postes.
+68-40	AS	Le groupement est l’unité de calcul des deux seuils de recettes.
+R32519	AS	Le plafond est multiplié par le nombre d’associés, avec un maximum de quatre.
+68-101	AS	Le plafond de déduction est calculé à partir du bénéfice imposable de l’exercice.
+68-102	AS	Le plafond de déduction est calculé à partir du bénéfice imposable de l’exercice.
+68-103	AS	Le plafond de déduction est calculé à partir du bénéfice imposable de l’exercice.
+68-104	AS	Le plafond de déduction est calculé à partir du bénéfice imposable de l’exercice.
+68-106	AS	Le plafond est multiplié par le nombre d’associés, avec un maximum de quatre.
+R32624	AS	Le plafond est calculé par soustraction des déductions non rapportées.
+R32625	AS	Le plafond est calculé par soustraction des déductions non rapportées.
+68-107	AS	Le plafond est calculé par soustraction des déductions non rapportées.
+68-124	AS	Le plafond du groupement est multiplié par le nombre d’associés plafonné à quatre.
+68-137	AS	Le plafond est multiplié par le nombre d’associés, avec un maximum de quatre.
+68-140	AS	La provision reste exclue du résultat de l’exercice de sortie des stocks.
+R32678	AS	Les stocks sont minorés en nombre et en valeur pour apprécier la condition.
+R32708	TX	Le droit d’enregistrement des cessions de parts est fixé à 2,50 %.
+R32720	TX	Le droit d’enregistrement des procès-verbaux est fixé à 1,20 %.
+68-205	CD	Le maintien du régime après transmission gratuite exige la reprise de l’engagement.
+68-224	EX	L’écart entre indemnité et valeur nette des animaux est exonéré.
+69-113	EX	L’exonération partielle couvre une fraction des titres transmis.
+69-115	EX	L’exonération partielle couvre une fraction des titres transmis.
+R33084	EX	Le chapeau applique l’abattement sous deux conditions.
+69-167	EX	L’exonération des donations est limitée à 100 000 € par donateur.
+69-221	EX	L’exonération partielle est limitée à 50 % au-delà du seuil.
+70-45	EX	Les pensions versées pour un enfant en résidence alternée ne sont pas imposables.
+70-48	AS	L’abattement ne peut excéder la somme des rémunérations et indemnités versées.
+70-134	AS	La limite est minorée des versements exonérés sur les plans de retraite.
+R33599	AS	La rémunération retenue est limitée aux revenus imposés visés.
+71-105	EX	La portée de l’abattement est limitée à un immeuble.
+71-140	EX	Les biens sont exonérés aux trois quarts puis pour moitié au-delà du seuil.
+71-197	EX	Les sommes, valeurs ou rentes visées bénéficient d’un abattement de 20 %.
+71-230	EX	L’exonération est étendue à 75 % de la taxe.
+71-237	EX	L’exonération est limitée aux assurances collectives répondant aux exigences sociales.
+R35400	EX	L’option citée complète la liste des candidatures exemptées.
+R36982	EX	La dispense de déclaration s’étend aux impositions regroupées sous conditions.
+R37581	EF	L’exemption déjà acquise écarte les obligations attachées à la qualité de redevable.
+R37661	CD	Les seuils de recettes par activité délimitent l’accès au régime simplifié.
+R37662	CD	Les seuils de recettes par activité délimitent l’accès au régime simplifié.
+R37663	CD	Les seuils de recettes par activité délimitent l’accès au régime simplifié.
+R37667	CD	Les seuils de recettes par activité délimitent l’accès au régime simplifié.
+R37668	CD	Les seuils de recettes par activité délimitent l’accès au régime simplifié.
+R37669	CD	Les seuils de recettes par activité délimitent l’accès au régime simplifié.
+R37712	EX	Le chapeau prévoit l’exonération d’accise des produits consommés dans les cas énumérés.
+R37791	DF	Les marques et traceurs complètent la définition des mesures de suivi.
+R37959	AS	Le contenu énergétique maximal sert de base à la conversion.
+R37960	AS	Le contenu énergétique retenu est la moyenne des maxima observés dans l’année.
+R38447	CD	La dérogation au classement des déplacements exige des critères cumulatifs.
+R38695	CD	La catégorie des tabacs à chauffer exige des critères cumulatifs.
+R39043	AS	Les produits des fractions par les taux sont additionnés.
+R39108	AS	Le tarif annuel est pondéré par le nombre de jours d’application.
+R39198	AS	L’abattement est calculé en pourcentage des émissions de dioxyde de carbone.
+R39199	AS	La quotité de l’abattement est de deux chevaux administratifs.
+R39544	EX	La décision de l’autorité peut exonérer les activités visées.
+R39605	CD	La liste introduit les critères d’admission de la section au tarif.
+R39752	CD	Le classement des véhicules selon la méthode WLTP exige deux critères cumulés.
+R42236	AS	Le calcul retient le montant le plus élevé des deux abattements.
+R42239	AS	L’abattement est calculé en pourcentage des émissions de dioxyde de carbone.
+R42240	AS	La quotité de l’abattement est de deux chevaux administratifs.
+R42241	AS	L’ordre de calcul impose de retrancher ces abattements avant les autres.
+R42309	AS	Le calcul retient le montant le plus élevé des deux abattements.
+R42376	AS	Le calcul retient le montant le plus élevé des deux abattements.
+R42383	EX	Le véhicule bénéficie expressément d’une exonération ou d’un abattement.
+R42422	AS	Le calcul retient le montant le plus élevé des deux abattements.
+R42706	DF	Le passeport complète la définition de la formalité applicable à l’engin.
+R42836	EX	Le paiement de la taxe sur l’engin est écarté sous 76 €.
+R42882	CD	La soumission des engins flottants à la taxe dépend de critères cumulatifs.
+R43225	DF	Les œuvres de la liste complètent la définition des contenus visés.
+R43229	EX	Le paiement de la taxe est écarté sous le plafond cumulé de 80 €.
+R43230	EX	Le paiement de la taxe est écarté en cas de séance unique.
+R43231	EX	Le paiement de la taxe est écarté pour un cumul annuel au plus égal à 30 €.
+R43249	CD	La taxation des séances de cinéma exige des critères cumulatifs.
+R43256	EX	Le paiement de la taxe est écarté pour un cumul annuel inférieur à 80 €.
+R43269	CD	La taxation des livraisons et locations de vidéogrammes exige des critères cumulatifs.
+R43302	CD	La déduction des investissements exige des conditions cumulatives.
+R43320	AS	Les produits des fractions par les taux sont additionnés.
+R43364	CD	Le transport doit satisfaire à une liste d’exigences cumulatives.
+R43722	CD	La taxation de la cession du droit d’exploitation exige des conditions cumulatives.
+R43734	CD	La taxation du changement de propriété exige des critères cumulatifs.
+R44002	EX	Le chapeau écarte le paiement des taxes sous les seuils énumérés.
+R45663	AS	Le produit des taux par le chiffre d’affaires diminué de l’abattement fixe le montant.
+R45916	CD	La dispense de visite exige une autorisation personnelle.
+R46604	AS	Le montant de l’impôt est défini par les droits en principal calculés au barème.
+R47033	AS	Les frais remboursés sont calculés au prorata du dégrèvement.
+R47080	EX	La demande vise la dispense de paiement des impositions dues par un tiers.
+R47083	EX	La demande vise la dispense de paiement des impositions dues par un tiers.
+R47302	OB	La liste précise les personnes à indiquer dans l’autorisation.
+R47305	DF	La structure du numéro d’immatriculation est définie par segments.
+R47306	DF	La structure du numéro d’immatriculation est définie par segments.

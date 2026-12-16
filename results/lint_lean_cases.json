@@ -1,0 +1,836 @@
+{
+ "proved": [
+  {
+   "code": "cibs",
+   "article": "L. 322-69",
+   "lf": "140",
+   "pre_id": "LEGIARTI000051178768",
+   "post_id": "LEGIARTI000053548164",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 422-23",
+   "lf": "142",
+   "pre_id": "LEGIARTI000051220445",
+   "post_id": "LEGIARTI000053548201",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 422-24",
+   "lf": "142+61",
+   "pre_id": "LEGIARTI000044602721",
+   "post_id": "LEGIARTI000053545168",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "958",
+   "lf": "128",
+   "pre_id": "LEGIARTI000042919734",
+   "post_id": "LEGIARTI000053547082",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 421-168",
+   "lf": "128",
+   "pre_id": "LEGIARTI000044602837",
+   "post_id": "LEGIARTI000053547076",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 421-174",
+   "lf": "128",
+   "pre_id": "LEGIARTI000046196639",
+   "post_id": "LEGIARTI000053933825",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1600",
+   "lf": "135",
+   "pre_id": "LEGIARTI000048861263",
+   "post_id": "LEGIARTI000053578862",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "223 VN bis",
+   "lf": "104",
+   "pre_id": "LEGIARTI000048803810",
+   "post_id": "LEGIARTI000053545762",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "223 WM",
+   "lf": "104",
+   "pre_id": "LEGIARTI000048804077",
+   "post_id": "LEGIARTI000053545791",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "880",
+   "lf": "102",
+   "pre_id": "LEGIARTI000022335675",
+   "post_id": "LEGIARTI000053545692",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "881 A",
+   "lf": "102",
+   "pre_id": "LEGIARTI000022335747",
+   "post_id": "LEGIARTI000053545694",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "881 H",
+   "lf": "102",
+   "pre_id": "LEGIARTI000022335733",
+   "post_id": "LEGIARTI000053545669",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "881 I",
+   "lf": "102",
+   "pre_id": "LEGIARTI000044073360",
+   "post_id": "LEGIARTI000053545720",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "881 L",
+   "lf": "102",
+   "pre_id": "LEGIARTI000037668267",
+   "post_id": "LEGIARTI000053545671",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "881 M",
+   "lf": "102",
+   "pre_id": "LEGIARTI000022335723",
+   "post_id": "LEGIARTI000053545728",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "279",
+   "lf": "96",
+   "pre_id": "LEGIARTI000048827223",
+   "post_id": "LEGIARTI000053574745",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "998",
+   "lf": "90",
+   "pre_id": "LEGIARTI000051219772",
+   "post_id": "LEGIARTI000053545572",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1468 bis",
+   "lf": "106",
+   "pre_id": "LEGIARTI000048846772",
+   "post_id": "LEGIARTI000053545884",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1656",
+   "lf": "106",
+   "pre_id": "LEGIARTI000045916963",
+   "post_id": "LEGIARTI000053545927",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1656 quater",
+   "lf": "106",
+   "pre_id": "LEGIARTI000041465698",
+   "post_id": "LEGIARTI000053545940",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "223 VR",
+   "lf": "105",
+   "pre_id": "LEGIARTI000048803868",
+   "post_id": "LEGIARTI000053545806",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "223 VW",
+   "lf": "105",
+   "pre_id": "LEGIARTI000051215498",
+   "post_id": "LEGIARTI000053545815",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "223 VW bis",
+   "lf": "105",
+   "pre_id": "LEGIARTI000048803928",
+   "post_id": "LEGIARTI000053545818",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "223 VW ter",
+   "lf": "105",
+   "pre_id": "LEGIARTI000051215449",
+   "post_id": "LEGIARTI000053545823",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "223 VW quinquies",
+   "lf": "105",
+   "pre_id": "LEGIARTI000051215491",
+   "post_id": "LEGIARTI000053545830",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "223 WJ",
+   "lf": "105",
+   "pre_id": "LEGIARTI000048804048",
+   "post_id": "LEGIARTI000053545843",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1379",
+   "lf": "108",
+   "pre_id": "LEGIARTI000053546558",
+   "post_id": "LEGIARTI000053575941",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1407 ter",
+   "lf": "108",
+   "pre_id": "LEGIARTI000051219608",
+   "post_id": "LEGIARTI000053546033",
+   "n_ops": 1
+  },
+  {
+   "code": "lpf",
+   "article": "L. 135 B",
+   "lf": "108",
+   "pre_id": "LEGIARTI000051749440",
+   "post_id": "LEGIARTI000053546454",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "231 quater",
+   "lf": "107",
+   "pre_id": "LEGIARTI000053560785",
+   "post_id": "LEGIARTI000053546004",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1396 bis",
+   "lf": "103",
+   "pre_id": "LEGIARTI000036446887",
+   "post_id": "LEGIARTI000053675414",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "163 quinvicies",
+   "lf": "9",
+   "pre_id": "LEGIARTI000047288572",
+   "post_id": "LEGIARTI000053542708",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "787 B",
+   "lf": "8",
+   "pre_id": "LEGIARTI000048806649",
+   "post_id": "LEGIARTI000053542700",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "787 C",
+   "lf": "8",
+   "pre_id": "LEGIARTI000048806644",
+   "post_id": "LEGIARTI000053542704",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "975",
+   "lf": "7",
+   "pre_id": "LEGIARTI000036385035",
+   "post_id": "LEGIARTI000053542691",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "196 B",
+   "lf": "4",
+   "pre_id": "LEGIARTI000051212977",
+   "post_id": "LEGIARTI000053542632",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "197",
+   "lf": "4",
+   "pre_id": "LEGIARTI000051212954",
+   "post_id": "LEGIARTI000053542636",
+   "n_ops": 15
+  },
+  {
+   "code": "cgi",
+   "article": "1395 B bis",
+   "lf": "17",
+   "pre_id": "LEGIARTI000033029939",
+   "post_id": "LEGIARTI000053543368",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1840 G ter",
+   "lf": "17",
+   "pre_id": "LEGIARTI000030021470",
+   "post_id": "LEGIARTI000053543390",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "219",
+   "lf": "15",
+   "pre_id": "LEGIARTI000046868562",
+   "post_id": "LEGIARTI000053542939",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "150-0 D ter",
+   "lf": "11",
+   "pre_id": "LEGIARTI000051216284",
+   "post_id": "LEGIARTI000053542877",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "212",
+   "lf": "14",
+   "pre_id": "LEGIARTI000041468071",
+   "post_id": "LEGIARTI000053542930",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1655 sexies",
+   "lf": "16",
+   "pre_id": "LEGIARTI000044978592",
+   "post_id": "LEGIARTI000053543064",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1770 duodecies",
+   "lf": "125",
+   "pre_id": "LEGIARTI000051203251",
+   "post_id": "LEGIARTI000053546759",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1679 nonies",
+   "lf": "117",
+   "pre_id": "LEGIARTI000045913933",
+   "post_id": "LEGIARTI000053546621",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "99",
+   "lf": "126",
+   "pre_id": "LEGIARTI000044873750",
+   "post_id": "LEGIARTI000053546818",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "102 ter",
+   "lf": "126",
+   "pre_id": "LEGIARTI000047622381",
+   "post_id": "LEGIARTI000053546823",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "200 A",
+   "lf": "126",
+   "pre_id": "LEGIARTI000042909847",
+   "post_id": "LEGIARTI000053546896",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1671 A",
+   "lf": "126",
+   "pre_id": "LEGIARTI000044981619",
+   "post_id": "LEGIARTI000053546848",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1681 quinquies",
+   "lf": "126",
+   "pre_id": "LEGIARTI000028447631",
+   "post_id": "LEGIARTI000053546864",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1681 sexies",
+   "lf": "126",
+   "pre_id": "LEGIARTI000051219489",
+   "post_id": "LEGIARTI000053546882",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1723 ter",
+   "lf": "126",
+   "pre_id": "LEGIARTI000006313666",
+   "post_id": "LEGIARTI000053546807",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1763 B",
+   "lf": "126",
+   "pre_id": "LEGIARTI000031011902",
+   "post_id": "LEGIARTI000053546921",
+   "n_ops": 1
+  },
+  {
+   "code": "lpf",
+   "article": "L. 113",
+   "lf": "126",
+   "pre_id": "LEGIARTI000036365325",
+   "post_id": "LEGIARTI000053546941",
+   "n_ops": 1
+  },
+  {
+   "code": "lpf",
+   "article": "L. 253",
+   "lf": "126",
+   "pre_id": "LEGIARTI000046195272",
+   "post_id": "LEGIARTI000053547029",
+   "n_ops": 3
+  },
+  {
+   "code": "lpf",
+   "article": "L. 279",
+   "lf": "126",
+   "pre_id": "LEGIARTI000024967324",
+   "post_id": "LEGIARTI000053547015",
+   "n_ops": 1
+  },
+  {
+   "code": "lpf",
+   "article": "L. 80 H",
+   "lf": "123",
+   "pre_id": "LEGIARTI000020639441",
+   "post_id": "LEGIARTI000053546709",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1635 quater F",
+   "lf": "115",
+   "pre_id": "LEGIARTI000045913759",
+   "post_id": "LEGIARTI000053546579",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1728",
+   "lf": "115",
+   "pre_id": "LEGIARTI000045916890",
+   "post_id": "LEGIARTI000053577191",
+   "n_ops": 1
+  },
+  {
+   "code": "lpf",
+   "article": "L. 68",
+   "lf": "115",
+   "pre_id": "LEGIARTI000045917185",
+   "post_id": "LEGIARTI000053546587",
+   "n_ops": 1
+  },
+  {
+   "code": "lpf",
+   "article": "L. 80 B",
+   "lf": "115+42",
+   "pre_id": "LEGIARTI000051215760",
+   "post_id": "LEGIARTI000053544570",
+   "n_ops": 2
+  },
+  {
+   "code": "lpf",
+   "article": "L. 80 CB",
+   "lf": "115",
+   "pre_id": "LEGIARTI000020052233",
+   "post_id": "LEGIARTI000053546598",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 312-48",
+   "lf": "71",
+   "pre_id": "LEGIARTI000046199938",
+   "post_id": "LEGIARTI000053562489",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 312-58-1",
+   "lf": "71",
+   "pre_id": "LEGIARTI000046190890",
+   "post_id": "LEGIARTI000053562491",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 312-64",
+   "lf": "71",
+   "pre_id": "LEGIARTI000051200561",
+   "post_id": "LEGIARTI000053562493",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 171-2",
+   "lf": "69",
+   "pre_id": "LEGIARTI000048637553",
+   "post_id": "LEGIARTI000053562135",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 172-1",
+   "lf": "69",
+   "pre_id": "LEGIARTI000044604061",
+   "post_id": "LEGIARTI000053562137",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 172-2",
+   "lf": "69",
+   "pre_id": "LEGIARTI000044604059",
+   "post_id": "LEGIARTI000053562141",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1647",
+   "lf": "69+81",
+   "pre_id": "LEGIARTI000048834548",
+   "post_id": "LEGIARTI000053562192",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "80 decies",
+   "lf": "78",
+   "pre_id": "LEGIARTI000006302548",
+   "post_id": "LEGIARTI000053545444",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 322-42",
+   "lf": "81",
+   "pre_id": "LEGIARTI000051214060",
+   "post_id": "LEGIARTI000053562620",
+   "n_ops": 1
+  },
+  {
+   "code": "lpf",
+   "article": "L. 256 B",
+   "lf": "81",
+   "pre_id": "LEGIARTI000051214309",
+   "post_id": "LEGIARTI000053562894",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 423-6",
+   "lf": "66",
+   "pre_id": "LEGIARTI000044602611",
+   "post_id": "LEGIARTI000053545225",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 423-7",
+   "lf": "66",
+   "pre_id": "LEGIARTI000044602609",
+   "post_id": "LEGIARTI000053545231",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 423-18",
+   "lf": "66",
+   "pre_id": "LEGIARTI000051216580",
+   "post_id": "LEGIARTI000053545245",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "44 septdecies",
+   "lf": "51",
+   "pre_id": "LEGIARTI000053544224",
+   "post_id": "LEGIARTI000053564702",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 421-197",
+   "lf": "59",
+   "pre_id": "LEGIARTI000047889800",
+   "post_id": "LEGIARTI000053545072",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "44 quindecies",
+   "lf": "49",
+   "pre_id": "LEGIARTI000051217219",
+   "post_id": "LEGIARTI000053544871",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "220 decies",
+   "lf": "62",
+   "pre_id": "LEGIARTI000051202821",
+   "post_id": "LEGIARTI000053545185",
+   "n_ops": 3
+  },
+  {
+   "code": "cgi",
+   "article": "1518 bis",
+   "lf": "45",
+   "pre_id": "LEGIARTI000038686806",
+   "post_id": "LEGIARTI000053544746",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1447",
+   "lf": "56",
+   "pre_id": "LEGIARTI000023380872",
+   "post_id": "LEGIARTI000053544997",
+   "n_ops": 2
+  },
+  {
+   "code": "cibs",
+   "article": "L. 421-99-3",
+   "lf": "58",
+   "pre_id": "LEGIARTI000051214874",
+   "post_id": "LEGIARTI000053545025",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 421-132-5",
+   "lf": "58",
+   "pre_id": "LEGIARTI000051214888",
+   "post_id": "LEGIARTI000053545032",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "44 quindecies A",
+   "lf": "50",
+   "pre_id": "LEGIARTI000053544174",
+   "post_id": "LEGIARTI000053564785",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "32",
+   "lf": "47",
+   "pre_id": "LEGIARTI000048847610",
+   "post_id": "LEGIARTI000053544766",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "150 VB",
+   "lf": "47",
+   "pre_id": "LEGIARTI000051202577",
+   "post_id": "LEGIARTI000053544785",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "150 U",
+   "lf": "52",
+   "pre_id": "LEGIARTI000052866677",
+   "post_id": "LEGIARTI000053544910",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "238 bis AB",
+   "lf": "89",
+   "pre_id": "LEGIARTI000046868630",
+   "post_id": "LEGIARTI000053545567",
+   "n_ops": 1
+  },
+  {
+   "code": "cibs",
+   "article": "L. 453-33",
+   "lf": "83",
+   "pre_id": "LEGIARTI000048626151",
+   "post_id": "LEGIARTI000053545539",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "244 quater L",
+   "lf": "31",
+   "pre_id": "LEGIARTI000048833472",
+   "post_id": "LEGIARTI000053561953",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "44 duodecies",
+   "lf": "42",
+   "pre_id": "LEGIARTI000051217721",
+   "post_id": "LEGIARTI000053544132",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "44 terdecies",
+   "lf": "42",
+   "pre_id": "LEGIARTI000051217698",
+   "post_id": "LEGIARTI000053544180",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "1417",
+   "lf": "42",
+   "pre_id": "LEGIARTI000051764856",
+   "post_id": "LEGIARTI000053544248",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "244 quater J",
+   "lf": "42",
+   "pre_id": "LEGIARTI000033220279",
+   "post_id": "LEGIARTI000053544499",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "722 bis",
+   "lf": "42",
+   "pre_id": "LEGIARTI000051217133",
+   "post_id": "LEGIARTI000053544523",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "244 quater E",
+   "lf": "38",
+   "pre_id": "LEGIARTI000051203396",
+   "post_id": "LEGIARTI000053544025",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1478",
+   "lf": "44",
+   "pre_id": "LEGIARTI000051202382",
+   "post_id": "LEGIARTI000053544711",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "71",
+   "lf": "32",
+   "pre_id": "LEGIARTI000051216281",
+   "post_id": "LEGIARTI000053543995",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "182 A",
+   "lf": "24",
+   "pre_id": "LEGIARTI000051765171",
+   "post_id": "LEGIARTI000053543850",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "204 D",
+   "lf": "24",
+   "pre_id": "LEGIARTI000038836557",
+   "post_id": "LEGIARTI000053543860",
+   "n_ops": 2
+  },
+  {
+   "code": "cgi",
+   "article": "200",
+   "lf": "28",
+   "pre_id": "LEGIARTI000051200406",
+   "post_id": "LEGIARTI000053543932",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1383 D",
+   "lf": "40",
+   "pre_id": "LEGIARTI000051217122",
+   "post_id": "LEGIARTI000053544061",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1466 D",
+   "lf": "40",
+   "pre_id": "LEGIARTI000051217063",
+   "post_id": "LEGIARTI000053544073",
+   "n_ops": 1
+  },
+  {
+   "code": "cgi",
+   "article": "1609 quinquies C",
+   "lf": "169",
+   "pre_id": "LEGIARTI000046875449",
+   "post_id": "LEGIARTI000053548258",
+   "n_ops": 1
+  }
+ ]
+}

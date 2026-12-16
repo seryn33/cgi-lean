@@ -1,0 +1,299 @@
+{
+  "methode_ic95": "Wilson, z = 1,96. Bornes en proportions arrondies au millième.",
+  "lecture": "Strict si le code principal retrouve le code initial, compatible si le choix principal ou l’alternative le retrouve. Les effectifs incluent les accords stricts dans les compatibles. Avant v25, le total compatible est reconstitué à partir des résultats par présence ou absence d’alternative.",
+  "perimetre": "Chaque ligne reprend la mesure brute, avant arbitrage. Le numéro de contrôle peut différer de celui du dossier. La version du guide désigne le dernier complément joint. Les plans de tirage et les guides varient selon le contrôle.",
+  "sans_mesure": [
+    "v20",
+    "v21"
+  ],
+  "par_version": {
+    "v12": {
+      "guide": "v4",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v12",
+      "n": 60,
+      "strict": 40,
+      "compatible": 49,
+      "ic95": [
+        0.541,
+        0.773
+      ],
+      "ic95_compatible": [
+        0.701,
+        0.894
+      ]
+    },
+    "v13": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v13",
+      "n": 60,
+      "strict": 49,
+      "compatible": 54,
+      "ic95": [
+        0.701,
+        0.894
+      ],
+      "ic95_compatible": [
+        0.799,
+        0.953
+      ]
+    },
+    "v14": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v15",
+      "n": 60,
+      "strict": 48,
+      "compatible": 52,
+      "ic95": [
+        0.682,
+        0.882
+      ],
+      "ic95_compatible": [
+        0.758,
+        0.931
+      ]
+    },
+    "v15": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v16",
+      "n": 60,
+      "strict": 41,
+      "compatible": 43,
+      "ic95": [
+        0.558,
+        0.787
+      ],
+      "ic95_compatible": [
+        0.592,
+        0.815
+      ]
+    },
+    "v16": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v17",
+      "n": 60,
+      "strict": 50,
+      "compatible": 56,
+      "ic95": [
+        0.72,
+        0.907
+      ],
+      "ic95_compatible": [
+        0.841,
+        0.974
+      ]
+    },
+    "v17": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v18",
+      "n": 60,
+      "strict": 44,
+      "compatible": 50,
+      "ic95": [
+        0.61,
+        0.829
+      ],
+      "ic95_compatible": [
+        0.72,
+        0.907
+      ]
+    },
+    "v18": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v19",
+      "n": 60,
+      "strict": 56,
+      "compatible": 58,
+      "ic95": [
+        0.841,
+        0.974
+      ],
+      "ic95_compatible": [
+        0.886,
+        0.991
+      ]
+    },
+    "v19": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v20",
+      "n": 60,
+      "strict": 49,
+      "compatible": 57,
+      "ic95": [
+        0.701,
+        0.894
+      ],
+      "ic95_compatible": [
+        0.863,
+        0.983
+      ]
+    },
+    "v22": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v22",
+      "n": 60,
+      "strict": 47,
+      "compatible": 55,
+      "ic95": [
+        0.664,
+        0.869
+      ],
+      "ic95_compatible": [
+        0.819,
+        0.964
+      ]
+    },
+    "v23": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v23b",
+      "n": 60,
+      "strict": 23,
+      "compatible": 25,
+      "ic95": [
+        0.271,
+        0.51
+      ],
+      "ic95_compatible": [
+        0.301,
+        0.543
+      ]
+    },
+    "v24": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v24",
+      "n": 60,
+      "strict": 37,
+      "compatible": 44,
+      "ic95": [
+        0.49,
+        0.729
+      ],
+      "ic95_compatible": [
+        0.61,
+        0.829
+      ]
+    },
+    "v25": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v25",
+      "n": 60,
+      "strict": 42,
+      "compatible": 44,
+      "ic95": [
+        0.575,
+        0.801
+      ],
+      "ic95_compatible": [
+        0.61,
+        0.829
+      ]
+    },
+    "v26": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v26",
+      "n": 60,
+      "strict": 44,
+      "compatible": 45,
+      "ic95": [
+        0.61,
+        0.829
+      ],
+      "ic95_compatible": [
+        0.628,
+        0.842
+      ]
+    },
+    "v27": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v27",
+      "n": 60,
+      "strict": 44,
+      "compatible": 44,
+      "ic95": [
+        0.61,
+        0.829
+      ],
+      "ic95_compatible": [
+        0.61,
+        0.829
+      ]
+    },
+    "v28": {
+      "guide": "v5",
+      "lecteur": "lecteur séparé",
+      "archive": "work_l4v28",
+      "n": 60,
+      "strict": 44,
+      "compatible": 51,
+      "ic95": [
+        0.61,
+        0.829
+      ],
+      "ic95_compatible": [
+        0.739,
+        0.919
+      ]
+    },
+    "v29": {
+      "guide": "v6",
+      "lecteur": "modèle de langage isolé",
+      "archive": "work_l4v29",
+      "n": 60,
+      "strict": 44,
+      "compatible": 46,
+      "ic95": [
+        0.61,
+        0.829
+      ],
+      "ic95_compatible": [
+        0.646,
+        0.856
+      ]
+    },
+    "v30": {
+      "guide": "v7",
+      "lecteur": "modèle de langage isolé",
+      "archive": "work_l4v30",
+      "n": 60,
+      "strict": 51,
+      "compatible": 53,
+      "ic95": [
+        0.739,
+        0.919
+      ],
+      "ic95_compatible": [
+        0.778,
+        0.942
+      ]
+    },
+    "v31": {
+      "guide": "v8",
+      "lecteur": "modèle de langage isolé",
+      "archive": "work_l4v31bis",
+      "n": 60,
+      "strict": 48,
+      "compatible": 50,
+      "ic95": [
+        0.682,
+        0.882
+      ],
+      "ic95_compatible": [
+        0.72,
+        0.907
+      ]
+    }
+  }
+}

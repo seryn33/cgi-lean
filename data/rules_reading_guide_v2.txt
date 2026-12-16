@@ -1,0 +1,57 @@
+Guide de lecture L4, version 2 (Modèle de langage, 08/12/2026, 16 h 30), fixé AVANT les lectures v7 et AVANT le tirage de l'échantillon à l'aveugle v7.
+Remplace la version 1 (data/rules_reading_guide.txt, conservée) pour toutes les lectures v7.
+
+Pourquoi une version 2 (diagnostic, results/rules_diag_v7.json) :
+1. La mesure graine 2027 est invalide : une étiquette omise au rang 159 décale les 41 suivantes.
+2. La version 1 listait 16 types sans ordre de priorité : une même phrase pouvait recevoir condition, assiette ou effet selon le lecteur
+   (« Lorsque … l'article 206 est applicable », « Les dépenses sont comprises dans l'assiette dans la limite de 30 € »).
+3. Les éléments d'énumération (« c) Les montants hors taxes… ») étaient typés selon leur contenu propre au lieu de la fonction de la liste.
+
+Règle de décision (type principal unique) :
+On isole la proposition principale (on ignore « Lorsque », « Si », « Sous réserve de », « Pour l'application de », « Par dérogation à »).
+Pour un élément d'énumération ou une phrase qui complète une liste, on type la fonction de la liste annoncée par l'introduction
+(liste de mentions d'une déclaration : obligation ; liste de conditions : condition ; liste de biens exonérés : exoneration ; nomenclature : definition).
+On applique ensuite les questions dans l'ordre ; le premier « oui » donne le type principal.
+ 1 renvoi          : le sujet ou l'agent est un décret, un arrêté, un ministre, une délibération ou une autorité qui FIXE, PRÉCISE ou DÉTERMINE
+                     (« Un arrêté fixe les taux » est un renvoi, pas un taux).
+ 2 renvoi_texte    : la phrase se borne à rendre applicables d'autres dispositions (« Les dispositions de l'article X s'appliquent »).
+                     Renvoi_texte si les dispositions visées sont d'un AUTRE article ou texte et sont rendues applicables (« L'article 281 F s'appliquent en cas de … »).
+                     Effet si elles sont écartées (« ne sont pas applicables ») ou si ce sont les dispositions du même article (« Les dispositions du premier alinéa s'appliquent aux … »).
+ 3 sanction        : amende, majoration, intérêt de retard, pénalité, déchéance, reprise ou reversement d'un avantage,
+                     retour au régime de droit commun à titre de conséquence d'un manquement.
+ 4 exoneration     : exonère, exclut de l'impôt ou du champ, abattement, réduction de base, dégrèvement, franchise (« ne sont pas soumis »).
+ 5 taux            : la proposition principale fixe un nombre qui entre dans le calcul : taux, tarif, montant, plafond de base ou d'avantage, barème, coefficient ;
+                     un seuil d'éligibilité (« doit être au moins égal à 75 % ») est une condition ; les listes d'opérations soumises à un taux réduit sont des taux.
+ 6 delai           : la proposition principale fixe une date, un délai, une durée ou une période pour une obligation ou une option posée ailleurs
+                     (« L'option doit être notifiée au plus tard le … », « doivent être faites dans le même délai ») ; si la phrase crée elle-même l'obligation
+                     et y joint un délai (« Le redevable déclare, au plus tard le … »), c'est une obligation (délai en type secondaire).
+ 7 obligation      : impose un devoir (« doit », « est tenu », déclarer, déposer, joindre, conserver, justifier, mentions d'une déclaration ou d'un document à produire).
+                     Le contenu exigé d'un contrat, d'un engagement ou d'une convention dont dépend un régime est une condition. Le mode de paiement relève de la procédure.
+ 8 redevable       : désigne qui doit l'impôt (« est redevable », « est due par », « sont assujettis »).
+ 9 fait_generateur : fixe le fait générateur ou l'exigibilité.
+10 condition       : pose une condition d'un régime (« est subordonné à », « à condition que », « ne peut être accordé que si », éléments d'une liste de conditions).
+11 definition      : définit un terme, une catégorie, une nomenclature (« s'entend », « sont considérés comme », « comprend », « Catégorie 4 : … ») ;
+                     Le rattachement à une catégorie de revenus (« sont considérés comme bénéfices agricoles ») relève de l'assiette.
+                     « comprend » appliqué à un montant (prix, base, revenu, chiffre d'affaires) relève de l'assiette.
+12 assiette        : base imposable, ce qui est compris ou exclu de la base sans exonération, évaluation, calcul de la base, de l'impôt ou du résultat,
+                     rattachement à une catégorie de revenus, imputation.
+13 procedure       : actes, organes et procédures de l'administration ou des commissions (établissement, recouvrement, contrôle, contentieux, agrément délivré, certification).
+14 effet           : défaut : accorde un droit ou une faculté (« peut »), rend un régime applicable ou inapplicable, institue un impôt, toute autre prescription.
+
+Types secondaires : le lecteur peut noter au plus un type secondaire (champ « aussi ») quand la phrase porte nettement deux fonctions ;
+il n'entre PAS dans la mesure stricte, qui compare uniquement le type principal. Une mesure « principal ou secondaire » est rapportée à part, signalée comme non stricte.
+Sans règle : « NR » si la subdivision ne prescrit rien (titre, liste de références, texte abrogé).
+
+Contrôle d'alignement : les étiquettes sont saisies par paquets de 10, chaque paquet commence par son rang ; un paquet qui n'a pas 10 étiquettes est rejeté.
+
+Précisions v3 (08/12/2026, écrites après l'analyse des confusions des lectures v7 et AVANT le tirage à l'aveugle suivant ; l'ordre de décision est inchangé)
+ effet / assiette   : l'existence ou le champ d'un avantage ou d'un régime (« ouvre droit », « peuvent bénéficier », « s'applique également à »,
+                      « s'applique aux exercices ouverts à compter de ») est un effet ; le calcul de son montant, son imputation, l'emploi de l'excédent,
+                      la créance sur l'État, l'étalement sur plusieurs années, la prise en compte ou non d'un élément, l'imposition « dans les conditions
+                      de droit commun » relèvent de l'assiette ; la demande et le paiement d'une restitution relèvent de la procédure.
+ condition / taux   : un nombre qui sert à dire QUI ou QUOI est éligible (plafond de ressources ou de loyer, effectif, pourcentage de détention,
+                      performance technique, élément d'une liste de conditions) est une condition ; un nombre qui sert à CALCULER l'impôt ou l'avantage
+                      (taux, tarif, plafond de l'avantage « ne peut excéder X € », coefficient, fraction) est un taux.
+ procedure / obligation : quand le sujet est l'administration ou un de ses organes ou agents (administration, service, directeur, commission,
+                      président, comité, ministre), c'est une procédure, même avec « doit » ; quand le sujet est le contribuable ou un tiers,
+                      c'est une obligation ; une phrase qui fixe seulement le lieu, le destinataire ou la forme d'un dépôt prévu ailleurs est une procédure.

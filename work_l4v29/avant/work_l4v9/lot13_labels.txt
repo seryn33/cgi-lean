@@ -1,0 +1,25 @@
+# Lot 13, lecture directe de production, guide v2 + v3 + précisions v4 (figées, 1a83fe9), types masqués, ancrage rangs 0/5/9
+0 324 H / 324 H / 324 H: DF DF DF DF DF DF DF DF DF DF
+10 324 H / 324 H / 324 H: DF DF DF DF DF DF DF DF DF DF
+20 324 H / 324 I / 324 K: DF DF DF DF PR AS AS PR AS AS
+30 324 L / 324 M / 324 O: DF DF DF AS AS RT AS AS AS DF
+40 324 P / 324 R / 324 S: AS AS AS AS AS AS AS AS AS AS
+50 324 T / 324 U / 324 X: AS AS AS AS AS AS AS AS AS AS
+60 324 Y / 328 G bis / 328 G bis: AS AS AS AS AS OB OB OB OB DF
+70 328 G nonies / 328 G nonies B / 328 G nonies D: AS AS AS AS DF AS AS OB AS AS
+80 328 G octies / 328 G quater / 328 G septies: OB AS DF OB OB OB AS AS AS AS
+90 328 G septies / 328 M / 328 O: AS AS OB OB OB OB OB OB OB OB
+100 328 P / 328 V / 328 W: OB OB CD DF PR PR PR PR PR PR
+110 328 W / 330 / 331: PR PR PR PR PR CD CD DL PR CD
+120 331 K bis / 331 W / 344-0 A: OB CD CD CD CD TX PR PR PR PR
+130 344-0 A / 344-0 B / 344-0 C: PR PR PR DL RT RT DL PR DL DL
+140 344-0 C / 344-0 C / 344-0 C: DL DL DL DL DL DL DL DL DL DL
+150 344-0 C / 344 A / 344 B: DL DL DF OB OB OB DF DF OB OB
+160 344 C / 344 G decies / 344 G octies A: OB OB DF OB OB DF PR PR EF OB
+170 344 G octies A / 344 G octodecies / 344 G quindecies: OB OB OB OB DL RT OB OB OB RT
+180 344 G quindecies / 344 G septdecies / 344 G terdecies: EF EF OB OB PR PR OB OB OB OB
+190 344 G terdecies / 344 G terdecies / 344 G undecies: OB OB OB OB OB OB OB OB OB OB
+200 344 G undecies / 344 GD / 344 GD: OB OB OB DL PR PR PR PR PR PR
+210 344 GE / 344 I quater / 344 K: OB OB PR DL DF CD CD CD EF PR
+220 344 M / 344 N / 344 N: DL PR OB PR OB OB OB OB PR EF
+230 344 N / 344 quindecies / 345: PR OB PR AS AS AS EX TX TX PR

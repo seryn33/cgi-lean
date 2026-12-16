@@ -1,0 +1,116 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 49,
+  "n": 60,
+  "taux": 0.817,
+  "ic95": [
+   0.701,
+   0.894
+  ]
+ },
+ "non_ambigus": {
+  "k": 39,
+  "n": 44
+ },
+ "ambigus": {
+  "n": 16,
+  "strict": 10,
+  "compatible": 15
+ },
+ "desaccords": [
+  {
+   "rang": 4,
+   "article": "111 quater P",
+   "premiere": "taux",
+   "seconde": "definition",
+   "alternative": "taux",
+   "ambigu": true
+  },
+  {
+   "rang": 17,
+   "article": "50 bis",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 21,
+   "article": "40 A",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 31,
+   "article": "2 terdecies D",
+   "premiere": "condition",
+   "seconde": "taux",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 33,
+   "article": "406 A 27",
+   "premiere": "effet",
+   "seconde": "exoneration",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 34,
+   "article": "266 bis",
+   "premiere": "exoneration",
+   "seconde": "assiette",
+   "alternative": "exoneration",
+   "ambigu": true
+  },
+  {
+   "rang": 41,
+   "article": "95 U",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 42,
+   "article": "111-0 D",
+   "premiere": "condition",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 46,
+   "article": "2 octodecies A",
+   "premiere": "condition",
+   "seconde": "obligation",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 48,
+   "article": "50 undecies",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 59,
+   "article": "2 terdecies D",
+   "premiere": null,
+   "seconde": "condition",
+   "alternative": null,
+   "ambigu": true
+  }
+ ],
+ "comparaison": {
+  "v10": 0.667,
+  "v11_borne_haute": 0.967
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes"
+}

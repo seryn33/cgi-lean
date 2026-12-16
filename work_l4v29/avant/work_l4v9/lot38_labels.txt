@@ -1,0 +1,25 @@
+# Lot 38 (CGI), RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue (relecture 08/12/2026 soir, sans script de typage)
+0 1639 A bis@Par exception au III de l'article / 1639 A bis@Elles sont notifiées aux services fiscaux / 1639 A quater@L'établissement public de coopération intercommunale issu: EF DL EF EF DL DL OB EF EF OB
+10 1639 A ter@Les délibérations prises en matière de / 1639 A ter@à défaut, les délibérations en vigueur / 1639 A ter@Les dispositions du premier alinéa sont: EF EF EF OB OB EF EF EF EF EF
+20 1639 A ter@Les dispositions des deuxième, troisième et / 1639 A ter@Sont maintenues pour la première année / 164 B@e) Les profits tirés d'opérations définies: EF OB EF EF EF EF AS AS AS AS
+30 164 B@e bis) Les plus-values mentionnées aux / 164 D@Toutefois, l'obligation de désigner un représentant / 1640@b) Pour l'année où la création: AS AS AS AS PR EX EF EF EF EF
+40 1640 B@I. – Pour le calcul des / 1640 B@– le produit de la taxe / 1640 B@d) Lorsqu'une commune était membre en: OB AS TX AS EF AS AS EF EF EF
+50 1640 B@e) Sous réserve des dispositions du / 1640 C@Pour les communes qui ne sont / 1640 C@c) Le cas échéant, du taux: EF EF EF PR TX TX TX TX TX TX
+60 1640 C@3.1° Pour les établissements publics de / 1640 C@e) Le cas échéant, du taux / 1640 C@a) D'une part, du taux déterminé: TX TX TX TX TX TX AS AS TX TX
+70 1640 C@b) D'autre part, de la différence / 1640 C@A. – Les taux de référence / 1640 C@Pour les départements, le taux de: TX AS AS AS AS TX TX TX EF TX
+80 1640 C@C. – Les taux de référence / 1640 C@Ce taux de référence est corrigé / 1640 C@La fraction complémentaire destinée aux communes: TX TX TX EF TX TX TX TX TX AS
+90 1640 C@D. – Les taux de référence / 1640 C@– A. – Les taux de / 1640 C@Les taux de référence définis au: TX EF TX TX AS EF AS AS AS EF
+100 1640 C@B. – Pour l'application, à compter / 1640 C@1° Pour les taux de taxe / 1640 C@X. – Pour l'application des V: EF TX TX AS TX TX TX TX EF AS
+110 1640 D@Les communes qui n'étaient pas membres / 1640 F@Pour l'application du 1 du I / 1641@- Pour les frais d'assiette et: EF DL TX TX TX TX TX TX TX TX
+120 1641@Pour les impositions visées au même / 1647@– Pour frais d'assiette et de / 1647@1° 1 % du montant des: TX TX TX TX TX TX TX TX TX TX
+130 1647@3° 1 % du montant du / 1647@-L'Etat effectue un prélèvement de 3 / 1647-00 bis@Ce dégrèvement est accordé pour une: TX TX TX TX TX TX AS EX EX DL
+140 1647-00 bis@Pour bénéficier de ce dégrèvement, l'exploitant / 1647-00 bis@– Pour les jeunes agriculteurs installés / 1647 B sexies@a) Pour les contribuables soumis à: OB OB EF EF EF EX OB EX EX AS
+150 1647 B sexies@Le taux de plafonnement est fixé / 1647 B sexies@V. ― Le reversement des sommes / 1647 D@Le bénéfice de l'exonération est subordonné: TX EF AS AS AS RT RD TX EX CD
+160 1647 D@Le montant du chiffre d'affaires ou / 1647 D@Lorsque le montant de la base / 1647 D@Le dispositif de convergence défini aux: AS OB OB AS AS AS EF EF AS EF
+170 1647 D@b) En cas de rattachement d'une / 1647 D@Les redevables situés à l'étranger qui / 1647 bis@La diminution des bases résultant d'une: EF EF AS RD RD RD RD EX EF EF
+180 1648 A@I. – Les fonds départementaux de / 1648 A@Au titre de 2025, le montant / 1648 AC@– Les ressources des fonds de: EF AS AS AS AS AS AS AS EF AS
+190 1648 AC@V. – Les conditions d'application du / 1649 A@Les administrations publiques, les établissements ou / 1649 A quater@Cette déclaration s'effectue dans des conditions: RV RV RV RV RV OB RV AS OB DL
+200 1649 A ter@La déclaration précise la répartition par / 1649 AB@I.-L'administrateur d'un trust défini à l'article / 1649 AC@Ils informent chaque personne physique concernée: OB DL OB RV AS OB OB RV OB OB
+210 1649 AC@Ils conservent les données mentionnées au / 1649 AC bis@c) En cas de cession en / 1649 AC quater@-La déclaration prévue à l'article 1649: OB OB OB OB OB OB OB OB OB OB
+220 1649 AC quinquies@1° Des utilisateurs de crypto-actifs qui / 1649 AC sexies@-Lorsque l'administration fiscale constate le non-respect, / 1649 AC ter@2° Il a pour objet d'appliquer: OB OB OB PR OB PR PR EX EX CD
+230 1649 AD@-Pour l'application des dispositions du I, / 1649 AD@-Les informations contenues dans la déclaration / 1649 AE@Un intermédiaire est cependant dispensé de: DF CD DF DF DF RV DF CD OB EX

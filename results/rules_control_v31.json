@@ -1,0 +1,201 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 48,
+  "n": 60,
+  "taux": 0.8,
+  "ic95": [
+   0.682,
+   0.882
+  ]
+ },
+ "accord_compatible": {
+  "k": 50,
+  "n": 60,
+  "taux": 0.833,
+  "ic95": [
+   0.72,
+   0.907
+  ]
+ },
+ "methode_ic95": "Wilson",
+ "non_ambigus": {
+  "n": 56,
+  "k": 48
+ },
+ "ambigus": {
+  "n": 4,
+  "compatible": 2,
+  "strict": 0
+ },
+ "desaccords": [
+  {
+   "rang": 1,
+   "article": "223 A",
+   "groupe": "CGI",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 6,
+   "article": "211",
+   "groupe": "CGI",
+   "premiere": "definition",
+   "seconde": "effet",
+   "alternative": "definition",
+   "ambigu": true,
+   "compatible": true
+  },
+  {
+   "rang": 10,
+   "article": "1650",
+   "groupe": "CGI",
+   "premiere": "delai",
+   "seconde": "procedure",
+   "alternative": "delai",
+   "ambigu": true,
+   "compatible": true
+  },
+  {
+   "rang": 14,
+   "article": "202 N",
+   "groupe": "annexes",
+   "premiere": "sanction",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 32,
+   "article": "1638 quater",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 35,
+   "article": "1754",
+   "groupe": "CGI",
+   "premiere": "obligation",
+   "seconde": "redevable",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 38,
+   "article": "235 ter ZD bis",
+   "groupe": "CGI",
+   "premiere": "condition",
+   "seconde": "delai",
+   "alternative": "definition",
+   "ambigu": true,
+   "compatible": false
+  },
+  {
+   "rang": 40,
+   "article": "49 septies T",
+   "groupe": "annexes",
+   "premiere": "effet",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 44,
+   "article": "220 Z quinquies",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 52,
+   "article": "1649 AE",
+   "groupe": "CGI",
+   "premiere": "exoneration",
+   "seconde": "condition",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 53,
+   "article": "50 octies A",
+   "groupe": "annexes",
+   "premiere": "condition",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false,
+   "compatible": false
+  },
+  {
+   "rang": 56,
+   "article": "223 A",
+   "groupe": "CGI",
+   "premiere": "condition",
+   "seconde": "definition",
+   "alternative": "assiette",
+   "ambigu": true,
+   "compatible": false
+  }
+ ],
+ "par_groupe": {
+  "CGI": {
+   "n": 45,
+   "k": 36,
+   "compatible": 38,
+   "accord_global": {
+    "k": 36,
+    "n": 45,
+    "taux": 0.8,
+    "ic95": [
+     0.662,
+     0.891
+    ]
+   },
+   "accord_compatible": {
+    "k": 38,
+    "n": 45,
+    "taux": 0.844,
+    "ic95": [
+     0.712,
+     0.923
+    ]
+   }
+  },
+  "annexes": {
+   "n": 15,
+   "k": 12,
+   "compatible": 12,
+   "accord_global": {
+    "k": 12,
+    "n": 15,
+    "taux": 0.8,
+    "ic95": [
+     0.548,
+     0.93
+    ]
+   },
+   "accord_compatible": {
+    "k": 12,
+    "n": 15,
+    "taux": 0.8,
+    "ic95": [
+     0.548,
+     0.93
+    ]
+   }
+  }
+ }
+}

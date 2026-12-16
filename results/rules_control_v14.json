@@ -1,0 +1,124 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 48,
+  "n": 60,
+  "taux": 0.8,
+  "ic95": [
+   0.682,
+   0.882
+  ]
+ },
+ "non_ambigus": {
+  "k": 43,
+  "n": 44
+ },
+ "ambigus": {
+  "n": 16,
+  "strict": 5,
+  "compatible": 9
+ },
+ "desaccords": [
+  {
+   "rang": 3,
+   "article": "416",
+   "premiere": "redevable",
+   "seconde": "effet",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 9,
+   "article": "49 septies YC",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 16,
+   "article": "46 AG terdecies",
+   "premiere": "condition",
+   "seconde": "taux",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 17,
+   "article": "49 septies ZZ bis",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "taux",
+   "ambigu": true
+  },
+  {
+   "rang": 20,
+   "article": "49 quater",
+   "premiere": "effet",
+   "seconde": "definition",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 23,
+   "article": "46 quater-0 ZZF",
+   "premiere": "definition",
+   "seconde": "procedure",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 27,
+   "article": "46 AW ter",
+   "premiere": "delai",
+   "seconde": "effet",
+   "alternative": "delai",
+   "ambigu": true
+  },
+  {
+   "rang": 28,
+   "article": "46 AG sexdecies",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": "taux",
+   "ambigu": true
+  },
+  {
+   "rang": 29,
+   "article": "49 ZA",
+   "premiere": "definition",
+   "seconde": "assiette",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 31,
+   "article": "46 C",
+   "premiere": "effet",
+   "seconde": "assiette",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 32,
+   "article": "46 quater-0 ZF",
+   "premiere": "definition",
+   "seconde": "assiette",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 49,
+   "article": "49 septies ZZ",
+   "premiere": "effet",
+   "seconde": "sanction",
+   "alternative": "condition",
+   "ambigu": true
+  }
+ ],
+ "comparaison": {
+  "v10": 0.667,
+  "v11_borne_haute": 0.967
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes"
+}

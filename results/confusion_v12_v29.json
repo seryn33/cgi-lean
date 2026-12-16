@@ -1,0 +1,1697 @@
+{
+  "perimetre": "16 contrôles de 60 clés distinctes. Les versions 20 et 21 n'ajoutent pas de contrôle. Le numéro de la mesure et le répertoire d'archive peuvent différer.",
+  "methode": "Ligne = code initial, colonne = choix principal du lecteur. Les rangs concordants reprennent le code du lecteur. Les autres reprennent le résultat brut, y compris les neuf décalages de v15 et la surreprésentation de AS en v23. Aucune correction ultérieure.",
+  "fin": {
+    "n": 960,
+    "strict": 702,
+    "taux": 0.73125,
+    "kappa_cohen": 0.69678,
+    "matrice": {
+      "TX": {
+        "TX": 38,
+        "EX": 2,
+        "AS": 3,
+        "RD": 0,
+        "FG": 0,
+        "OB": 0,
+        "DL": 0,
+        "PR": 0,
+        "SA": 0,
+        "DF": 1,
+        "RV": 0,
+        "RT": 0,
+        "CD": 0,
+        "EF": 1,
+        "NR": 0
+      },
+      "EX": {
+        "TX": 0,
+        "EX": 65,
+        "AS": 3,
+        "RD": 0,
+        "FG": 0,
+        "OB": 0,
+        "DL": 0,
+        "PR": 2,
+        "SA": 1,
+        "DF": 7,
+        "RV": 0,
+        "RT": 0,
+        "CD": 2,
+        "EF": 10,
+        "NR": 2
+      },
+      "AS": {
+        "TX": 4,
+        "EX": 4,
+        "AS": 124,
+        "RD": 2,
+        "FG": 1,
+        "OB": 6,
+        "DL": 1,
+        "PR": 3,
+        "SA": 1,
+        "DF": 11,
+        "RV": 0,
+        "RT": 1,
+        "CD": 3,
+        "EF": 21,
+        "NR": 0
+      },
+      "RD": {
+        "TX": 0,
+        "EX": 0,
+        "AS": 1,
+        "RD": 6,
+        "FG": 0,
+        "OB": 0,
+        "DL": 0,
+        "PR": 0,
+        "SA": 0,
+        "DF": 0,
+        "RV": 0,
+        "RT": 0,
+        "CD": 0,
+        "EF": 2,
+        "NR": 0
+      },
+      "FG": {
+        "TX": 0,
+        "EX": 0,
+        "AS": 0,
+        "RD": 1,
+        "FG": 5,
+        "OB": 0,
+        "DL": 0,
+        "PR": 0,
+        "SA": 0,
+        "DF": 0,
+        "RV": 0,
+        "RT": 0,
+        "CD": 0,
+        "EF": 1,
+        "NR": 0
+      },
+      "OB": {
+        "TX": 0,
+        "EX": 0,
+        "AS": 1,
+        "RD": 1,
+        "FG": 1,
+        "OB": 138,
+        "DL": 0,
+        "PR": 5,
+        "SA": 1,
+        "DF": 1,
+        "RV": 0,
+        "RT": 2,
+        "CD": 1,
+        "EF": 4,
+        "NR": 1
+      },
+      "DL": {
+        "TX": 0,
+        "EX": 0,
+        "AS": 1,
+        "RD": 0,
+        "FG": 1,
+        "OB": 5,
+        "DL": 18,
+        "PR": 0,
+        "SA": 0,
+        "DF": 0,
+        "RV": 0,
+        "RT": 1,
+        "CD": 1,
+        "EF": 2,
+        "NR": 0
+      },
+      "PR": {
+        "TX": 0,
+        "EX": 0,
+        "AS": 3,
+        "RD": 0,
+        "FG": 0,
+        "OB": 8,
+        "DL": 2,
+        "PR": 55,
+        "SA": 2,
+        "DF": 0,
+        "RV": 0,
+        "RT": 1,
+        "CD": 1,
+        "EF": 7,
+        "NR": 0
+      },
+      "SA": {
+        "TX": 0,
+        "EX": 0,
+        "AS": 0,
+        "RD": 0,
+        "FG": 0,
+        "OB": 0,
+        "DL": 1,
+        "PR": 3,
+        "SA": 21,
+        "DF": 0,
+        "RV": 0,
+        "RT": 0,
+        "CD": 0,
+        "EF": 2,
+        "NR": 0
+      },
+      "DF": {
+        "TX": 2,
+        "EX": 1,
+        "AS": 3,
+        "RD": 0,
+        "FG": 0,
+        "OB": 4,
+        "DL": 0,
+        "PR": 1,
+        "SA": 1,
+        "DF": 42,
+        "RV": 0,
+        "RT": 0,
+        "CD": 4,
+        "EF": 6,
+        "NR": 0
+      },
+      "RV": {
+        "TX": 0,
+        "EX": 0,
+        "AS": 0,
+        "RD": 0,
+        "FG": 0,
+        "OB": 1,
+        "DL": 0,
+        "PR": 1,
+        "SA": 0,
+        "DF": 0,
+        "RV": 20,
+        "RT": 0,
+        "CD": 0,
+        "EF": 0,
+        "NR": 0
+      },
+      "RT": {
+        "TX": 0,
+        "EX": 0,
+        "AS": 3,
+        "RD": 0,
+        "FG": 0,
+        "OB": 1,
+        "DL": 0,
+        "PR": 0,
+        "SA": 0,
+        "DF": 0,
+        "RV": 0,
+        "RT": 15,
+        "CD": 0,
+        "EF": 1,
+        "NR": 0
+      },
+      "CD": {
+        "TX": 4,
+        "EX": 0,
+        "AS": 12,
+        "RD": 0,
+        "FG": 1,
+        "OB": 8,
+        "DL": 0,
+        "PR": 0,
+        "SA": 0,
+        "DF": 0,
+        "RV": 0,
+        "RT": 1,
+        "CD": 87,
+        "EF": 8,
+        "NR": 0
+      },
+      "EF": {
+        "TX": 0,
+        "EX": 10,
+        "AS": 4,
+        "RD": 0,
+        "FG": 2,
+        "OB": 1,
+        "DL": 1,
+        "PR": 8,
+        "SA": 3,
+        "DF": 1,
+        "RV": 1,
+        "RT": 3,
+        "CD": 4,
+        "EF": 68,
+        "NR": 0
+      },
+      "NR": {
+        "TX": 0,
+        "EX": 0,
+        "AS": 0,
+        "RD": 0,
+        "FG": 0,
+        "OB": 0,
+        "DL": 0,
+        "PR": 0,
+        "SA": 0,
+        "DF": 0,
+        "RV": 0,
+        "RT": 0,
+        "CD": 1,
+        "EF": 0,
+        "NR": 0
+      }
+    }
+  },
+  "par_version": {
+    "v12": {
+      "archive": "work_l4v12",
+      "n": 60,
+      "strict": 40,
+      "desaccords": 20,
+      "deux_admissibles": 11,
+      "compatibles": 49,
+      "strict_macro": 44
+    },
+    "v13": {
+      "archive": "work_l4v13",
+      "n": 60,
+      "strict": 49,
+      "desaccords": 11,
+      "deux_admissibles": 4,
+      "compatibles": 54,
+      "strict_macro": 53
+    },
+    "v14": {
+      "archive": "work_l4v15",
+      "n": 60,
+      "strict": 48,
+      "desaccords": 12,
+      "deux_admissibles": 4,
+      "compatibles": 52,
+      "strict_macro": 52
+    },
+    "v15": {
+      "archive": "work_l4v16",
+      "n": 60,
+      "strict": 41,
+      "desaccords": 19,
+      "deux_admissibles": 3,
+      "compatibles": 43,
+      "strict_macro": 49
+    },
+    "v16": {
+      "archive": "work_l4v17",
+      "n": 60,
+      "strict": 50,
+      "desaccords": 10,
+      "deux_admissibles": 1,
+      "compatibles": 56,
+      "strict_macro": 56
+    },
+    "v17": {
+      "archive": "work_l4v18",
+      "n": 60,
+      "strict": 44,
+      "desaccords": 16,
+      "deux_admissibles": 2,
+      "compatibles": 50,
+      "strict_macro": 49
+    },
+    "v18": {
+      "archive": "work_l4v19",
+      "n": 60,
+      "strict": 56,
+      "desaccords": 4,
+      "deux_admissibles": 1,
+      "compatibles": 58,
+      "strict_macro": 58
+    },
+    "v19": {
+      "archive": "work_l4v20",
+      "n": 60,
+      "strict": 49,
+      "desaccords": 11,
+      "deux_admissibles": 2,
+      "compatibles": 57,
+      "strict_macro": 53
+    },
+    "v22": {
+      "archive": "work_l4v22",
+      "n": 60,
+      "strict": 47,
+      "desaccords": 13,
+      "deux_admissibles": 0,
+      "compatibles": 55,
+      "strict_macro": 52
+    },
+    "v23": {
+      "archive": "work_l4v23b",
+      "n": 60,
+      "strict": 23,
+      "desaccords": 37,
+      "deux_admissibles": 0,
+      "compatibles": 25,
+      "strict_macro": 32
+    },
+    "v24": {
+      "archive": "work_l4v24",
+      "n": 60,
+      "strict": 37,
+      "desaccords": 23,
+      "deux_admissibles": 1,
+      "compatibles": 44,
+      "strict_macro": 43
+    },
+    "v25": {
+      "archive": "work_l4v25",
+      "n": 60,
+      "strict": 42,
+      "desaccords": 18,
+      "deux_admissibles": 1,
+      "compatibles": 44,
+      "strict_macro": 47
+    },
+    "v26": {
+      "archive": "work_l4v26",
+      "n": 60,
+      "strict": 44,
+      "desaccords": 16,
+      "deux_admissibles": 1,
+      "compatibles": 45,
+      "strict_macro": 52
+    },
+    "v27": {
+      "archive": "work_l4v27",
+      "n": 60,
+      "strict": 44,
+      "desaccords": 16,
+      "deux_admissibles": 1,
+      "compatibles": 44,
+      "strict_macro": 51
+    },
+    "v28": {
+      "archive": "work_l4v28",
+      "n": 60,
+      "strict": 44,
+      "desaccords": 16,
+      "deux_admissibles": 3,
+      "compatibles": 51,
+      "strict_macro": 47
+    },
+    "v29": {
+      "archive": "work_l4v29",
+      "n": 60,
+      "strict": 44,
+      "desaccords": 16,
+      "deux_admissibles": 4,
+      "compatibles": 46,
+      "strict_macro": 49
+    }
+  },
+  "nombre_paires": 58,
+  "paires": [
+    {
+      "a": "AS",
+      "b": "EF",
+      "n": 25,
+      "a_vers_b": 21,
+      "b_vers_a": 4,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 9
+    },
+    {
+      "a": "EF",
+      "b": "EX",
+      "n": 20,
+      "a_vers_b": 10,
+      "b_vers_a": 10,
+      "deux_admissibles": 1,
+      "alternative_retrouve_initial": 6
+    },
+    {
+      "a": "AS",
+      "b": "CD",
+      "n": 15,
+      "a_vers_b": 3,
+      "b_vers_a": 12,
+      "deux_admissibles": 2,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "EF",
+      "b": "PR",
+      "n": 15,
+      "a_vers_b": 8,
+      "b_vers_a": 7,
+      "deux_admissibles": 3,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "AS",
+      "b": "DF",
+      "n": 14,
+      "a_vers_b": 11,
+      "b_vers_a": 3,
+      "deux_admissibles": 2,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "OB",
+      "b": "PR",
+      "n": 13,
+      "a_vers_b": 5,
+      "b_vers_a": 8,
+      "deux_admissibles": 2,
+      "alternative_retrouve_initial": 6
+    },
+    {
+      "a": "CD",
+      "b": "EF",
+      "n": 12,
+      "a_vers_b": 8,
+      "b_vers_a": 4,
+      "deux_admissibles": 6,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "CD",
+      "b": "OB",
+      "n": 9,
+      "a_vers_b": 8,
+      "b_vers_a": 1,
+      "deux_admissibles": 3,
+      "alternative_retrouve_initial": 5
+    },
+    {
+      "a": "DF",
+      "b": "EX",
+      "n": 8,
+      "a_vers_b": 1,
+      "b_vers_a": 7,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "AS",
+      "b": "EX",
+      "n": 7,
+      "a_vers_b": 4,
+      "b_vers_a": 3,
+      "deux_admissibles": 3,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "AS",
+      "b": "OB",
+      "n": 7,
+      "a_vers_b": 6,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "AS",
+      "b": "TX",
+      "n": 7,
+      "a_vers_b": 4,
+      "b_vers_a": 3,
+      "deux_admissibles": 1,
+      "alternative_retrouve_initial": 3
+    },
+    {
+      "a": "DF",
+      "b": "EF",
+      "n": 7,
+      "a_vers_b": 6,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "AS",
+      "b": "PR",
+      "n": 6,
+      "a_vers_b": 3,
+      "b_vers_a": 3,
+      "deux_admissibles": 1,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "DF",
+      "b": "OB",
+      "n": 5,
+      "a_vers_b": 4,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "DL",
+      "b": "OB",
+      "n": 5,
+      "a_vers_b": 5,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "EF",
+      "b": "OB",
+      "n": 5,
+      "a_vers_b": 1,
+      "b_vers_a": 4,
+      "deux_admissibles": 2,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "EF",
+      "b": "SA",
+      "n": 5,
+      "a_vers_b": 3,
+      "b_vers_a": 2,
+      "deux_admissibles": 4,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "PR",
+      "b": "SA",
+      "n": 5,
+      "a_vers_b": 2,
+      "b_vers_a": 3,
+      "deux_admissibles": 3,
+      "alternative_retrouve_initial": 3
+    },
+    {
+      "a": "AS",
+      "b": "RT",
+      "n": 4,
+      "a_vers_b": 1,
+      "b_vers_a": 3,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "CD",
+      "b": "DF",
+      "n": 4,
+      "a_vers_b": 0,
+      "b_vers_a": 4,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "CD",
+      "b": "TX",
+      "n": 4,
+      "a_vers_b": 4,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "EF",
+      "b": "RT",
+      "n": 4,
+      "a_vers_b": 3,
+      "b_vers_a": 1,
+      "deux_admissibles": 1,
+      "alternative_retrouve_initial": 2
+    },
+    {
+      "a": "AS",
+      "b": "RD",
+      "n": 3,
+      "a_vers_b": 2,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "DF",
+      "b": "TX",
+      "n": 3,
+      "a_vers_b": 2,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 3
+    },
+    {
+      "a": "DL",
+      "b": "EF",
+      "n": 3,
+      "a_vers_b": 2,
+      "b_vers_a": 1,
+      "deux_admissibles": 1,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "EF",
+      "b": "FG",
+      "n": 3,
+      "a_vers_b": 2,
+      "b_vers_a": 1,
+      "deux_admissibles": 1,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "OB",
+      "b": "RT",
+      "n": 3,
+      "a_vers_b": 2,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "AS",
+      "b": "DL",
+      "n": 2,
+      "a_vers_b": 1,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "CD",
+      "b": "EX",
+      "n": 2,
+      "a_vers_b": 0,
+      "b_vers_a": 2,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "DL",
+      "b": "PR",
+      "n": 2,
+      "a_vers_b": 0,
+      "b_vers_a": 2,
+      "deux_admissibles": 1,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "EF",
+      "b": "RD",
+      "n": 2,
+      "a_vers_b": 0,
+      "b_vers_a": 2,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "EX",
+      "b": "NR",
+      "n": 2,
+      "a_vers_b": 2,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "EX",
+      "b": "PR",
+      "n": 2,
+      "a_vers_b": 2,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "EX",
+      "b": "TX",
+      "n": 2,
+      "a_vers_b": 0,
+      "b_vers_a": 2,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "AS",
+      "b": "FG",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "AS",
+      "b": "SA",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "CD",
+      "b": "DL",
+      "n": 1,
+      "a_vers_b": 0,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "CD",
+      "b": "FG",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "CD",
+      "b": "NR",
+      "n": 1,
+      "a_vers_b": 0,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "CD",
+      "b": "PR",
+      "n": 1,
+      "a_vers_b": 0,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "CD",
+      "b": "RT",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "DF",
+      "b": "PR",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "DF",
+      "b": "SA",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "DL",
+      "b": "FG",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "DL",
+      "b": "RT",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "DL",
+      "b": "SA",
+      "n": 1,
+      "a_vers_b": 0,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "EF",
+      "b": "RV",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "EF",
+      "b": "TX",
+      "n": 1,
+      "a_vers_b": 0,
+      "b_vers_a": 1,
+      "deux_admissibles": 1,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "EX",
+      "b": "SA",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "FG",
+      "b": "OB",
+      "n": 1,
+      "a_vers_b": 0,
+      "b_vers_a": 1,
+      "deux_admissibles": 1,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "FG",
+      "b": "RD",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "NR",
+      "b": "OB",
+      "n": 1,
+      "a_vers_b": 0,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "OB",
+      "b": "RD",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "OB",
+      "b": "RV",
+      "n": 1,
+      "a_vers_b": 0,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "OB",
+      "b": "SA",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 0
+    },
+    {
+      "a": "PR",
+      "b": "RT",
+      "n": 1,
+      "a_vers_b": 1,
+      "b_vers_a": 0,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    },
+    {
+      "a": "PR",
+      "b": "RV",
+      "n": 1,
+      "a_vers_b": 0,
+      "b_vers_a": 1,
+      "deux_admissibles": 0,
+      "alternative_retrouve_initial": 1
+    }
+  ],
+  "alternatives": {
+    "signalees": 279,
+    "sur_desaccord": 120,
+    "retrouvent_initial": 71,
+    "accord_compatible": 773
+  },
+  "double_admissibilite": {
+    "desaccords": 258,
+    "n": 39,
+    "part": 0.15116,
+    "critere": "Les deux choix principaux se défendent dans le guide joint au contrôle. Une alternative, une page tronquée ou un doute sur un autre couple ne suffisent pas.",
+    "methode": "Estimation rétrospective. Relecture E1b motivée de chaque écart v12 à v15, puis verdict ambigu par rang dans les analyses v16 à v29, après vérification des deux codes. En v23, le détail donne un cas ambigu contre deux au bilan. Le détail fait foi. Les exclusions des rangs 46 en v23, 7 et 58 en v24 figurent dans les cas.",
+    "cas": [
+      {
+        "version": 12,
+        "rang": 0,
+        "initial": "CD",
+        "lecteur": "OB",
+        "deux_admissibles": true,
+        "motif": "Q10 subordonne la formalité, R4d impose la mention dans l'acte."
+      },
+      {
+        "version": 12,
+        "rang": 1,
+        "initial": "PR",
+        "lecteur": "DL",
+        "deux_admissibles": true,
+        "motif": "R2a vise la demande de l'administration, Q6 la période couverte par la demande."
+      },
+      {
+        "version": 12,
+        "rang": 3,
+        "initial": "CD",
+        "lecteur": "OB",
+        "deux_admissibles": true,
+        "motif": "R6 hérite de la subordination du chapeau, R4d exige les références dans l'acte."
+      },
+      {
+        "version": 12,
+        "rang": 5,
+        "initial": "CD",
+        "lecteur": "OB",
+        "deux_admissibles": false,
+        "motif": "R4c vise la justification, sans exigence d'accès écrite dans la cible."
+      },
+      {
+        "version": 12,
+        "rang": 6,
+        "initial": "PR",
+        "lecteur": "EF",
+        "deux_admissibles": false,
+        "motif": "Q14 ouvre une faculté de représentation, hors des seules modalités de R4d."
+      },
+      {
+        "version": 12,
+        "rang": 10,
+        "initial": "PR",
+        "lecteur": "CD",
+        "deux_admissibles": false,
+        "motif": "R5 vise la convention. La présence d'une autorité comme partie ne suffit pas à R3."
+      },
+      {
+        "version": 12,
+        "rang": 11,
+        "initial": "EX",
+        "lecteur": "NR",
+        "deux_admissibles": false,
+        "motif": "Sans chapeau, le libellé isolé n'indique aucune exonération."
+      },
+      {
+        "version": 12,
+        "rang": 12,
+        "initial": "OB",
+        "lecteur": "AS",
+        "deux_admissibles": false,
+        "motif": "La source des valeurs est imposée, aucun dépôt de bilan ne l'est."
+      },
+      {
+        "version": 12,
+        "rang": 14,
+        "initial": "AS",
+        "lecteur": "TX",
+        "deux_admissibles": true,
+        "motif": "Q12 vise la part de base retranchée, Q5 et v3 le pourcentage appliqué."
+      },
+      {
+        "version": 12,
+        "rang": 15,
+        "initial": "EX",
+        "lecteur": "NR",
+        "deux_admissibles": false,
+        "motif": "Libellé de tableau sans chapeau visible, comme au rang 11."
+      },
+      {
+        "version": 12,
+        "rang": 21,
+        "initial": "CD",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "R5 vise la cotisation statutaire, Q14 la faculté autonome de la réduire."
+      },
+      {
+        "version": 12,
+        "rang": 22,
+        "initial": "OB",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "Q7 peut régir la détention en entrepôt, Q14 le régime suspensif."
+      },
+      {
+        "version": 12,
+        "rang": 25,
+        "initial": "PR",
+        "lecteur": "AS",
+        "deux_admissibles": true,
+        "motif": "Q13 vise le classement cadastral, Q12 le rattachement selon un loyer moyen."
+      },
+      {
+        "version": 12,
+        "rang": 40,
+        "initial": "CD",
+        "lecteur": "AS",
+        "deux_admissibles": false,
+        "motif": "Le calcul net des emplois ne fixe aucun seuil d'accès."
+      },
+      {
+        "version": 12,
+        "rang": 48,
+        "initial": "SA",
+        "lecteur": "PR",
+        "deux_admissibles": true,
+        "motif": "Q3 vise le motif de retrait pour manquement, R3 la décision administrative."
+      },
+      {
+        "version": 12,
+        "rang": 49,
+        "initial": "SA",
+        "lecteur": "PR",
+        "deux_admissibles": true,
+        "motif": "Q3 vise la résiliation pour manquement, R3 le pouvoir du commissaire."
+      },
+      {
+        "version": 12,
+        "rang": 50,
+        "initial": "CD",
+        "lecteur": "TX",
+        "deux_admissibles": false,
+        "motif": "Le tableau de critères manque à la page. La date seule ne fixe aucun tarif."
+      },
+      {
+        "version": 12,
+        "rang": 51,
+        "initial": "SA",
+        "lecteur": "PR",
+        "deux_admissibles": true,
+        "motif": "Q3 vise le manquement, R3 la décision de résiliation."
+      },
+      {
+        "version": 12,
+        "rang": 52,
+        "initial": "CD",
+        "lecteur": "OB",
+        "deux_admissibles": false,
+        "motif": "R4c vise le devoir exprès de justifier sans formule d'accès au régime."
+      },
+      {
+        "version": 12,
+        "rang": 58,
+        "initial": "CD",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "Q10 vise la condition interne, R6 la liste qui écarte une condition."
+      },
+      {
+        "version": 13,
+        "rang": 4,
+        "initial": "TX",
+        "lecteur": "DF",
+        "deux_admissibles": false,
+        "motif": "La rubrique seule ne permet pas de reconnaître le taux du tableau."
+      },
+      {
+        "version": 13,
+        "rang": 17,
+        "initial": "CD",
+        "lecteur": "AS",
+        "deux_admissibles": true,
+        "motif": "v3 vise le test de participation, Q12 la valeur à retenir pour ce test."
+      },
+      {
+        "version": 13,
+        "rang": 21,
+        "initial": "PR",
+        "lecteur": "OB",
+        "deux_admissibles": false,
+        "motif": "R4d précise le service de dépôt d'un acte prévu ailleurs."
+      },
+      {
+        "version": 13,
+        "rang": 31,
+        "initial": "CD",
+        "lecteur": "TX",
+        "deux_admissibles": false,
+        "motif": "Le coefficient de loyer n'est pas le taux appliqué à la base selon R10."
+      },
+      {
+        "version": 13,
+        "rang": 33,
+        "initial": "EF",
+        "lecteur": "EX",
+        "deux_admissibles": true,
+        "motif": "R11 écarte une conséquence, Q4 peut assimiler la dispense de pénalité à un allègement."
+      },
+      {
+        "version": 13,
+        "rang": 34,
+        "initial": "EX",
+        "lecteur": "AS",
+        "deux_admissibles": true,
+        "motif": "Q4 vise la fraction exonérée, R11 le calcul par rapport de surfaces."
+      },
+      {
+        "version": 13,
+        "rang": 41,
+        "initial": "CD",
+        "lecteur": "AS",
+        "deux_admissibles": false,
+        "motif": "R11 décrit un rapport dont la phrase ne fixe aucun seuil."
+      },
+      {
+        "version": 13,
+        "rang": 42,
+        "initial": "CD",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "Q10 fixe une durée minimale, R11 écarte la dispense en deçà."
+      },
+      {
+        "version": 13,
+        "rang": 46,
+        "initial": "CD",
+        "lecteur": "OB",
+        "deux_admissibles": false,
+        "motif": "L'inscription des parts ne comporte pas la formule exigée par R7."
+      },
+      {
+        "version": 13,
+        "rang": 48,
+        "initial": "CD",
+        "lecteur": "AS",
+        "deux_admissibles": false,
+        "motif": "Le chapeau annonce des corrections au numérateur selon R9 et R11."
+      },
+      {
+        "version": 13,
+        "rang": 59,
+        "initial": "NR",
+        "lecteur": "CD",
+        "deux_admissibles": false,
+        "motif": "R6 exclut NR pour le chapeau qui annonce une liste."
+      },
+      {
+        "version": 14,
+        "rang": 3,
+        "initial": "RD",
+        "lecteur": "EF",
+        "deux_admissibles": false,
+        "motif": "Les frais du Trésor ne désignent pas la personne tenue à l'impôt selon Q8."
+      },
+      {
+        "version": 14,
+        "rang": 9,
+        "initial": "PR",
+        "lecteur": "OB",
+        "deux_admissibles": false,
+        "motif": "R4d indique le lieu de dépôt de la déclaration spéciale déjà imposée."
+      },
+      {
+        "version": 14,
+        "rang": 16,
+        "initial": "CD",
+        "lecteur": "TX",
+        "deux_admissibles": false,
+        "motif": "La page omet le contexte de la limite de surface. Aucun tarif selon R10."
+      },
+      {
+        "version": 14,
+        "rang": 17,
+        "initial": "AS",
+        "lecteur": "EF",
+        "deux_admissibles": false,
+        "motif": "Le taux déjà calculé devient applicable à une période. Aucun calcul nouveau."
+      },
+      {
+        "version": 14,
+        "rang": 20,
+        "initial": "EF",
+        "lecteur": "DF",
+        "deux_admissibles": false,
+        "motif": "R11 définit les impositions visées."
+      },
+      {
+        "version": 14,
+        "rang": 23,
+        "initial": "DF",
+        "lecteur": "PR",
+        "deux_admissibles": false,
+        "motif": "R4d fixe le destinataire des informations, sans définir un terme."
+      },
+      {
+        "version": 14,
+        "rang": 27,
+        "initial": "DL",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "R12 vise la validité, R11 la survie des effets malgré le refus."
+      },
+      {
+        "version": 14,
+        "rang": 28,
+        "initial": "CD",
+        "lecteur": "AS",
+        "deux_admissibles": false,
+        "motif": "R11 bis donne la fraction du coût. Aucun seuil à atteindre n'est fixé."
+      },
+      {
+        "version": 14,
+        "rang": 29,
+        "initial": "DF",
+        "lecteur": "AS",
+        "deux_admissibles": true,
+        "motif": "R11 définit le taux de pauvreté, R11 bis calcule une proportion."
+      },
+      {
+        "version": 14,
+        "rang": 31,
+        "initial": "EF",
+        "lecteur": "AS",
+        "deux_admissibles": false,
+        "motif": "R9 donne le contenu de la déclaration. EF n'est pas justifié."
+      },
+      {
+        "version": 14,
+        "rang": 32,
+        "initial": "DF",
+        "lecteur": "AS",
+        "deux_admissibles": true,
+        "motif": "R11 qualifie la détention, R11 bis fixe le pourcentage retenu."
+      },
+      {
+        "version": 14,
+        "rang": 49,
+        "initial": "EF",
+        "lecteur": "SA",
+        "deux_admissibles": true,
+        "motif": "R11 vise la conséquence du remboursement, Q3 la reprise du crédit."
+      },
+      {
+        "version": 15,
+        "rang": 0,
+        "initial": "EF",
+        "lecteur": "CD",
+        "deux_admissibles": false,
+        "motif": "Décalage de rang documenté dans le lot 21."
+      },
+      {
+        "version": 15,
+        "rang": 3,
+        "initial": "DF",
+        "lecteur": "SA",
+        "deux_admissibles": false,
+        "motif": "Décalage de rang documenté dans le lot 21."
+      },
+      {
+        "version": 15,
+        "rang": 4,
+        "initial": "DF",
+        "lecteur": "OB",
+        "deux_admissibles": false,
+        "motif": "Décalage de rang documenté dans le lot 21."
+      },
+      {
+        "version": 15,
+        "rang": 9,
+        "initial": "EF",
+        "lecteur": "CD",
+        "deux_admissibles": false,
+        "motif": "Décalage de rang documenté dans le lot 21."
+      },
+      {
+        "version": 15,
+        "rang": 18,
+        "initial": "DF",
+        "lecteur": "OB",
+        "deux_admissibles": false,
+        "motif": "Décalage de rang documenté dans le lot 21."
+      },
+      {
+        "version": 15,
+        "rang": 20,
+        "initial": "PR",
+        "lecteur": "OB",
+        "deux_admissibles": true,
+        "motif": "R4d peut régir la représentation pour l'acte prévu ailleurs, Q7 le devoir de souscrire."
+      },
+      {
+        "version": 15,
+        "rang": 21,
+        "initial": "EF",
+        "lecteur": "EX",
+        "deux_admissibles": false,
+        "motif": "L'exonération est explicite selon Q4."
+      },
+      {
+        "version": 15,
+        "rang": 22,
+        "initial": "EF",
+        "lecteur": "PR",
+        "deux_admissibles": false,
+        "motif": "Le pouvoir de l'administration relève de R3."
+      },
+      {
+        "version": 15,
+        "rang": 30,
+        "initial": "PR",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "Q7 vise le paiement, R9 l'extension du mandat à cet acte."
+      },
+      {
+        "version": 15,
+        "rang": 34,
+        "initial": "OB",
+        "lecteur": "EF",
+        "deux_admissibles": false,
+        "motif": "Décalage de rang documenté dans le lot 21."
+      },
+      {
+        "version": 15,
+        "rang": 38,
+        "initial": "EF",
+        "lecteur": "CD",
+        "deux_admissibles": true,
+        "motif": "R9 vise la liste de conditions, R13 la faculté dérogatoire autonome."
+      },
+      {
+        "version": 15,
+        "rang": 42,
+        "initial": "EF",
+        "lecteur": "CD",
+        "deux_admissibles": false,
+        "motif": "Décalage de rang documenté dans le lot 21."
+      },
+      {
+        "version": 15,
+        "rang": 43,
+        "initial": "PR",
+        "lecteur": "OB",
+        "deux_admissibles": false,
+        "motif": "R4d impose le contenu du relevé."
+      },
+      {
+        "version": 15,
+        "rang": 46,
+        "initial": "DL",
+        "lecteur": "OB",
+        "deux_admissibles": false,
+        "motif": "R2c crée le devoir en même temps que son délai."
+      },
+      {
+        "version": 15,
+        "rang": 49,
+        "initial": "AS",
+        "lecteur": "EF",
+        "deux_admissibles": false,
+        "motif": "R13 ouvre un choix, le détail du calcul suit."
+      },
+      {
+        "version": 15,
+        "rang": 50,
+        "initial": "CD",
+        "lecteur": "AS",
+        "deux_admissibles": false,
+        "motif": "Décalage de rang documenté dans le lot 21."
+      },
+      {
+        "version": 15,
+        "rang": 51,
+        "initial": "CD",
+        "lecteur": "TX",
+        "deux_admissibles": false,
+        "motif": "R11 bis fixe le seuil du prix par logement."
+      },
+      {
+        "version": 15,
+        "rang": 57,
+        "initial": "SA",
+        "lecteur": "DL",
+        "deux_admissibles": false,
+        "motif": "Décalage de rang documenté dans le lot 21."
+      },
+      {
+        "version": 15,
+        "rang": 58,
+        "initial": "PR",
+        "lecteur": "EF",
+        "deux_admissibles": false,
+        "motif": "R13 ouvre la faculté de recourir à un mandataire."
+      },
+      {
+        "version": 16,
+        "rang": 37,
+        "initial": "PR",
+        "lecteur": "OB",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v16_analyse.json, rang 37"
+      },
+      {
+        "version": 17,
+        "rang": 29,
+        "initial": "OB",
+        "lecteur": "FG",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v17_analyse.json, rang 29"
+      },
+      {
+        "version": 17,
+        "rang": 42,
+        "initial": "OB",
+        "lecteur": "CD",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v17_analyse.json, rang 42"
+      },
+      {
+        "version": 18,
+        "rang": 36,
+        "initial": "EF",
+        "lecteur": "SA",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v18_analyse.json, rang 36"
+      },
+      {
+        "version": 19,
+        "rang": 11,
+        "initial": "EF",
+        "lecteur": "SA",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v19_analyse.json, rang 11"
+      },
+      {
+        "version": 19,
+        "rang": 57,
+        "initial": "CD",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v19_analyse.json, rang 57"
+      },
+      {
+        "version": 23,
+        "rang": 46,
+        "initial": "RD",
+        "lecteur": "AS",
+        "deux_admissibles": false,
+        "motif": "L'arbitrage retient EF plutôt que les deux réponses RD et AS."
+      },
+      {
+        "version": 24,
+        "rang": 7,
+        "initial": "DL",
+        "lecteur": "RT",
+        "deux_admissibles": false,
+        "motif": "L'hésitation OB ou DL ne justifie pas RT."
+      },
+      {
+        "version": 24,
+        "rang": 14,
+        "initial": "EF",
+        "lecteur": "PR",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v24_analyse.json, rang 14"
+      },
+      {
+        "version": 24,
+        "rang": 58,
+        "initial": "EX",
+        "lecteur": "EF",
+        "deux_admissibles": false,
+        "motif": "L'hésitation PR ou EF ne justifie pas EX."
+      },
+      {
+        "version": 25,
+        "rang": 3,
+        "initial": "SA",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v25_analyse.json, rang 3"
+      },
+      {
+        "version": 26,
+        "rang": 3,
+        "initial": "EX",
+        "lecteur": "AS",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v26_analyse.json, rang 3"
+      },
+      {
+        "version": 27,
+        "rang": 3,
+        "initial": "TX",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v27_analyse.json, rang 3"
+      },
+      {
+        "version": 28,
+        "rang": 27,
+        "initial": "EF",
+        "lecteur": "OB",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v28_analyse.json, rang 27"
+      },
+      {
+        "version": 28,
+        "rang": 45,
+        "initial": "EF",
+        "lecteur": "RT",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v28_analyse.json, rang 45"
+      },
+      {
+        "version": 28,
+        "rang": 58,
+        "initial": "AS",
+        "lecteur": "CD",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v28_analyse.json, rang 58"
+      },
+      {
+        "version": 29,
+        "rang": 22,
+        "initial": "CD",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v29_analyse.json, rang 22"
+      },
+      {
+        "version": 29,
+        "rang": 23,
+        "initial": "EX",
+        "lecteur": "AS",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v29_analyse.json, rang 23"
+      },
+      {
+        "version": 29,
+        "rang": 37,
+        "initial": "PR",
+        "lecteur": "EF",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v29_analyse.json, rang 37"
+      },
+      {
+        "version": 29,
+        "rang": 51,
+        "initial": "EF",
+        "lecteur": "FG",
+        "deux_admissibles": true,
+        "motif": "results/rules_control_v29_analyse.json, rang 51"
+      }
+    ]
+  },
+  "option_macroclasses": {
+    "groupes": {
+      "Champ et avantages": [
+        "CD",
+        "EF",
+        "EX",
+        "FG",
+        "RD"
+      ],
+      "Notions et calcul": [
+        "AS",
+        "DF",
+        "TX"
+      ],
+      "Formalités et procédures": [
+        "DL",
+        "OB",
+        "PR"
+      ],
+      "Sanctions": [
+        "SA"
+      ],
+      "Renvois": [
+        "RT",
+        "RV"
+      ],
+      "Sans règle": [
+        "NR"
+      ]
+    },
+    "n": 960,
+    "strict": 787,
+    "taux": 0.81979,
+    "kappa_cohen": 0.74631,
+    "matrice": {
+      "Champ et avantages": {
+        "Champ et avantages": 272,
+        "Notions et calcul": 32,
+        "Formalités et procédures": 20,
+        "Sanctions": 4,
+        "Renvois": 5,
+        "Sans règle": 2
+      },
+      "Notions et calcul": {
+        "Champ et avantages": 45,
+        "Notions et calcul": 228,
+        "Formalités et procédures": 15,
+        "Sanctions": 2,
+        "Renvois": 1,
+        "Sans règle": 0
+      },
+      "Formalités et procédures": {
+        "Champ et avantages": 19,
+        "Notions et calcul": 6,
+        "Formalités et procédures": 231,
+        "Sanctions": 3,
+        "Renvois": 4,
+        "Sans règle": 1
+      },
+      "Sanctions": {
+        "Champ et avantages": 2,
+        "Notions et calcul": 0,
+        "Formalités et procédures": 4,
+        "Sanctions": 21,
+        "Renvois": 0,
+        "Sans règle": 0
+      },
+      "Renvois": {
+        "Champ et avantages": 1,
+        "Notions et calcul": 3,
+        "Formalités et procédures": 3,
+        "Sanctions": 0,
+        "Renvois": 35,
+        "Sans règle": 0
+      },
+      "Sans règle": {
+        "Champ et avantages": 1,
+        "Notions et calcul": 0,
+        "Formalités et procédures": 0,
+        "Sanctions": 0,
+        "Renvois": 0,
+        "Sans règle": 0
+      }
+    },
+    "gain": 85,
+    "principe": "Regrouper accès au régime et champ, définition et calcul, formalités et délai. Préserver les sanctions, les renvois et l'absence de règle.",
+    "limite": "Regroupement proposé après examen de l'historique. Le gain résulte mécaniquement des fusions. NR est rare. Les versions ont des guides et des plans de sélection différents. Le résultat ne valide aucune cible future au code fin."
+  }
+}

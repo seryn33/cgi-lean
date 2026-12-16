@@ -1,0 +1,25 @@
+# Lot 41, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 1693 bis@Si le montant de l'impôt est / 1693 bis@Si l'exercice est supérieur à douze / 1693 ter@Cette option ne peut être exercée: SA EX PR PR DL OB DL DL EF CD
+10 1693 ter@L'option peut aussi être exercée par / 1693 ter@Lorsque ce solde est négatif, le / 1693 ter A@Le crédit de taxe sur la: EF CD CD DL OB PR EF OB RD EF
+20 1693 ter A@Le crédit de taxe sur la / 1698 C@– Sur demande des opérateurs, les / 170@Les époux doivent conjointement signer la: EF FG CD RT RV EF OB EF OB OB
+30 170@Lorsque la déclaration du contribuable doit / 170@Le contribuable est tenu de déclarer / 170 ter@4° assurer la conservation de ces: PR OB OB OB AS OB OB OB OB OB
+40 170 ter@Cette convention s'applique tant qu'elle n'est / 1702@Aucune autorité publique, ni l'administration fiscale, / 1703@Les comptables publics compétents ne peuvent,: EF EF SA DL RV PR PR EF PR OB
+50 1703@Ils ne peuvent, non plus, suspendre / 1707@Les parties sont solidaires vis-à-vis du / 171@Est réputé avoir souscrit la déclaration: OB PR DL PR OB OB RD PR OB EF
+60 171@Un décret précise les cas dans / 1715@La valeur de reprise de ces / 1716 bis@Le premier alinéa est applicable lorsque: RV EF PR EF EF RV EF EF PR CD
+70 1716 bis@L'offre de dation ne peut être / 1716 bis@Cette condition ne s'applique pas s'ils / 172@1° En vue du contrôle des: DL DL DL CD CD EF EF DL FG OB
+80 172@3° Les déclarations mentionnées au 1 / 1722 ter@Ces dispositions sont applicables aux successions / 1724 quater C@Conformément à l'article L. 8222-4 du: OB RV EF PR RV EF PR EF EF RT
+90 1724 quinquies@I. – Si un prélèvement mensuel, / 1727@– L'intérêt de retard n'est pas / 1727@Sauf manquement délibéré, lorsque l'insuffisance des: SA EF EF RV SA EX EX CD CD EX
+100 1727@Sauf manquement délibéré, lorsque l'insuffisance des / 1727@En matière d'impôt sur la fortune / 1727@Lorsqu'il est fait application de l'article: EX DF AS TX AS AS AS EF AS AS
+110 1727@En cas de retard de paiement / 1727@A défaut de paiement immédiat des / 1728@c. 80 % en cas de: AS AS AS EF AS SA RT SA SA SA
+120 1728@Pour les déclarations prévues à l'article / 1729@40 % en cas de manquement / 1729-0 A@I. - Une majoration de 80: SA SA DL EF SA SA SA SA SA SA
+130 1729 A@Lorsque des rehaussements opérés sur une / 1729 A bis@Cette publication porte sur la nature / 1729 A bis@La publication est effectuée sur le: SA SA SA SA SA PR PR PR DL DL
+140 1729 A bis@– Lorsque la commission prévue au / 1729 B@L'amende est portée à 1 500 / 1729 B@Les amendes prévues aux 1 et: PR EF EF RV SA SA SA SA EX EX
+150 1729 C@Le défaut de production dans le / 1729 E@Le défaut de présentation de la / 1729 F bis@2° D'un montant total ne pouvant: SA EX SA SA SA SA SA SA SA SA
+160 1729 F bis@-Lorsque plusieurs entités constitutives situées en / 1729 G@La majoration prévue au 2 ne / 173@A défaut, le contribuable est réputé: SA AS SA SA AS EX EX SA OB EF
+170 1730@Donne lieu à l'application d'une majoration / 1730@La durée et les conditions de / 1731 A@L'intérêt de retard prévu à l'article: SA SA SA EF DL RV SA EX SA SA
+180 1731 A@Toutefois, ces dispositions ne s'appliquent pas / 1731 B@Pour la cotisation foncière des entreprises, / 1731 bis@Pour le calcul de l'impôt sur: EX SA SA EX AS SA EX EX AS AS
+190 1731 ter@Le non-respect, constaté à l'occasion d'un / 1734@Une amende égale à 1 500 / 1735 quater@L'obstacle à l'accès aux pièces ou: SA SA SA SA SA SA SA SA SA SA
+200 1735 quater@1° 50 000 €, ou 5 / 1736@Entraîne l'application d'une amende égale à / 1736@Les personnes soumises aux obligations prévues: SA SA SA SA SA SA EX CD SA EX
+210 1736@Les personnes soumises aux obligations de / 1736@– Entraîne l'application d'une amende égale / 1736@Toutefois, pour l'infraction aux dispositions du: EX SA EX SA EX SA SA SA SA SA
+220 1736@– Les infractions à l'article 1649 / 1736@En cas de manquement à son / 1736@Les montants de 750 € et: SA SA SA SA SA SA SA EX SA SA
+230 1736@– Les infractions à l'article 1649 / 1736@-Le manquement, par une institution financière / 1737@- Toute omission ou inexactitude constatée: SA SA SA SA EX SA SA OB SA SA

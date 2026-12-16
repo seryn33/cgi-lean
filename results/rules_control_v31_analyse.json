@@ -1,0 +1,515 @@
+{
+ "controle": "v31",
+ "graine": 611156711,
+ "guide": "work_l4v31bis/controle_aveugle/GUIDE_v8.txt",
+ "date_analyse": "2026-12-14",
+ "accord_strict": {
+  "k": 48,
+  "n": 60,
+  "taux": 0.8,
+  "ic95": [
+   0.682,
+   0.882
+  ]
+ },
+ "compatible": {
+  "k": 50,
+  "n": 60,
+  "taux": 0.833,
+  "ic95": [
+   0.72,
+   0.907
+  ]
+ },
+ "methode": "Relecture éditoriale des seuls désaccords stricts sur les pages du contrôle, vérifiée dans data/corpus.json avec les alinéas, articles voisins et renvois utiles. Les lignes des pages et du guide sont numérotées à partir de un, les rangs à partir de zéro. Le signe ~ introduit une alternative du lecteur ou sépare les codes encore défendables après arbitrage, code initial à gauche.",
+ "bilan": {
+  "premiere_juste": 1,
+  "lecteur_juste": 10,
+  "ambigus": 1,
+  "aucun_des_deux": 0,
+  "causes": {
+   "guide": 5,
+   "limite": 1,
+   "lecture": 6,
+   "page": 0
+  },
+  "confiance": {
+   "haute": 6,
+   "moyenne": 5,
+   "faible": 1
+  }
+ },
+ "classes": "Une cause dominante par ligne. « lecture » indique une distinction déjà explicite dans le guide, « guide » une précision utile malgré un choix préférable, « limite » deux rattachements encore recevables et « page » une perte de contexte décisive.",
+ "desaccords": [
+  {
+   "rang": 1,
+   "code": "cgi",
+   "stem": "223-A",
+   "unit": 5,
+   "start": 2203,
+   "article": "223 A",
+   "groupe": "CGI",
+   "lot": "50",
+   "n_lot": 220,
+   "page": "pages_p00.txt",
+   "ligne": 2,
+   "premiere": "CD",
+   "lecteur": "AS",
+   "compatible": false,
+   "verdict": "lecteur",
+   "type_selon_guide": "AS",
+   "famille": "Titres écartés du calcul du taux de détention",
+   "cause": "lecture",
+   "regle_guide": "A, Q08 et Q13, lignes 9 à 12, 114 à 121 et 188 à 198",
+   "motif": "La page montre le mode de calcul et les cas où il cesse. « Il continue à être fait abstraction » maintient des actions hors du calcul. La cessation de fonctions et la conservation bornent cette opération. Le seuil d’entrée dans le groupe est posé ailleurs au I de 223 A. Ici on modifie la grandeur comparée au seuil.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "haute"
+  },
+  {
+   "rang": 6,
+   "code": "cgi",
+   "stem": "211",
+   "unit": 3,
+   "start": 0,
+   "article": "211",
+   "groupe": "CGI",
+   "lot": "48",
+   "n_lot": 150,
+   "page": "pages_p00.txt",
+   "ligne": 7,
+   "premiere": "DF",
+   "lecteur": "EF~DF",
+   "compatible": true,
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "famille": "Attribution fictive de la possession de parts",
+   "cause": "guide",
+   "regle_guide": "Q14 et Q15, lignes 202 à 215",
+   "motif": "La phrase précédente assimile certains gérants à des associés. La cible vaut aussi pour un gérant déjà associé et lui attribue la possession de parts familiales. Le statut des parts elles-mêmes reste inchangé. À la différence de la définition des dirigeants en 211 bis, la fiction porte ici sur la relation de possession. Q15 pourrait préciser ce cas.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 10,
+   "code": "cgi",
+   "stem": "1650",
+   "unit": 10,
+   "start": 0,
+   "article": "1650",
+   "groupe": "CGI",
+   "lot": "39",
+   "n_lot": 110,
+   "page": "pages_p00.txt",
+   "ligne": 11,
+   "premiere": "DL",
+   "lecteur": "PR~DL",
+   "compatible": true,
+   "verdict": "lecteur",
+   "type_selon_guide": "PR",
+   "famille": "Délai de nomination par le service",
+   "cause": "lecture",
+   "regle_guide": "Q10 et Q12, lignes 143 à 149 et 173 à 176",
+   "motif": "La durée du mandat figure avant la cible. Les deux mois sont laissés à l’autorité qui nomme les commissaires. La page nomme le directeur pour la désignation d’office. Le 2 de 1650 lui confie aussi la désignation ordinaire. Q10 écarte le délai de décision du service, repris par Q12. DL est l’alternative du lecteur.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "haute"
+  },
+  {
+   "rang": 14,
+   "code": "an2",
+   "stem": "202-N",
+   "unit": 2,
+   "start": 0,
+   "article": "202 N",
+   "groupe": "annexes",
+   "lot": "03",
+   "n_lot": 85,
+   "page": "pages_p00.txt",
+   "ligne": 15,
+   "premiere": "SA",
+   "lecteur": "OB",
+   "compatible": false,
+   "verdict": "lecteur",
+   "type_selon_guide": "OB",
+   "famille": "Interdiction après retrait de l’agrément",
+   "cause": "lecture",
+   "regle_guide": "A, Q04 et Q11, lignes 9 à 12, 72 à 79 et 157 à 161",
+   "motif": "« En cas de retrait » suppose la décision acquise. L’opérateur doit s’abstenir d’émettre de nouveaux bordereaux. Ses obligations sur les anciens subsistent dans la phrase suivante. L’article 202 M sépare de même suspension et interdiction. Q04 viserait la décision de retrait ou ses motifs.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "haute"
+  },
+  {
+   "rang": 32,
+   "code": "cgi",
+   "stem": "1638-quater",
+   "unit": 1,
+   "start": 0,
+   "article": "1638 quater",
+   "groupe": "CGI",
+   "lot": "37",
+   "n_lot": 208,
+   "page": "pages_p01.txt",
+   "ligne": 13,
+   "premiere": "EF",
+   "lecteur": "AS",
+   "compatible": false,
+   "verdict": "lecteur",
+   "type_selon_guide": "AS",
+   "famille": "Réduction progressive d’un écart de taux",
+   "cause": "lecture",
+   "regle_guide": "B, C, Q03, Q09 et Q13, lignes 22 à 37, 56 à 62, 133 à 141 et 188 à 193",
+   "motif": "Le chapeau annonce le rapprochement. Le a) en donne l’opération, réduire chaque année par parts égales l’écart mesuré l’année du rattachement. L’article 1609 nonies C fournit les proportions. Même sans ce renvoi, il reste un calcul local. La phrase suivante emprunte en revanche une disposition entière. La cible va au-delà du changement de régime.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "haute"
+  },
+  {
+   "rang": 35,
+   "code": "cgi",
+   "stem": "1754",
+   "unit": 11,
+   "start": 3,
+   "article": "1754",
+   "groupe": "CGI",
+   "lot": "42",
+   "n_lot": 106,
+   "page": "pages_p01.txt",
+   "ligne": 16,
+   "premiere": "OB",
+   "lecteur": "RD",
+   "compatible": false,
+   "verdict": "lecteur",
+   "type_selon_guide": "RD",
+   "famille": "Solidarité pour le paiement de pénalités",
+   "cause": "lecture",
+   "regle_guide": "Q04, Q06 et Q11, lignes 72 à 76, 91 à 97, 157 à 161 et 228",
+   "motif": "« Est tenu » introduit ici une solidarité avec le déclarant. Comme aux 3 et 5 du V de 1754, le texte identifie un débiteur supplémentaire. La majoration est déjà prévue à l’article 1729. La cible n’institue ni une nouvelle sanction ni une démarche de paiement. La solidarité est expressément visée par Q06.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "haute"
+  },
+  {
+   "rang": 38,
+   "code": "cgi",
+   "stem": "235-ter-ZD-bis",
+   "unit": 1,
+   "start": 375,
+   "article": "235 ter ZD bis",
+   "groupe": "CGI",
+   "lot": "54",
+   "n_lot": 151,
+   "page": "pages_p01.txt",
+   "ligne": 19,
+   "premiere": "CD",
+   "lecteur": "DL~DF",
+   "compatible": false,
+   "verdict": "lecteur",
+   "type_selon_guide": "DL",
+   "famille": "Plafond temporel entre ordres successifs",
+   "cause": "guide",
+   "regle_guide": "A, B, Q08, Q10 et Q14, lignes 9 à 12, 22 à 27, 114 à 121, 143 à 149 et 202 à 206",
+   "motif": "Le II définit l’opération à haute fréquence. « Ce seuil » reprend l’intervalle entre ordres et le verbe autonome en plafonne la durée à une seconde. DF, proposé en alternative, se défend si on rattache le plafond à la définition. Q10 ne traite pas la durée technique. Le seuil de taxation au IV est distinct et le II ne règle pas l’accès à un avantage.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 40,
+   "code": "an3",
+   "stem": "49-septies-T",
+   "unit": 0,
+   "start": 0,
+   "article": "49 septies T",
+   "groupe": "annexes",
+   "lot": "20",
+   "n_lot": 92,
+   "page": "pages_p02.txt",
+   "ligne": 1,
+   "premiere": "EF",
+   "lecteur": "OB",
+   "compatible": false,
+   "verdict": "lecteur",
+   "type_selon_guide": "OB",
+   "famille": "Unicité de la cession ou du nantissement",
+   "cause": "guide",
+   "regle_guide": "Q11 et Q15, lignes 157 à 161, 208 à 215 et 233",
+   "motif": "La cible ouvre l’article et suffit à elle seule. « Une seule » interdit au titulaire de répéter l’acte, même en cas de cession partielle. La suite prévoit un certificat vérifiant un acte antérieur. L’article 199 ter C distingue statut de la créance et pluralité des actes. EF se comprend comme limite au droit de céder. Q11 gagnerait à expliciter le cas où le bien est sujet.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 44,
+   "code": "cgi",
+   "stem": "220-Z-quinquies",
+   "unit": 2,
+   "start": 135,
+   "article": "220 Z quinquies",
+   "groupe": "CGI",
+   "lot": "49",
+   "n_lot": 232,
+   "page": "pages_p02.txt",
+   "ligne": 5,
+   "premiere": "EF",
+   "lecteur": "OB",
+   "compatible": false,
+   "verdict": "lecteur",
+   "type_selon_guide": "OB",
+   "famille": "Interdiction de fractionner des cessions ou nantissements",
+   "cause": "guide",
+   "regle_guide": "A, Q11 et Q15, lignes 9 à 12, 157 à 161, 208 à 215 et 233",
+   "motif": "La page place l’incessibilité de principe et ses exceptions avant la cible. « Alors » reprend le cas autorisé et interdit de multiplier les actes partiels, même avec plusieurs bénéficiaires. L’article 199 ter U emploie la même formule. La lecture EF retient la portée du droit. L’acte interdit est toutefois identifiable indépendamment du statut de la créance.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 52,
+   "code": "cgi",
+   "stem": "1649-AE",
+   "unit": 18,
+   "start": 0,
+   "article": "1649 AE",
+   "groupe": "CGI",
+   "lot": "39",
+   "n_lot": 2,
+   "page": "pages_p02.txt",
+   "ligne": 13,
+   "premiere": "EX",
+   "lecteur": "CD",
+   "compatible": false,
+   "verdict": "ambigu",
+   "type_selon_guide": "EX~CD",
+   "famille": "Preuve requise pour une dispense de déclaration",
+   "cause": "limite",
+   "regle_guide": "Q07 et Q08, lignes 99 à 106, 114 à 125 et 229",
+   "motif": "« N’est dispensé […] que dans la mesure où » peut limiter une dispense expressément nommée, comme les dispenses de déclaration du I, 3° de 1649 AE et du II et du IV de 1649 AF. Mais la preuve de la déclaration d’autrui est l’unique test ajouté à l’obligation déjà répartie. La formulation négative peut donc isoler une condition au sens de Q08. La priorité EX suppose que la preuve soit accessoire, ce que le texte ne tranche pas.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "faible"
+  },
+  {
+   "rang": 53,
+   "code": "an4",
+   "stem": "50-octies-A",
+   "unit": 4,
+   "start": 5,
+   "article": "50 octies A",
+   "groupe": "annexes",
+   "lot": "73",
+   "n_lot": 186,
+   "page": "pages_p02.txt",
+   "ligne": 14,
+   "premiere": "CD",
+   "lecteur": "OB",
+   "compatible": false,
+   "verdict": "lecteur",
+   "type_selon_guide": "OB",
+   "famille": "Interdiction d’usage après admission en exonération",
+   "cause": "lecture",
+   "regle_guide": "A, Q08 et Q11, lignes 18 à 20, 114 à 119, 129 à 131 et 157 à 161",
+   "motif": "Les I et II de 50 octies A délimitent les biens admis. Le III vise ceux déjà admis et interdit à leur utilisateur certaines destinations. Il ne subordonne pas expressément le maintien de l’exonération à un test. L’article 50 octies B traite séparément de la preuve des conditions d’octroi. L’exemple de Q08 sur les membres déjà admis s’applique malgré le passif.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "haute"
+  },
+  {
+   "rang": 56,
+   "code": "cgi",
+   "stem": "223-A",
+   "unit": 5,
+   "start": 2568,
+   "article": "223 A",
+   "groupe": "CGI",
+   "lot": "50",
+   "n_lot": 221,
+   "page": "pages_p02.txt",
+   "ligne": 17,
+   "premiere": "CD",
+   "lecteur": "DF~AS",
+   "compatible": false,
+   "verdict": "premiere",
+   "type_selon_guide": "CD",
+   "famille": "Double seuil de détention du capital",
+   "cause": "guide",
+   "regle_guide": "Q08, Q13 et Q14, lignes 114 à 121, 188 à 198, 202 à 206 et 230",
+   "motif": "« S’entend de » suggère DF. Dans le I de 223 A, satisfaire au seuil de détention exige ici simultanément la pleine propriété des droits à dividendes et des droits de vote aux quotités indiquées. Un seul seuil atteint ne suffit pas. Q14 écarte les conditions cumulatives internes. AS, proposé en alternative, conviendrait au calcul du ratio, comme pour les titres écartés en amont. Préciser le cas d’un test cumulatif formulé comme une définition.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  }
+ ],
+ "decision": "Conserver la mesure et les types de production. Exclure toutes les clés du tirage clos.",
+ "limite": "Les accords stricts ne sont pas arbitrés. Les verdicts concernent la fonction des citations dans le guide et ne constituent pas une validation juridique.",
+ "comparaison": {
+  "guides": {
+   "v30": "v7",
+   "v31": "v8"
+  },
+  "accord_strict_combine": {
+   "k": 99,
+   "n": 120,
+   "taux": 0.825,
+   "ic95": [
+    0.747,
+    0.883
+   ]
+  },
+  "methode_ic95": "Wilson, z = 1,96. Cumul descriptif de deux tirages sous des guides différents.",
+  "ecart_points_v31_moins_v30": -5.0,
+  "causes": {
+   "v30": {
+    "guide": 4,
+    "limite": 1,
+    "lecture": 4,
+    "page": 0
+   },
+   "v31": {
+    "guide": 5,
+    "limite": 1,
+    "lecture": 6,
+    "page": 0
+   }
+  },
+  "paires_initial_lecteur_par_rang": {
+   "CD/AS": {
+    "v30": [],
+    "v31": [
+     1
+    ]
+   },
+   "CD/DF": {
+    "v30": [],
+    "v31": [
+     56
+    ]
+   },
+   "CD/DL": {
+    "v30": [],
+    "v31": [
+     38
+    ]
+   },
+   "CD/EF": {
+    "v30": [
+     1
+    ],
+    "v31": []
+   },
+   "CD/OB": {
+    "v30": [
+     45
+    ],
+    "v31": [
+     53
+    ]
+   },
+   "CD/TX": {
+    "v30": [
+     23
+    ],
+    "v31": []
+   },
+   "DF/EF": {
+    "v30": [],
+    "v31": [
+     6
+    ]
+   },
+   "DL/PR": {
+    "v30": [],
+    "v31": [
+     10
+    ]
+   },
+   "EF/AS": {
+    "v30": [],
+    "v31": [
+     32
+    ]
+   },
+   "EF/DL": {
+    "v30": [
+     35
+    ],
+    "v31": []
+   },
+   "EF/EX": {
+    "v30": [
+     36
+    ],
+    "v31": []
+   },
+   "EF/OB": {
+    "v30": [],
+    "v31": [
+     40,
+     44
+    ]
+   },
+   "EX/CD": {
+    "v30": [],
+    "v31": [
+     52
+    ]
+   },
+   "OB/PR": {
+    "v30": [
+     37
+    ],
+    "v31": []
+   },
+   "OB/RD": {
+    "v30": [],
+    "v31": [
+     35
+    ]
+   },
+   "PR/EF": {
+    "v30": [
+     49
+    ],
+    "v31": []
+   },
+   "PR/RT": {
+    "v30": [
+     7
+    ],
+    "v31": []
+   },
+   "SA/OB": {
+    "v30": [],
+    "v31": [
+     14
+    ]
+   },
+   "TX/EF": {
+    "v30": [
+     43
+    ],
+    "v31": []
+   }
+  },
+  "paires_communes": [
+   "CD/OB"
+  ],
+  "paires_nouvelles_depuis_v30": [
+   "CD/AS",
+   "CD/DF",
+   "CD/DL",
+   "DF/EF",
+   "DL/PR",
+   "EF/AS",
+   "EF/OB",
+   "EX/CD",
+   "OB/RD",
+   "SA/OB"
+  ],
+  "revisions_v8": 89,
+  "rangs_revises_en_v31": [],
+  "interpretation": "CD/OB réapparaît pour une interdiction après admission, cette fois au passif. Le guide explicite la distinction mais le désaccord persiste. EF/OB se répète sur deux formulations proches d’une restriction de cession. Elles documentent une même difficulté. Les règles diffèrent entre contrôles. Les quotas, les citations d’un même article et les formules apparentées limitent l’interprétation binomiale. Aucun gain du guide v8 n’est établi."
+ }
+}

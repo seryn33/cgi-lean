@@ -1,0 +1,25 @@
+# Lot 50, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 220 Z septies@2° Avoir un chiffre d'affaires annuel / 220 Z ter@Le crédit d'impôt défini à l'article / 220 decies@Le montant actualisé en application de: CD AS AS AS AS RT EF DF TX EF
+10 220 decies@Lorsque l'entreprise exerçant une activité de / 220 decies@-Un décret fixe les modalités d'application / 220 nonies@2° Les droits de vote attachés: AS TX AS AS AS RV EF AS CD CD
+20 220 nonies@– Un décret fixe les obligations / 220 octies@S'agissant des albums de nouveaux talents, / 220 octies@Le montant des dépenses dites de: RV CD CD CD CD CD TX AS TX TX
+30 220 octies@Le montant des dépenses définies aux / 220 octies@– Le bénéfice du crédit d'impôt / 220 quaterdecies@b) Comporter, dans leur contenu dramatique,: TX TX CD TX AS CD EF CD CD CD
+40 220 quaterdecies@Le respect de cette condition est / 220 quaterdecies@- 8 % de la part / 220 quaterdecies@Pour le calcul du crédit d'impôt,: CD CD TX TX RV TX TX TX CD TX
+50 220 quaterdecies@L'agrément provisoire est délivré par le / 220 quindecies@I. – Les entreprises exerçant l'activité / 220 quindecies@Par dérogation, il est admis pour: PR RV TX TX RV EF EF CD CD CD
+60 220 quindecies@– Le crédit d'impôt, calculé au / 220 quindecies@– Les mêmes dépenses ne peuvent / 220 quindecies@– A. – Le montant des: TX TX AS AS AS AS TX DL RV TX
+70 220 quindecies@Le crédit d'impôt est plafonné à / 220 quinquies@Toutefois, l'entreprise peut utiliser la créance / 220 quinquies@Elle ne peut pas être exercée: TX TX CD AS AS AS PR TX AS CD
+80 220 quinquies@En cas de fusion, de scission / 220 septdecies@Par dérogation, pour les entreprises qui / 220 septdecies@-la rémunération, charges sociales incluses, des: AS AS RV CD EF CD AS CD TX AS
+90 220 septdecies@c) Les frais et indemnités de / 220 septdecies@Le montant des dépenses éligibles au / 220 septdecies@-Les dépenses mentionnées au III du: AS AS AS AS AS TX TX AS TX DL
+100 220 septdecies@Les modalités de fonctionnement du comité / 220 sexdecies@1° Etre réalisées par des entreprises / 220 sexdecies@g) Les dotations aux amortissements, lorsqu'elles: RV AS CD EF EF CD TX TX TX AS
+110 220 sexdecies@h) Les frais d'assurance annulation ou / 220 sexdecies@V.-Le taux mentionné au premier alinéa / 220 sexdecies@Le crédit d'impôt est plafonné à: AS AS TX AS AS TX DL RV TX TX
+120 220 sexdecies@Lorsque l'exercice est d'une durée inférieure / 220 sexies@Dans le cas de l'adaptation audiovisuelle / 220 sexies@- 8 % de la part: TX CD EF CD CD CD TX RV TX TX
+130 220 sexies@- 5 % de la part / 220 sexies@Les auteurs, artistes-interprètes et personnels de / 220 sexies@1 250 € par minute produite: TX TX TX DF TX CD TX TX TX TX
+140 220 sexies@3 000 € par minute produite / 220 sexies@Les œuvres audiovisuelles de fiction produites / 220 sexies@Les dépenses mentionnées au III qui: TX TX TX TX TX TX CD AS AS EF
+150 220 sexies@– Les crédits d'impôt obtenus pour / 220 terdecies@– Est considéré comme un jeu / 220 terdecies@A l'exception de ceux comportant des: TX TX RV EF CD DF CD CD CD EF
+160 220 terdecies@– Pour la création d'un jeu / 220 terdecies@Lorsque l'exercice est d'une durée inférieure / 220 undecies@– Pour l'application du I, il: TX AS TX DL DL TX RV TX CD CD
+170 220 undecies@– Le bénéfice de la réduction / 220 undecies A@I. – Les entreprises soumises à / 221@2 En cas de dissolution, de: CD AS SA CD RV EF CD RV RT FG
+180 221@Il en est de même, sous / 221@L'impôt devient également exigible en cas / 221@Il en est de même en: FG PR DL PR FG FG DF EF EF DF
+190 221@1°) De l'adjonction d'une activité entraînant, / 221@6 Lorsqu'une société d'intérêt collectif agricole / 221 bis@Toutefois, les plus-values dégagées à l'occasion: DF DF DF DF DF EF AS EF RT AS
+200 221 bis@En ce cas, les dispositions de / 223@Elle précise les sommes dont les / 223 A@" société mère ", dont le: EF OB OB OB DL OB OB OB DF DF
+210 223 A@" sociétés étrangères ", peut aussi / 223 A@" sociétés intermédiaires ", dont la / 223 A@Toutefois, lorsque le mode particulier de: RD CD CD CD EF DF EF CD CD CD
+220 223 A@Si la cessation de fonction intervient / 223 A@Seules peuvent être qualifiées de sociétés / 223 A@Lorsque la société mère opte pour: CD CD OB RD CD CD CD CD CD CD
+230 223 A@Les sociétés du groupe et, sous / 223 A@Pour chacun des exercices arrêtés au / 223 A bis@Lorsqu'un établissement public industriel et commercial: CD EF DL DL DL DL AS RD RT CD

@@ -1,0 +1,25 @@
+# Lot 28 (CGI), lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17, v18 et v19, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue
+0 1388 sexies@L'abattement s'applique le cas échéant / 1388 ter@La nature des travaux / 1388 ter@Le bénéfice de l'abattement prévu par l'article 1388 bis: AS EF PR EX EF RV CD OB EF EF
+10 1388 ter@Lorsque les conditions requises / 1389@Ces logements doivent / 1390@Les contribuables qui ne bénéficient plus: OB EF EX CD DL CD CD EX EX EX
+20 1390@1° Sont exonérés / 1391 B@Les redevables âgés / 1391 B ter@a) Des sommes: EX EX EX EX EX EX EF EX EF AS
+30 1391 B ter@d) De l'abattement / 1391 B ter@b) Le taux global / 1391 B ter@Le dégrèvement est accordé: AS AS AS AS AS AS AS AS AS PR
+40 1391 D@Il est accordé / 1391 E@Ce dégrèvement ne s'applique pas / 1394 B bis@I. – Les propriétés non bâties: EX AS PR EX AS EF EX EX EF EX
+50 1394 B bis@Les dispositions du I / 1395@Toutefois dans les zones / 1395@1° ter A compter: EF AS EX CD EX EF EF DL RV EX
+60 1395@Le propriétaire ou l'Office / 1395 A ter@Pour bénéficier de cette exonération / 1395 B bis@Pour bénéficier de l'exonération: OB RV EX EX EX CD DL EX EX CD
+70 1395 B bis@Pour les parcelles données à bail / 1395 B bis@L'exonération prévue au I s'applique aux propriétés / 1395 E@Lorsque le contribuable remplit à la fois les conditions requises pour bénéficier de l'une des exonérations mentionnées au 1°: PR RV SA CD PR EF EF CD PR EF
+80 1395 E@Lorsque le contribuable remplit à la fois les conditions requises pour bénéficier de l'une des exonérations mentionnées à l'article 1394 C / 1395 G@Le I ne s'applique pas / 1395 H@Le I ne s'applique pas: EF SA EX EF EF EF EF CD EX EF
+90 1395 H@Le I de l'article 1394 B bis / 1396@B. – La valeur locative / 1396@En cas d'inscription erronée: EF EF CD EF AS AS TX AS AS EF
+100 1396@La majoration n'est pas applicable / 1396 bis@L'abattement s'applique sauf / 1398@Toutefois, jusqu'à la promulgation: EF EF AS EX AS EF EX PR EF EF
+110 1398@Le tribunal peut / 1399@Les pourcentages fixant / 1400@Lorsqu'un immeuble a été transféré: SA CD CD PR AS PR AS RD RD RD
+120 1400@V. – L'Office national / 1404@S'il y a contestation / 1406@Lorsque la déclaration est souscrite hors délais: RD CD RD OB EF DL EF OB CD EF
+130 1406 bis@1° Une année / 1406 bis@A. - Pour les logements vacants / 1406 bis@La délibération prise par l'établissement: AS AS RV EX AS TX TX TX EF EF
+140 1406 bis@V. - Le contrôle / 1407@4° Les locaux destinés au logement des étudiants / 1407 bis@Toutefois, sont exonérés: RT EF AS EX EX EX RV EF EF EX
+150 1407 bis@En cas d'imposition erronée / 1407 ter@2° Pour le logement / 1409@La taxe d'habitation sur les résidences secondaires est calculée: EF TX AS TX EX EX EX RD RD AS
+160 1409@Cette valeur locative / 1413@Lorsque, au titre d'une année / 1414 A@Sur réclamation: AS AS DF CD PR EF SA AS EF EX
+170 1414 A@Le premier alinéa / 1417@Pour la Guyane et Mayotte, ces montants sont fixés respectivement à 15 827 / 1417@Les montants de revenus prévus: EF RV EX EX PR CD CD CD RT CD
+180 1417@1° Pour l'application du présent article / 1418@Les modalités de cette déclaration / 1418@Ceux de ces propriétaires: AS AS OB OB OB RV OB EF PR PR
+190 143 quater@Les distributions de bénéfices / 1447-0@Il est institué / 145@c. Les titres de participation: EX SA EX AS EX EF CD CD CD CD
+200 145@En cas de non-respect / 145@Les titres prêtés / 145@Pour l'application du premier alinéa du présent c: SA DL AS EF EF AS AS AS EF AS
+210 145@Toutefois, lorsque la cession / 145@d) Aux produits des titres / 1451@Lorsqu'une entreprise bénéficiant: EF EF EF EF EF EF AS EX AS EF
+220 1451@b) Les sociétés d'intérêt / 1454@Sont exonérées / 1455@L'exonération prévue ci-dessus: EF EX EX EF EF EX EX EX EX EF
+230 1456@Sont exonérées de la cotisation / 1457@Le bénéfice de l'exonération / 1458 bis@2° Le capital: EX EF EF SA EX CD EX EX CD CD

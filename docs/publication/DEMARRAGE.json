@@ -1,0 +1,44 @@
+{
+  "systeme": "Darwin",
+  "architecture": "arm64",
+  "python": "3.14.3",
+  "sqlite": "3.53.4",
+  "lean": "leanprover/lean4:v4.35.0",
+  "archives_octets": 1486445419,
+  "catalogue": {
+    "methode": "Lecture HTML, JavaScript et recherche sur DOM simulé, hors rendu graphique",
+    "node": "v25.6.1",
+    "secondes": 0.017,
+    "octets": 376684
+  },
+  "commandes": {
+    "article": {
+      "commande": "python3 examples/article.py an2 \"286 I\"",
+      "code": 0,
+      "secondes": 0.048,
+      "pic_delta_Kio": 0,
+      "apres_delta_Kio": 0
+    },
+    "compteurs": {
+      "commande": "python3 examples/compteurs.py",
+      "code": 0,
+      "secondes": 0.048,
+      "pic_delta_Kio": 0,
+      "apres_delta_Kio": 0
+    },
+    "preuve": {
+      "commande": "python3 examples/preuve.py HIE-01-0002",
+      "code": 0,
+      "secondes": 13.591,
+      "pic_delta_Kio": 53036,
+      "apres_delta_Kio": 53036
+    },
+    "legi": {
+      "commande": "tools/reconstruire.sh --legi ../legi --sortie ../reconstruction",
+      "code": 0,
+      "secondes": 108.336,
+      "pic_delta_Kio": 824912,
+      "apres_delta_Kio": 34684
+    }
+  }
+}

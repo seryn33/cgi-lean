@@ -1,0 +1,122 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 49,
+  "n": 60,
+  "taux": 0.817,
+  "ic95": [
+   0.701,
+   0.894
+  ]
+ },
+ "non_ambigus": {
+  "k": 28,
+  "n": 29
+ },
+ "ambigus": {
+  "n": 31,
+  "strict": 21,
+  "compatible": 29
+ },
+ "desaccords": [
+  {
+   "rang": 2,
+   "article": "150-0 B quater",
+   "premiere": "condition",
+   "seconde": "obligation",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 9,
+   "article": "150-0 A",
+   "premiere": "exoneration",
+   "seconde": "condition",
+   "alternative": "exoneration",
+   "ambigu": true
+  },
+  {
+   "rang": 11,
+   "article": "150-0 B quater",
+   "premiere": "effet",
+   "seconde": "sanction",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 16,
+   "article": "150-0 A",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 20,
+   "article": "150-0 D",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 26,
+   "article": "150-0 B ter",
+   "premiere": "effet",
+   "seconde": "assiette",
+   "alternative": "sanction",
+   "ambigu": true
+  },
+  {
+   "rang": 27,
+   "article": "150-0 A",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 45,
+   "article": "1478",
+   "premiere": "effet",
+   "seconde": "procedure",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 48,
+   "article": "15",
+   "premiere": "exoneration",
+   "seconde": "effet",
+   "alternative": "exoneration",
+   "ambigu": true
+  },
+  {
+   "rang": 52,
+   "article": "1465 A",
+   "premiere": "exoneration",
+   "seconde": "effet",
+   "alternative": "exoneration",
+   "ambigu": true
+  },
+  {
+   "rang": 57,
+   "article": "150-0 B",
+   "premiere": "condition",
+   "seconde": "effet",
+   "alternative": "condition",
+   "ambigu": true
+  }
+ ],
+ "comparaison": {
+  "v12": 0.667,
+  "v13": 0.817,
+  "v14": 0.8,
+  "v15": 0.683,
+  "v16": 0.833,
+  "v17": 0.733,
+  "v18": 0.933
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes",
+ "premieres_lectures_modifiees_depuis_tirage": []
+}

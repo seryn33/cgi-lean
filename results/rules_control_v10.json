@@ -1,0 +1,255 @@
+{
+ "protocole": "Mesure de contrôle L4 v10 (8 décembre 2026), figée avant tirage.\nBut : seconde lecture de référence d'un petit échantillon déjà lu directement, sans consulter la première lecture.\nPopulation : règles des lots lot01 à lot04 (work_l4v9), lues avant la compaction du contexte du lecteur ; leurs étiquettes ne sont pas\nvisibles du lecteur au moment de la seconde lecture (les lots 05 à 07, dont les étiquettes figurent dans le contexte courant, sont exclus).\nTirage : graine 90001, 60 règles, ordre mélangé, citation entière, alinéa précédent entier, aucun type affiché (ni v8, ni première lecture).\nGuide : data/rules_reading_guide_v2.txt inchangé (guide v2 + précisions v3).\nÉtiquettes : « XX » ou « XX~YY » quand le guide laisse une vraie ambiguïté entre XX (retenu) et YY ; noté avant toute comparaison.\nMesures : accord global première/seconde lecture ; accord sur les cas notés non ambigus ; accord sur les cas ambigus (strict, et\n« compatible » si la première lecture vaut XX ou YY).\nLimite : même lecteur (même modèle) pour les deux lectures ; ce n'est pas une validation indépendante, seulement une mesure de stabilité.\n",
+ "n": 60,
+ "accord_global": {
+  "k": 40,
+  "n": 60,
+  "taux": 0.667,
+  "ic95": [
+   0.541,
+   0.773
+  ]
+ },
+ "non_ambigus": {
+  "k": 27,
+  "n": 33
+ },
+ "ambigus": {
+  "n": 27,
+  "strict": 13,
+  "compatible": 20,
+  "paires": [
+   [
+    "delai/procedure",
+    4
+   ],
+   [
+    "procedure/condition",
+    4
+   ],
+   [
+    "procedure/renvoi",
+    3
+   ],
+   [
+    "obligation/procedure",
+    3
+   ],
+   [
+    "effet/sanction",
+    1
+   ],
+   [
+    "condition/obligation",
+    1
+   ],
+   [
+    "assiette/definition",
+    1
+   ],
+   [
+    "exoneration/condition",
+    1
+   ],
+   [
+    "fait_generateur/assiette",
+    1
+   ],
+   [
+    "delai/condition",
+    1
+   ],
+   [
+    "sanction/delai",
+    1
+   ],
+   [
+    "effet/assiette",
+    1
+   ],
+   [
+    "procedure/obligation",
+    1
+   ],
+   [
+    "condition/renvoi",
+    1
+   ],
+   [
+    "delai/obligation",
+    1
+   ],
+   [
+    "assiette/condition",
+    1
+   ],
+   [
+    "definition/renvoi_texte",
+    1
+   ]
+  ]
+ },
+ "desaccords": [
+  {
+   "rang": 1,
+   "article": "202 A",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 3,
+   "article": "242 nonies N",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": "renvoi",
+   "ambigu": true
+  },
+  {
+   "rang": 5,
+   "article": "242 nonies B",
+   "premiere": "obligation",
+   "seconde": "condition",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 10,
+   "article": "242 sexies",
+   "premiere": null,
+   "seconde": "renvoi_texte",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 11,
+   "article": "171 AQ",
+   "premiere": "effet",
+   "seconde": "procedure",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 12,
+   "article": "206",
+   "premiere": "assiette",
+   "seconde": "exoneration",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 15,
+   "article": "260 A",
+   "premiere": "effet",
+   "seconde": "fait_generateur",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 16,
+   "article": "260 I",
+   "premiere": "procedure",
+   "seconde": "delai",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 21,
+   "article": "48",
+   "premiere": "obligation",
+   "seconde": "delai",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 23,
+   "article": "202 O",
+   "premiere": "obligation",
+   "seconde": "delai",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 25,
+   "article": "242-0 Y",
+   "premiere": "procedure",
+   "seconde": "delai",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 37,
+   "article": "138",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 38,
+   "article": "206",
+   "premiere": "effet",
+   "seconde": "procedure",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 41,
+   "article": "242 unvicies",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 43,
+   "article": "1 B",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 45,
+   "article": "242 quaterdecies",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 46,
+   "article": "140 nonies",
+   "premiere": "renvoi",
+   "seconde": "condition",
+   "alternative": "renvoi",
+   "ambigu": true
+  },
+  {
+   "rang": 47,
+   "article": "171 quater A",
+   "premiere": "obligation",
+   "seconde": "delai",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 56,
+   "article": "171 BL",
+   "premiere": "condition",
+   "seconde": "procedure",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 58,
+   "article": "253",
+   "premiere": "condition",
+   "seconde": "definition",
+   "alternative": "renvoi_texte",
+   "ambigu": true
+  }
+ ],
+ "limite": "même lecteur pour les deux lectures : mesure de stabilité, pas validation indépendante"
+}

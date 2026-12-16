@@ -1,0 +1,137 @@
+{
+ "controle": "v19",
+ "graine": 293030,
+ "lots": [
+  "29",
+  "30"
+ ],
+ "code": "CGI hors taxe foncière",
+ "accord_strict": "49/60 = 81,7 % (IC 95 % 70,1 à 89,4 %)",
+ "avec_alternative": "57/60",
+ "decalage_pm1": [
+  9,
+  16
+ ],
+ "par_groupe": {
+  "CFE_14xx": "29/31",
+  "impot_sur_le_revenu_plus_values_15xx": "20/29"
+ },
+ "desaccords": [
+  {
+   "rang": 2,
+   "article": "150-0 B quater",
+   "premiere": "CD",
+   "lecteur": "OB~CD",
+   "verdict": "premiere",
+   "motif": "élément de la liste « Le bénéfice du report d'imposition est subordonné au respect des conditions suivantes » : la liste donne la fonction (guide v2) ; le contenu exigé dont dépend un régime est une condition (question 7)",
+   "correction": "aucune"
+  },
+  {
+   "rang": 9,
+   "article": "150-0 A",
+   "premiere": "EX",
+   "lecteur": "CD~EX",
+   "verdict": "premiere",
+   "motif": "élément de la liste « Les dispositions du I ne s'appliquent pas : » (exclusion du champ, question 4) ; « à la condition que » est interne à l'élément",
+   "correction": "aucune"
+  },
+  {
+   "rang": 11,
+   "article": "150-0 B quater",
+   "premiere": "EF",
+   "lecteur": "SA~EF",
+   "verdict": "ambigu",
+   "motif": "fin du report en cas de retrait avant cinq ans ou de transfert de domicile : événement plutôt que manquement ; le lecteur donne EF en alternative ; même lecture qu'au contrôle v18 (1451)",
+   "correction": "aucune"
+  },
+  {
+   "rang": 16,
+   "article": "150-0 A",
+   "premiere": "AS",
+   "lecteur": "EF~AS",
+   "verdict": "lecteur",
+   "motif": "« les gains nets … sont soumis à l'impôt sur le revenu » institue l'imposition et fixe le champ (question 14), ce n'est pas le calcul de la base",
+   "correction": "AS vers EF"
+  },
+  {
+   "rang": 20,
+   "article": "150-0 D",
+   "premiere": "AS",
+   "lecteur": "EF~AS",
+   "verdict": "premiere",
+   "motif": "« le prix d'acquisition est réputé égal à … » évalue un montant de la base (assiette, comme « comprend » appliqué à un montant) ; le rappel v19 « sont réputés situés = EF » vise une fiction de lieu, pas un montant",
+   "correction": "aucune"
+  },
+  {
+   "rang": 26,
+   "article": "150-0 B ter",
+   "premiere": "EF",
+   "lecteur": "AS~SA",
+   "verdict": "lecteur",
+   "motif": "élément de la liste « La plus-value en report est imposée au nom du donataire … : » ; l'imposition dans les conditions de droit commun relève de l'assiette (précisions v3)",
+   "correction": "EF vers AS"
+  },
+  {
+   "rang": 27,
+   "article": "150-0 A",
+   "premiere": "AS",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "motif": "élément de la liste « Ces dispositions s'appliquent également dans les mêmes conditions : » : la fonction de la liste est l'extension du régime, effet (v2 et v3)",
+   "correction": "AS vers EF"
+  },
+  {
+   "rang": 45,
+   "article": "1478",
+   "premiere": "EF",
+   "lecteur": "PR~AS",
+   "verdict": "lecteur",
+   "motif": "« l'imposition … est établie au profit de l'Etat » : établissement de l'imposition par l'administration, procédure (question 13)",
+   "correction": "EF vers PR"
+  },
+  {
+   "rang": 48,
+   "article": "15",
+   "premiere": "EX",
+   "lecteur": "EF~EX",
+   "verdict": "lecteur",
+   "motif": "« Cette exonération s'applique également à » : précisions v3, le champ d'un avantage est un effet",
+   "correction": "EX vers EF"
+  },
+  {
+   "rang": 52,
+   "article": "1465 A",
+   "premiere": "EX",
+   "lecteur": "EF~EX",
+   "verdict": "lecteur",
+   "motif": "idem, « l'exonération s'applique également aux créations »",
+   "correction": "EX vers EF"
+  },
+  {
+   "rang": 57,
+   "article": "150-0 B",
+   "premiere": "CD",
+   "lecteur": "EF~CD",
+   "verdict": "ambigu",
+   "motif": "« sont également applicables … à condition que » : v3 donne EF pour l'extension, la question 10 (condition) précède la question 14 ; non tranché, première lecture gardée (même lecture en 150-0 B ter)",
+   "correction": "aucune"
+  }
+ ],
+ "bilan": {
+  "lecteur_juste": 6,
+  "premiere_lecture_juste": 3,
+  "ambigu": 2
+ },
+ "familles": {
+  "effet contre exonération (« s'applique également »)": "2 (48, 52) ; même tournure corrigée par famille : 1465 A (lot29 96), 148 (lot30 4), 1382 (lot26 220), et annulation de la correction v20 sur 1398 (lot28 109) qui contredisait les précisions v3",
+  "assiette contre effet dans les plus-values (champ et listes d'extension)": "2 (16, 27) ; famille : 9 éléments de la liste « Les dispositions du I sont applicables : » de 150-0 A (lot30 55, 58, 60, 61, 62, 63, 69, 73, 81) typés AS au lieu de la fonction de la liste",
+  "assiette contre effet, première lecture juste": "1 (20, prix réputé égal)",
+  "liste d'imposition du donataire": "1 (26) ; famille : 1° de la même liste (lot30 134)",
+  "procédure": "1 (45)",
+  "condition contre obligation ou exonération, première lecture juste": "2 (2, 9)",
+  "ambigus": "2 (11, 57)"
+ },
+ "diagnostic": "Dans les plus-values, l'erreur dominante est de typer selon le contenu de l'élément (un gain, donc assiette) au lieu de la fonction de la liste (extension du régime, donc effet), règle écrite dès le guide v2 ; pour la CFE, la tournure « s'applique également » a été typée EX alors que les précisions v3 la classent en effet. Ma correction v20 de 1398 allait dans le mauvais sens et est annulée.",
+ "decision": "Rappels v21 (redites du guide v2 et des précisions v3, aucune règle nouvelle) ; 20 corrections tracées (6 du contrôle, 13 de famille, 1 annulation de la correction v20).",
+ "limite": "corrections faites après avoir vu le lecteur ; elles ne changent pas la mesure de 81,7 % ; la partie impôt sur le revenu (20/29 = 69 %) est la plus faible et doit être recontrôlée sur des lots lus après les rappels v21"
+}

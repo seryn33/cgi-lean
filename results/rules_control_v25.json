@@ -1,0 +1,221 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 42,
+  "n": 60,
+  "taux": 0.7,
+  "ic95": [
+   0.575,
+   0.801
+  ]
+ },
+ "non_ambigus": {
+  "k": 42,
+  "n": 58
+ },
+ "accord_compatible": {
+  "k": 44,
+  "n": 60,
+  "taux": 0.733,
+  "ic95": [
+   0.61,
+   0.829
+  ]
+ },
+ "ambigus": {
+  "n": 2,
+  "strict": 0,
+  "compatible": 2
+ },
+ "desaccords": [
+  {
+   "rang": 3,
+   "article": "208 C",
+   "groupe": "CGI",
+   "premiere": "sanction",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 5,
+   "article": "50 duodecies",
+   "groupe": "annexe_IV",
+   "premiere": "exoneration",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 10,
+   "article": "50 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "exoneration",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 12,
+   "article": "219",
+   "groupe": "CGI",
+   "premiere": "sanction",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 14,
+   "article": "50-00 J",
+   "groupe": "annexe_IV",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 15,
+   "article": "50 duodecies",
+   "groupe": "annexe_IV",
+   "premiere": "exoneration",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 18,
+   "article": "50 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "exoneration",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 23,
+   "article": "235 ter ZD",
+   "groupe": "CGI",
+   "premiere": "exoneration",
+   "seconde": "effet",
+   "alternative": "exoneration",
+   "ambigu": true
+  },
+  {
+   "rang": 24,
+   "article": "790 H",
+   "groupe": "CGI",
+   "premiere": "taux",
+   "seconde": "exoneration",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 27,
+   "article": "275",
+   "groupe": "CGI",
+   "premiere": "effet",
+   "seconde": "exoneration",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 29,
+   "article": "50 duodecies",
+   "groupe": "annexe_IV",
+   "premiere": "exoneration",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 37,
+   "article": "50 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "exoneration",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 46,
+   "article": "1649 AD",
+   "groupe": "CGI",
+   "premiere": "definition",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 48,
+   "article": "238 quater I",
+   "groupe": "CGI",
+   "premiere": "fait_generateur",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 49,
+   "article": "774 bis",
+   "groupe": "CGI",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 50,
+   "article": "298 sexdecies F",
+   "groupe": "CGI",
+   "premiere": "procedure",
+   "seconde": "sanction",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 54,
+   "article": "287",
+   "groupe": "CGI",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 56,
+   "article": "31",
+   "groupe": "CGI",
+   "premiere": "exoneration",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false
+  }
+ ],
+ "par_groupe": {
+  "CGI": {
+   "k": 34,
+   "compatible": 36,
+   "n": 45
+  },
+  "annexe_IV": {
+   "k": 8,
+   "compatible": 8,
+   "n": 15
+  }
+ },
+ "comparaison": {
+  "v12": 0.667,
+  "v13": 0.817,
+  "v14": 0.8,
+  "v15": 0.683,
+  "v16": 0.833,
+  "v17": 0.733,
+  "v18": 0.933,
+  "v19": 0.817,
+  "v22": 0.783,
+  "v23": 0.383,
+  "v24": 0.617
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes",
+ "premieres_lectures_modifiees_depuis_tirage": []
+}

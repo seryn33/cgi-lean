@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Pour citer CGI Lean, indiquez la version du logiciel et la date des données LEGI. Les données produites relèvent de la Licence Ouverte Etalab 2.0."
+type: software
+license: "Apache-2.0"
+title: "CGI Lean"
+abstract: "Au 2026-12-13, le bilan LEGI de CGI Lean confirme 265 signalements sur 719 candidats. La relecture des cibles en écarte 4 et retient 261 constats."
+authors:
+  - family-names: "De Queiroz"
+    given-names: "Samuel"
+    affiliation: "Prompt ID"
+version: "1.0.0-rc7base"
+# À REMPLIR AU TAG. Décommenter et renseigner la date de publication.
+# date-released: AAAA-MM-JJ

@@ -1,0 +1,25 @@
+# Lot 39, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 1649 AE@4° L'intermédiaire qui a la qualité / 1649 AF@-Lorsqu'en application du I, il subsiste / 1649 AG@2° Nonobstant les dispositions du 1°: EX PR EX EF CD EX EF CD EX DL
+10 1649 AG@4° L'intermédiaire communique également tous les / 1649 AH@Ce critère est rempli s'il est / 1649 AH@B.-Un dispositif comprend un marqueur spécifique: OB RV OB DL DL CD EF DF DF DF
+20 1649 AH@C.-Un dispositif comprend un marqueur spécifique / 1649 AH@3° Il prévoit qu'un allègement au / 1649 AH@1° Il prévoit l'utilisation de régimes: DF DF CD CD CD DF DF DF DF DF
+30 1649 AH@2° Il prévoit le transfert d'actifs / 1649 bis A@Sans préjudice des dispositions de l'article / 1649 decies@I. – Dans les départements de: DF DF OB RV OB PR DF RT RV EF
+40 1649 decies@Dans le Département-Région de Mayotte, le / 1649 nonies A@L'inexécution des engagements souscrits en vue / 1649 quater-0 B bis@Le 1 s'applique aux infractions suivantes: EF RV RV PR DL EF EF PR PR SA
+50 1649 quater-0 B ter@Lorsque l'administration fiscale est informée, dans / 1649 quater B bis@Les déclarations d'une entreprise destinées à / 1649 quater B quater@1° Les personnes physiques ou morales: PR AS AS CD PR RV EF PR OB CD
+60 1649 quater B quater@5° Les personnes morales qui appartiennent / 1649 quater B quater@Cette obligation s'applique en outre aux / 1649 quater B quater@-Les déclarations mentionnées à l'article 568: CD DL DL DL EF OB PR EX PR PR
+70 1649 quater B quater@-Les redevables mentionnés au II de / 1649 quater B quater@-Les déclarations de la taxe sur / 1649 quinquies@Il est institué, dans chaque département,: PR PR PR PR PR PR RV EF RT PR
+80 1649 quinquies@Les services de l'administration des impôts / 1649 ter@1° Pour les contrats d'assurance vie / 1649 ter A@5° Lorsque les opérations consistent en: OB OB RV OB OB OB RV OB EX OB
+90 1649 ter A@-La déclaration prévue au I est / 1649 ter B@-L'opérateur de plateforme qui justifie annuellement / 1649 ter D@1° Des vendeurs ou prestataires qui: DL OB CD EX EX EX OB EX CD OB
+100 1649 ter D@Les vendeurs ou prestataires qui effectuent / 1649 ter E@Le retrait du numéro d'enregistrement prend / 1650@Peuvent participer à la commission communale: OB PR PR OB OB DL DL PR CD EF
+110 1650@Leur nomination a lieu dans les / 1650 A@Peuvent participer à la commission intercommunale / 1650 B@Le nombre de parlementaires n'est pas: DL PR PR PR CD EF OB RV PR EF
+120 1650 B@Pour les autres départements, ces représentants / 1651 A@I. – Pour la détermination du / 1651 A@Le contribuable peut demander que l'un: EF EF RV PR EF PR PR PR EF PR
+130 1651 A@– Le contribuable peut demander que / 1651 D@Pour la fixation des tarifs des / 1651 G@Pour des motifs de confidentialité, le: PR CD PR PR CD EF EF EF EF PR
+140 1651 G@Lorsque des rehaussements fondés sur les / 1651 I@– Le contribuable peut demander que / 1651 K@Ce représentant doit être membre de: PR PR EF EF EF PR CD PR PR CD
+150 1651 L@Lorsque des rehaussements fondés sur les / 1653@Les dispositions concernant le fonctionnement de / 1653 A@La commission délibère valablement, à condition: PR PR EF PR PR RT EF PR CD CD
+160 1653 B@Lorsque des biens ne formant qu'une / 1653 C@Le comité prévu à l'article L. / 1653 D@– Les membres et les personnels: EF EF EF PR PR EF OB OB OB OB
+170 1653 D@– Nul ne peut être membre / 1653 F@Pour l'examen des litiges relatifs à / 1655@Sur l'avis du maire de la: CD PR EF EF EF EF EF EF EF EF
+180 1655@Ces cercles peuvent bénéficier des dispositions / 1655 quater@La société ne peut céder ses / 1655 quater@– A compter du 1er janvier: EF RD EX OB EF OB CD AS OB CD
+190 1655 septies@– La compétition sportive internationale dont / 1655 sexies@Les options mentionnées aux 1 et / 1656@– Les dispositions du présent code: DF RV OB RT RT EF EF EF RT RT
+200 1656 bis@I. – 1° Les dispositions du / 1656 quater@A compter de 2022, l'avant-dernier alinéa / 1657@En ce qui concerne les impositions: RT EF RT RT EX EF RT EF AS AS
+210 1657@Les cotisations initiales d'impôt sur le / 1658@Le directeur général des finances publiques / 1663@Les impôts directs, produits et taxes: EX EX EX PR PR PR PR PR AS DL
+220 1663@Le déménagement hors du ressort du / 1663@En cas d'application d'une majoration prévue / 1663 B@Le 3 n'est pas applicable aux: FG FG FG PR FG FG PR DL PR EF
+230 1663 C@L'acompte calculé par l'administration fiscale dans / 1663 C@Les versements inférieurs à 5 € / 1663 bis@Ces dispositions sont également applicables lorsqu'une: DL DL DL EF EF EX RT EF TX EF

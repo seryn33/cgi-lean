@@ -1,0 +1,492 @@
+{
+ "controle": "v25",
+ "graine": 294274,
+ "lots": [
+  "38",
+  "75"
+ ],
+ "code": "CGI et annexe IV",
+ "commit_controle": "c73521b",
+ "accord_strict": "42/60 = 70,0 % (IC 95 % 57,7 à 79,9 %)",
+ "compatible": "44/60",
+ "par_groupe": {
+  "CGI": "34/45 strict, 36/45 compatible",
+  "annexe_IV": "8/15 strict, 8/15 compatible"
+ },
+ "bilan": {
+  "premiere_juste": 9,
+  "lecteur_juste": 8,
+  "ambigus": 1,
+  "note": "sur 18 désaccords : 9 où la première lecture tient (rangs 5, 10, 12, 15, 18, 23, 29, 37, 46), 8 où le lecteur suit le guide (14, 24, 27, 48, 49, 50, 54, 56), 1 ambigu (3). Les 9 premières lectures qui tiennent sont toutes des artefacts de page : le lecteur n'avait pas le chapeau (6 listes d'importation en franchise, 23) ou le début de la phrase (12, 46)."
+ },
+ "accord_apres_analyse": {
+  "relecture_juste_ou_tenue": "51/60 = 85,0 % (IC 95 % 73,9 à 91,9 %)",
+  "avec_ambigus": "52/60 = 86,7 % (IC 95 % 75,8 à 93,1 %)",
+  "note": "relecture juste ou tenue = 42 accords stricts + 9 désaccords où la première lecture est juste ; estimation de l'analyste, pas une mesure indépendante. Sur le tirage v24 la même estimation donnait 41/60 = 68,3 %. Les rangs 23 et 50 sont déjà comptés dans les 44 compatibles du contrôle.",
+  "strict_hors_pages_incompletes": "42/51 = 82,4 % (IC 95 % 69,7 à 90,4 %) : les 9 règles dont la page du lecteur n'avait pas le chapeau ou l'antécédent (5, 10, 12, 15, 18, 23, 29, 37, 46) sont écartées"
+ },
+ "desaccords": [
+  {
+   "rang": 3,
+   "lot": "47",
+   "n_lot": 214,
+   "article": "208 C",
+   "groupe": "CGI",
+   "premiere": "SA",
+   "lecteur": "EF",
+   "verdict": "ambigu",
+   "type_selon_guide": "EF~SA",
+   "regle_guide": "R11 (« réintègre » : effet, exemple 286 S) contre guide v2 Q3 / R8 (reprise d'un avantage à la sortie du régime)",
+   "motif": "« la société … et ses filiales doivent réintégrer … une somme correspondant au bénéfice distribuable … de l'exercice de sortie du régime … résultats exonérés en vertu du II » : en cas de sortie dans les dix ans, reprise d'une exonération (Q3 « reprise d'un avantage », R8 « conditions plus remplies ») mais la sortie n'est pas posée comme un manquement et R11 écrit « réintègre » = effet ; les deux lectures suivent une règle écrite. Pas de famille voisine (seule autre occurrence : 223 VO nonies n28 « réintègre » typé AS)."
+  },
+  {
+   "rang": 5,
+   "lot": "73",
+   "n_lot": 149,
+   "article": "50 duodecies",
+   "groupe": "annexe_IV",
+   "premiere": "EX",
+   "lecteur": "DF",
+   "verdict": "premiere",
+   "type_selon_guide": "EX",
+   "regle_guide": "guide v2 intro (liste de biens exonérés : exoneration, nomenclature : definition), Q4 (franchise), R9 / R6 (un élément prend le type de son chapeau), rappel v18 ; commit 5b35ed9",
+   "motif": "Liste d'importation en franchise de TVA dont le chapeau (« La liste … dont l'importation … peut avoir lieu en franchise de la taxe sur la valeur ajoutée, est fixée ainsi qu'il suit ») est à environ 200 à 600 alinéas de l'élément ; la page du lecteur ne donnait pas ce chapeau. Le chapeau pose une franchise de TVA à l'importation : l'élément (désignation de produits) prend ce type. La nomenclature n'est qu'un moyen de désigner les produits ; DF ne s'applique que si le chapeau est lui-même une définition.",
+   "artefact_page": true
+  },
+  {
+   "rang": 10,
+   "lot": "74",
+   "n_lot": 20,
+   "article": "50 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "EX",
+   "lecteur": "DF",
+   "verdict": "premiere",
+   "type_selon_guide": "EX",
+   "regle_guide": "idem rang 5",
+   "motif": "Liste de matériels d'équipement hôtelier importés en franchise de TVA (chapeau « 1. La liste des matériels … peut avoir lieu en franchise de la taxe sur la valeur ajoutée »), page sans chapeau.",
+   "artefact_page": true
+  },
+  {
+   "rang": 12,
+   "lot": "49",
+   "n_lot": 157,
+   "article": "219",
+   "groupe": "CGI",
+   "premiere": "SA",
+   "lecteur": "EF",
+   "verdict": "premiere",
+   "type_selon_guide": "SA",
+   "regle_guide": "guide v2 Q3 (reprise d'un avantage, intérêt de retard), R8 (reprise parce que les conditions ne sont plus remplies)",
+   "motif": "« Il en va de même en cas de réduction de capital non motivée par des pertes … avant la fin de la troisième année » prolonge la phrase qui précède dans le même alinéa (« si l'une des trois incorporations … n'est pas effectuée, la société acquitte … l'impôt au taux normal … majoré de l'intérêt de retard ») : reprise du taux réduit avec intérêt de retard = sanction. Le lecteur n'avait que le fragment « Il en va de même » sans antécédent (la page ne donne pas le début de la phrase coupée) : artefact de construction, EF par défaut.",
+   "artefact_page": true
+  },
+  {
+   "rang": 14,
+   "lot": "73",
+   "n_lot": 70,
+   "article": "50-00 J",
+   "groupe": "annexe_IV",
+   "premiere": "OB",
+   "lecteur": "PR",
+   "verdict": "lecteur",
+   "type_selon_guide": "PR",
+   "regle_guide": "précisions v3 (procédure / obligation : forme d'un dépôt prévu ailleurs), R4 d, rappel v24 (forme seule d'un dépôt = PR)",
+   "motif": "« La déclaration est conforme aux modèles repris aux annexes III et IV de l'arrêté » : le devoir de déclarer est posé aux alinéas précédents (I, II) ; la phrase ne dit que la forme (modèle) de la déclaration, comme « souscrite par voie électronique » (rappel v24, rang 46 du contrôle v24). PR."
+  },
+  {
+   "rang": 15,
+   "lot": "73",
+   "n_lot": 126,
+   "article": "50 duodecies",
+   "groupe": "annexe_IV",
+   "premiere": "EX",
+   "lecteur": "DF",
+   "verdict": "premiere",
+   "type_selon_guide": "EX",
+   "regle_guide": "idem rang 5",
+   "motif": "Liste d'importation en franchise de TVA dont le chapeau (« La liste … dont l'importation … peut avoir lieu en franchise de la taxe sur la valeur ajoutée, est fixée ainsi qu'il suit ») est à environ 200 à 600 alinéas de l'élément ; la page du lecteur ne donnait pas ce chapeau.",
+   "artefact_page": true
+  },
+  {
+   "rang": 18,
+   "lot": "74",
+   "n_lot": 42,
+   "article": "50 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "EX",
+   "lecteur": "DF",
+   "verdict": "premiere",
+   "type_selon_guide": "EX",
+   "regle_guide": "idem rang 5",
+   "motif": "Idem rang 10 (50 undecies, liste en franchise).",
+   "artefact_page": true
+  },
+  {
+   "rang": 23,
+   "lot": "54",
+   "n_lot": 128,
+   "article": "235 ter ZD",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "EF~EX",
+   "verdict": "premiere",
+   "type_selon_guide": "EX",
+   "regle_guide": "rappels v21 (« Les dispositions du I ne s'appliquent pas : » = EX) et restes v24 (impôt écarté pour une catégorie de cas = EX) ; R9 (type du chapeau)",
+   "motif": "Le chapeau « II. – La taxe n'est pas applicable : » (n126, typé EX) écarte la taxe sur les transactions financières pour des opérations listées ; chaque élément suit (8° rachats de titres destinés à un plan d'épargne d'entreprise). La page ne montrait que l'alinéa précédent, pas le chapeau ; le lecteur a vu l'alternative EX. Seule tension : la lettre de R9 (« ne sont pas applicables » = effet) est écartée par les rappels v21 et restes v24 pour un impôt écarté.",
+   "artefact_page": true
+  },
+  {
+   "rang": 24,
+   "lot": "69",
+   "n_lot": 163,
+   "article": "790 H",
+   "groupe": "CGI",
+   "premiere": "TX",
+   "lecteur": "EX",
+   "verdict": "lecteur",
+   "type_selon_guide": "EX",
+   "regle_guide": "R9 (un élément prend le type du chapeau), guide v2 introduction (liste de biens exonérés : exoneration ; type de la fonction de la liste, jamais du contenu), rappel restes v24 (élément de liste affranchi avec plafond en euros = EX)",
+   "motif": "Chapeau : « Les donations … sont exonérées de droits de mutation à titre gratuit, dans la limite de la valeur déclarée …, à concurrence de : » ; chaque élément « 1° 100 000 €, lorsqu'elles sont consenties au profit d'un descendant … » est un élément de la liste d'exonération. La première lecture a typé le contenu (montant : TX, Q5), pas la fonction de la liste."
+  },
+  {
+   "rang": 27,
+   "lot": "59",
+   "n_lot": 146,
+   "article": "275",
+   "groupe": "CGI",
+   "premiere": "EF",
+   "lecteur": "EX",
+   "verdict": "lecteur",
+   "type_selon_guide": "EX",
+   "regle_guide": "guide v2 Q4 (franchise) avant Q14 (faculté, R13) ; rappel v19 (« peut demander à être dispensé » : EX, Q4 avant la procédure)",
+   "motif": "« Les assujettis sont autorisés à recevoir ou à importer en franchise de la taxe sur la valeur ajoutée les biens qu'ils destinent à une livraison à l'exportation … » : le fond de la phrase est la franchise de TVA (régime des achats en franchise) ; « autorisés » ne fait que porter la faculté. Q4 passe avant R13."
+  },
+  {
+   "rang": 29,
+   "lot": "73",
+   "n_lot": 107,
+   "article": "50 duodecies",
+   "groupe": "annexe_IV",
+   "premiere": "EX",
+   "lecteur": "DF",
+   "verdict": "premiere",
+   "type_selon_guide": "EX",
+   "regle_guide": "idem rang 5",
+   "motif": "Liste d'importation en franchise de TVA dont le chapeau (« La liste … dont l'importation … peut avoir lieu en franchise de la taxe sur la valeur ajoutée, est fixée ainsi qu'il suit ») est à environ 200 à 600 alinéas de l'élément ; la page du lecteur ne donnait pas ce chapeau.",
+   "artefact_page": true
+  },
+  {
+   "rang": 37,
+   "lot": "73",
+   "n_lot": 235,
+   "article": "50 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "EX",
+   "lecteur": "DF",
+   "verdict": "premiere",
+   "type_selon_guide": "EX",
+   "regle_guide": "idem rang 5",
+   "motif": "Idem rang 10 (50 undecies, liste en franchise ; ici une position sans « Ex »).",
+   "artefact_page": true
+  },
+  {
+   "rang": 46,
+   "lot": "38",
+   "n_lot": 234,
+   "article": "1649 AD",
+   "groupe": "CGI",
+   "premiere": "DF",
+   "lecteur": "EF",
+   "verdict": "premiere",
+   "type_selon_guide": "DF",
+   "regle_guide": "guide v2 Q11 (définit une catégorie, « comprend », « est constitué »)",
+   "motif": "« Un dispositif transfrontière peut être constitué par une série de dispositifs. Il peut comporter plusieurs étapes ou parties. » précise la notion de dispositif transfrontière, comme la phrase qui précède dans le même alinéa : ce n'est ni une faculté ouverte à un contribuable (R13) ni une prescription. Le lecteur n'avait que la seconde phrase (« Il peut comporter … »), sans sujet. Confiance moyenne : DF~EF défendable.",
+   "artefact_page": true
+  },
+  {
+   "rang": 48,
+   "lot": "55",
+   "n_lot": 183,
+   "article": "238 quater I",
+   "groupe": "CGI",
+   "premiere": "FG",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "guide v2 Q2 (dispositions du même article : effet) avant Q9, rappel v21 (« s'applique également à » : EF)",
+   "motif": "« II. – Les dispositions du I s'appliquent également en cas de décès, cessation ou dissolution du constituant … » : extension du I du même article à d'autres événements, effet. Les trois autres phrases du même type dans les lots 38 à 75 sont EF (238 septies A n229, 39 octies A n206 et n213). Le I (n182) typé FG est une autre question (date de détermination des résultats), non changé."
+  },
+  {
+   "rang": 49,
+   "lot": "69",
+   "n_lot": 55,
+   "article": "774 bis",
+   "groupe": "CGI",
+   "premiere": "AS",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "guide v2 Q2 (dispositions d'un autre article écartées : effet) avant Q12 ; R11 (« ne s'applique pas » : effet)",
+   "motif": "« … l'article 784 ne s'applique ni sur la valeur des sommes d'argent … ni sur celle des biens … » : l'article 784 (rappel des donations antérieures) est écarté pour certaines valeurs ; Q2 dit expressément « Effet si elles sont écartées ». L'AS de la première lecture invoque Q12 (exclu de la base), qui vient après. Même famille : 199 undecies B n223, 199 undecies C n35, 217 duodecies n222 (« ne s'applique pas » typés EF)."
+  },
+  {
+   "rang": 50,
+   "lot": "61",
+   "n_lot": 143,
+   "article": "298 sexdecies F",
+   "groupe": "CGI",
+   "premiere": "PR",
+   "lecteur": "SA~PR",
+   "verdict": "lecteur",
+   "type_selon_guide": "SA",
+   "regle_guide": "guide v2 Q3 avant Q13 ; R8 (exclusion décidée parce que les conditions ne sont plus remplies : sanction, chapeau et chaque motif, la forme et la notification restant PR)",
+   "motif": "Chapeau « L'administration l'exclut du présent régime particulier dans les cas suivants » ; b. « Ou si l'administration peut présumer … que ses activités imposables ont pris fin » : exclusion du régime pour conditions plus remplies, R8 impose SA pour chaque motif. La première lecture a pris le sujet (administration) pour de la procédure. Le motif b (cessation d'activité) est le moins net des quatre motifs (a, b, c, d) mais suit la même règle ; le d (n144, non-respect systématique des règles) est un manquement net et est typé PR aussi.",
+   "ambiguite_lecteur": "SA~PR (le lecteur a SA en principal)"
+  },
+  {
+   "rang": 54,
+   "lot": "60",
+   "n_lot": 127,
+   "article": "287",
+   "groupe": "CGI",
+   "premiere": "OB",
+   "lecteur": "PR",
+   "verdict": "lecteur",
+   "type_selon_guide": "PR",
+   "regle_guide": "guide v2 Q7 (le mode de paiement relève de la procédure) ; rappel v24 (1716 bis : mode de paiement PR avant la faculté R13)",
+   "motif": "« Les nouveaux redevables sont autorisés … à acquitter la TVA par acomptes semestriels dont ils déterminent eux-mêmes le montant mais dont chacun doit représenter au moins 80 % … » : mode de paiement par acomptes (faculté + modalité), PR comme 1679 septies n141 (« peuvent réduire le montant de leurs acomptes »). La première lecture a pris « doit représenter au moins 80 % » (proposition subordonnée) pour le devoir."
+  },
+  {
+   "rang": 56,
+   "lot": "63",
+   "n_lot": 94,
+   "article": "31",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "PR",
+   "verdict": "lecteur",
+   "type_selon_guide": "PR",
+   "regle_guide": "rappel v24 (écrit sur cette phrase : « peut demander la reprise à son profit … du dispositif » = PR, demande adressée à l'administration), R13 exception, rappel v19",
+   "motif": "La relecture des lots n'a pas été mise à jour après le rappel v24 : 5 occurrences de la même phrase de l'article 31 restent EX (n41, n52, n59, n77, n94) contre une PR (n33)."
+  }
+ ],
+ "confusions_premiere_vers_lecteur": {
+  "EX→DF": 6,
+  "SA→EF": 2,
+  "OB→PR": 2,
+  "TX→EX": 1,
+  "EF→EX": 1,
+  "FG→EF": 1,
+  "AS→EF": 1,
+  "PR→SA~PR": 1,
+  "EX→EF~EX": 1,
+  "DF→EF": 1,
+  "EX→PR": 1
+ },
+ "motifs_recurrents": [
+  {
+   "motif": "élément de liste vu sans son chapeau (artefact du contrôle)",
+   "rangs": [
+    5,
+    10,
+    15,
+    18,
+    23,
+    29,
+    37
+   ],
+   "n": 7,
+   "verdicts": "première 7",
+   "sens": "les 6 listes d'importation en franchise de l'annexe IV (50 duodecies, 50 undecies) ont leur chapeau à 200 à 600 alinéas ; la page montre « Ex 90-16 » puis la désignation, sans chapeau ; le lecteur applique « nomenclature : DF ». Le guide dit que la liste de biens exonérés est EX et que DF s'applique à une liste de notions ; la première lecture (et le commit 5b35ed9) suit le chapeau. Le rang 23 relève du même défaut (chapeau « La taxe n'est pas applicable » absent de la page).",
+   "regle": "guide v2 intro et Q4, R9 / R6, rappel v18 (liste d'opérations exonérées = EX)"
+  },
+  {
+   "motif": "phrase coupée : fragment sans antécédent",
+   "rangs": [
+    12,
+    46
+   ],
+   "n": 2,
+   "verdicts": "première 2",
+   "sens": "la page donne un fragment (« Il en va de même … », « Il peut comporter … ») dont l'antécédent est dans la même phrase ou le même alinéa ; le lecteur tape le fragment seul.",
+   "regle": "v17 : lire la citation entière ; construction de la page"
+  },
+  {
+   "motif": "forme ou modalité d'un dépôt ou d'un paiement typée obligation",
+   "rangs": [
+    14,
+    54
+   ],
+   "n": 2,
+   "verdicts": "lecteur 2",
+   "sens": "« est conforme aux modèles » (forme d'une déclaration) et « autorisés à acquitter par acomptes » (mode de paiement) typés OB par la première lecture, sur le devoir implicite ou la subordonnée ; PR selon Q7, R4 d et rappel v24.",
+   "regle": "précisions v3, R4 d, Q7, rappel v24 (1716 bis, voie électronique)"
+  },
+  {
+   "motif": "règle déjà écrite dans le guide non appliquée par la relecture des lots",
+   "rangs": [
+    24,
+    27,
+    48,
+    49,
+    50,
+    56
+   ],
+   "n": 6,
+   "verdicts": "lecteur 6",
+   "sens": "R9 (élément = type du chapeau) pour 790 H ; Q4 avant faculté pour 275 ; Q2 (même article, ou article écarté) pour 238 quater et 774 bis ; R8 (exclusion = SA) pour 298 sexdecies F ; rappel v24 sur 31, écrit après la relecture et non propagé aux cinq occurrences de la phrase.",
+   "regle": "R9, Q4, Q2, R8, rappel v24"
+  },
+  {
+   "motif": "sanction contre effet à la sortie ou à la reprise d'un régime",
+   "rangs": [
+    3,
+    12
+   ],
+   "n": 2,
+   "verdicts": "première 1 (12), ambigu 1 (3)",
+   "sens": "reprise d'un avantage avec intérêt de retard (12 : sanction nette) ; réintégration à la sortie d'un régime sans manquement (3 : R11 « réintègre » contre Q3 / R8).",
+   "regle": "Q3, R8, R11"
+  }
+ ],
+ "diagnostic": "Net progrès sur v24 (61,7 % strict) : 70,0 % strict, et 85,0 % si la première lecture tient sur ses cas (68,3 % en v24). Sur 18 désaccords, 9 (rangs 5, 10, 12, 15, 18, 23, 29, 37, 46) tiennent à ce que la page du lecteur n'avait pas le chapeau ou l'antécédent : c'est la limite de construction déjà relevée en v24 (rangs 13 et 37), non corrigée dans le tirage v25 ; l'écart strict sous-estime donc la relecture, surtout sur l'annexe IV (8/15 strict, dont 6 désaccords du même type). Les 8 vraies erreurs de la relecture (14, 24, 27, 48, 49, 50, 54, 56) sont des règles écrites non appliquées, chacune isolée ou en famille de 2 à 5 règles ; pas de défaut systématique (pas de retour du défaut AS de v23). Les 6 listes de l'annexe IV sont cohérentes avec leurs voisines (50 duodecies : 71 EX sur 71, 50 undecies : 57 EX plus 3 règles hors liste), donc pas de balayage à faire.",
+ "corrections_proposees": [
+  {
+   "lot": "73",
+   "n_lot": 70,
+   "rang": 14,
+   "article": "50-00 J (annexe IV)",
+   "actuel": "OB",
+   "propose": "PR",
+   "raison": "forme (modèle) d'une déclaration posée ailleurs ; à faire avec n69 « transmise au service des douanes … établie conformément aux modèles » (destinataire et forme)"
+  },
+  {
+   "lot": "69",
+   "n_lot": 163,
+   "rang": 24,
+   "article": "790 H",
+   "actuel": "TX",
+   "propose": "EX",
+   "raison": "éléments de la liste d'exonération « à concurrence de » (R9) ; à faire avec n164 et n165 ; n167 (« ne peuvent être exonérées qu'à hauteur de 100 000 € ») à relire (plafond global de l'exonération)"
+  },
+  {
+   "lot": "59",
+   "n_lot": 146,
+   "rang": 27,
+   "article": "275",
+   "actuel": "EF",
+   "propose": "EX",
+   "raison": "achats en franchise de TVA, Q4 avant R13"
+  },
+  {
+   "lot": "55",
+   "n_lot": 183,
+   "rang": 48,
+   "article": "238 quater I",
+   "actuel": "FG",
+   "propose": "EF",
+   "raison": "dispositions du I rendues applicables à d'autres cas, même article (Q2, rappel v21)"
+  },
+  {
+   "lot": "69",
+   "n_lot": 55,
+   "rang": 49,
+   "article": "774 bis",
+   "actuel": "AS",
+   "propose": "EF",
+   "raison": "article 784 écarté (Q2 : effet si écartées)"
+  },
+  {
+   "lot": "61",
+   "n_lot": 143,
+   "rang": 50,
+   "article": "298 sexdecies F",
+   "actuel": "PR",
+   "propose": "SA",
+   "raison": "motif d'exclusion du régime (R8) ; à faire avec n144 (non-respect systématique des règles) ; relire les motifs a et c et le chapeau, non portés comme règles"
+  },
+  {
+   "lot": "60",
+   "n_lot": 127,
+   "rang": 54,
+   "article": "287",
+   "actuel": "OB",
+   "propose": "PR",
+   "raison": "mode de paiement par acomptes (Q7, rappel v24) ; relire n123 et n126 (« S'il estime … il peut modifier le montant de ces acomptes », OB, voisin de 1679 septies n141 en PR)"
+  },
+  {
+   "lot": "63",
+   "n_lot": 94,
+   "rang": 56,
+   "article": "31",
+   "actuel": "EX",
+   "propose": "PR",
+   "raison": "demande de reprise adressée à l'administration (rappel v24) ; mêmes phrases n41, n52, n59, n77 EX→PR (n33 est déjà PR)"
+  },
+  {
+   "lot": "47",
+   "n_lot": 214,
+   "rang": 3,
+   "article": "208 C",
+   "actuel": "SA",
+   "propose": "aucune (ambigu)",
+   "raison": "à trancher par un rappel : réintégration à la sortie d'un régime sans manquement posé = EF (R11) ou SA (Q3) ; proposition EF si on suit R11 (exemple 286 S), sinon garder SA"
+  }
+ ],
+ "balayages_proposes": [
+  {
+   "famille": "éléments de liste sous un chapeau d'exonération « à concurrence de / à hauteur de » typés par leur montant (TX, CD)",
+   "regle": "R9, guide v2 introduction",
+   "cibles": "790 H n163 à n165 (TX) ; à lire pour le chapeau : 81 n78 (EX déjà), 50-0 n117 et n118 (CD, chapeau micro-entreprises, sans doute CD à garder), 4 J n45 à n48 (CD, liste de plafonds de dépenses, à garder)",
+   "proposition": "relire chaque liste avec son chapeau ; seul 790 H est à changer (TX→EX) sur ce détecteur"
+  },
+  {
+   "famille": "forme d'une déclaration « conforme / établie conformément aux modèles » typée OB",
+   "regle": "R4 d, précisions v3, rappel v24",
+   "cibles": "annexe IV : 50-0 A lot 72 n204 et n207, 50-0 A bis lot 72 n217, 50-00 J lot 73 n69 et n70 ; les 12 autres occurrences (210 E bis, 219, 286, 287, 289 B, 38, 54 octies, 982 …) mêlent un devoir (joindre, fournir) et restent OB",
+   "proposition": "OB→PR après relecture individuelle quand la phrase ne dit que la forme ou le destinataire"
+  },
+  {
+   "famille": "phrase de l'article 31 « peut demander la reprise à son profit … du dispositif »",
+   "regle": "rappel v24",
+   "cibles": "lot 63 n41, n52, n59, n77, n94",
+   "proposition": "EX→PR (n33 déjà PR)"
+  },
+  {
+   "famille": "mode de paiement par acomptes (« autorisés … à acquitter par acomptes », « peut modifier le montant des acomptes »)",
+   "regle": "Q7, rappel v24 (1716 bis), voisin 1679 septies n141 PR",
+   "cibles": "287 n123, n126, n127 (OB) ; 1693 bis lot 41 n3 (EF)",
+   "proposition": "→ PR après relecture"
+  },
+  {
+   "famille": "exclusion du régime par l'administration avec motifs énumérés",
+   "regle": "R8",
+   "cibles": "298 sexdecies F n143 et n144 ; le détecteur par expression ne trouve pas d'autre liste de ce type typée PR dans les lots 38 à 75 (219 n107 à n134 : moins-values, AS à garder)",
+   "proposition": "PR→SA pour n143 et n144 ; chercher à la main les listes « l'administration peut exclure / résilier »"
+  },
+  {
+   "famille": "franchise de TVA à la réception ou à l'importation typée EF",
+   "regle": "Q4",
+   "cibles": "275 n146 ; autres alinéas de 275 (n147 à n151) à relire ; le détecteur « en franchise » ne montre pas d'autre EF de ce type",
+   "proposition": "EF→EX après relecture"
+  },
+  {
+   "famille": "« Les dispositions du I s'appliquent également » / « l'article X ne s'applique pas » typés FG ou AS",
+   "regle": "Q2, rappel v21",
+   "cibles": "238 quater I n183 (FG) ; 774 bis n55 (AS) ; les 6 autres du détecteur sont déjà EF",
+   "proposition": "changer les deux ; pas d'autre balayage"
+  }
+ ],
+ "rappels_de_guide_proposes": [
+  "Liste d'importation ou de livraison en franchise (50 duodecies, 50 undecies, 50 octies, 275) : EX pour chaque désignation, même sous forme de nomenclature ; DF seulement si le chapeau définit des notions (redit Q4, R9, rappel v18).",
+  "Chapeau « La taxe / l'impôt n'est pas applicable : » : EX pour le chapeau et chaque élément ; la lettre de R9 (« ne sont pas applicables » = EF) vise une condition ou un avantage écartés, pas un impôt (rappel v21, restes v24). À préciser dans R9.",
+  "« est conforme aux modèles », « est établie conformément au modèle » : forme d'une déclaration, PR (R4 d) ; OB seulement si la phrase impose de joindre ou de fournir.",
+  "« autorisés à acquitter par acomptes », « peut modifier le montant des acomptes » : mode de paiement, PR (Q7).",
+  "Exclusion du régime décidée par l'administration pour un motif énuméré : SA pour chaque motif (R8), PR pour la forme et la notification.",
+  "À trancher : réintégration à la sortie d'un régime sans manquement (208 C) : EF (R11) ou SA (Q3) ; proposition EF.",
+  "Construction du contrôle v26 : afficher le chapeau de liste même éloigné (pour les listes de plus de 20 alinéas, le résumer en une ligne « liste des produits importés en franchise de TVA ») et le début de la phrase quand la citation est un fragment après « ; » ou après un point ; sinon 9 désaccords sur 18 sont des artefacts."
+ ],
+ "decision": "Rien d'appliqué : aucune étiquette, aucune donnée, aucun guide modifié. 8 corrections de rang (plus leurs voisines : 790 H n164 n165, 50-00 J n69, 298 sexdecies F n144, 287 n123 n126, 1693 bis n3, 31 n41 n52 n59 n77) et les balayages sont à valider avant tout relabel ; le rang 3 attend une décision sur le guide.",
+ "limite": "analyse faite par un seul rédacteur (Modèle de langage), règle par règle, à partir de la page du lecteur, de l'article du corpus (alinéas voisins, chapeau de liste) et des lectures des lots voisins ; verdicts non relus par un second lecteur ; les détecteurs par expression régulière servent seulement à trouver des voisines, aucune étiquette n'a été posée par script ; le rang 46 est de confiance moyenne."
+}

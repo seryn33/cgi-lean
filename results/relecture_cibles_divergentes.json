@@ -1,0 +1,2822 @@
+{
+  "fraicheur": "2026-12-13T21:27:49",
+  "manifeste": "fraicheur_20261213/archives.json",
+  "methode": "Positions en caractères, origine zéro, dans le corps normalisé par legi.corps_xml. Début inclus, fin exclue. Les liens CITATION portent sur l’article entier. Une version liée introuvable ne suffit pas à établir l’absence du numéro.",
+  "cas": {
+    "HIE-01-0099": {
+      "code": "an4",
+      "article": "1",
+      "extrait": "article 9",
+      "contexte": "trangère sont publiés par l'institut national de la statistique et des études économiques doivent lorsqu'elles optent en vue du calcul des provisions pour fluctuation des cours pour le mode prévu à l'article 9 de ladite annexe faire état quelle que soit la qualité des matières dont il s'agit comprises dans leur stock de base des cours publiés par le bulletin mensuel de la statistique générale de l",
+      "code_initial": "cgi",
+      "cible": "9",
+      "cid_attendu": "LEGITEXT000006069577",
+      "candidats": [
+        "cgi",
+        "an3"
+      ],
+      "verdict_registre": "rejete",
+      "motif": "L’article 4 de l’annexe III est nommé plus haut. L’article 9 de cette annexe traite du calcul des provisions.",
+      "theoreme": null,
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000006300208",
+          "sha256_xml": "aae8575d478970d2ff865d79c7f8162b5fd7d2e808a953bd499459922e26ef5a",
+          "position": 350,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069574",
+              "id": "LEGIARTI000006297582",
+              "libelle": "Code général des impôts, annexe 3, CGIAN3. - art. 9 (V)"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": false,
+          "versions": {
+            "cgi": [
+              {
+                "id": "LEGIARTI000048098356",
+                "debut": "1950-04-30",
+                "fin": "1979-07-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006307043",
+                "debut": "1979-07-01",
+                "fin": "1980-01-19",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ],
+            "an3": [
+              {
+                "id": "LEGIARTI000006297582",
+                "debut": "1979-07-01",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR",
+                "en_vigueur": true
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000006300208",
+          "sha256_xml": "aae8575d478970d2ff865d79c7f8162b5fd7d2e808a953bd499459922e26ef5a",
+          "position": 350,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069574",
+              "id": "LEGIARTI000006297582",
+              "libelle": "Code général des impôts, annexe 3, CGIAN3. - art. 9 (V)"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": false,
+          "versions": {
+            "cgi": [
+              {
+                "id": "LEGIARTI000048098356",
+                "debut": "1950-04-30",
+                "fin": "1979-07-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006307043",
+                "debut": "1979-07-01",
+                "fin": "1980-01-19",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ],
+            "an3": [
+              {
+                "id": "LEGIARTI000006297582",
+                "debut": "1979-07-01",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR",
+                "en_vigueur": true
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "an3",
+      "cid_retenu": "LEGITEXT000006069574",
+      "passage_verifie": "article 9 de ladite annexe",
+      "antecedent": "article 4 de l'annexe III au code général des impôts",
+      "classement": "cible différente",
+      "decision": "rejet maintenu",
+      "version_retenue": "LEGIARTI000006297582",
+      "portee_lean": "aucune confirmation"
+    },
+    "REF-01-0059": {
+      "code": "cgi",
+      "article": "1840 G ter",
+      "extrait": "article 1594",
+      "contexte": "II. – En cas de non-respect des engagements prévus au II de l'article 1135 bis, à l'article 1137 et au I bis de l'article 1594, un droit supplémentaire de 1 % s'ajoute aux droits et à l'intérêt de retard prévu à l'article 1727.",
+      "code_initial": "cgi",
+      "cible": "1594",
+      "cid_attendu": "LEGITEXT000006069577",
+      "candidats": [
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le parent concorde. Version liée introuvable pour 1594.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0059",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000053543390",
+          "sha256_xml": "f83570c060afb0e15c9609abcf50dbee5047efb34af4e0551bad957b629dbb13",
+          "position": 782,
+          "citations": [],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "cgi": []
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000053543390",
+          "sha256_xml": "678c047c75f2000bf37cd36eb3cc235eef728b1cbec085df7f2706383f0095cc",
+          "position": 782,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000049218046",
+              "libelle": "Code général des impôts, CGI. - art. 1594 (V)"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "cgi": []
+          }
+        }
+      },
+      "decision": "sans changement",
+      "classement": "version invérifiable",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0060": {
+      "code": "cgi",
+      "article": "1847",
+      "extrait": "article 1666",
+      "contexte": "Le contribuable en réclamation qui, sans avoir constitué des garanties, a néanmoins régulièrement sollicité le bénéfice des dispositions de l’article 1666 du présent code, ne peut être poursuivi par voie de vente, pour la partie contestée de l’impôt, jusqu’à ce qu’une décision ait été prise soit par le directeur des contributions directes, soit par le tribunal administratif.",
+      "code_initial": "cgi",
+      "cible": "1666",
+      "cid_attendu": "LEGITEXT000006069577",
+      "candidats": [
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le parent concorde. Version liée introuvable pour 1666.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0060",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000049493915",
+          "sha256_xml": "86ec3232e32ea22c4a8b44d564f4660c1ceb30e1e9fe74395151ed60e5a4100d",
+          "position": 142,
+          "citations": [],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "cgi": []
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000049493915",
+          "sha256_xml": "b4e0ff08ea55859a8569f40da4280ab7e5aca2c5cf6e8800d314e4fb690c595d",
+          "position": 142,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000049234397",
+              "libelle": "Code général des impôts, CGI. - art. 1666 (V)"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "cgi": []
+          }
+        }
+      },
+      "decision": "sans changement",
+      "classement": "version invérifiable",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0064": {
+      "code": "cgi",
+      "article": "199 undecies B",
+      "extrait": "article 217 undecies et 66",
+      "contexte": "2° Les investissements sont mis à la disposition d'une entreprise dans le cadre d'un contrat de location respectant les conditions mentionnées aux quinzième à dix-huitième alinéas du I de l'article 217 undecies et 66 % de la réduction d'impôt sont rétrocédés à l'entreprise locataire sous forme de diminution du loyer et du prix de cession du bien à l'exploitant. Les dispositions du trente",
+      "code_initial": "cgi",
+      "cible": "66",
+      "cid_attendu": "LEGITEXT000006069577",
+      "candidats": [
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le taux rétrocédé au locataire est de 66 %. La citation extraite s’arrête avant le signe %. Aucun renvoi à un article 66.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0064",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000046892900",
+          "sha256_xml": "500eb3880ef3ffd7f898023e54803e6f68764b0457b86dfc71da7338d8dd8630",
+          "position": 17326,
+          "citations": [],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "cgi": [
+              {
+                "id": "LEGIARTI000048118104",
+                "debut": "1950-04-30",
+                "fin": "1955-05-08",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000049691977",
+                "debut": "1955-05-08",
+                "fin": "1979-07-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006307061",
+                "debut": "1979-07-01",
+                "fin": "1982-01-01",
+                "etat": "TRANSFERE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000046892900",
+          "sha256_xml": "68ed92b1beee1cd9ab5ae7e34e934e082392b1f3f68ee4f95d538a43b64e7a9b",
+          "position": 17325,
+          "citations": [],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "cgi": [
+              {
+                "id": "LEGIARTI000048118104",
+                "debut": "1950-04-30",
+                "fin": "1955-05-08",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000049691977",
+                "debut": "1955-05-08",
+                "fin": "1979-07-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006307061",
+                "debut": "1979-07-01",
+                "fin": "1982-01-01",
+                "etat": "TRANSFERE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": null,
+      "cid_retenu": null,
+      "passage_verifie": "article 217 undecies et 66 % de la réduction d'impôt",
+      "classement": "erreur de découpage",
+      "decision": "écarté",
+      "version_retenue": null,
+      "portee_lean": "source seule"
+    },
+    "REF-01-0125": {
+      "code": "an2",
+      "article": "263",
+      "extrait": "article 264",
+      "contexte": "Sous réserve des dispositions de l'article 264 (1) le remboursement forfaitaire est liquidé sur le montant net des encaissements correspondant aux ventes ou aux livraisons qui ouvrent droit à ce remboursement.",
+      "code_initial": "an2",
+      "cible": "264",
+      "cid_attendu": "LEGITEXT000006069569",
+      "candidats": [
+        "an2",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "L’article 264 de l’annexe II traitait du remboursement forfaitaire. Le NOTA de la source déclare ces mots sans objet.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0125",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000024182260",
+          "sha256_xml": "6af37618d9da4ab9c618a196ab9cd8b286e1364570e3c7f7c1694f331383ae4d",
+          "position": 35,
+          "citations": [],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "an2": [
+              {
+                "id": "LEGIARTI000006294569",
+                "debut": "1979-07-01",
+                "fin": "1993-02-24",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006294570",
+                "debut": "1993-02-24",
+                "fin": "2004-08-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006294571",
+                "debut": "2004-08-31",
+                "fin": "2010-09-13",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ],
+            "cgi": []
+          },
+          "nota": "(1) Les mots : \"Sous réserve des dispositions de l'article 264\" deviennent sans objet.\n\nModification effectuée en conséquence de l'article 1er (L) du décret 2010-1075 du 10 septembre 2010"
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000024182260",
+          "sha256_xml": "74eb9a3fece45cc6395ba3e08c864c4b113a3ec134a2057df599275a9c24cfc0",
+          "position": 35,
+          "citations": [],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "an2": [
+              {
+                "id": "LEGIARTI000006294569",
+                "debut": "1979-07-01",
+                "fin": "1993-02-24",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006294570",
+                "debut": "1993-02-24",
+                "fin": "2004-08-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006294571",
+                "debut": "2004-08-31",
+                "fin": "2010-09-13",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ],
+            "cgi": []
+          },
+          "nota": "(1) Les mots : \"Sous réserve des dispositions de l'article 264\" deviennent sans objet.\n\nModification effectuée en conséquence de l'article 1er (L) du décret 2010-1075 du 10 septembre 2010"
+        }
+      },
+      "decision": "sans changement",
+      "classement": "cible concordante",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0127": {
+      "code": "an2",
+      "article": "276",
+      "extrait": "article 281",
+      "contexte": "Le demandeur doit remplir les conditions requises pour l'exercice d'une profession commerciale et fournir une caution solvable qui garantit à l'administration des douanes et droits indirects le paiement du précompte sur remise prévue à l'article 281.",
+      "code_initial": "an2",
+      "cible": "281",
+      "cid_attendu": "LEGITEXT000006069569",
+      "candidats": [
+        "an2",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le libellé CGIAN2 281 et le précompte sur remise concordent avec l’annexe II.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0127",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000006295637",
+          "sha256_xml": "f836f84ce28a6ab8a3b7d8d85cd282c8d2cbca156aa92ab14bef75cf16370078",
+          "position": 553,
+          "citations": [
+            {
+              "cid": "",
+              "id": "",
+              "libelle": "CGIAN2 281"
+            }
+          ],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "an2": [
+              {
+                "id": "LEGIARTI000006294700",
+                "debut": "1979-07-01",
+                "fin": "1993-03-11",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006294701",
+                "debut": "1993-01-01",
+                "fin": "2006-06-29",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006294702",
+                "debut": "2006-06-29",
+                "fin": "2025-11-07",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ],
+            "cgi": [
+              {
+                "id": "LEGIARTI000048218293",
+                "debut": "1950-04-30",
+                "fin": "1950-10-10",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000049326993",
+                "debut": "1950-10-10",
+                "fin": "1954-08-15",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000049579503",
+                "debut": "1954-08-15",
+                "fin": "1979-07-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304373",
+                "debut": "1979-07-01",
+                "fin": "1989-07-14",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304374",
+                "debut": "1989-07-14",
+                "fin": "1989-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304375",
+                "debut": "1989-12-30",
+                "fin": "1991-06-24",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304376",
+                "debut": "1991-06-24",
+                "fin": "1993-08-18",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000006295637",
+          "sha256_xml": "f836f84ce28a6ab8a3b7d8d85cd282c8d2cbca156aa92ab14bef75cf16370078",
+          "position": 553,
+          "citations": [
+            {
+              "cid": "",
+              "id": "",
+              "libelle": "CGIAN2 281"
+            }
+          ],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "an2": [
+              {
+                "id": "LEGIARTI000006294700",
+                "debut": "1979-07-01",
+                "fin": "1993-03-11",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006294701",
+                "debut": "1993-01-01",
+                "fin": "2006-06-29",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006294702",
+                "debut": "2006-06-29",
+                "fin": "2025-11-07",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ],
+            "cgi": [
+              {
+                "id": "LEGIARTI000048218293",
+                "debut": "1950-04-30",
+                "fin": "1950-10-10",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000049326993",
+                "debut": "1950-10-10",
+                "fin": "1954-08-15",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000049579503",
+                "debut": "1954-08-15",
+                "fin": "1979-07-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304373",
+                "debut": "1979-07-01",
+                "fin": "1989-07-14",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304374",
+                "debut": "1989-07-14",
+                "fin": "1989-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304375",
+                "debut": "1989-12-30",
+                "fin": "1991-06-24",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304376",
+                "debut": "1991-06-24",
+                "fin": "1993-08-18",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "decision": "sans changement",
+      "classement": "cible concordante",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0128": {
+      "code": "an2",
+      "article": "286 I",
+      "extrait": "article 614",
+      "contexte": "IX. – La validation des documents mentionnés aux articles 302 M, 302 M bis et 302 M ter du code général des impôts pour l'expédition ou l'enlèvement des produits vitivinicoles n'est possible que si l'entrepositaire agréé respecte les obligations afférentes à la tenue de la comptabilité matières telles que prévues par le présent article et les obligations mentionnées à l'article 614.",
+      "code_initial": "an2",
+      "cible": "614",
+      "cid_attendu": "LEGITEXT000006069569",
+      "candidats": [
+        "an2",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le IX rattache les formalités d’enlèvement au CGI. Le lien de novembre et l’article 286 J, XI, confirment cette lecture. Le lien n’est plus renseigné en décembre.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0128",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000038668407",
+          "sha256_xml": "c027b5a80acd8b6e2322706067aef70ea75ec3279c78b13c16926232a7f0a641",
+          "position": 6788,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000006305149",
+              "libelle": "Code général des impôts, CGI. - art. 614"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000006305149",
+                "debut": "1950-04-30",
+                "fin": "2025-07-01",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000038668407",
+          "sha256_xml": "fb1189b6f4598865ecdd40a2ef49d07fd0ba2f8d2fd85e246aab129521548a62",
+          "position": 6788,
+          "citations": [],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000006305149",
+                "debut": "1950-04-30",
+                "fin": "2025-07-01",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "cgi",
+      "cid_retenu": "LEGITEXT000006069577",
+      "passage_verifie": "les obligations mentionnées à l'article 614",
+      "classement": "cible différente",
+      "decision": "maintenu",
+      "version_retenue": "LEGIARTI000006305149",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0139": {
+      "code": "an2",
+      "article": "371 QA",
+      "extrait": "article 1649 quater H",
+      "contexte": "8° A ne pas sous-traiter les missions prévues à l'article 1649 quater H à des professionnels de l'expertise comptable ou avocats dont l'adhérent a utilisé les services au titre de l'exercice contrôlé, ainsi que les structures dans lesquelles ceux-ci exercent.",
+      "code_initial": "an2",
+      "cible": "1649 quater H",
+      "cid_attendu": "LEGITEXT000006069569",
+      "candidats": [
+        "an2",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le 8° traite des missions des associations agréées. Le lien et le contenu du H du CGI corroborent la cible implicite.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0139",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000033238558",
+          "sha256_xml": "9fb9554a8cd97190c38d11277a1a5a76d104ce6095ccbf8430cacf179c8c892b",
+          "position": 2494,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000006306965",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater H"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000006306965",
+                "debut": "1979-07-01",
+                "fin": "1989-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006306966",
+                "debut": "1989-12-30",
+                "fin": "2007-12-28",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000017888096",
+                "debut": "2007-12-28",
+                "fin": "2010-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000020038777",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201908",
+                "debut": "2010-05-01",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815906",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000046875405",
+                "debut": "2030-01-01",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR_DIFF",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000033238558",
+          "sha256_xml": "77ee4a513fb66d9464fff3ce351e7416df9be75b6aa861a17abe15e1057eab8e",
+          "position": 2494,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000006306965",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater H"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000006306965",
+                "debut": "1979-07-01",
+                "fin": "1989-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006306966",
+                "debut": "1989-12-30",
+                "fin": "2007-12-28",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000017888096",
+                "debut": "2007-12-28",
+                "fin": "2010-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000020038777",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201908",
+                "debut": "2010-05-01",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815906",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000046875405",
+                "debut": "2030-01-01",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR_DIFF",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "cgi",
+      "cid_retenu": "LEGITEXT000006069577",
+      "passage_verifie": "8° A ne pas sous-traiter les missions prévues à l'article 1649 quater H",
+      "classement": "cible différente",
+      "decision": "maintenu",
+      "version_retenue": "LEGIARTI000031815906",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0141": {
+      "code": "an2",
+      "article": "371 Z quater",
+      "extrait": "article 1649 quater C",
+      "contexte": "L'agrément spécifique d'organisme mixte de gestion agréé prévu à l'article 1649 quater K ter du même code se substitue à l'agrément délivré au centre de gestion mentionné à l'article 1649 quater C ou à l'association agréée mentionnée à l'article 1649 quater F du même code.",
+      "code_initial": "an2",
+      "cible": "1649 quater C",
+      "cid_attendu": "LEGITEXT000006069569",
+      "candidats": [
+        "an2",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le paragraphe rattache K ter et F au même code, le CGI nommé en ouverture. Le C traite des centres de gestion.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0141",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000033238703",
+          "sha256_xml": "5a3e9515d76370dd7a52d63e8d233f0d41a849d9b18341b3b7e2887c14b91e28",
+          "position": 927,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000006306955",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater C (V)"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000006306955",
+                "debut": "1979-07-01",
+                "fin": "1995-10-27",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006306956",
+                "debut": "1995-10-27",
+                "fin": "2005-08-03",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006306957",
+                "debut": "2006-01-01",
+                "fin": "2011-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000023585884",
+                "debut": "2011-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000033238703",
+          "sha256_xml": "5a3e9515d76370dd7a52d63e8d233f0d41a849d9b18341b3b7e2887c14b91e28",
+          "position": 927,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000006306955",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater C (V)"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000006306955",
+                "debut": "1979-07-01",
+                "fin": "1995-10-27",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006306956",
+                "debut": "1995-10-27",
+                "fin": "2005-08-03",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006306957",
+                "debut": "2006-01-01",
+                "fin": "2011-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000023585884",
+                "debut": "2011-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "cgi",
+      "cid_retenu": "LEGITEXT000006069577",
+      "passage_verifie": "centre de gestion mentionné à l'article 1649 quater C",
+      "antecedent": "article 1649 quater K ter du code général des impôts",
+      "classement": "cible différente",
+      "decision": "maintenu",
+      "version_retenue": "LEGIARTI000023585884",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0142": {
+      "code": "an2",
+      "article": "371 bis C bis",
+      "extrait": "article 1649 quater L",
+      "contexte": "La convention du professionnel n'est pas renouvelée si le nombre des clients ou adhérents vis-à-vis desquels le professionnel exerce la mission prévue à l'article 1649 quater L précité n'atteint pas mille dans un délai de trois ans à compter de la date de conclusion de la convention.",
+      "code_initial": "an2",
+      "cible": "1649 quater L",
+      "cid_attendu": "LEGITEXT000006069569",
+      "candidats": [
+        "an2",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le seuil de renouvellement renvoie au L du CGI nommé avec M en ouverture.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0142",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000033230802",
+          "sha256_xml": "edef57127eba13e6cc8996ce839fbb0fc823aa889e097a152ba0bc586109c52a",
+          "position": 546,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000020007373",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater L"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000020038331",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201902",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025074074",
+                "debut": "2011-12-30",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815879",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000033230802",
+          "sha256_xml": "edef57127eba13e6cc8996ce839fbb0fc823aa889e097a152ba0bc586109c52a",
+          "position": 546,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000020007373",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater L"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000020038331",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201902",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025074074",
+                "debut": "2011-12-30",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815879",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "cgi",
+      "cid_retenu": "LEGITEXT000006069577",
+      "passage_verifie": "article 1649 quater L précité n'atteint pas mille",
+      "antecedent": "articles 1649 quater L et 1649 quater M du code général des impôts",
+      "classement": "cible différente",
+      "decision": "maintenu",
+      "version_retenue": "LEGIARTI000031815879",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0143": {
+      "code": "an2",
+      "article": "371 bis C bis",
+      "extrait": "article 1649 quater L",
+      "contexte": "Pour attribuer à un établissement secondaire l'exercice de la mission prévue à l'article 1649 quater L précité, le professionnel justifie, pour chaque établissement concerné, d'un nombre de cinq cents clients ou adhérents supplémentaires au-delà du seuil mentionné au deuxième alin",
+      "code_initial": "an2",
+      "cible": "1649 quater L",
+      "cid_attendu": "LEGITEXT000006069569",
+      "candidats": [
+        "an2",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "La mission de l’établissement secondaire reprend le L du CGI nommé avec M en ouverture.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0143",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000033230802",
+          "sha256_xml": "edef57127eba13e6cc8996ce839fbb0fc823aa889e097a152ba0bc586109c52a",
+          "position": 758,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000020007373",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater L"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000020038331",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201902",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025074074",
+                "debut": "2011-12-30",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815879",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000033230802",
+          "sha256_xml": "edef57127eba13e6cc8996ce839fbb0fc823aa889e097a152ba0bc586109c52a",
+          "position": 758,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000020007373",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater L"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000020038331",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201902",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025074074",
+                "debut": "2011-12-30",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815879",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "cgi",
+      "cid_retenu": "LEGITEXT000006069577",
+      "passage_verifie": "article 1649 quater L précité, le professionnel justifie",
+      "antecedent": "articles 1649 quater L et 1649 quater M du code général des impôts",
+      "classement": "cible différente",
+      "decision": "maintenu",
+      "version_retenue": "LEGIARTI000031815879",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0144": {
+      "code": "an2",
+      "article": "371 bis C bis",
+      "extrait": "article 1649 quater L",
+      "contexte": "blissement concerné, d'un nombre de cinq cents clients ou adhérents supplémentaires au-delà du seuil mentionné au deuxième alinéa et confie à cet établissement la réalisation des contrôles prévus à l'article 1649 quater L précité pour au moins cinq cents adhérents ou clients.",
+      "code_initial": "an2",
+      "cible": "1649 quater L",
+      "cid_attendu": "LEGITEXT000006069569",
+      "candidats": [
+        "an2",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Les contrôles confiés à cet établissement reprennent le même L du CGI.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0144",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000033230802",
+          "sha256_xml": "edef57127eba13e6cc8996ce839fbb0fc823aa889e097a152ba0bc586109c52a",
+          "position": 1031,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000020007373",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater L"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000020038331",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201902",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025074074",
+                "debut": "2011-12-30",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815879",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000033230802",
+          "sha256_xml": "edef57127eba13e6cc8996ce839fbb0fc823aa889e097a152ba0bc586109c52a",
+          "position": 1031,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000020007373",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater L"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000020038331",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201902",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025074074",
+                "debut": "2011-12-30",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815879",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "cgi",
+      "cid_retenu": "LEGITEXT000006069577",
+      "passage_verifie": "contrôles prévus à l'article 1649 quater L précité",
+      "antecedent": "articles 1649 quater L et 1649 quater M du code général des impôts",
+      "classement": "cible différente",
+      "decision": "maintenu",
+      "version_retenue": "LEGIARTI000031815879",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0145": {
+      "code": "an2",
+      "article": "371 bis D",
+      "extrait": "article 1649 quater L",
+      "contexte": "Lorsque l'administrateur provisoire ne satisfait pas aux conditions de l'article 1649 quater L précité, les clients disposent, conformément aux dispositions de l'article 371 bis L, d'un délai de soixante jours à compter de la nomination de l'administrateur provisoire pour signer une nouvelle lettre de mission ou adhérer à un organisme agréé.",
+      "code_initial": "an2",
+      "cible": "1649 quater L",
+      "cid_attendu": "LEGITEXT000006069569",
+      "candidats": [
+        "an2",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le paragraphe précédent rattache L au même code que l’article 158, le CGI.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0145",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000024182220",
+          "sha256_xml": "9765b003743d241811cf35eee6ba8c55797fe3415920eff29bc4cd333349a594",
+          "position": 555,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000020007373",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater L (V)"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000020038331",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201902",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025074074",
+                "debut": "2011-12-30",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815879",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000024182220",
+          "sha256_xml": "9765b003743d241811cf35eee6ba8c55797fe3415920eff29bc4cd333349a594",
+          "position": 555,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000020007373",
+              "libelle": "Code général des impôts, CGI. - art. 1649 quater L (V)"
+            }
+          ],
+          "version_citee_retrouvee": false,
+          "agree_historique": true,
+          "versions": {
+            "an2": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000020038331",
+                "debut": "2010-01-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201902",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025074074",
+                "debut": "2011-12-30",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031815879",
+                "debut": "2016-01-01",
+                "fin": "2025-02-16",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "cgi",
+      "cid_retenu": "LEGITEXT000006069577",
+      "passage_verifie": "conditions de l'article 1649 quater L précité",
+      "antecedent": "article 1649 quater L du même code",
+      "classement": "cible différente",
+      "decision": "maintenu",
+      "version_retenue": "LEGIARTI000031815879",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0164": {
+      "code": "an4",
+      "article": "164 FC",
+      "extrait": "art. 4",
+      "contexte": "(1) Arrêté du 14 juin 1982, art. 4, (J. O. des 21 et 22)",
+      "code_initial": "an4",
+      "cible": "4",
+      "cid_attendu": "LEGITEXT000006069576",
+      "candidats": [
+        "an4",
+        "JORFTEXT000000864438"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "La note nomme l’arrêté. Son article 4 énumère les destinataires habilités à consulter le fichier des comptes bancaires.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0164",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000050333145",
+          "sha256_xml": "bcfbdb83e7c57cf0c947c2aeaf09758cf13ba8de20d5edaed8043c668314ac9c",
+          "position": 982,
+          "citations": [
+            {
+              "cid": "JORFTEXT000000864438",
+              "id": "LEGIARTI000006327130",
+              "libelle": "Arrêté du 14 juin 1982 - art. 4"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": true,
+          "versions": {
+            "an4": [
+              {
+                "id": "LEGIARTI000006301175",
+                "debut": "1979-07-01",
+                "fin": "1981-09-18",
+                "etat": "PERIME",
+                "en_vigueur": false
+              }
+            ],
+            "JORFTEXT000000864438": [
+              {
+                "id": "LEGIARTI000006327130",
+                "debut": "1982-06-22",
+                "fin": "1992-09-02",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327131",
+                "debut": "1992-09-02",
+                "fin": "1995-10-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327132",
+                "debut": "1995-10-31",
+                "fin": "2004-01-15",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327133",
+                "debut": "2004-01-15",
+                "fin": "2008-01-13",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000017987206",
+                "debut": "2008-01-13",
+                "fin": "2009-03-20",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000020413599",
+                "debut": "2009-03-20",
+                "fin": "2013-10-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000028131771",
+                "debut": "2013-10-30",
+                "fin": "2016-08-05",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000032971193",
+                "debut": "2016-08-05",
+                "fin": "2016-11-04",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000033337935",
+                "debut": "2016-11-04",
+                "fin": "2017-04-29",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000034555827",
+                "debut": "2017-04-29",
+                "fin": "2017-11-10",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000035991864",
+                "debut": "2017-11-10",
+                "fin": "2020-11-12",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000042513755",
+                "debut": "2020-11-12",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR",
+                "en_vigueur": true
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000050333145",
+          "sha256_xml": "bcfbdb83e7c57cf0c947c2aeaf09758cf13ba8de20d5edaed8043c668314ac9c",
+          "position": 982,
+          "citations": [
+            {
+              "cid": "JORFTEXT000000864438",
+              "id": "LEGIARTI000006327130",
+              "libelle": "Arrêté du 14 juin 1982 - art. 4"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": true,
+          "versions": {
+            "an4": [
+              {
+                "id": "LEGIARTI000006301175",
+                "debut": "1979-07-01",
+                "fin": "1981-09-18",
+                "etat": "PERIME",
+                "en_vigueur": false
+              }
+            ],
+            "JORFTEXT000000864438": [
+              {
+                "id": "LEGIARTI000006327130",
+                "debut": "1982-06-22",
+                "fin": "1992-09-02",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327131",
+                "debut": "1992-09-02",
+                "fin": "1995-10-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327132",
+                "debut": "1995-10-31",
+                "fin": "2004-01-15",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327133",
+                "debut": "2004-01-15",
+                "fin": "2008-01-13",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000017987206",
+                "debut": "2008-01-13",
+                "fin": "2009-03-20",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000020413599",
+                "debut": "2009-03-20",
+                "fin": "2013-10-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000028131771",
+                "debut": "2013-10-30",
+                "fin": "2016-08-05",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000032971193",
+                "debut": "2016-08-05",
+                "fin": "2016-11-04",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000033337935",
+                "debut": "2016-11-04",
+                "fin": "2017-04-29",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000034555827",
+                "debut": "2017-04-29",
+                "fin": "2017-11-10",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000035991864",
+                "debut": "2017-11-10",
+                "fin": "2020-11-12",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000042513755",
+                "debut": "2020-11-12",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR",
+                "en_vigueur": true
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "JORFTEXT000000864438",
+      "cid_retenu": "JORFTEXT000000864438",
+      "passage_verifie": "(1) Arrêté du 14 juin 1982, art. 4",
+      "classement": "cible différente",
+      "decision": "écarté",
+      "version_retenue": "LEGIARTI000042513755",
+      "portee_lean": "source seule"
+    },
+    "REF-01-0165": {
+      "code": "an4",
+      "article": "164 FG",
+      "extrait": "article 2",
+      "contexte": "Le responsable du traitement mentionné à l'article 2 veille à ce que chaque accès aux informations traitées soit consigné dans des journaux. Ces journaux mentionnent notamment les éléments suivants :",
+      "code_initial": "an4",
+      "cible": "2",
+      "cid_attendu": "LEGITEXT000006069576",
+      "candidats": [
+        "an4",
+        "JORFTEXT000000864438",
+        "JORFTEXT000043965194"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Parent incertain. L’article 2 de l’annexe IV visait des provisions. Celui de l’arrêté de création traite de communications sécurisées. Celui de 1982 décrit le traitement, sans lien CITATION décisif.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0165",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000043972143",
+          "sha256_xml": "56e51efda751101fcf79c93b8a9dc043a266d924c57d1e5585341406c1a4c953",
+          "position": 43,
+          "citations": [],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "an4": [
+              {
+                "id": "LEGIARTI000006301169",
+                "debut": "1979-07-01",
+                "fin": "1981-07-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006301170",
+                "debut": "1981-07-01",
+                "fin": "2014-05-30",
+                "etat": "PERIME",
+                "en_vigueur": false
+              }
+            ],
+            "JORFTEXT000000864438": [
+              {
+                "id": "LEGIARTI000006327123",
+                "debut": "1982-06-22",
+                "fin": "1995-10-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327124",
+                "debut": "1995-10-31",
+                "fin": "2004-01-15",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327125",
+                "debut": "2004-01-15",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR",
+                "en_vigueur": true
+              }
+            ],
+            "JORFTEXT000043965194": [
+              {
+                "id": "LEGIARTI000043971541",
+                "debut": "2021-08-26",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR",
+                "en_vigueur": true
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000043972143",
+          "sha256_xml": "56e51efda751101fcf79c93b8a9dc043a266d924c57d1e5585341406c1a4c953",
+          "position": 43,
+          "citations": [],
+          "version_citee_retrouvee": null,
+          "agree_historique": true,
+          "versions": {
+            "an4": [
+              {
+                "id": "LEGIARTI000006301169",
+                "debut": "1979-07-01",
+                "fin": "1981-07-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006301170",
+                "debut": "1981-07-01",
+                "fin": "2014-05-30",
+                "etat": "PERIME",
+                "en_vigueur": false
+              }
+            ],
+            "JORFTEXT000000864438": [
+              {
+                "id": "LEGIARTI000006327123",
+                "debut": "1982-06-22",
+                "fin": "1995-10-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327124",
+                "debut": "1995-10-31",
+                "fin": "2004-01-15",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006327125",
+                "debut": "2004-01-15",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR",
+                "en_vigueur": true
+              }
+            ],
+            "JORFTEXT000043965194": [
+              {
+                "id": "LEGIARTI000043971541",
+                "debut": "2021-08-26",
+                "fin": "2999-01-01",
+                "etat": "VIGUEUR",
+                "en_vigueur": true
+              }
+            ]
+          }
+        }
+      },
+      "decision": "sans changement",
+      "classement": "parent incertain",
+      "portee_lean": "source et absence dans l’index cible"
+    },
+    "REF-01-0176": {
+      "code": "an4",
+      "article": "50-00 G",
+      "extrait": "article 302 D",
+      "contexte": "a) Le régime fiscal assigné à la déclaration, soit la lettre A pour accises au titre de l'article 302 D précité ou la lettre D pour douane en cas d'option pour le régime de l'article 1698 C dudit code ;",
+      "code_initial": "an4",
+      "cible": "302 D",
+      "cid_attendu": "LEGITEXT000006069576",
+      "candidats": [
+        "an4",
+        "cgi"
+      ],
+      "verdict_registre": "confirme_double",
+      "motif": "Le II, 1° nomme expressément le CGI avant le a) qui reprend le même article.",
+      "theoreme": "CgiLean.Catalogue.ref_01_0176",
+      "observations": {
+        "2026-11-08": {
+          "source": "LEGIARTI000051821545",
+          "sha256_xml": "7984052187fa76c099a0513e2edd4421e1e9594ecb977cd2928b04e564775ebe",
+          "position": 3209,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000006304673",
+              "libelle": "Code général des impôts, CGI. - art. 302 D"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": true,
+          "versions": {
+            "an4": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000006304673",
+                "debut": "1994-09-02",
+                "fin": "1995-10-27",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304674",
+                "debut": "1995-10-27",
+                "fin": "1999-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304675",
+                "debut": "1999-12-31",
+                "fin": "2000-03-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304676",
+                "debut": "2000-03-31",
+                "fin": "2000-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304677",
+                "debut": "2001-03-31",
+                "fin": "2001-08-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304678",
+                "debut": "2001-08-31",
+                "fin": "2001-12-29",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304679",
+                "debut": "2002-03-31",
+                "fin": "2004-03-27",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304680",
+                "debut": "2004-03-27",
+                "fin": "2004-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304681",
+                "debut": "2004-12-31",
+                "fin": "2005-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304682",
+                "debut": "2005-01-01",
+                "fin": "2006-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304683",
+                "debut": "2006-12-31",
+                "fin": "2007-12-29",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000018031549",
+                "debut": "2007-12-29",
+                "fin": "2010-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000021712192",
+                "debut": "2010-01-01",
+                "fin": "2010-04-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000021664230",
+                "debut": "2010-04-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201320",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025092745",
+                "debut": "2011-12-30",
+                "fin": "2013-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000028447862",
+                "debut": "2013-12-31",
+                "fin": "2015-10-09",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031283836",
+                "debut": "2015-10-09",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031782175",
+                "debut": "2016-01-01",
+                "fin": "2018-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000036365567",
+                "debut": "2018-01-01",
+                "fin": "2022-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000044872991",
+                "debut": "2022-01-01",
+                "fin": "2023-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000050084987",
+                "debut": "2023-12-31",
+                "fin": "2024-03-29",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        },
+        "2026-12-13": {
+          "source": "LEGIARTI000051821545",
+          "sha256_xml": "7984052187fa76c099a0513e2edd4421e1e9594ecb977cd2928b04e564775ebe",
+          "position": 3209,
+          "citations": [
+            {
+              "cid": "LEGITEXT000006069577",
+              "id": "LEGIARTI000006304673",
+              "libelle": "Code général des impôts, CGI. - art. 302 D"
+            }
+          ],
+          "version_citee_retrouvee": true,
+          "agree_historique": true,
+          "versions": {
+            "an4": [],
+            "cgi": [
+              {
+                "id": "LEGIARTI000006304673",
+                "debut": "1994-09-02",
+                "fin": "1995-10-27",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304674",
+                "debut": "1995-10-27",
+                "fin": "1999-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304675",
+                "debut": "1999-12-31",
+                "fin": "2000-03-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304676",
+                "debut": "2000-03-31",
+                "fin": "2000-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304677",
+                "debut": "2001-03-31",
+                "fin": "2001-08-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304678",
+                "debut": "2001-08-31",
+                "fin": "2001-12-29",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304679",
+                "debut": "2002-03-31",
+                "fin": "2004-03-27",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304680",
+                "debut": "2004-03-27",
+                "fin": "2004-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304681",
+                "debut": "2004-12-31",
+                "fin": "2005-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304682",
+                "debut": "2005-01-01",
+                "fin": "2006-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000006304683",
+                "debut": "2006-12-31",
+                "fin": "2007-12-29",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000018031549",
+                "debut": "2007-12-29",
+                "fin": "2010-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000021712192",
+                "debut": "2010-01-01",
+                "fin": "2010-04-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000021664230",
+                "debut": "2010-04-01",
+                "fin": "2010-05-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000022201320",
+                "debut": "2010-05-01",
+                "fin": "2011-12-30",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000025092745",
+                "debut": "2011-12-30",
+                "fin": "2013-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000028447862",
+                "debut": "2013-12-31",
+                "fin": "2015-10-09",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031283836",
+                "debut": "2015-10-09",
+                "fin": "2016-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000031782175",
+                "debut": "2016-01-01",
+                "fin": "2018-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000036365567",
+                "debut": "2018-01-01",
+                "fin": "2022-01-01",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000044872991",
+                "debut": "2022-01-01",
+                "fin": "2023-12-31",
+                "etat": "MODIFIE",
+                "en_vigueur": false
+              },
+              {
+                "id": "LEGIARTI000050084987",
+                "debut": "2023-12-31",
+                "fin": "2024-03-29",
+                "etat": "ABROGE",
+                "en_vigueur": false
+              }
+            ]
+          }
+        }
+      },
+      "code_retenu": "cgi",
+      "cid_retenu": "LEGITEXT000006069577",
+      "passage_verifie": "lettre A pour accises au titre de l'article 302 D précité",
+      "antecedent": "Conformément au III de l'article 302 D du code général des impôts",
+      "classement": "cible différente",
+      "decision": "maintenu",
+      "version_retenue": "LEGIARTI000050084987",
+      "portee_lean": "source et absence dans l’index cible"
+    }
+  },
+  "balayage": {
+    "methode": "La sélection d’origine réunit les confirmations des deux dates. Les contrôles XML de renvois sont distingués des contrôles de caractères et d’échéances. Les listes de décembre croisent le mode de résolution de refs.json avec le contexte et le motif de faults.json. Elles peuvent se recouper. Une mention voisine ne suffit pas à attribuer le renvoi. Un lien non sélectionné peut exister sans numéro structuré.",
+    "catalogue_initial": {
+      "fiches": 273,
+      "renvois": 269,
+      "hors_REF_HIE": {
+        "nombre": 4,
+        "ids": [
+          "LOG-01-0002",
+          "TMP-01-0014",
+          "TMP-01-0015",
+          "TMP-01-0066"
+        ]
+      },
+      "renvois_uniquement_en_novembre": {
+        "nombre": 8,
+        "ids": [
+          "HIE-01-1d64f94216fa4637",
+          "HIE-01-2d657c692b4b6ff1",
+          "HIE-01-39a193537b79e0fa",
+          "HIE-01-5a1fd02209fa51d7",
+          "HIE-01-7955717ce0c40438",
+          "HIE-01-9bd60b86146aeabc",
+          "HIE-01-acbeaa0910d29c26",
+          "HIE-01-c5368de861b9a43b"
+        ]
+      },
+      "renvois_controles_hors_catalogue": {
+        "nombre": 1,
+        "ids": [
+          "HIE-01-0099"
+        ]
+      }
+    },
+    "2026-11-08": {
+      "controles_xml": 286,
+      "par_famille": {
+        "HIE": 135,
+        "REF": 135,
+        "TMP": 3,
+        "TXT": 13
+      },
+      "renvois": 270,
+      "cid_divergents": {
+        "nombre": 10,
+        "ids": [
+          "HIE-01-0099",
+          "REF-01-0128",
+          "REF-01-0139",
+          "REF-01-0141",
+          "REF-01-0142",
+          "REF-01-0143",
+          "REF-01-0144",
+          "REF-01-0145",
+          "REF-01-0164",
+          "REF-01-0176"
+        ]
+      },
+      "cid_divergents_avec_accord": {
+        "nombre": 9,
+        "ids": [
+          "REF-01-0128",
+          "REF-01-0139",
+          "REF-01-0141",
+          "REF-01-0142",
+          "REF-01-0143",
+          "REF-01-0144",
+          "REF-01-0145",
+          "REF-01-0164",
+          "REF-01-0176"
+        ]
+      },
+      "sans_lien_selectionne": {
+        "nombre": 58,
+        "ids": [
+          "HIE-01-0032",
+          "HIE-01-0041",
+          "HIE-01-0045",
+          "HIE-01-0046",
+          "HIE-01-0062",
+          "HIE-01-0081",
+          "HIE-01-0083",
+          "HIE-01-0119",
+          "HIE-01-0121",
+          "HIE-01-0135",
+          "REF-01-0002",
+          "REF-01-0004",
+          "REF-01-0009",
+          "REF-01-0010",
+          "REF-01-0034",
+          "REF-01-0035",
+          "REF-01-0036",
+          "REF-01-0053",
+          "REF-01-0055",
+          "REF-01-0056",
+          "REF-01-0057",
+          "REF-01-0059",
+          "REF-01-0060",
+          "REF-01-0061",
+          "REF-01-0064",
+          "REF-01-0068",
+          "REF-01-0069",
+          "REF-01-0074",
+          "REF-01-0078",
+          "REF-01-0090",
+          "REF-01-0091",
+          "REF-01-0092",
+          "REF-01-0093",
+          "REF-01-0095",
+          "REF-01-0098",
+          "REF-01-0100",
+          "REF-01-0111",
+          "REF-01-0112",
+          "REF-01-0113",
+          "REF-01-0117",
+          "REF-01-0125",
+          "REF-01-0127",
+          "REF-01-0148",
+          "REF-01-0154",
+          "REF-01-0165",
+          "REF-01-0178",
+          "REF-01-0194",
+          "REF-01-0208",
+          "REF-01-0209",
+          "REF-01-0210",
+          "REF-01-0211",
+          "REF-01-0212",
+          "REF-01-0213",
+          "REF-01-0214",
+          "REF-01-0215",
+          "REF-01-0216",
+          "REF-01-0217",
+          "REF-01-0218"
+        ]
+      },
+      "lien_sans_etat_lu": {
+        "nombre": 28,
+        "ids": [
+          "HIE-01-0004",
+          "HIE-01-0011",
+          "HIE-01-0015",
+          "HIE-01-0016",
+          "HIE-01-0022",
+          "HIE-01-0047",
+          "HIE-01-0050",
+          "HIE-01-0051",
+          "HIE-01-0052",
+          "HIE-01-0053",
+          "HIE-01-0056",
+          "HIE-01-0057",
+          "HIE-01-0058",
+          "HIE-01-0059",
+          "HIE-01-0060",
+          "HIE-01-0069",
+          "HIE-01-0071",
+          "HIE-01-0126",
+          "REF-01-0084",
+          "REF-01-0085",
+          "REF-01-0096",
+          "REF-01-0103",
+          "REF-01-0104",
+          "REF-01-0142",
+          "REF-01-0143",
+          "REF-01-0144",
+          "REF-01-0145",
+          "REF-01-0164"
+        ]
+      },
+      "dont_cid_concordant_sans_version_du_numero": {
+        "nombre": 0,
+        "ids": []
+      }
+    },
+    "2026-12-13": {
+      "controles_xml": 278,
+      "par_famille": {
+        "HIE": 127,
+        "REF": 135,
+        "TMP": 3,
+        "TXT": 13
+      },
+      "renvois": 262,
+      "cid_divergents": {
+        "nombre": 9,
+        "ids": [
+          "HIE-01-0099",
+          "REF-01-0139",
+          "REF-01-0141",
+          "REF-01-0142",
+          "REF-01-0143",
+          "REF-01-0144",
+          "REF-01-0145",
+          "REF-01-0164",
+          "REF-01-0176"
+        ]
+      },
+      "cid_divergents_avec_accord": {
+        "nombre": 8,
+        "ids": [
+          "REF-01-0139",
+          "REF-01-0141",
+          "REF-01-0142",
+          "REF-01-0143",
+          "REF-01-0144",
+          "REF-01-0145",
+          "REF-01-0164",
+          "REF-01-0176"
+        ]
+      },
+      "sans_lien_selectionne": {
+        "nombre": 104,
+        "ids": [
+          "HIE-01-0002",
+          "HIE-01-0003",
+          "HIE-01-0004",
+          "HIE-01-0005",
+          "HIE-01-0006",
+          "HIE-01-0007",
+          "HIE-01-0008",
+          "HIE-01-0009",
+          "HIE-01-0011",
+          "HIE-01-0012",
+          "HIE-01-0013",
+          "HIE-01-0017",
+          "HIE-01-0018",
+          "HIE-01-0019",
+          "HIE-01-0020",
+          "HIE-01-0021",
+          "HIE-01-0022",
+          "HIE-01-0025",
+          "HIE-01-0026",
+          "HIE-01-0028",
+          "HIE-01-0030",
+          "HIE-01-0032",
+          "HIE-01-0033",
+          "HIE-01-0035",
+          "HIE-01-0039",
+          "HIE-01-0040",
+          "HIE-01-0041",
+          "HIE-01-0045",
+          "HIE-01-0046",
+          "HIE-01-0048",
+          "HIE-01-0059",
+          "HIE-01-0060",
+          "HIE-01-0062",
+          "HIE-01-0081",
+          "HIE-01-0083",
+          "HIE-01-0119",
+          "HIE-01-0121",
+          "HIE-01-0135",
+          "REF-01-0001",
+          "REF-01-0002",
+          "REF-01-0004",
+          "REF-01-0009",
+          "REF-01-0010",
+          "REF-01-0024",
+          "REF-01-0025",
+          "REF-01-0026",
+          "REF-01-0027",
+          "REF-01-0034",
+          "REF-01-0035",
+          "REF-01-0036",
+          "REF-01-0037",
+          "REF-01-0049",
+          "REF-01-0053",
+          "REF-01-0054",
+          "REF-01-0055",
+          "REF-01-0056",
+          "REF-01-0057",
+          "REF-01-0058",
+          "REF-01-0061",
+          "REF-01-0064",
+          "REF-01-0068",
+          "REF-01-0069",
+          "REF-01-0074",
+          "REF-01-0078",
+          "REF-01-0079",
+          "REF-01-0080",
+          "REF-01-0086",
+          "REF-01-0090",
+          "REF-01-0091",
+          "REF-01-0092",
+          "REF-01-0093",
+          "REF-01-0095",
+          "REF-01-0098",
+          "REF-01-0100",
+          "REF-01-0111",
+          "REF-01-0112",
+          "REF-01-0113",
+          "REF-01-0114",
+          "REF-01-0115",
+          "REF-01-0116",
+          "REF-01-0117",
+          "REF-01-0118",
+          "REF-01-0125",
+          "REF-01-0127",
+          "REF-01-0128",
+          "REF-01-0129",
+          "REF-01-0130",
+          "REF-01-0131",
+          "REF-01-0148",
+          "REF-01-0154",
+          "REF-01-0165",
+          "REF-01-0178",
+          "REF-01-0194",
+          "REF-01-0208",
+          "REF-01-0209",
+          "REF-01-0210",
+          "REF-01-0211",
+          "REF-01-0212",
+          "REF-01-0213",
+          "REF-01-0214",
+          "REF-01-0215",
+          "REF-01-0216",
+          "REF-01-0217",
+          "REF-01-0218"
+        ]
+      },
+      "lien_sans_etat_lu": {
+        "nombre": 25,
+        "ids": [
+          "HIE-01-0015",
+          "HIE-01-0016",
+          "HIE-01-0047",
+          "HIE-01-0050",
+          "HIE-01-0051",
+          "HIE-01-0052",
+          "HIE-01-0053",
+          "HIE-01-0056",
+          "HIE-01-0057",
+          "HIE-01-0058",
+          "HIE-01-0069",
+          "HIE-01-0071",
+          "HIE-01-0126",
+          "REF-01-0059",
+          "REF-01-0060",
+          "REF-01-0084",
+          "REF-01-0085",
+          "REF-01-0096",
+          "REF-01-0103",
+          "REF-01-0104",
+          "REF-01-0142",
+          "REF-01-0143",
+          "REF-01-0144",
+          "REF-01-0145",
+          "REF-01-0164"
+        ]
+      },
+      "dont_cid_concordant_sans_version_du_numero": {
+        "nombre": 2,
+        "ids": [
+          "REF-01-0059",
+          "REF-01-0060"
+        ]
+      }
+    },
+    "relecture_textuelle": {
+      "REF-01-0128": "Le contrôle du 8 novembre vise le CGI. Celui du 13 décembre ne sélectionne aucun lien pour le 614. Comparer le IX de 286 I avec le XI de 286 J (HIE-01-0012), qui précise « article 614 dudit code ». Le registre retient le CGI dans son motif.",
+      "REF-01-0133": "La note désigne « Annexe IV, art. 121 quinquies DB bis ». Les deux arrêtés sont mentionnés ensuite, pour leurs propres annexes. Le CID concorde.",
+      "REF-01-0064": "Dans le contexte de 199 undecies B, « 66 % de la réduction d'impôt » est un taux. La citation a été coupée avant le signe %. Le texte renvoie à 217 undecies.",
+      "REF-01-0127": "La CITATION sans numéro structuré porte le libellé « CGIAN2 281 ». L'annexe II est ainsi corroborée malgré l'absence de lien sélectionné.",
+      "REF-01-0148": "La source porte « 334 G quater ». Le registre signale la proximité de 344 G quater. Aucun autre code ne ressort du contexte.",
+      "REF-01-0165": "La mention du responsable du traitement à « l'article 2 » ne nomme aucun texte. Le lien de création par l'arrêté du 23 août 2021 ne désigne pas le parent de ce renvoi. L'attribution reste à vérifier.",
+      "LOG-01-0002": "La note de l'article 73 contient une plage. Le lien du 164 L désigne bien l'annexe IV. La borne finale 164 A ne bénéficie pas de ce lien.",
+      "notes_XML": {
+        "precision": "Aux deux dates, le bloc NOTA qualifie de « sans objet » les mots du renvoi ou l'article source entier. Ce point limite la portée du constat textuel.",
+        "mots_du_renvoi": [
+          "REF-01-0125",
+          "HIE-01-0097",
+          "HIE-01-0098"
+        ],
+        "article_source": [
+          "REF-01-0200",
+          "REF-01-0201",
+          "REF-01-0202",
+          "REF-01-0207"
+        ]
+      }
+    },
+    "examen_decembre": {
+      "candidats_REF_HIE": 384,
+      "modes_des_renvois_controles": {
+        "annexe": 8,
+        "cgi": 122,
+        "implicite": 81,
+        "lpf": 7,
+        "meme": 11,
+        "meme_article": 1,
+        "note": 22,
+        "precite": 4,
+        "self": 6
+      },
+      "implicites": {
+        "nombre": 81,
+        "ids": [
+          "REF-01-0001",
+          "REF-01-0002",
+          "REF-01-0003",
+          "REF-01-0004",
+          "REF-01-0007",
+          "REF-01-0027",
+          "REF-01-0029",
+          "REF-01-0030",
+          "REF-01-0031",
+          "REF-01-0034",
+          "REF-01-0036",
+          "REF-01-0038",
+          "REF-01-0039",
+          "REF-01-0047",
+          "REF-01-0049",
+          "REF-01-0055",
+          "REF-01-0056",
+          "REF-01-0057",
+          "REF-01-0058",
+          "REF-01-0059",
+          "REF-01-0061",
+          "REF-01-0064",
+          "REF-01-0065",
+          "REF-01-0066",
+          "REF-01-0069",
+          "REF-01-0072",
+          "REF-01-0073",
+          "REF-01-0074",
+          "REF-01-0075",
+          "REF-01-0076",
+          "REF-01-0077",
+          "REF-01-0078",
+          "REF-01-0079",
+          "REF-01-0080",
+          "REF-01-0081",
+          "REF-01-0082",
+          "REF-01-0084",
+          "REF-01-0085",
+          "REF-01-0086",
+          "REF-01-0087",
+          "REF-01-0088",
+          "REF-01-0089",
+          "REF-01-0090",
+          "REF-01-0091",
+          "REF-01-0092",
+          "REF-01-0096",
+          "REF-01-0097",
+          "REF-01-0098",
+          "REF-01-0103",
+          "REF-01-0104",
+          "REF-01-0105",
+          "REF-01-0106",
+          "REF-01-0107",
+          "REF-01-0108",
+          "REF-01-0109",
+          "REF-01-0114",
+          "REF-01-0115",
+          "REF-01-0116",
+          "REF-01-0117",
+          "REF-01-0118",
+          "REF-01-0125",
+          "REF-01-0127",
+          "REF-01-0128",
+          "REF-01-0139",
+          "REF-01-0141",
+          "REF-01-0142",
+          "REF-01-0143",
+          "REF-01-0144",
+          "REF-01-0145",
+          "REF-01-0148",
+          "REF-01-0164",
+          "REF-01-0165",
+          "REF-01-0176",
+          "REF-01-0181",
+          "REF-01-0200",
+          "REF-01-0201",
+          "REF-01-0202",
+          "REF-01-0207",
+          "REF-01-0c2b6b808e8fa5ca",
+          "REF-01-59723858c7808b64",
+          "REF-01-66e73cb7d45fe7e1"
+        ]
+      },
+      "dont_source_annexe": {
+        "nombre": 13,
+        "ids": [
+          "REF-01-0125",
+          "REF-01-0127",
+          "REF-01-0128",
+          "REF-01-0139",
+          "REF-01-0141",
+          "REF-01-0142",
+          "REF-01-0143",
+          "REF-01-0144",
+          "REF-01-0145",
+          "REF-01-0148",
+          "REF-01-0164",
+          "REF-01-0165",
+          "REF-01-0176"
+        ]
+      },
+      "motif_CGI_implicite": {
+        "nombre": 8,
+        "ids": [
+          "REF-01-0128",
+          "REF-01-0139",
+          "REF-01-0141",
+          "REF-01-0142",
+          "REF-01-0143",
+          "REF-01-0144",
+          "REF-01-0145",
+          "REF-01-0176"
+        ]
+      },
+      "reprises_meme_ou_precite": {
+        "nombre": 16,
+        "ids": [
+          "HIE-01-0005",
+          "HIE-01-0008",
+          "HIE-01-0012",
+          "HIE-01-0036",
+          "HIE-01-0053",
+          "HIE-01-0071",
+          "HIE-01-0079",
+          "HIE-01-0086",
+          "HIE-01-0097",
+          "HIE-01-0099",
+          "HIE-01-0103",
+          "HIE-01-0121",
+          "HIE-01-0123",
+          "HIE-01-0126",
+          "HIE-01-0128",
+          "HIE-01-0134"
+        ]
+      },
+      "notes": {
+        "nombre": 26,
+        "ids": [
+          "REF-01-0004",
+          "REF-01-0009",
+          "REF-01-0010",
+          "REF-01-0050",
+          "REF-01-0051",
+          "REF-01-0053",
+          "REF-01-0068",
+          "REF-01-0069",
+          "REF-01-0093",
+          "REF-01-0094",
+          "REF-01-0095",
+          "REF-01-0100",
+          "REF-01-0111",
+          "REF-01-0112",
+          "REF-01-0113",
+          "REF-01-0126",
+          "REF-01-0133",
+          "REF-01-0134",
+          "REF-01-0135",
+          "REF-01-0136",
+          "REF-01-0137",
+          "REF-01-0138",
+          "REF-01-0140",
+          "REF-01-0154",
+          "REF-01-0164",
+          "REF-01-0194"
+        ]
+      },
+      "contexte_arrete_ou_decret": {
+        "nombre": 9,
+        "ids": [
+          "HIE-01-0032",
+          "HIE-01-0041",
+          "HIE-01-0047",
+          "HIE-01-0094",
+          "HIE-01-0102",
+          "HIE-01-0134",
+          "REF-01-0088",
+          "REF-01-0133",
+          "REF-01-0164"
+        ]
+      },
+      "dont_notes": {
+        "nombre": 2,
+        "ids": [
+          "REF-01-0133",
+          "REF-01-0164"
+        ]
+      },
+      "fin_de_citation_suivie_du_signe_pourcent": {
+        "nombre": 1,
+        "ids": [
+          "REF-01-0064"
+        ]
+      },
+      "hors_controle_xml_motif_code_implicite": {
+        "nombre": 45,
+        "ids": [
+          "HIE-01-0023",
+          "HIE-01-0024",
+          "HIE-01-0111",
+          "HIE-01-0112",
+          "HIE-01-0113",
+          "HIE-01-0114",
+          "HIE-01-0115",
+          "HIE-01-0116",
+          "HIE-01-1ee278be4a00c4e0",
+          "REF-01-0014",
+          "REF-01-0045",
+          "REF-01-0046",
+          "REF-01-0067",
+          "REF-01-0099",
+          "REF-01-0110",
+          "REF-01-0123",
+          "REF-01-0124",
+          "REF-01-0132",
+          "REF-01-0146",
+          "REF-01-0147",
+          "REF-01-0149",
+          "REF-01-0150",
+          "REF-01-0151",
+          "REF-01-0152",
+          "REF-01-0153",
+          "REF-01-0155",
+          "REF-01-0157",
+          "REF-01-0158",
+          "REF-01-0159",
+          "REF-01-0160",
+          "REF-01-0166",
+          "REF-01-0167",
+          "REF-01-0168",
+          "REF-01-0169",
+          "REF-01-0170",
+          "REF-01-0171",
+          "REF-01-0172",
+          "REF-01-0173",
+          "REF-01-0174",
+          "REF-01-0175",
+          "REF-01-0180",
+          "REF-01-0192",
+          "REF-01-0196",
+          "REF-01-0199",
+          "REF-01-0225"
+        ]
+      }
+    }
+  }
+}

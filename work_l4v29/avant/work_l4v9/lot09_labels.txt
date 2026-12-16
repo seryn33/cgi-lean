@@ -1,0 +1,25 @@
+# Lot 09, lecture directe de production, guide v2 + v3 appliqué strictement, types masqués, ancrage rangs 0/5/9
+0 74 S quater / 74 S septies / 74 S ter: CD DF EF EF OB OB OB OB CD DF
+10 74 SA / 74 SC / 74 SE: FG AS AS AS AS AS AS AS AS AS
+20 74 SF / 74 SH / 74 SH: AS AS AS AS OB PR PR PR PR OB
+30 74 SH / 76 / 78: OB OB CD OB RV EF OB AS OB OB
+40 78 / 80 / 81: OB RV EF OB FG CD OB EF EF OB
+50 81 bis / 84 / 91 bis: OB OB OB DL OB AS OB OB OB OB
+60 91 bis / 91 bis / 91 quater: OB OB OB OB OB OB OB OB OB RT
+70 91 quater A / 91 quater G / 91 quater I: AS OB CD RT OB OB OB OB DF OB
+80 91 quater J / 91 quater K / 91 quinquies: AS OB CD OB OB SA CD CD EF TX
+90 91 quinquies / 91 ter A / 93: OB EF CD CD CD CD EF AS PR AS
+100 94 / 95 K / 95 P: PR DL DL PR PR CD DF DF DF DF
+110 95 Q / 95 T / 95 U: EF AS AS OB OB OB OB OB CD CD
+120 95 ZA / 95 ZD / 95 ZF: CD OB NR OB OB DF CD CD PR PR
+130 95 ZG / 95 ZH / 95 ZJ: PR PR PR PR PR PR PR EF PR EF
+140 95 ZJ / 95 ZM / 95 ZO: PR PR OB SA SA PR EF EF EF AS
+150 95 ZO / 10 GA bis / 10 GA quater: AS CD AS AS RT AS AS AS OB PR
+160 10 GA quinquies / 10 H / 10 K: RT RT DF AS AS CD CD OB EF RT
+170 10 bis / 10 duodecies / 10 nonies: AS TX RT RT OB AS AS AS OB TX
+180 10 nonies / 10 quinquies / 10 septies: AS AS AS RT OB AS AS OB OB CD
+190 10 sexies / 10 ter / 10 terdecies: AS AS AS CD CD DF DF AS OB OB
+200 10 undecies / 111-0 B / 111-0 B: AS AS CD CD EF CD CD DF DF EF
+210 111-0 B / 111-0 D / 111-0 D: PR PR DL CD CD RD PR OB EF DF
+220 111-0 D / 111-0 E / 111-0 E: DF PR OB SA OB OB OB OB OB OB
+230 111-0 E / 111-0 E / 111-0 F: OB OB OB OB PR OB OB OB CD SA

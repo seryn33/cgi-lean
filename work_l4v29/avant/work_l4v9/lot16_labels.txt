@@ -1,0 +1,25 @@
+# Lot 16, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5, chapeau de liste en contexte, types masqués, ancrage rangs 0/5/9
+0 41-0 A / 41-0 A bis / 41-0 A bis A: DF OB OB OB OB OB OB OB OB OB
+10 41-0 A bis A / 41-0 A bis A / 41-0 A ter: OB OB OB OB OB OB OB OB OB OB
+20 41-0 bis / 41-0 bis C / 41-0 bis D: OB DL AS OB OB OB PR PR PR OB
+30 41-0 bis D / 41-00 A / 41-00 A bis: OB AS DL DL OB OB OB OB OB OB
+40 41-00 A bis / 41 B / 41 DA: OB OB OB OB CD CD CD CD EF RT
+50 41 DG ter / 41 DGA / 41 DGA: RT RT RT RT CD CD CD CD EF CD
+60 41 DGA / 41 E / 41 G: PR PR AS OB CD AS AS AS AS AS
+70 41 I bis / 41 I bis / 41 J: CD CD CD CD CD CD AS AS AS CD
+80 41 J / 41 JD / 41 V bis: OB RT OB OB OB CD OB CD OB OB
+90 41 V bis / 41 X / 41 ZZ quater: OB OB CD CD OB OB OB AS OB OB
+100 41 ZZ quinquies / 41 duodecies B / 41 duodecies C: OB OB CD AS OB OB EF OB EX EX
+110 41 duodecies C / 41 duodecies G / 41 duodecies H: EX OB OB DL EF FG OB EF DF EF
+120 41 duodecies H / 41 duodecies L / 41 duodecies O: CD OB EF FG PR PR EF RD CD RT
+130 41 duodecies P / 41 duovicies E / 41 duovicies G: OB OB DF OB OB OB OB OB OB OB
+140 41 duovicies G / 41 duovicies H / 41 duovicies I: OB OB OB OB OB CD CD AS AS AS
+150 41 duovicies J / 41 nonies / 41 novovicies: OB OB OB OB OB AS OB PR CD OB
+160 41 octies / 41 quatervicies / 41 quatervicies A: AS AS AS PR PR OB OB OB OB OB
+170 41 quatervicies A / 41 quinquies / 41 septdecies H: OB OB OB EF EF EX OB OB OB FG
+180 41 septdecies I / 41 sexdecies A / 41 sexdecies D: OB CD EF PR OB DL OB OB OB OB
+190 41 sexdecies D / 41 sexdecies G / 41 sexdecies H: OB OB OB OB OB RT AS OB OB AS
+200 41 sexdecies H / 41 sexdecies J / 41 sexdecies L: OB OB OB OB OB OB PR OB DL CD
+210 41 sexdecies L / 41 sexvicies / 41 terdecies: CD OB OB DL OB OB OB OB OB CD
+220 41 terdecies / 41 tervicies A / 41 tervicies E: OB OB OB PR DL OB PR AS CD DL
+230 41 tervicies E / 41 tervicies H / 41 tervicies J: OB SA CD AS AS OB PR OB PR OB

@@ -1,0 +1,109 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 50,
+  "n": 60,
+  "taux": 0.833,
+  "ic95": [
+   0.72,
+   0.907
+  ]
+ },
+ "non_ambigus": {
+  "k": 34,
+  "n": 37
+ },
+ "ambigus": {
+  "n": 23,
+  "strict": 16,
+  "compatible": 17
+ },
+ "desaccords": [
+  {
+   "rang": 20,
+   "article": "96 J",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 21,
+   "article": "74",
+   "premiere": "obligation",
+   "seconde": "exoneration",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 22,
+   "article": "85 E",
+   "premiere": "obligation",
+   "seconde": "procedure",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 30,
+   "article": "95 B",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 38,
+   "article": "72",
+   "premiere": "effet",
+   "seconde": "condition",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 43,
+   "article": "14",
+   "premiere": "procedure",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 46,
+   "article": "121 KJ",
+   "premiere": "delai",
+   "seconde": "obligation",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 49,
+   "article": "9",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 51,
+   "article": "87",
+   "premiere": "condition",
+   "seconde": "taux",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 58,
+   "article": "84 B",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": "obligation",
+   "ambigu": true
+  }
+ ],
+ "comparaison": {
+  "v10": 0.667,
+  "v11_borne_haute": 0.967
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes",
+ "statut": "mesure a posteriori, NON indépendante : premières lectures du lot21 réalignées (décalage d'un rang mécanique, work_l4v16/REALIGNEMENT_LOT21.txt) après la lecture du lecteur séparé ; la mesure officielle reste results/rules_control_v15.json (41/60)"
+}

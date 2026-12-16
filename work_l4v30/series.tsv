@@ -1,0 +1,66 @@
+30-112	FG	Expiration du sursis de paiement.
+36-88	FG	L'affectation à une autre destination déclenche l'exigibilité de la contribution.
+36-105	FG	L'affectation à une autre destination déclenche l'exigibilité de la contribution.
+R6352	EX	Dispense explicite de versement ou de paiement.
+R29809	EX	Dispense explicite de versement ou de paiement.
+20-83	EX	Dispense de dépôt d'une déclaration.
+20-114	EX	Dispense de dépôt d'une déclaration.
+20-161	EX	Dispense de dépôt d'une déclaration.
+20-217	EX	Dispense de dépôt d'une déclaration.
+R36977	EX	Dispense de dépôt d'une déclaration.
+27-128	DL	La durée d'exonération est prolongée.
+27-130	DL	La durée d'exonération est prolongée.
+R25596	DL	Validité de l'option pour cinq exercices.
+R559	AS	Méthode d'évaluation du coût, de la capitalisation ou du rapport entre montants.
+R7323	AS	Méthode d'évaluation du coût, de la capitalisation ou du rapport entre montants.
+R19275	AS	Méthode d'évaluation du coût, de la capitalisation ou du rapport entre montants.
+R20767	AS	Méthode d'évaluation du coût, de la capitalisation ou du rapport entre montants.
+R26076	AS	Méthode d'évaluation du coût, de la capitalisation ou du rapport entre montants.
+03-160	AS	Déductibilité de montants désignés.
+R2139	AS	Déductibilité de montants désignés.
+R16522	EF	Ouverture du report d'imposition des plus-values.
+65-38	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+B3-34	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+65-64	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+65-68	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+65-73	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+R31455	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+65-120	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+R31472	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+65-139	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+65-148	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+R31507	AS	La déduction porte sur une fraction de la valeur du bien ou du coût de l'investissement.
+11-44	RT	Les modalités d'indexation sont empruntées à un barème ou à un autre plafond identifié.
+33-183	RT	Les modalités d'indexation sont empruntées à un barème ou à un autre plafond identifié.
+34-22	RT	Les modalités d'indexation sont empruntées à un barème ou à un autre plafond identifié.
+R19537	RT	Le traitement de la taxe ou des réclamations suit les règles d'une autre procédure identifiée.
+R20928	RT	Le traitement de la taxe ou des réclamations suit les règles d'une autre procédure identifiée.
+R26866	RT	Le traitement de la taxe ou des réclamations suit les règles d'une autre procédure identifiée.
+R47034	RT	Le traitement de la taxe ou des réclamations suit les règles d'une autre procédure identifiée.
+R21148	RT	Un article extérieur fournit la règle applicable sans opération locale.
+R34576	RT	Un article extérieur fournit la règle applicable sans opération locale.
+R34599	RT	Un article extérieur fournit la règle applicable sans opération locale.
+R34600	RT	Un article extérieur fournit la règle applicable sans opération locale.
+R34601	RT	Un article extérieur fournit la règle applicable sans opération locale.
+R45562	RT	Un article extérieur fournit la règle applicable sans opération locale.
+13-167	PR	Désignation du tiers habilité pour l'acte déjà prévu.
+21-168	PR	Désignation du tiers habilité pour l'acte déjà prévu.
+R9698	PR	Désignation du tiers habilité pour l'acte déjà prévu.
+R34195	PR	Canal de la formalité, y compris le support électronique.
+R37492	PR	Canal de la formalité, y compris le support électronique.
+R46446	PR	Canal de la formalité, y compris le support électronique.
+R46451	PR	Canal de la formalité, y compris le support électronique.
+R12459	PR	Canal de la formalité, y compris le support électronique.
+R37435	PR	Mode de règlement de la taxe, sans désignation du redevable.
+R37440	PR	Mode de règlement de la taxe, sans désignation du redevable.
+R37503	PR	Mode de règlement de la taxe, sans désignation du redevable.
+R37519	PR	Mode de règlement de la taxe, sans désignation du redevable.
+R46788	PR	Transmission électronique par le service fiscal.
+R46834	PR	Transmission électronique par le service fiscal.
+R10802	EF	Présomption que le critère est rempli.
+R24228	EF	Présomption que le critère est rempli.
+R19238	EF	L'avantage déjà accordé est maintenu par exception.
+R33070	EF	L'avantage déjà accordé est maintenu par exception.
+R45323	EF	La loi présume l'exercice de l'activité occulte.
+R45359	EF	La loi présume l'exercice de l'activité occulte.
+R45365	EF	La loi présume l'exercice de l'activité occulte.

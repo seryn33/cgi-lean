@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGI Lean · Methodology summary</title><style>
+@page {size:A4; margin:0}
+* {box-sizing:border-box}
+body {margin:0; background:#e8eeee; color:#123449; font:11.5pt/1.39 Arial,sans-serif}
+.page {margin:10mm auto; width:210mm; min-height:297mm; padding:14mm 17mm; background:white;
+  display:flex; flex-direction:column; box-shadow:0 2mm 7mm #12344917}
+header,footer {display:flex; justify-content:space-between; color:#006b63; font:bold 10pt Arial,sans-serif}
+header {padding-bottom:3mm; border-bottom:1pt solid; margin-bottom:5mm}
+footer {padding-top:2mm; border-top:.6pt solid #b8d5d0; font:9pt Arial,sans-serif; color:#445f6d}
+main {flex:1}
+h1,.lead,.extrait {font-family:Georgia,serif; font-weight:normal}
+h1 {font-size:25pt; line-height:1.2; margin:0 0 12pt}
+h2 {font-size:13pt; margin:13pt 0 5pt; color:#006b63}
+p {margin:0 0 9pt}
+.kicker,.brouillon {font:bold 10pt/1.3 Arial,sans-serif; color:#ad501f; margin-bottom:6pt}
+.kicker {letter-spacing:.1em}
+.lead {font-size:14pt; line-height:1.35; color:#006b63; margin-bottom:12pt}
+.source,.preuve,.reserve {font-size:9pt; color:#445f6d}
+.callout,.extrait {background:#eaf5f2; border-left:2pt solid #006b63; padding:9pt}
+a {color:#006b63; text-underline-offset:2pt}
+pre,.preuve {font:9pt/1.4 "Courier New",monospace; white-space:pre-wrap; overflow-wrap:anywhere}
+table {border-collapse:collapse; width:100%; table-layout:fixed; margin:0 0 12pt;
+  font:10.5pt/1.22 Arial,sans-serif; font-variant-numeric:tabular-nums}
+th,td {padding:5pt 6pt; text-align:left; border-bottom:.6pt solid #b8d5d0}
+th {background:#123449; color:white}
+tbody tr:nth-child(even) {background:#eaf5f2}
+.dense {font-size:9.5pt}
+.dense th,.dense td {padding:3.5pt 6pt}
+article {height:118mm; break-inside:avoid; position:relative; padding:1mm 0}
+article+article {margin-top:5mm; border-top:1pt solid #006b63; padding-top:5mm}
+article h2 {margin:0 0 6pt; font-size:12pt; color:#123449}
+.statut {position:absolute; right:0; top:1mm; color:#006b63; font-weight:bold}
+article+article .statut {top:5mm}
+.liens {display:flex; flex-wrap:wrap; gap:4mm; font:bold 11pt/1.3 Arial,sans-serif}
+.extrait {line-height:1.3}
+.brouillon {font-size:9pt; margin:0 0 3pt}
+.explication {line-height:1.3; margin-bottom:6pt}
+.reserve {position:absolute; bottom:10mm; left:0; right:0; padding-bottom:19mm; border-bottom:1px dotted; margin:0}
+.reserve::after {content:""; position:absolute; bottom:8mm; left:0; right:0; border-top:1px dotted}
+.choix {position:absolute; bottom:0; left:0; right:0; margin:0; font:bold 10.5pt Arial,sans-serif;
+  display:flex; justify-content:space-between}
+.choix label {cursor:pointer; flex:1}
+.choix input {appearance:none; width:12pt; height:12pt; vertical-align:middle; border:1pt solid #006b63;
+  margin:0 3pt 0 0; cursor:pointer}
+.choix input:checked {background:#006b63; box-shadow:inset 0 0 0 2pt white}
+
+@media print {
+  html,body {background:white; print-color-adjust:exact; -webkit-print-color-adjust:exact}
+  .page {box-shadow:none; margin:0; break-after:page}
+  .page:last-child {break-after:auto}
+}
+@media screen and (max-width:800px) {
+  .page {width:100%; min-height:auto; padding:5vw; margin:0 0 1em}
+  main {min-width:0; overflow-x:auto}
+  table {min-width:35rem}
+  h1 {font-size:20pt}
+  article {height:auto}
+  .statut,.reserve,.choix {position:static; margin-bottom:8pt}
+  .reserve::after {display:none}
+  footer {margin-top:1em}
+}
+</style></head><body>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Methodology summary</span></header>
+<main>
+<p class="kicker">SCOPE AND FINDINGS</p>
+<h1>Checking references in French tax law</h1>
+<p class="lead">Of 273 records, 261 were retained on 13/12/2026, 4 excluded as false positives and 8 resolved since 08/11/2026 (day/month/year).</p>
+<p>The catalogue covers the General Tax Code (CGI), its annexes I to IV and the Tax Procedures Code (LPF). The index also covers the Code on Taxes on Goods and Services (CIBS). One article can have several records.</p>
+<table data-widths="31 11 17 15 15 11"><colgroup><col style="width:31%"><col style="width:11%"><col style="width:17%"><col style="width:15%"><col style="width:15%"><col style="width:11%"></colgroup><thead><tr><th>Finding</th><th>Active</th><th>Future date</th><th>Excluded</th><th>Resolved</th><th>Total</th></tr></thead><tbody><tr><td>REF · Reference</td><td>81</td><td>42</td><td>4</td><td>0</td><td>127</td></tr><tr><td>HIE · Annex to CGI</td><td>123</td><td>11</td><td>0</td><td>8</td><td>142</td></tr><tr><td>TMP · Deadline</td><td>3</td><td>0</td><td>0</td><td>0</td><td>3</td></tr><tr><td>LOG · Range</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Total</td><td>208</td><td>53</td><td>4</td><td>8</td><td>273</td></tr></tbody></table>
+<p>Two findings remain open. The text cited in REF-01-0165 is uncertain. The version DILA cites in REF-01-0060 is missing from this extract. We excluded REF-01-0059 because the eight-year commitment points to CGI article 1594 I bis, and REF-01-0024 because article 1609 bis was in force throughout 2010, the year covered by the exception. Neither reading relies on an explicit LEGI link.</p>
+<h2>Why keep resolved findings?</h2>
+<p>Decree 2026-1073 amended the sources of 2 references and repealed those of 6 others on 23/11/2026. The records link to the decree and preserve the earlier proofs.</p>
+<p>Future dates mark a source version’s end (42 cases) or a target version’s start (11). These findings still count. A correction is not guaranteed.</p>
+<h2>Provenance</h2>
+<p>France’s Directorate of Legal and Administrative Information (DILA) supplies LEGI under Licence Ouverte 2.0. We applied 39 updates in order, including deletions, to the 08/11/2026 baseline. The archive timestamp has no stated time zone.</p>
+<p class="callout">A tax specialist has yet to validate these findings. A missing target in the index cannot establish a taxpayer’s liability.</p>
+<p class="source">Data · catalogue/defauts.json, catalogue/SCHEMA.md and results/relecture_cibles_divergentes.json.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>1 / 3</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Methodology summary</span></header>
+<main>
+<p class="kicker">METHOD AND PROOF</p>
+<h1>From a citation to a checkable claim</h1>
+<p class="lead">The snapshot covers 7 440 articles and 23 407 cross-references. The dated report counts 265 confirmations out of 719 candidates before review.</p>
+<h2>How the checks work</h2>
+<p>The version interval includes its start and excludes its end. The program infers the target code. In 8 cases the XML check passed even though the DILA link pointed to another text.</p>
+<p>The review moved 8 records from REF to HIE for references from an annex to the CGI. It excluded a valid reference to an order, a percentage read as an article number, the misread “I bis” in CGI article 1840 G ter II and a historical reference in article 1640 B II. The latter remains in the 30-record review sample alongside 29 retained findings.</p>
+<h2>What the Lean kernel checks</h2>
+<p>Each theorem checks the source interval and index entry. For REF-01-0059, the target interval covers the source start date and the observation date. For REF-01-0024, Lean checks that both endpoints of 2010 fall within the supplied interval from 31/03/2000 to 01/01/2011 (exclusive). The other exclusions check only the source. Remaining REF and HIE proofs test target absence. TMP compares dates. LOG checks descending letters, a present start and a missing endpoint.</p>
+<pre>import CgiLean
+#print axioms CgiLean.Catalogue.hie_01_0004</pre>
+<p>The main project has 944 theorems, including 273 catalogue checks. The dated Lean project lists 262 cases in proved.csv. They include 261 of the 265 confirmed findings and REF-01-0193, marked “incertain” (uncertain). The other 4 confirmations rely on a reading (basis=reading). The lean_theorem column in confirmed.csv is blank. Match id in catalogue/defauts.csv to find theoreme and fichier_lean in the main project.</p>
+<p class="callout">The audit checks 39 witnesses and a separate check covers 273 catalogue theorems. All 3 controls passed and all 7 altered examples failed. Lean cannot validate the extraction or establish legislative intent.</p>
+<p class="source">Evidence · CgiLean/Catalogue.lean, tools/note/verification.json and results/mutation_results.json.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>2 / 3</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Methodology summary</span></header>
+<main>
+<p class="kicker">RULE CLASSIFICATION</p>
+<h1>How often do two readings agree?</h1>
+<p class="lead">Strict agreement was about 80 to 85%, below the 90% target.</p>
+<p>The 47 620 rules comprise 27 879 main rules, 9 635 enumeration items and 10 106 table rows automatically labelled “bareme” outside the guide. Both samples of 60 came from the 17 933 main rules read directly in the CGI and its annexes. The other 9 946 main rules were excluded.</p>
+<p>A language model saw the guide and context, with v7 labels hidden. Strict agreement requires matching primary labels. Compatible agreement allows an alternative.</p>
+<table class="dense" data-widths="12 12 22 12 14 28"><colgroup><col style="width:12%"><col style="width:12%"><col style="width:22%"><col style="width:12%"><col style="width:14%"><col style="width:28%"></colgroup><thead><tr><th>Round</th><th>Guide</th><th>Agreement</th><th>Ratio</th><th>Rate</th><th>Wilson 95 %</th></tr></thead><tbody><tr><td>v30</td><td>v7</td><td>Strict</td><td>51/60</td><td>85.0%</td><td>73.9% to 91.9%</td></tr><tr><td>v30</td><td>v7</td><td>Compatible</td><td>53/60</td><td>88.3%</td><td>77.8% to 94.2%</td></tr><tr><td>v31</td><td>v8</td><td>Strict</td><td>48/60</td><td>80.0%</td><td>68.2% to 88.2%</td></tr><tr><td>v31</td><td>v8</td><td>Compatible</td><td>50/60</td><td>83.3%</td><td>72.0% to 90.7%</td></tr></tbody></table>
+<h2>How the samples were drawn</h2>
+<p>Each draw excluded earlier samples. work_l4v31bis/README.md reports no proposed changes to the v31 sample. The export lacks both files needed to check this.</p>
+<table data-widths="15 26 17 22 20"><colgroup><col style="width:15%"><col style="width:26%"><col style="width:17%"><col style="width:22%"><col style="width:20%"></colgroup><thead><tr><th>Round</th><th>Seed</th><th>CGI</th><th>Annexes</th><th>Articles</th></tr></thead><tbody><tr><td>v30</td><td>699463305</td><td>45</td><td>15</td><td>58</td></tr><tr><td>v31</td><td>611156711</td><td>45</td><td>15</td><td>56</td></tr></tbody></table>
+<p>Pooled strict agreement · 99/120 (82.5%, 95% Wilson interval of 74.7% to 88.3%, half-width about 6.8 percentage points). The margin of about ± 9 percentage points is the rounded mean half-width of the two separate strict intervals. No gain is proven for v8, which has not been adopted.</p>
+<p class="callout">Both tools come from the same model family and may share errors. Quotas and clustering by article limit generalisation. The share of anomalies the detector misses is unknown.</p>
+<h2>Reproduction and next steps</h2>
+<pre>lake build
+bash tools/audit.sh &amp;&amp; bash tools/mutation.sh
+bash tools/note/construire.sh</pre>
+<p class="source">Pending · 20 explanations and 30 Légifrance checks. At least 28/30 must conform. See LICENSE for code and LICENSE-DATA for project data.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>3 / 3</b></footer>
+</section>
+</body></html>

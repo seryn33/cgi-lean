@@ -1,0 +1,240 @@
+0 RT
+1 AS
+2 AS
+3 EF
+4 EF
+5 EF  # réserve v24 : AS→EF, R13 : « peut » ouvre une option à l'entreprise sans demande à l'administration (imposition du profit d'échange à la cession)
+6 AS
+7 AS
+8 AS
+9 RT
+10 EF  # v29, voir relabels_v29.txt (64-10)
+11 AS
+12 AS
+13 EF
+14 AS
+15 OB
+16 AS
+17 AS
+18 CD
+19 AS
+20 RT
+21 AS
+22 AS
+23 DF
+24 AS
+25 AS
+26 AS
+27 AS
+28 AS
+29 AS
+30 DF
+31 AS
+32 AS  # v29, voir relabels_v29.txt (64-32)
+33 EF
+34 AS
+35 AS
+36 AS
+37 EF  # v29, voir relabels_v29.txt (64-37)
+38 AS
+39 AS  # v29, voir relabels_v29.txt (64-39)
+40 RT
+41 DF
+42 AS
+43 AS
+44 AS  # v29, voir relabels_v29.txt (64-44)
+45 AS
+46 FG  # v29, voir relabels_v29.txt (64-46)
+47 AS
+48 DL
+49 AS
+50 AS
+51 AS
+52 EF
+53 AS
+54 AS
+55 AS
+56 AS
+57 AS
+58 AS
+59 EF  # v29, voir relabels_v29.txt (64-59)
+60 AS  # v29, voir relabels_v29.txt (64-60)
+61 AS
+62 EF
+63 EF
+64 AS
+65 AS
+66 AS
+67 AS
+68 AS
+69 AS
+70 OB
+71 OB
+72 DF
+73 RV
+74 EF  # réserve v24 : AS→EF, R13 : « peut » ouvre une option à l'entreprise sans demande à l'administration (étalement sur cinq ans)
+75 EF
+76 CD
+77 AS
+78 AS
+79 FG
+80 AS
+81 EF
+82 RV
+83 AS
+84 RV
+85 AS
+86 CD
+87 AS
+88 CD
+89 AS
+90 EF
+91 EF
+92 DL
+93 DF
+94 DF
+95 RV
+96 AS
+97 AS
+98 CD
+99 EF
+100 EF
+101 RV
+102 AS
+103 AS
+104 EF
+105 RV
+106 AS
+107 CD
+108 EF
+109 AS
+110 EF  # v29, voir relabels_v29.txt (64-110)
+111 EF  # v29, voir relabels_v29.txt (64-111)
+112 RV
+113 AS
+114 AS
+115 AS
+116 AS
+117 AS
+118 AS
+119 CD
+120 RV
+121 AS
+122 AS
+123 EF  # v29, voir relabels_v29.txt (64-123)
+124 EF  # v29, voir relabels_v29.txt (64-124)
+125 EF
+126 TX  # v29, voir relabels_v29.txt (64-126)
+127 EF  # v29, voir relabels_v29.txt (64-127)
+128 EF  # v29, voir relabels_v29.txt (64-128)
+129 EF  # v29, voir relabels_v29.txt (64-129)
+130 SA
+131 EF  # réserve v24 : AS→EF, R13 : « peut » ouvre une option à l'entreprise sans demande à l'administration (provision pour hausse des prix ; ~CD)
+132 TX  # v29, voir relabels_v29.txt (64-132)
+133 AS
+134 DL
+135 RV
+136 AS
+137 OB
+138 CD
+139 DF
+140 DF
+141 AS
+142 DL
+143 AS
+144 AS
+145 AS
+146 AS
+147 DL
+148 DL
+149 AS
+150 AS
+151 AS
+152 AS
+153 AS
+154 EF
+155 DF
+156 AS
+157 AS
+158 AS
+159 AS
+160 AS
+161 EF  # réserve v24 : AS→EF, rappels v18/v21 : « les dispositions du premier alinéa sont applicables : » (même article) = EF
+162 EF  # réserve v24 : AS→EF, R9/rappel v21 : élément de la liste 161, type de la fonction de la liste
+163 AS
+164 AS
+165 AS
+166 AS
+167 EF
+168 AS
+169 PR
+170 AS
+171 AS
+172 OB
+173 RV
+174 AS
+175 AS
+176 DF
+177 EF
+178 RV
+179 AS
+180 AS
+181 AS  # v29, voir relabels_v29.txt (64-181)
+182 AS  # v29, voir relabels_v29.txt (64-182)
+183 AS
+184 AS
+185 DF
+186 DF
+187 DF
+188 AS
+189 AS
+190 CD
+191 CD
+192 AS
+193 AS
+194 RV
+195 TX
+196 TX
+197 TX
+198 TX
+199 AS
+200 TX
+201 EF
+202 TX
+203 CD
+204 EF
+205 DL
+206 DL
+207 TX
+208 DF
+209 CD
+210 TX
+211 AS
+212 AS
+213 AS
+214 EF
+215 EF
+216 AS
+217 AS
+218 AS
+219 AS
+220 EF
+221 AS
+222 AS
+223 AS
+224 AS
+225 AS
+226 AS
+227 AS
+228 EF
+229 AS
+230 DL
+231 AS
+232 EF
+233 TX
+234 TX
+235 TX
+236 RV
+237 EF
+238 TX
+239 TX

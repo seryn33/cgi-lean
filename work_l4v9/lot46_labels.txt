@@ -1,0 +1,25 @@
+# Lot 46, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 199 undecies B@La base éligible de la réduction / 199 undecies B@La réduction d'impôt est assise sur / 199 undecies B@– Un décret en Conseil d'Etat: AS TX TX TX TX AS CD CD CD RV
+10 199 undecies B@V. – Le bénéfice de la / 199 undecies C@3° Le montant des loyers à / 199 undecies C@6° Une fraction, définie par décret,: CD EF CD CD CD CD CD CD RV CD
+20 199 undecies C@Un arrêté des ministres chargés respectivement / 199 undecies C@Le nombre de logements agréés par / 199 undecies C@Lorsque le montant de la réduction: RV CD CD EF CD CD TX RV AS AS
+30 199 undecies C@– La réduction d'impôt est également / 199 undecies C@Le 2° du 3 de l'article / 199 undecies C@Ce montant est retenu dans la: EF AS CD EF EF EF CD EF EF TX
+40 199 undecies C@B.-La réduction d'impôt prévue au présent / 199 undecies C@– Un contribuable ne peut, pour / 199 undecies C@Toutefois, le présent article reste applicable,: EF AS TX PR PR EF AS EF DF EF
+50 199 undecies C@X. – Le bénéfice de la / 199 undecies D@Pour l'appréciation de la limite mentionnée / 199 undecies E@Ils peuvent émettre un avis simple: CD TX TX AS AS AS TX AS AS PR
+60 199 undecies E@Lorsque les investissements sont réalisés par / 199 unvicies@Le taux mentionné au premier alinéa / 199 unvicies@Les investissements et les dépenses mentionnés: OB EF CD TX TX TX TX CD CD DL
+70 199 unvicies@Lorsque tout ou partie des titres / 200@Cette disposition ne s'applique pas aux / 200@Pour l'application des dispositions du 1,: SA EF TX EF EF EF CD EF AS AS
+80 200@Le taux de la réduction d'impôt / 200@Toutefois, ces dispositions ne sont pas / 200@Les dons et cotisations mentionnés à: TX TX EF EF CD EF CD CD EF TX
+90 200@L'agrément est accordé lorsque l'organisme poursuit / 200-0 A@Le total des avantages mentionnés au / 200 A@Pour le calcul de l'impôt dû,: PR SA CD RV EF TX AS AS TX AS
+100 200 A@L'impôt retenu à la source est / 200 A@Pour l'application du présent alinéa, en / 200 A@Par dérogation au 1, sur option: AS TX AS TX TX AS TX AS TX AS
+110 200 A@Cette option globale est exercée lors / 200 A@Toutefois, lorsque l'option globale prévue au / 200 A@Pour l'application de ces dispositions, l'abattement: DL TX TX AS TX TX RT TX AS AS
+120 200 B@Les plus-values réalisées dans les conditions / 200 decies A@Ouvrent droit à une réduction d'impôt / 200 quater@A la condition que le logement: TX AS DL AS AS EF TX CD EF CD
+130 200 quater@2° l'acquisition et la pose de / 200 quater@Le bénéfice du crédit d'impôt au / 200 quater@Afin de garantir la qualité de: EF CD EF EF CD EF CD RV RV RV
+140 200 quater@Le crédit d'impôt s'applique pour le / 200 quater@2° Inférieurs à un montant de / 200 quater@Par exception au 5 et sous: AS TX TX CD CD CD CD EF EF TX
+150 200 quater@Pour chaque dépense, le montant du / 200 quater@Cette facture comporte, outre les mentions / 200 quater@Un contribuable ne peut, pour une: TX DF DF CD CD CD CD CD SA EF
+160 200 quater@Le crédit d'impôt est imputé sur / 200 quater A@2° Ou présente un taux d'incapacité / 200 quater A@Le nouveau plafond est arrondi au: AS EF EF CD CD CD CD CD CD AS
+170 200 quater A@Un arrêté conjoint des ministres en / 200 quater A@25 % du montant des dépenses / 200 quater A@Lorsque le bénéficiaire du crédit d'impôt: RV AS TX TX TX TX TX DF CD SA
+180 200 quater A@Toutefois, aucune reprise n'est pratiquée lorsque / 200 quater C@Les contribuables domiciliés en France au / 200 quater C@Le bénéfice du crédit d'impôt est: EF DL SA AS DF EF CD RV AS TX
+190 200 quater C@Les dépenses mentionnées au 1 s'entendent / 200 quater C@Lorsque le bénéficiaire du crédit d'impôt / 200 quindecies@Lorsque les terrains sont acquis en: DF CD CD SA AS SA EF EF EF CD
+200 200 quindecies@Lorsque les terrains sont acquis nus, / 200 quindecies@5° Aux dépenses de travaux forestiers / 200 quindecies@-A.-Le crédit d'impôt au titre des: CD CD EF CD CD EF CD EF RV AS
+210 200 quindecies@3° D'une fraction égale à 60 / 200 quindecies@B.-Les dépenses et la fraction des / 200 quindecies@Elles sont globalement retenues dans la: AS AS AS EF TX TX AS AS TX TX
+220 200 quindecies@-A.-Le taux du crédit d'impôt est / 200 quindecies@3° En cas de donation des / 200 sexdecies@Cette limite est majorée de 25: TX AS SA EF EF EF CD EF CD CD
+230 200 sexdecies@Le crédit d'impôt est imputé sur / 200 undecies@Le bénéfice du crédit d'impôt est / 200 undecies@Ce taux est fixé à 50: AS CD CD CD EF CD AS TX TX TX

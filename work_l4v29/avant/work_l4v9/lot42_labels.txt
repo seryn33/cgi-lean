@@ -1,0 +1,25 @@
+# Lot 42 (CGI), RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue (relecture 09/12/2026 nuit, sans script de typage)
+0 1737@Toutefois, le montant total des amendes / 1737@Une nouvelle amende de 1 000 / 1738@Le non-respect de l'obligation de souscrire: SA SA SA SA SA SA EX SA SA SA
+10 1738@Le non-respect de l'interdiction de payer / 1739 A@Sans préjudice de l'imposition des intérêts / 1740@Toute personne qui, afin d'obtenir pour: SA EF SA SA SA SA EX OB SA SA
+20 1740-0 B@La présentation d'une attestation sur l'honneur / 1740-00 A@b) Lorsque le non-respect de l'engagement / 1740-00 AB@Le non-respect des obligations mentionnées à: SA SA SA EX SA EX EX PR PR SA
+30 1740 A@Le fait de délivrer sciemment des / 1740 A bis@– L'amende est égale à 50 / 1740 A bis@L'amende n'est pas applicable en cas: SA SA SA SA SA SA SA PR EF EX
+40 1740 B@Le montant de cette amende est / 1740 B@– Lorsque les pénalités prévues au / 1740 D@La mise en demeure prévue au: SA SA SA SA SA SA SA EX SA PR
+50 1740 D@2° De l'amende prévue au premier / 1740 D@Lorsque la commission est saisie, une / 1740 D@La publication est effectuée sur le: SA SA SA PR PR PR PR PR DL DL
+60 1740 D@Lorsque l'opérateur de plateforme a acquitté / 1740 E@Si l'opérateur de plateforme n'a pas / 1741@Toutefois, la juridiction peut, par une: PR OB RV PR PR SA SA CD SA EX
+70 1741@Ces interdictions ne peuvent excéder dix / 1741 A@Elle peut s'adjoindre des rapporteurs. / 1744@I.-Est punie de cinq ans d'emprisonnement: SA SA EF EF EF EF RV RT SA SA
+80 1744@-Les articles L. 227 à L. / 1746@Les dispositions de l'article L. 228 / 175@Ce délai peut être prorogé chaque: RT SA OB SA SA RT SA RT DL DL
+90 175@Dans la limite de cette dernière / 1751@Elle peut l'être également, hors le / 1754@– Le recouvrement et le contentieux: DL PR SA SA PR PR RV SA RT RT
+100 1754@En cas de non-respect de l'un / 1754@Les dirigeants sociaux mentionnés à l'article / 1754@Le constituant et les bénéficiaires soumis: PR RT EF OB OB OB OB OB EF OB
+110 1756@– En cas de mise en / 1758 A@– La majoration prévue au I / 1759@Lorsque l'entreprise a spontanément fait figurer: EF SA SA SA EX EF SA SA TX SA
+120 1759-0 A@Les infractions à l'obligation d'effectuer la / 1760 bis@Le non-respect des obligations prévues au / 1763@Pour les documents mentionnés aux a,: SA SA SA SA SA SA SA SA SA SA
+130 1763@L'amende n'est pas applicable, en cas / 1763 B@Le montant de cette amende est / 1763 B@Le montant de cette amende est: EX SA SA SA SA SA SA SA SA SA
+140 1763 B@Le montant de l'amende est plafonné, / 1763 C@Lorsque l'administration établit qu'un fonds commun / 1763 C@Lorsque l'administration établit qu'une société n'a: SA SA SA PR SA SA SA SA SA SA
+150 1763 E@Lorsque l'administration établit qu'une société définie / 1765@Si l'une des conditions prévues pour / 1767@Les sociétés qui ne se conforment: SA SA SA SA SA SA SA SA SA SA
+160 1767@Celles qui, en application des dispositions / 1767@Cette amende n'est pas applicable lorsque / 1770 duodecies@Passé ce délai, l'assujetti qui ne: SA EX SA EX SA EX SA SA DL SA
+170 1770 quaterdecies@Le fait, pour une personne assujettie / 1770 undecies@Cette amende est égale à 15 / 1772@Les personnes visées aux 1° et: SA SA SA EX SA SA SA SA SA OB
+180 1773@Est puni de l'amende prévue au / 1778@Les articles 121-6 et 121-7 du / 1785@Par dérogation aux dispositions des articles: SA SA SA SA RT RT SA RT EX EX
+190 1786@Pour l'application des sanctions prévues en / 1788 A@cette amende est plafonnée à 1 / 1788 A@Lorsqu'une infraction a fait l'objet d'une: SA OB SA SA SA SA SA PR PR EF
+200 1788 B@Le défaut de présentation ou de / 1788 D@I. - Le non-respect par l'assujetti / 1788 D@V. - Les amendes mentionnées au: SA SA SA SA SA SA SA SA SA EX
+210 1788 E@1° Lorsqu'une plateforme agréée a été / 1788 bis@Lorsque les personnes mentionnées aux 1° / 1790@Les sanctions relatives aux infractions commises: PR PR PR DL SA SA SA SA RT RT
+220 1791 bis@I. - Pour les infractions à / 182 A@- La retenue est calculée, selon / 182 A@- Chacune des limites des tranches: SA SA SA PR AS TX TX TX TX AS
+230 182 A bis@– La base de cette retenue / 182 A ter@Les avantages définis au I de / 182 A ter@V. – Par dérogation au III,: AS TX AS EF TX EF AS TX TX TX

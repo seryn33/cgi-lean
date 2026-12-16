@@ -1,0 +1,160 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 44,
+  "n": 60,
+  "taux": 0.733,
+  "ic95": [
+   0.61,
+   0.829
+  ]
+ },
+ "non_ambigus": {
+  "k": 32,
+  "n": 36
+ },
+ "ambigus": {
+  "n": 24,
+  "strict": 12,
+  "compatible": 18
+ },
+ "desaccords": [
+  {
+   "rang": 6,
+   "article": "100 bis",
+   "premiere": "effet",
+   "seconde": "procedure",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 10,
+   "article": "1057",
+   "premiere": "effet",
+   "seconde": "renvoi_texte",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 12,
+   "article": "115 quinquies",
+   "premiere": "effet",
+   "seconde": "procedure",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 23,
+   "article": "100 bis",
+   "premiere": "effet",
+   "seconde": "assiette",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 27,
+   "article": "125 A",
+   "premiere": "effet",
+   "seconde": "exoneration",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 29,
+   "article": "1090 B",
+   "premiere": "obligation",
+   "seconde": "fait_generateur",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 30,
+   "article": "111 ter",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 34,
+   "article": "120",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": "exoneration",
+   "ambigu": true
+  },
+  {
+   "rang": 37,
+   "article": "1131",
+   "premiere": "condition",
+   "seconde": "fait_generateur",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 38,
+   "article": "119 bis A",
+   "premiere": "effet",
+   "seconde": "procedure",
+   "alternative": "condition",
+   "ambigu": true
+  },
+  {
+   "rang": 42,
+   "article": "1000",
+   "premiere": "obligation",
+   "seconde": "condition",
+   "alternative": "obligation",
+   "ambigu": true
+  },
+  {
+   "rang": 43,
+   "article": "119 quater",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 45,
+   "article": "118",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 50,
+   "article": "112",
+   "premiere": "assiette",
+   "seconde": "definition",
+   "alternative": "exoneration",
+   "ambigu": true
+  },
+  {
+   "rang": 52,
+   "article": "1000",
+   "premiere": "definition",
+   "seconde": "effet",
+   "alternative": "definition",
+   "ambigu": true
+  },
+  {
+   "rang": 54,
+   "article": "102 ter",
+   "premiere": "condition",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  }
+ ],
+ "comparaison": {
+  "v12": 0.667,
+  "v13": 0.817,
+  "v14": 0.8,
+  "v15": 0.683,
+  "v16": 0.833
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes",
+ "premieres_lectures_modifiees_depuis_tirage": []
+}

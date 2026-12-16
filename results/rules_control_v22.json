@@ -1,0 +1,166 @@
+{
+ "n": 60,
+ "accord_global": {
+  "k": 47,
+  "n": 60,
+  "taux": 0.783,
+  "ic95": [
+   0.664,
+   0.869
+  ]
+ },
+ "non_ambigus": {
+  "k": 36,
+  "n": 41
+ },
+ "ambigus": {
+  "n": 19,
+  "strict": 11,
+  "compatible": 19
+ },
+ "desaccords": [
+  {
+   "rang": 1,
+   "article": "151 octies C",
+   "groupe": "plus-values",
+   "premiere": "effet",
+   "seconde": "exoneration",
+   "alternative": "effet",
+   "ambigu": true
+  },
+  {
+   "rang": 8,
+   "article": "154 bis-0 A",
+   "groupe": "ir",
+   "premiere": "assiette",
+   "seconde": "taux",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 18,
+   "article": "1519",
+   "groupe": "impots_locaux",
+   "premiere": "procedure",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 25,
+   "article": "1519 C",
+   "groupe": "impots_locaux",
+   "premiere": "procedure",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 27,
+   "article": "1530 bis",
+   "groupe": "impots_locaux",
+   "premiere": "procedure",
+   "seconde": "effet",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 28,
+   "article": "1518",
+   "groupe": "impots_locaux",
+   "premiere": "assiette",
+   "seconde": "delai",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 29,
+   "article": "155 B",
+   "groupe": "ir",
+   "premiere": "assiette",
+   "seconde": "exoneration",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 30,
+   "article": "156",
+   "groupe": "ir",
+   "premiere": "taux",
+   "seconde": "assiette",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 35,
+   "article": "154 bis",
+   "groupe": "ir",
+   "premiere": "assiette",
+   "seconde": "taux",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 38,
+   "article": "151 octies D",
+   "groupe": "plus-values",
+   "premiere": "assiette",
+   "seconde": "effet",
+   "alternative": "assiette",
+   "ambigu": true
+  },
+  {
+   "rang": 41,
+   "article": "1509",
+   "groupe": "impots_locaux",
+   "premiere": "procedure",
+   "seconde": "sanction",
+   "alternative": null,
+   "ambigu": false
+  },
+  {
+   "rang": 51,
+   "article": "150 VG",
+   "groupe": "plus-values",
+   "premiere": "procedure",
+   "seconde": "delai",
+   "alternative": "procedure",
+   "ambigu": true
+  },
+  {
+   "rang": 57,
+   "article": "1530",
+   "groupe": "impots_locaux",
+   "premiere": "procedure",
+   "seconde": "renvoi_texte",
+   "alternative": "procedure",
+   "ambigu": true
+  }
+ ],
+ "par_groupe": {
+  "plus-values": {
+   "k": 22,
+   "n": 25
+  },
+  "impots_locaux": {
+   "k": 14,
+   "n": 20
+  },
+  "ir": {
+   "k": 11,
+   "n": 15
+  }
+ },
+ "comparaison": {
+  "v12": 0.667,
+  "v13": 0.817,
+  "v14": 0.8,
+  "v15": 0.683,
+  "v16": 0.833,
+  "v17": 0.733,
+  "v18": 0.933,
+  "v19": 0.817
+ },
+ "limite": "lecteur séparé n'ayant jamais vu les premières étiquettes",
+ "premieres_lectures_modifiees_depuis_tirage": []
+}

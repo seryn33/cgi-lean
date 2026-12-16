@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGI Lean · Échantillon de relecture</title><style>
+@page {size:A4; margin:0}
+* {box-sizing:border-box}
+body {margin:0; background:#e8eeee; color:#123449; font:11.5pt/1.39 Arial,sans-serif}
+.page {margin:10mm auto; width:210mm; min-height:297mm; padding:14mm 17mm; background:white;
+  display:flex; flex-direction:column; box-shadow:0 2mm 7mm #12344917}
+header,footer {display:flex; justify-content:space-between; color:#006b63; font:bold 10pt Arial,sans-serif}
+header {padding-bottom:3mm; border-bottom:1pt solid; margin-bottom:5mm}
+footer {padding-top:2mm; border-top:.6pt solid #b8d5d0; font:9pt Arial,sans-serif; color:#445f6d}
+main {flex:1}
+h1,.lead,.extrait {font-family:Georgia,serif; font-weight:normal}
+h1 {font-size:25pt; line-height:1.2; margin:0 0 12pt}
+h2 {font-size:13pt; margin:13pt 0 5pt; color:#006b63}
+p {margin:0 0 9pt}
+.kicker,.brouillon {font:bold 10pt/1.3 Arial,sans-serif; color:#ad501f; margin-bottom:6pt}
+.kicker {letter-spacing:.1em}
+.lead {font-size:14pt; line-height:1.35; color:#006b63; margin-bottom:12pt}
+.source,.preuve,.reserve {font-size:9pt; color:#445f6d}
+.callout,.extrait {background:#eaf5f2; border-left:2pt solid #006b63; padding:9pt}
+a {color:#006b63; text-underline-offset:2pt}
+pre,.preuve {font:9pt/1.4 "Courier New",monospace; white-space:pre-wrap; overflow-wrap:anywhere}
+table {border-collapse:collapse; width:100%; table-layout:fixed; margin:0 0 12pt;
+  font:10.5pt/1.22 Arial,sans-serif; font-variant-numeric:tabular-nums}
+th,td {padding:5pt 6pt; text-align:left; border-bottom:.6pt solid #b8d5d0}
+th {background:#123449; color:white}
+tbody tr:nth-child(even) {background:#eaf5f2}
+.dense {font-size:9.5pt}
+.dense th,.dense td {padding:3.5pt 6pt}
+article {height:118mm; break-inside:avoid; position:relative; padding:1mm 0}
+article+article {margin-top:5mm; border-top:1pt solid #006b63; padding-top:5mm}
+article h2 {margin:0 0 6pt; font-size:12pt; color:#123449}
+.statut {position:absolute; right:0; top:1mm; color:#006b63; font-weight:bold}
+article+article .statut {top:5mm}
+.liens {display:flex; flex-wrap:wrap; gap:4mm; font:bold 11pt/1.3 Arial,sans-serif}
+.extrait {line-height:1.3}
+.brouillon {font-size:9pt; margin:0 0 3pt}
+.explication {line-height:1.3; margin-bottom:6pt}
+.reserve {position:absolute; bottom:10mm; left:0; right:0; padding-bottom:19mm; border-bottom:1px dotted; margin:0}
+.reserve::after {content:""; position:absolute; bottom:8mm; left:0; right:0; border-top:1px dotted}
+.choix {position:absolute; bottom:0; left:0; right:0; margin:0; font:bold 10.5pt Arial,sans-serif;
+  display:flex; justify-content:space-between}
+.choix label {cursor:pointer; flex:1}
+.choix input {appearance:none; width:12pt; height:12pt; vertical-align:middle; border:1pt solid #006b63;
+  margin:0 3pt 0 0; cursor:pointer}
+.choix input:checked {background:#006b63; box-shadow:inset 0 0 0 2pt white}
+
+@media print {
+  html,body {background:white; print-color-adjust:exact; -webkit-print-color-adjust:exact}
+  .page {box-shadow:none; margin:0; break-after:page}
+  .page:last-child {break-after:auto}
+}
+@media screen and (max-width:800px) {
+  .page {width:100%; min-height:auto; padding:5vw; margin:0 0 1em}
+  main {min-width:0; overflow-x:auto}
+  table {min-width:35rem}
+  h1 {font-size:20pt}
+  article {height:auto}
+  .statut,.reserve,.choix {position:static; margin-bottom:8pt}
+  .reserve::after {display:none}
+  footer {margin-top:1em}
+}
+</style></head><body>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<p class="kicker">MODE D’EMPLOI</p>
+<h1>Relire 30 fiches en 15 minutes</h1>
+<p class="lead">Au 13/12/2026, le catalogue compte 273 fiches, dont 261 retenues, 4 écartées et 8 corrigées. L’échantillon conserve 29 fiches retenues et REF-01-0024, écartée après sélection.</p>
+<table data-widths="31 11 17 15 15 11"><colgroup><col style="width:31%"><col style="width:11%"><col style="width:17%"><col style="width:15%"><col style="width:15%"><col style="width:11%"></colgroup><thead><tr><th>Signal</th><th>Actifs</th><th>Date future</th><th>Écartés</th><th>Corrigés</th><th>Total</th></tr></thead><tbody><tr><td>REF · Renvoi</td><td>11</td><td>3</td><td>1</td><td>0</td><td>15</td></tr><tr><td>HIE · Annexe vers CGI</td><td>13</td><td>0</td><td>0</td><td>0</td><td>13</td></tr><tr><td>TMP · Échéance</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>LOG · Plage inversée</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Total</td><td>26</td><td>3</td><td>1</td><td>0</td><td>30</td></tr></tbody></table>
+<p>Deux réserves subsistent. Le texte visé par REF-01-0165 reste incertain et la version citée par la DILA pour REF-01-0060 manque dans le lot. La relecture écarte REF-01-0059 car l’engagement de huit ans figure à l’article 1594 I bis du CGI, et REF-01-0024 car l’article 1609 bis était en vigueur pendant toute l’année 2010 visée par la dérogation.</p>
+<p class="source">REF-01-0165 · L’article 164 FG de l’annexe IV cite « l’article 2 » sans nommer le texte. L’article 2 de l’arrêté du 14 juin 1982 (LEGIARTI000006327125, en vigueur depuis le 15/01/2004, fin non renseignée) décrit le traitement « Gestion du fichier des comptes bancaires et assimilés » sans désigner de « responsable du traitement ». L’arrêté du 23 août 2021 a créé l’article 164 FG par son article 1. Son article 2 (LEGIARTI000043971541, en vigueur depuis le 26/08/2021, fin non renseignée) énumère SIENA et FIU.net. L’article 2 de l’annexe IV (LEGIARTI000006301170) est périmé depuis le 30/05/2014. Le texte visé reste indéterminé. La fiche reste active et en réserve.</p>
+<p class="source">LOG · Le lien vise le début de la plage. TMP · Il vise la source de l’échéance. Date future · Fin de la version source ou début de la version cible.</p>
+<p>Comparer le passage à la cible. Motiver son choix entre « conforme », « douteux » si la lecture est ambiguë et « faux » en cas de contradiction.</p>
+<h2>Accord sur le typage des règles</h2>
+<p>Deux tirages de 60 parmi les 17 933 lectures directes du CGI et des annexes donnent environ 80 à 85 % d’accord strict. Ce taux ne vaut pas pour les 47 620 règles publiées, dont 10 106 lignes de tableaux typées automatiquement « bareme » hors grille. À l’aveugle, l’accord atteint 51/60 (85,0 %, 73,9 % à 91,9 %) en v30 sous v7 et 48/60 (80,0 %, 68,2 % à 88,2 %) en v31 sous v8 (Wilson à 95 %, marge moyenne ± 9 points). Le seuil de 90 % est manqué. Aucun gain n’est établi pour v8, non intégré. Les outils de la même famille de modèles peuvent partager des erreurs.</p>
+<p class="source">Textes · DILA, LEGI, Licence Ouverte 2.0. Échantillon sans représentativité statistique revendiquée.</p>
+<p class="source">En attente · 20 explications et contrôle sur Légifrance de 30 fiches (seuil de conformité de 28/30). Code · LICENSE. Données produites · LICENSE-DATA.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>1 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>REF-01-0004</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006306074/2026-12-13">Source · CGI 1402</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006305548">Cible · CGI 861</a></p>
+<p class="extrait">Les obligations des notaires, avocats et avoués sont précisées aux articles 860 et 861.</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">La note de l’article 1402 cite deux articles du CGI. Le second, l’article 861, n’a pas de version en vigueur dans le corpus à la date du constat.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0004</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0004" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0004" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0004" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>REF-01-0024</h2>
+<p class="statut">Écarté</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034596360/2026-12-13">Source · CGI 1640 B</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006312331">Cible · CGI 1609 bis</a></p>
+<p class="extrait">et des articles 1379,1586,1599 bis, 1609 bis, 1609 quinquies C, 1609 nonies B et 1609 nonies C du présent code</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">La suite de la phrase de l’article 1640 B précise « au titre de l’année 2010 ». L’article 1609 bis était en vigueur toute cette année-là. Sa dernière version a pris fin le 01/01/2011. Cette lecture temporelle, sans lien LEGI explicite, justifie l’exclusion.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0024</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0024" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0024" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0024" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>2 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>REF-01-0034</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546085/2026-12-13">Source · CGI 1640</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021641361">Cible · CGI 1469 A quater</a></p>
+<p class="extrait">ainsi que des articles 1464,1464 A, 1464 F, 1464 H, 1464 İ, 1464 M, 1469 A quater, 1518 A, 1518 A ter, 1518 A quater et 1647 D</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Deux références de l’article 1640 se terminent par « A quater ». Le signal concerne celle dont le numéro est le plus petit, l’article 1469 A quater, absent de la version du CGI consultée.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0034</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0034" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0034" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0034" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>REF-01-0053</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038314793/2026-12-13">Source · CGI 1741 A</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006296341">Cible · Annexe II 384 septies-0 K</a></p>
+<p class="extrait">Voir Annexe II, art. 384 septies-0 A à 384 septies-0 D et 384 septies-0 I à 384 septies-0 K.</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">La note de l’article 1741 A indique deux séries d’articles de l’annexe II. La seconde finit à l’article 384 septies-0 K, que l’index ne retrouve pas parmi les articles en vigueur.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0053</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0053" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0053" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0053" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>3 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>REF-01-0055</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048639294/2026-12-13">Source · CGI 1753</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048639264">Cible · CGI 1810</a></p>
+<p class="extrait">à l'article 1788 A, aux articles 1789 et 1790,1810 et 1815, aux articles 1837 à 1839,1840 B, 1840 I et 1840 O à 1840 Q</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Malgré l’absence d’espace après la virgule, le numéro 1810 désigne un article distinct de celui qui le précède. Le corpus ne donne aucune version de cet article en vigueur à la date du constat.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0055</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0055" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0055" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0055" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>REF-01-0069</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006309155/2026-12-13">Source · CGI 239 quater</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006302384">Cible · CGI 40 quinquies</a></p>
+<p class="extrait">Voir art. 39 quinquies C, 40 quinquies et 93 ter.</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">La note de l’article 239 quater contient trois références. Celle du milieu, l’article 40 quinquies, ne correspond à aucun article en vigueur du CGI dans le corpus.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0069</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0069" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0069" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0069" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>4 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>REF-01-0098</h2>
+<p class="statut">Maintenu avec date future</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006305011/2026-12-13">Source · CGI 332</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006305003">Cible · CGI 316</a></p>
+<p class="extrait">les personnes ou sociétés qui distillent ou rectifient des produits d'achat ou des matières de récolte autres que celles visées aux articles 315 et 316.</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 332 cite deux articles consécutifs du CGI. Le second, 316, manque dans l’index en vigueur. L’abrogation différée concerne l’article qui les cite.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0098</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0098" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0098" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0098" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>REF-01-0107</h2>
+<p class="statut">Maintenu avec date future</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006309990/2026-12-13">Source · CGI 524</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304899">Cible · CGI 535</a></p>
+<p class="extrait">Lorsque les professionnels bénéficient de l'habilitation prévue au deuxième alinéa du I de l'article 535</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">La base signale une abrogation différée de l’article 524 du CGI. À la date du constat, celui-ci renvoie encore à l’article 535, déjà absent de l’index en vigueur.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0107</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0107" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0107" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0107" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>5 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>REF-01-0116</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051149498/2026-12-13">Source · CGI 793</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006310275">Cible · CGI 710</a></p>
+<p class="extrait">les immeubles ou fractions d'immeubles mentionnés aux articles 710 et 711, à concurrence des trois-quarts de leur valeur</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Dans le passage « articles 710 et 711 », c’est le plus petit numéro qui pose question. Le catalogue ne trouve pas d’article 710 en vigueur dans le CGI.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0116</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0116" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0116" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0116" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>REF-01-0120</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051821246/2026-12-13">Source · Annexe I 37</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006316163">Cible · LPF R. 30-1</a></p>
+<p class="extrait">Les articles 38 à 41,44 à 56 et l'article R. 30-1 du livre des procédures fiscales s'appliquent aux propriétaires récoltants</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Pour suivre le renvoi de l’article 37 de l’annexe I, il faut ouvrir le livre des procédures fiscales. Le catalogue n’y trouve aucune version en vigueur de l’article R. 30-1, même en ignorant le tiret.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0120</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0120" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0120" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0120" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>6 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>REF-01-0127</h2>
+<p class="statut">Maintenu avec date future</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006295637/2026-12-13">Source · Annexe II 276</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006294702">Cible · Annexe II 281</a></p>
+<p class="extrait">une caution solvable qui garantit à l'administration des douanes et droits indirects le paiement du précompte sur remise prévue à l'article 281.</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 276 renvoie à l’article 281 de la même annexe, absent de l’index en vigueur. Le changement prévu le 01/08/2027 concerne l’article qui fait le renvoi.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0127</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0127" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0127" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0127" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>HIE-01-0004</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038668407/2026-12-13">Source · Annexe II 286 I</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041472213">Cible · CGI 302 M ter</a></p>
+<p class="extrait">La validation des documents mentionnés aux articles 302 M, 302 M bis et 302 M ter du code général des impôts pour l'expédition ou l'enlèvement des produits vitivinicoles</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 286 I de l’annexe II énumère trois variantes d’un même numéro du CGI. Le catalogue ne trouve aucune version en vigueur de la variante « ter », l’article 302 M ter.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0004</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0004" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0004" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0004" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>7 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>HIE-01-0007</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038668387/2026-12-13">Source · Annexe II 286 J</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043662353">Cible · CGI 575 A</a></p>
+<p class="extrait">Pour les produits mentionnés à l'article 575 A du code général des impôts, les entrepositaires agréés</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 286 J de l’annexe II renvoie au CGI. La lettre A fait partie du numéro recherché. Le corpus ne contient aucune version en vigueur de l’article 575 A.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0007</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0007" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0007" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0007" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>HIE-01-0018</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054363092/2026-12-13">Source · Annexe II 289</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304726">Cible · CGI 306</a></p>
+<p class="extrait">prévue par l'article 306 du code général des impôts et l'article 50 C de l'annexe IV au même code</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Ce renvoi de l’article 289 de l’annexe II vise un numéro sans lettre, l’article 306 du CGI. Le catalogue fournit un lien vers cet article mais n’en recense aucune version en vigueur.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0018</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0018" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0018" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0018" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>8 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>HIE-01-0022</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054363092/2026-12-13">Source · Annexe II 289</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041472213">Cible · CGI 302 M ter</a></p>
+<p class="extrait">après présentation d'un des documents mentionnés aux articles 302 M, 302 M bis et 302 M ter du code général des impôts</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Dans la liste de l’article 289 de l’annexe II, la mention « ter » distingue la cible de ses voisines. Aucune version en vigueur de l’article 302 M ter ne figure dans l’index du CGI.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0022</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0022" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0022" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0022" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>REF-01-0130</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054363092/2026-12-13">Source · Annexe II 289</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000024449523">Cible · Annexe IV 54 A</a></p>
+<p class="extrait">Autorisation d'employer des empreintes fiscales en lieu et place de vignettes, prévue par le II de l'article 54 A de l'annexe IV au code général des impôts</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Ce passage de l’article 289 fait passer le lecteur de l’annexe II à l’annexe IV. Dans cette dernière, le catalogue ne trouve pas d’article 54 A en vigueur.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0130</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0130" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0130" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0130" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>9 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>HIE-01-0026</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006294770/2026-12-13">Source · Annexe II 294 E</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006303265">Cible · CGI 199 undecies</a></p>
+<p class="extrait">n'a pas bénéficié pour cet immeuble des réductions d'impôt prévues aux articles 199 undecies et 199 undecies A du code général des impôts</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 294 E de l’annexe II cite deux articles du CGI que seule la lettre A distingue. La référence sans cette lettre, l’article 199 undecies, manque dans l’index en vigueur.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0026</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0026" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0026" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0026" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>HIE-01-0066</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030256475/2026-12-13">Source · Annexe III 111-0 HD</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043829240">Cible · CGI 302 F bis</a></p>
+<p class="extrait">Pour l'application du 3° de l'article 302 F bis du code général des impôts, la navigation maritime</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Le numéro avec tiret désigne l’article 111-0 HD de l’annexe III. Le renvoi vise l’article 302 F bis du CGI, dont le corpus ne contient aucune version en vigueur.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0066</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0066" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0066" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0066" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>10 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>HIE-01-0071</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000022327977/2026-12-13">Source · Annexe III 111 M</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041472213">Cible · CGI 302 M ter</a></p>
+<p class="extrait">sous couvert du document administratif électronique mentionné à l'article 302 M ter du code précité</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">La lettre M figure dans les deux numéros. Dans l’annexe III, l’article 111 M est présent, mais sa cible dans le CGI, l’article 302 M ter, manque dans l’index en vigueur.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0071</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0071" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0071" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0071" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>HIE-01-0080</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006299128/2026-12-13">Source · Annexe III 209-0 A</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006309998">Cible · CGI 527</a></p>
+<p class="extrait">La déclaration prévue à l'article 527 du code général des impôts mentionne le nombre des ouvrages en platine, en or et en argent</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 209-0 A de l’annexe III invite à consulter l’article 527 du CGI. Le lien cible permet de retrouver une rédaction de cet article. Le corpus n’en donne aucune en vigueur au jour du constat.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0080</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0080" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0080" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0080" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>11 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>HIE-01-0096</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049642443/2026-12-13">Source · Annexe III 46 quater-0 ZL</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000038687890">Cible · CGI 44 octies</a></p>
+<p class="extrait">Un document indiquant les sociétés du groupe relevant des dispositions des articles 44 octies, 44 octies A, 44 duodecies et 44 terdecies du code général des impôts</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">La liste de l’article 46 quater-0 ZL commence par deux références presque identiques. Celle qui se termine par « octies » sans lettre A, l’article 44 octies, manque dans l’index du CGI en vigueur.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0096</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0096" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0096" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0096" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>HIE-01-0101</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006301654/2026-12-13">Source · Annexe IV 126 F</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006311802">Cible · CGI 1561</a></p>
+<p class="extrait">alinéa du b du 3° de l'article 1561 du code général des impôts est applicable aux compétitions relevant des activités sportives ci-après</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 126 F figure dans l’annexe IV à la date du constat. Le corpus ne contient aucune version en vigueur de l’article 1561 du CGI auquel il renvoie.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0101</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0101" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0101" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0101" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>12 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>HIE-01-0102</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006300884/2026-12-13">Source · Annexe IV 131 A</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006311815">Cible · CGI 1564</a></p>
+<p class="extrait">Pour l'application de l'article 1564 du code général des impôts, les organisateurs de réunions sportives et les exploitants de spectacles peuvent utiliser un système informatisé</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 131 A de l’annexe IV contient plusieurs renvois au CGI à vérifier. Celui-ci vise l’article 1564, dont le corpus ne contient aucune version en vigueur.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0102</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0102" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0102" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0102" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>HIE-01-0103</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006300884/2026-12-13">Source · Annexe IV 131 A</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036364730">Cible · CGI 1559</a></p>
+<p class="extrait">Les organisateurs de réunions sportives et les exploitants de spectacles mentionnés à l'article 1559 du code précité</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 1559 est une autre référence au CGI relevée dans l’article 131 A de l’annexe IV. Ce numéro aussi manque parmi les articles en vigueur dans l’index.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0103</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0103" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0103" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0103" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>13 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>HIE-01-0107</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051757572/2026-12-13">Source · Annexe IV 151</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048639291">Cible · CGI 1791</a></p>
+<p class="extrait">En cas de perte ou de détournement le cercle serait tenu sans préjudice des sanctions prévues par l'article 1791 du code général des impôts</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 151 de l’annexe IV mentionne encore l’article 1791 du CGI. Le lien cible mène à une rédaction ancienne, mais l’index ne contient aucune version en vigueur au jour du constat.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.hie_01_0107</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="HIE-01-0107" value="Conforme"> Conforme</label><label><input type="radio" name="HIE-01-0107" value="Douteux"> Douteux</label><label><input type="radio" name="HIE-01-0107" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>REF-01-0165</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043972143/2026-12-13">Source · Annexe IV 164 FG</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006301170">Cible à vérifier · Annexe IV 2</a></p>
+<p class="extrait">Le responsable du traitement mentionné à l'article 2 veille à ce que chaque accès aux informations traitées soit consigné dans des journaux.</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Le texte visé reste indéterminé. L’article 2 de l’arrêté du 14 juin 1982 décrit le fichier sans désigner de « responsable du traitement ». Celui de l’arrêté créant 164 FG énumère SIENA et FIU.net, et celui de l’annexe IV est périmé. La fiche reste en réserve.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0165</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0165" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0165" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0165" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>14 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>REF-01-0207</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032749487/2026-12-13">Source · LPF R*4-1</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006315618">Cible · LPF L. 4</a></p>
+<p class="extrait">avec l'indication de leur superficie et de leur catégorie résultant du classement défini à l'article L. 4.</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Dans le livre des procédures fiscales, l’article R*4-1 renvoie à un numéro précédé de la lettre L. Le catalogue ne trouve pas d’article L. 4 en vigueur dans ce même livre.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0207</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0207" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0207" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0207" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>REF-01-0208</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037561474/2026-12-13">Source · LPF R*80 B-14</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304747">Cible · CGI 401</a></p>
+<p class="extrait">boissons alcooliques et non alcooliques relevant des articles 302 D bis, 401,402 bis, 403,406,434,435,438,520 A, 1582,1613 bis, 1613 ter et 1613 quater du code général des impôts</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Dans cette liste du livre des procédures fiscales, les virgules séparent des articles du CGI. Le deuxième, l’article 401, n’a pas de version en vigueur dans le corpus.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.ref_01_0208</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="REF-01-0208" value="Conforme"> Conforme</label><label><input type="radio" name="REF-01-0208" value="Douteux"> Douteux</label><label><input type="radio" name="REF-01-0208" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>15 / 16</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Échantillon de relecture</span></header>
+<main>
+<article>
+<h2>TMP-01-0066</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053545671/2026-12-13">Source · CGI 881 L</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053545671/2026-12-13">Échéance dans la source · 31/12/2021</a></p>
+<p class="extrait">la perception d'une contribution au taux de 0,01 % jusqu'au 31 décembre 2021, sous réserve de l'article 881 M du présent code.</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">L’article 881 L contient encore les mots « jusqu'au 31 décembre 2021 ». Cette échéance était déjà passée quand la version examinée est entrée en vigueur. La seule date ne permet pas de conclure que le passage est inutile.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.tmp_01_0066</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="TMP-01-0066" value="Conforme"> Conforme</label><label><input type="radio" name="TMP-01-0066" value="Douteux"> Douteux</label><label><input type="radio" name="TMP-01-0066" value="Faux"> Faux</label></p>
+</article>
+<article>
+<h2>LOG-01-0002</h2>
+<p class="statut">Actif</p>
+<p class="liens"><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006300790/2026-12-13">Source · Annexe IV 73</a> <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006301896">Départ · Annexe IV 164 L</a></p>
+<p class="extrait">Voir les conditions générales d'utilisation prescrites par les articles 164 L à 164 A.</p>
+<p class="brouillon">Explication · brouillon, à relire</p>
+<p class="explication">Dans la note de l’article 73, la série « articles 164 L à 164 A » remonte l’alphabet de L vers A. Le catalogue retrouve l’article de départ mais pas celui d’arrivée. Inverser les lettres ne suffirait donc pas à retrouver les deux articles.</p>
+<p class="preuve">CgiLean/Catalogue.lean · CgiLean.Catalogue.log_01_0002</p>
+<p class="reserve">Contrôle externe sur Légifrance en attente · Espace de relecture</p>
+<p class="choix"><label><input type="radio" name="LOG-01-0002" value="Conforme"> Conforme</label><label><input type="radio" name="LOG-01-0002" value="Douteux"> Douteux</label><label><input type="radio" name="LOG-01-0002" value="Faux"> Faux</label></p>
+</article>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>16 / 16</b></footer>
+</section>
+</body></html>

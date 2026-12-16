@@ -1,0 +1,1334 @@
+{
+ "controle": "v27",
+ "graine": 474816,
+ "lots": [
+  "38",
+  "75"
+ ],
+ "code": "CGI et annexe IV",
+ "commit_controle": "081c967",
+ "accord_strict": "44/60 = 73,3 % (IC 95 % 61,0 à 82,9 %)",
+ "compatible": "44/60",
+ "par_groupe": {
+  "CGI": "31/45 strict, 31/45 compatible",
+  "annexe_IV": "13/15 strict, 13/15 compatible"
+ },
+ "bilan": {
+  "premiere_juste": 2,
+  "lecteur_juste": 13,
+  "ambigus": 1,
+  "aucun_des_deux": 0,
+  "note": "sur 16 désaccords : 2 où la première lecture tient (rangs 27, 52), 13 où le lecteur suit le guide (6, 7, 8, 11, 14, 22, 23, 32, 33, 40, 51, 53, 54), 1 ambigu réel (3 : TX ou EF, guide en conflit avec lui-même, page sans chapeau). Confiance haute : 6 seul ; moyenne : 7, 8, 11, 14, 22, 23, 27, 32, 33, 40, 51, 52, 53, 54 ; faible : 3."
+ },
+ "accord_apres_analyse": {
+  "relecture_juste_ou_tenue": "46/60 = 76,7 % (IC 95 % 64,6 à 85,6) ; estimation de l'analyste, pas une mesure indépendante",
+  "avec_ambigus": "47/60 = 78,3 % (IC 95 % 66,4 à 86,9)",
+  "strict_hors_pages_incompletes": "46/59 = 78,0 % : seul le rang 3 est écarté (chapeau hors fenêtre) ; les rangs 7, 54 et 14 ont une page imparfaite mais le verdict n'en dépend pas",
+  "note": "relecture juste ou tenue = 44 accords stricts + 2 désaccords où la première lecture est juste. Même estimation : 68,3 % en v24, 85,0 % en v25 (51/60), 81,7 % en v26 (49/60), 76,7 % en v27. Les intervalles se recouvrent tous ; la tendance v25 > v26 > v27 va dans le mauvais sens mais n'est pas établie."
+ },
+ "desaccords": [
+  {
+   "rang": 3,
+   "lot": "59",
+   "n_lot": 184,
+   "article": "278-0 bis",
+   "groupe": "CGI",
+   "premiere": "TX",
+   "lecteur": "EF",
+   "verdict": "ambigu",
+   "type_selon_guide": "TX~EF",
+   "regle_guide": "guide v2 introduction (« une phrase qui complète une liste » prend la fonction de la liste), rappel v18 (liste de taux réduits : TX) contre précisions v3, rappels v21 et v26 (« s'applique également à » : champ d'un avantage, EF)",
+   "motif": "Phrase du g) de 2° : « Pour les appareillages … mentionnés aux c et f du présent 2°, la TVA au taux réduit de 5,5 % s'applique également aux opérations définies à l'article 1709 du code civil ». Avec le chapeau (« Les appareillages, équipements et matériels suivants : », 8 alinéas plus haut, sous « perçue au taux réduit de 5,5 % »), elle complète une liste de taux : TX par le guide v2 et le rappel v18. Prise seule, c'est « s'applique également » : EF. Le guide a deux règles qui tirent en sens inverse et ne dit pas laquelle passe avant. Le lecteur n'a pas vu le chapeau (hors fenêtre de 6 alinéas) et a suivi le rappel v21.",
+   "artefact_page": true,
+   "defaut_page": "chapeau de liste à 8 alinéas, hors de la fenêtre de 6 alinéas de contexte_v27 (élément sans marque)",
+   "confiance": "faible"
+  },
+  {
+   "rang": 6,
+   "lot": "52",
+   "n_lot": 65,
+   "article": "223 VR",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "rappels v24, v25 et v26 (« ne s'applique pas » : EX seulement si un impôt, un prélèvement, une amende ou un paiement est écarté ; EF si une règle de calcul est écartée), R9 (chapeau et chaque élément)",
+   "motif": "« Le premier alinéa ne s'applique pas : » écarte la réduction du résultat net comptable d'une entité interposée à concurrence de la quote-part des détenteurs : règle de calcul d'un résultat, pas un impôt. Les éléments 1° et 2° A sont déjà EF. La famille n'avait été balayée que dans les lots 60 à 70.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "haute"
+  },
+  {
+   "rang": 7,
+   "lot": "51",
+   "n_lot": 214,
+   "article": "223 VK",
+   "groupe": "CGI",
+   "premiere": "DF",
+   "lecteur": "CD",
+   "verdict": "lecteur",
+   "type_selon_guide": "CD",
+   "regle_guide": "R9, guide v2 introduction et Q10 (éléments d'une liste de conditions : CD), rappel des restes v26 (chapeau immédiat « satisfait aux conditions suivantes » : CD ; la règle « type du chapeau supérieur » vise les chapeaux neutres)",
+   "motif": "a) de « 35° Organisation à but non lucratif : une entité qui remplit les conditions cumulatives suivantes : ». Le chapeau immédiat annonce lui-même des conditions : CD selon le rappel des restes v26, que le lecteur a bien appliqué. La première lecture (DF, critère d'une définition) suit l'analyse v26 du rang 52 et les restes v25 (223 WN n12), antérieurs à ce rappel.",
+   "artefact_page": true,
+   "defaut_page": "chapeau supérieur faux sur la page (« Aux fins du présent d : » ; le vrai est « Pour l'application du présent chapitre, est entendu par : ») ; sans effet ici car le chapeau immédiat est explicite",
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 8,
+   "lot": "43",
+   "n_lot": 109,
+   "article": "196 bis",
+   "groupe": "CGI",
+   "premiere": "DL",
+   "lecteur": "AS",
+   "verdict": "lecteur",
+   "type_selon_guide": "AS",
+   "regle_guide": "guide v2 Q6 (DL : date pour une obligation ou une option posée ailleurs) ; précisions v3 (prise en compte d'un élément : AS), Q12 (calcul de l'impôt), rappel v24 (« il est tenu compte de »)",
+   "motif": "« Les charges de famille dont il doit être tenu compte sont celles existant au 1er janvier de l'année de l'imposition » fixe la date d'appréciation de la situation de famille pour le calcul de l'impôt, pas l'échéance d'un acte. Aucune obligation ni option n'est posée ailleurs : Q6 ne s'applique pas. Même défaut aux n107 et n108 du même article. R2 ne dit rien d'une date de référence : trou du guide, pas contradiction.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 11,
+   "lot": "44",
+   "n_lot": 230,
+   "article": "199 terdecies-0 A",
+   "groupe": "CGI",
+   "premiere": "DL",
+   "lecteur": "OB",
+   "verdict": "lecteur",
+   "type_selon_guide": "OB",
+   "regle_guide": "R4 d et rappel v17 (contenu exigé d'un état : OB) contre R2 b (date d'un acte posé ailleurs : DL)",
+   "motif": "« Les informations qui figurent sur cet état sont celles arrêtées au 31 décembre de l'année » dit quelles informations l'état doit contenir ; ce n'est pas la date de l'envoi (30 avril, posée par la phrase d'avant, OB). Le lecteur voyait le début de la phrase. Ambiguïté OB~DL possible, je garde OB parce que la date ne fixe pas un délai pour agir.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 14,
+   "lot": "55",
+   "n_lot": 103,
+   "article": "238 bis HP",
+   "groupe": "CGI",
+   "premiere": "CD",
+   "lecteur": "OB",
+   "verdict": "lecteur",
+   "type_selon_guide": "OB",
+   "regle_guide": "guide v2 Q7 (« doit » : OB), R7 (la condition vient de la phrase, pas du contexte), rappels v26 (CD seulement avec « pour bénéficier », « subordonné à », « à condition que »)",
+   "motif": "« Les actions souscrites doivent revêtir la forme nominative. » : devoir sans marque de condition dans la phrase. Le contexte (conditions de l'agrément accordé à la société, II) a conduit à CD à la première lecture ; R7 dit que le contexte ne suffit pas. Les voisines à seuil chiffré (plus de la moitié des parts, 25 %) restent CD (précisions v3). Ambiguïté OB~CD défendable (conditions d'un agrément).",
+   "artefact_page": true,
+   "defaut_page": "page sans aucun contexte (alinéa sans marque, hors liste) ; l'article aurait montré « L'agrément … est accordé aux sociétés … »",
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 22,
+   "lot": "65",
+   "n_lot": 54,
+   "article": "39 decies A",
+   "groupe": "CGI",
+   "premiere": "CD",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "précisions v3 (« s'applique aux exercices ouverts à compter de », « s'applique également à » : champ d'un avantage, EF), rappel v26 (CD seulement avec marqueur dans la phrase)",
+   "motif": "« La déduction prévue au A … s'applique aux véhicules dont le poids total autorisé en charge est supérieur ou égal à 2,6 tonnes et dont la transformation est engagée à compter du 1er janvier 2024 et jusqu'au 31 décembre 2030 » : champ de la déduction, sans « à condition que ». La règle v3 condition/taux (un nombre qui dit quoi est éligible : CD) tire vers CD : ambiguïté CD~EF réelle, je garde EF pour la lettre de v3. Quatre autres règles ont la même forme.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 23,
+   "lot": "58",
+   "n_lot": 171,
+   "article": "257",
+   "groupe": "CGI",
+   "premiere": "CD",
+   "lecteur": "AS",
+   "verdict": "lecteur",
+   "type_selon_guide": "AS",
+   "regle_guide": "R11 bis (la règle qui dit comment se calcule ou s'applique un seuil : AS ; CD seulement pour la phrase qui fixe le seuil)",
+   "motif": "« Cette limite s'applique par objet et par an pour un même bénéficiaire » précise la maille d'appréciation du plafond des cadeaux de faible valeur (le plafond est fixé par arrêté dans la phrase d'avant, RV). C'est une règle d'application du seuil, pas le seuil : AS. Le rappel « cette condition s'applique également » (CD) vise l'extension à d'autres cas, pas la maille de calcul.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 27,
+   "lot": "74",
+   "n_lot": 104,
+   "article": "54-0 B",
+   "groupe": "annexe_IV",
+   "premiere": "RT",
+   "lecteur": "OB",
+   "verdict": "premiere",
+   "type_selon_guide": "RT",
+   "regle_guide": "guide v2 Q2 avant Q7 et rappel v18 (« se conformer aux prescriptions des articles … » : RT)",
+   "motif": "« Les capsules … sont conformes à la description des marques fiscales faite au 2° du II de l'article 164 AM » rend applicable la description d'un autre article, sans « doit » : RT. Le lecteur a typé OB et, au rang 40, RT pour une phrase de même forme : il s'est inversé. La première lecture est elle-même incohérente (50-0 D n232 « sont conformes à la description … article 54-0 D » : OB).",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 32,
+   "lot": "49",
+   "n_lot": 78,
+   "article": "217 undecies",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "R11 (« réintègre », « ne s'applique pas » : effet), rappels v25 (208 C « doit réintégrer » : EF) et v26 (EX seulement pour un impôt, un prélèvement, une amende ou un paiement écartés)",
+   "motif": "« Toutefois, ces dispositions ne sont pas applicables dans le cas où … l'entreprise … fait l'objet d'une transmission (210 A ou 210 B) » écarte la règle de l'alinéa précédent, la réintégration de la déduction au résultat de l'année de cession : règle de calcul du résultat, pas un impôt écarté. Même construction à n41, n58, n78 (déjà lu) et n80 (« Il en est de même ») dans le même article.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 33,
+   "lot": "62",
+   "n_lot": 136,
+   "article": "302 U bis",
+   "groupe": "CGI",
+   "premiere": "DL",
+   "lecteur": "OB",
+   "verdict": "lecteur",
+   "type_selon_guide": "OB",
+   "regle_guide": "R2 c et rappel v17 (la phrase crée le devoir et y joint le délai : OB), exemple « Le redevable déclare, au plus tard le … »",
+   "motif": "« L'impôt est déclaré au plus tard le dixième jour du mois suivant l'exigibilité auprès du bureau de douane … » : le II ne pose la déclaration nulle part ailleurs (le I parle d'une autre déclaration, le III d'une « déclaration préalable » d'une autre opération). La phrase crée le devoir (tournure passive) et y joint le délai : OB.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 40,
+   "lot": "73",
+   "n_lot": 219,
+   "article": "50 sexies I",
+   "groupe": "annexe_IV",
+   "premiere": "OB",
+   "lecteur": "RT",
+   "verdict": "lecteur",
+   "type_selon_guide": "RT",
+   "regle_guide": "guide v2 Q2 avant Q7, rappel v18 (« tenus de se conformer aux prescriptions des articles 127 à 129 » : RT), R1 (l'arrêté en complément ne fait pas un renvoi)",
+   "motif": "« Tout utilisateur … doit se conformer au cahier des charges annexé à l'arrêté du 8 mars 1993 » : la phrase se borne à rendre applicable un autre texte. Q2 passe avant Q7 malgré « doit ». La première lecture est incohérente avec 208 septies (RT, « doivent se conformer aux … ») et avec 54-0 B (RT).",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 51,
+   "lot": "60",
+   "n_lot": 72,
+   "article": "284",
+   "groupe": "CGI",
+   "premiere": "FG",
+   "lecteur": "RD",
+   "verdict": "lecteur",
+   "type_selon_guide": "RD",
+   "regle_guide": "R9 et rappel v21 (un élément prend le type du chapeau, jamais celui de son contenu) ; Q8 avant Q9",
+   "motif": "3° « Lorsqu'elles cessent d'être des personnes éligibles » sous « Les personnes destinataires … sont tenues au paiement de l'impôt afférent à cette opération : » : le chapeau désigne qui doit l'impôt (RD), les trois éléments en donnent les cas. R9 : RD pour chaque élément. La première lecture a typé les trois par leur contenu (FG). Le chapeau était bien affiché (v27) : le lecteur a appliqué R9.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 52,
+   "lot": "67",
+   "n_lot": 166,
+   "article": "6",
+   "groupe": "CGI",
+   "premiere": "RD",
+   "lecteur": "EF",
+   "verdict": "premiere",
+   "type_selon_guide": "RD",
+   "regle_guide": "guide v2 Q8 (« sont assujettis », « est redevable ») avant Q14",
+   "motif": "« Chaque contribuable est imposable à l'impôt sur le revenu, tant en raison de ses bénéfices et revenus personnels que de ceux de ses enfants et des personnes … à sa charge » : désigne la personne imposable et le périmètre de son imposition, sujet = une personne : RD (Q8 avant Q14, « sont assujettis »). Le rappel v21 « les gains nets sont soumis à l'impôt : EF » vise un sujet qui est une chose. Ambiguïté RD~EF possible.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 53,
+   "lot": "53",
+   "n_lot": 207,
+   "article": "231 quater",
+   "groupe": "CGI",
+   "premiere": "AS",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "R9 et rappel v21 (type de la fonction de la liste, pas du contenu de l'élément)",
+   "motif": "2° « Pour les locaux commerciaux, qui s'entendent des locaux … » sous « III. - La taxe est due : » : le chapeau dit pour quels locaux la taxe est due (champ de la taxe : EF). AS n'est justifié par aucune règle (R11 ter vise les grandeurs, pas des locaux). Une lecture DF (« s'entendent ») existe mais passerait contre R9 : ni la première lecture ni DF ne tiennent, EF reste le type du chapeau. Même défaut aux 3° et 4°, à 231 ter, et le 1° n'est pas une règle lue.",
+   "artefact_page": false,
+   "defaut_page": null,
+   "confiance": "moyenne"
+  },
+  {
+   "rang": 54,
+   "lot": "51",
+   "n_lot": 209,
+   "article": "223 VK",
+   "groupe": "CGI",
+   "premiere": "DF",
+   "lecteur": "CD",
+   "verdict": "lecteur",
+   "type_selon_guide": "CD",
+   "regle_guide": "R9, guide v2 introduction et Q10, rappel des restes v26 (chapeau immédiat « remplit les conditions cumulatives suivantes » : CD)",
+   "motif": "f) de « 24° Fonds d'investissement : une entité ou un dispositif qui remplit les conditions cumulatives suivantes : » : même construction que le rang 7. Les éléments a) à g) sont des conditions cumulatives (f : soumission aux règles applicables aux fonds). CD.",
+   "artefact_page": true,
+   "defaut_page": "chapeau supérieur faux (« Une entité interposée est qualifiée : » au lieu de « Pour l'application du présent chapitre, est entendu par : ») ; sans effet ici",
+   "confiance": "moyenne"
+  }
+ ],
+ "confusions_premiere_vers_lecteur": {
+  "TX→EF": 1,
+  "EX→EF": 2,
+  "DF→CD": 2,
+  "DL→AS": 1,
+  "DL→OB": 2,
+  "CD→OB": 1,
+  "CD→EF": 1,
+  "CD→AS": 1,
+  "RT→OB": 1,
+  "OB→RT": 1,
+  "FG→RD": 1,
+  "RD→EF": 1,
+  "AS→EF": 1
+ },
+ "motifs_recurrents": [
+  {
+   "motif": "DL pour une date qui n'est pas l'échéance d'un acte, ou DL pour une phrase qui crée le devoir",
+   "rangs": [
+    8,
+    11,
+    33
+   ],
+   "n": 3,
+   "verdicts": "lecteur 3",
+   "sens": "date d'appréciation d'une situation (196 bis), date des informations d'un état (199 terdecies-0 A), « l'impôt est déclaré au plus tard » (302 U bis). R2 ne traite que les dates qui sont l'échéance d'un acte (b) ou qui accompagnent un devoir créé (c) ; la date de référence n'est dans aucun cas (trou du guide)."
+  },
+  {
+   "motif": "élément de liste typé par son contenu au lieu de la fonction du chapeau (R9)",
+   "rangs": [
+    7,
+    51,
+    53,
+    54
+   ],
+   "n": 4,
+   "verdicts": "lecteur 4",
+   "sens": "critères cumulatifs d'une définition typés DF (7, 54), cas d'exigibilité sous un chapeau redevable typés FG (51), locaux « qui s'entendent » sous « La taxe est due : » typés AS (53). Même motif qu'aux rangs 50 et 52 de v26 et qu'aux 9 listes de v25."
+  },
+  {
+   "motif": "« ne s'applique pas » typé EX alors que c'est une règle de calcul ou une réintégration qui est écartée",
+   "rangs": [
+    6,
+    32
+   ],
+   "n": 2,
+   "verdicts": "lecteur 2",
+   "sens": "même famille qu'aux rangs 6 et 13 de v26 ; le balayage v26 n'avait couvert que les lots 60 à 70 (49 règles EX de ce type dans les lots 38 à 75, 41 hors 60 à 70)."
+  },
+  {
+   "motif": "conformité à un autre texte typée OB ou RT selon la règle",
+   "rangs": [
+    27,
+    40
+   ],
+   "n": 2,
+   "verdicts": "première 1, lecteur 1",
+   "sens": "Q2 passe avant Q7 (RT) ; la première lecture et le lecteur se contredisent chacun sur l'une des deux phrases."
+  },
+  {
+   "motif": "« s'applique aux … » ou « cette limite s'applique … » typé CD au lieu de EF ou AS",
+   "rangs": [
+    3,
+    22,
+    23
+   ],
+   "n": 3,
+   "verdicts": "lecteur 2, ambigu 1",
+   "sens": "champ d'un avantage (v3 : EF) contre nombre qui dit quoi est éligible (v3 : CD) ; maille d'application d'un seuil (R11 bis : AS)."
+  },
+  {
+   "motif": "cas isolés",
+   "rangs": [
+    14,
+    52
+   ],
+   "n": 2,
+   "verdicts": "lecteur 1, première 1",
+   "sens": "« doivent revêtir la forme nominative » (OB sans marqueur de condition) ; « Chaque contribuable est imposable » (RD, sujet = personne)."
+  }
+ ],
+ "contexte_ajoute": {
+  "conclusion": "Oui pour les trois défauts de v26 : aucun désaccord v27 ne vient d'une liste dans la liste, d'un alinéa sans marque intercalé ou d'un élément sans marque sans contexte, et les rangs 7, 51, 53 et 54 montrent le chapeau (v26 : 3 désaccords dus à la page ; v25 : 9 ; v27 : 0 décisif). Mais la correction a introduit ou laissé trois défauts résiduels.",
+  "defauts_residuels": [
+   "Chapeau hors fenêtre (rang 3) : pour un élément sans marque dont l'alinéa précédent finit par « ; », la recherche s'arrête à 6 alinéas ; le chapeau « Les appareillages, équipements et matériels suivants : » est à 8. Recherche automatique sur les 8 929 règles lues des lots 38 à 75 : jusqu'à 335 règles (borne haute, sans relecture) sans chapeau affiché alors qu'un alinéa « : » existe 7 à 25 alinéas plus haut.",
+   "Chapeau supérieur faux (rangs 7 et 54) : remonter() accepte un alinéa sans marque terminé par « : » comme chapeau d'une liste à marque ; la page a montré « Aux fins du présent d : » et « Une entité interposée est qualifiée : » à la place de « Pour l'application du présent chapitre, est entendu par : » (alinéa 0 de 223 VK). Sans effet ici car le chapeau immédiat est explicite, mais il fausserait un chapeau neutre. Borne haute : 178 pages sur 8 929 ont un chapeau supérieur sans marque (dont 15 « Une entité interposée est qualifiée : »), à relire pour savoir lesquelles sont fausses.",
+   "Alinéa isolé sans contexte (rang 14) : un alinéa sans marque, hors liste, n'a ni chapeau ni alinéa précédent ; sans effet sur le verdict (R7 : le contexte ne suffit pas), mais le lecteur n'a pas vu « L'agrément est accordé aux sociétés … »."
+  ],
+  "proposition_v28": "remonter() : ne retenir comme chapeau supérieur qu'un alinéa à marque de rang supérieur, ou l'alinéa sans marque seulement s'il précède immédiatement la première division du niveau ; étendre la fenêtre de 6 à 12 alinéas pour l'élément sans marque (ou la lever comme chapeau_v26) ; rien n'a été modifié dans tools/."
+ },
+ "rappel_restes_v26_223VK": {
+  "question": "Le rappel des restes v26 pour les sous-listes de « conditions cumulatives » est-il cohérent avec le reste du guide ?",
+  "texte_du_rappel": "« Élément d'une liste de conditions dont le chapeau immédiat dit « satisfait aux conditions suivantes », « l'une au moins des conditions suivantes est remplie » : CD … ; le rappel « élément de sous-liste : type du chapeau supérieur » vise les chapeaux neutres (« La donation de : », « s'entendent : »), pas un chapeau qui annonce lui-même des conditions. »",
+  "reponse": "Cohérent dans le texte, en conflit avec deux décisions antérieures. Le lecteur a bien appliqué le rappel : « remplit les conditions cumulatives suivantes » est le même chapeau que « satisfait aux conditions suivantes », donc CD pour a) de 35° (rang 7) et f) de 24° (rang 54).",
+  "coherent_avec": [
+   "R9 (le type est la fonction de la liste annoncée par le chapeau immédiat)",
+   "guide v2 introduction et Q10 (liste de conditions : condition ; éléments d'une liste de conditions)",
+   "rappel v26 sur les sous-listes (la limite aux chapeaux neutres le laisse intact)",
+   "R5 et R14 (conditions d'un régime, d'une convention)"
+  ],
+  "en_tension_avec": [
+   "R11 et Q11 (définir un terme ou une catégorie : DF) : le chapeau « 35° Organisation à but non lucratif : une entité qui … » est une définition, ses critères aussi ; deux fonctions sont annoncées, le guide ne dit pas laquelle passe avant (le rappel tranche par le mot « conditions », sans le dire comme règle)",
+   "analyse v26 du rang 52 (14° bis b) de 223 VK : critère de la définition de l'entité hybride, DF, confiance haute) et restes v25 (223 WN n12 gardé DF) : décisions contraires au rappel, écrites avant lui et non révisées. La première lecture de 223 VK suit ces deux décisions"
+  ],
+  "conclusion": "Le rappel n'est pas incohérent, mais le guide a deux arbitrages opposés pour les critères cumulatifs d'une définition (DF dans l'analyse v26, CD dans le rappel des restes v26). Le lecteur tranche CD, la relecture DF. Recommandation : garder CD (le guide v2 le dit pour toute liste de conditions et le chapeau le dit en toutes lettres), réviser le rang 52 de v26 et 223 WN n12, et l'écrire comme redite dans un rappel, en précisant qu'un chapeau supérieur « est entendu par : » ne l'emporte pas sur un chapeau immédiat qui annonce des conditions. Si le guide retient DF, il faut alors modifier le rappel des restes v26, pas la relecture seulement.",
+  "cibles": [
+   {
+    "lot": "51",
+    "n": 177,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "a) L'avantage en impôt peut être cédé à l'entité tierce non liée à un "
+   },
+   {
+    "lot": "51",
+    "n": 178,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "b) Au cours de l'exercice durant lequel elle en a fait l'acquisition, "
+   },
+   {
+    "lot": "51",
+    "n": 179,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "Pour l'application du présent 3° bis, des liens de dépendance sont rép"
+   },
+   {
+    "lot": "51",
+    "n": 180,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "un avantage en impôt pouvant être acquis en trésorerie ou en équivalen"
+   },
+   {
+    "lot": "51",
+    "n": 181,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "dans le cadre de l'application d'une règle ou d'un principe spécifique"
+   },
+   {
+    "lot": "51",
+    "n": 194,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "Cette condition est présumée remplie même lorsque la législation de l'"
+   },
+   {
+    "lot": "51",
+    "n": 195,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "b) La législation de l'Etat ou du territoire dans lequel est situé son"
+   },
+   {
+    "lot": "51",
+    "n": 196,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "une entité constitutive qui détient, directement ou indirectement, une"
+   },
+   {
+    "lot": "51",
+    "n": 197,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "une entité constitutive qui n'est pas considérée comme une entité mère"
+   },
+   {
+    "lot": "51",
+    "n": 208,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "a) L'entité ou le dispositif est constitué pour mettre en commun des a"
+   },
+   {
+    "lot": "51",
+    "n": 209,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "f) L'entité, le dispositif ou leur gestionnaire est soumis aux règles "
+   },
+   {
+    "lot": "51",
+    "n": 214,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "a) Elle est constituée et exploitée dans son Etat ou territoire de rés"
+   },
+   {
+    "lot": "51",
+    "n": 215,
+    "article": "223 VK",
+    "actuel": "definition",
+    "citation": "Un siège est réputé détenir les participations conférant le contrôle d"
+   },
+   {
+    "lot": "52",
+    "n": 146,
+    "article": "223 VZ bis",
+    "actuel": "definition",
+    "citation": "Les instruments mentionnés à l'article 223 VO septies ne constituent p"
+   },
+   {
+    "lot": "53",
+    "n": 12,
+    "article": "223 WN",
+    "actuel": "definition",
+    "citation": "a) La contrepartie du transfert est constituée, en totalité ou en gran"
+   },
+   {
+    "lot": "53",
+    "n": 14,
+    "article": "223 WN",
+    "actuel": "definition",
+    "citation": "b) La plus ou moins-value de l'entité constitutive cédante sur ces act"
+   },
+   {
+    "lot": "53",
+    "n": 23,
+    "article": "223 WP",
+    "actuel": "definition",
+    "citation": "a) Si les entités mères ultimes des groupes distincts sont cotées en b"
+   },
+   {
+    "lot": "53",
+    "n": 24,
+    "article": "223 WP",
+    "actuel": "definition",
+    "citation": "b) L'une des entités mères ultimes établit des états financiers consol"
+   },
+   {
+    "lot": "53",
+    "n": 25,
+    "article": "223 WP",
+    "actuel": "definition",
+    "citation": "b) Les entités mères ultimes exercent leurs activités comme si elles c"
+   },
+   {
+    "lot": "53",
+    "n": 26,
+    "article": "223 WP",
+    "actuel": "definition",
+    "citation": "c) Les entités mères ultimes effectuent des distributions de dividende"
+   },
+   {
+    "lot": "53",
+    "n": 124,
+    "article": "223 WZ",
+    "actuel": "definition",
+    "citation": "-Pour l'application du 2° du I, est entendu par Etat ou territoire de "
+   }
+  ]
+ },
+ "corrections_proposees": [
+  {
+   "lot": "52",
+   "n": 65,
+   "rang": 6,
+   "article": "223 VR",
+   "actuel": "EX",
+   "propose": "EF",
+   "raison": "règle de calcul écartée, rappels v24 à v26"
+  },
+  {
+   "lot": "51",
+   "n": 214,
+   "rang": 7,
+   "article": "223 VK 35° a)",
+   "actuel": "DF",
+   "propose": "CD",
+   "raison": "chapeau immédiat « conditions cumulatives », rappel restes v26 ; avec b) et les autres critères (voir balayage 1)"
+  },
+  {
+   "lot": "51",
+   "n": 209,
+   "rang": 54,
+   "article": "223 VK 24° f)",
+   "actuel": "DF",
+   "propose": "CD",
+   "raison": "idem ; avec a) n208 et les autres critères"
+  },
+  {
+   "lot": "43",
+   "n": 109,
+   "rang": 8,
+   "article": "196 bis",
+   "actuel": "DL",
+   "propose": "AS",
+   "raison": "date d'appréciation, prise en compte (v3) ; avec n107 et n108"
+  },
+  {
+   "lot": "44",
+   "n": 230,
+   "rang": 11,
+   "article": "199 terdecies-0 A",
+   "actuel": "DL",
+   "propose": "OB",
+   "raison": "contenu exigé de l'état (R4 d), confiance moyenne, OB~DL"
+  },
+  {
+   "lot": "55",
+   "n": 103,
+   "rang": 14,
+   "article": "238 bis HP",
+   "actuel": "CD",
+   "propose": "OB",
+   "raison": "« doivent » sans marqueur de condition (Q7, R7), CD~OB ; relire n100 à n106 avec l'article"
+  },
+  {
+   "lot": "65",
+   "n": 54,
+   "rang": 22,
+   "article": "39 decies A",
+   "actuel": "CD",
+   "propose": "EF",
+   "raison": "champ de la déduction (v3), CD~EF ; à faire avec les 4 voisines du balayage 7"
+  },
+  {
+   "lot": "58",
+   "n": 171,
+   "rang": 23,
+   "article": "257",
+   "actuel": "CD",
+   "propose": "AS",
+   "raison": "maille d'application d'un seuil (R11 bis)"
+  },
+  {
+   "lot": "49",
+   "n": 78,
+   "rang": 32,
+   "article": "217 undecies",
+   "actuel": "EX",
+   "propose": "EF",
+   "raison": "réintégration écartée ; relire n41, n58, n80"
+  },
+  {
+   "lot": "62",
+   "n": 136,
+   "rang": 33,
+   "article": "302 U bis",
+   "actuel": "DL",
+   "propose": "OB",
+   "raison": "R2 c, la phrase crée le devoir de déclarer"
+  },
+  {
+   "lot": "73",
+   "n": 219,
+   "rang": 40,
+   "article": "50 sexies I",
+   "actuel": "OB",
+   "propose": "RT",
+   "raison": "Q2 avant Q7 ; avec 50-0 D n232 (lot 72), et relire 41 septies J n150 et N n160"
+  },
+  {
+   "lot": "60",
+   "n": 72,
+   "rang": 51,
+   "article": "284 V B 3°",
+   "actuel": "FG",
+   "propose": "RD",
+   "raison": "R9 ; avec 1° n70 et 2° n71, relire 302 bis WC"
+  },
+  {
+   "lot": "53",
+   "n": 207,
+   "rang": 53,
+   "article": "231 quater III 2°",
+   "actuel": "AS",
+   "propose": "EF",
+   "raison": "R9, chapeau « La taxe est due : » ; avec n208, n209 et 231 ter n222 à n224"
+  }
+ ],
+ "rangs_sans_correction": {
+  "3": "ambigu réel, décision de guide d'abord (TX ou EF)",
+  "27": "première lecture juste (RT) ; corriger 50-0 D n232 dans le sens de 54-0 B",
+  "52": "première lecture juste (RD)"
+ },
+ "balayages_proposes": [
+  {
+   "famille": "Critères cumulatifs d'une définition typés DF sous un chapeau « remplit les conditions cumulatives suivantes »",
+   "regle": "R9, Q10, rappel restes v26",
+   "cibles": "223 VK (14° bis, 19°, 24°, 35°, 3° bis…), 223 WN, 223 WP, 223 VZ bis ; 21 règles repérées par expression régulière (certaines sont du bruit : « Un siège est réputé détenir … », « Pour l'application du présent 3° bis … »)",
+   "proposition": "relire une à une ; CD pour les critères, DF pour les définitions incidentes ; reprendre aussi le rang 52 de v26 (n195) et 223 WN n12",
+   "liste": [
+    {
+     "lot": "51",
+     "n": 177,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "a) L'avantage en impôt peut être cédé à l'entité tierce non liée à un "
+    },
+    {
+     "lot": "51",
+     "n": 178,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "b) Au cours de l'exercice durant lequel elle en a fait l'acquisition, "
+    },
+    {
+     "lot": "51",
+     "n": 179,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "Pour l'application du présent 3° bis, des liens de dépendance sont rép"
+    },
+    {
+     "lot": "51",
+     "n": 180,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "un avantage en impôt pouvant être acquis en trésorerie ou en équivalen"
+    },
+    {
+     "lot": "51",
+     "n": 181,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "dans le cadre de l'application d'une règle ou d'un principe spécifique"
+    },
+    {
+     "lot": "51",
+     "n": 194,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "Cette condition est présumée remplie même lorsque la législation de l'"
+    },
+    {
+     "lot": "51",
+     "n": 195,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "b) La législation de l'Etat ou du territoire dans lequel est situé son"
+    },
+    {
+     "lot": "51",
+     "n": 196,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "une entité constitutive qui détient, directement ou indirectement, une"
+    },
+    {
+     "lot": "51",
+     "n": 197,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "une entité constitutive qui n'est pas considérée comme une entité mère"
+    },
+    {
+     "lot": "51",
+     "n": 208,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "a) L'entité ou le dispositif est constitué pour mettre en commun des a"
+    },
+    {
+     "lot": "51",
+     "n": 209,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "f) L'entité, le dispositif ou leur gestionnaire est soumis aux règles "
+    },
+    {
+     "lot": "51",
+     "n": 214,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "a) Elle est constituée et exploitée dans son Etat ou territoire de rés"
+    },
+    {
+     "lot": "51",
+     "n": 215,
+     "article": "223 VK",
+     "actuel": "definition",
+     "citation": "Un siège est réputé détenir les participations conférant le contrôle d"
+    },
+    {
+     "lot": "52",
+     "n": 146,
+     "article": "223 VZ bis",
+     "actuel": "definition",
+     "citation": "Les instruments mentionnés à l'article 223 VO septies ne constituent p"
+    },
+    {
+     "lot": "53",
+     "n": 12,
+     "article": "223 WN",
+     "actuel": "definition",
+     "citation": "a) La contrepartie du transfert est constituée, en totalité ou en gran"
+    },
+    {
+     "lot": "53",
+     "n": 14,
+     "article": "223 WN",
+     "actuel": "definition",
+     "citation": "b) La plus ou moins-value de l'entité constitutive cédante sur ces act"
+    },
+    {
+     "lot": "53",
+     "n": 23,
+     "article": "223 WP",
+     "actuel": "definition",
+     "citation": "a) Si les entités mères ultimes des groupes distincts sont cotées en b"
+    },
+    {
+     "lot": "53",
+     "n": 24,
+     "article": "223 WP",
+     "actuel": "definition",
+     "citation": "b) L'une des entités mères ultimes établit des états financiers consol"
+    },
+    {
+     "lot": "53",
+     "n": 25,
+     "article": "223 WP",
+     "actuel": "definition",
+     "citation": "b) Les entités mères ultimes exercent leurs activités comme si elles c"
+    },
+    {
+     "lot": "53",
+     "n": 26,
+     "article": "223 WP",
+     "actuel": "definition",
+     "citation": "c) Les entités mères ultimes effectuent des distributions de dividende"
+    },
+    {
+     "lot": "53",
+     "n": 124,
+     "article": "223 WZ",
+     "actuel": "definition",
+     "citation": "-Pour l'application du 2° du I, est entendu par Etat ou territoire de "
+    }
+   ]
+  },
+  {
+   "famille": "DL pour une date de référence qui n'est pas une échéance",
+   "regle": "R2 (trou), précisions v3, R4 d",
+   "cibles": "6 règles : 41:n108, n109, n112 (1727, « décompte arrêté au dernier jour » : à lire, probablement DL ou AS), 43:n107, n109 (196 bis), 44:n230",
+   "proposition": "relire ; AS pour une date d'appréciation, OB pour le contenu d'un état",
+   "liste": [
+    {
+     "lot": "41",
+     "n": 108,
+     "article": "1727",
+     "actuel": "delai",
+     "citation": "Lorsqu'il est fait application de l'article 1728, le décompte de l'int"
+    },
+    {
+     "lot": "41",
+     "n": 109,
+     "article": "1727",
+     "actuel": "delai",
+     "citation": "Lorsqu'il est fait application de l'article 1729, le décompte de l'int"
+    },
+    {
+     "lot": "41",
+     "n": 112,
+     "article": "1727",
+     "actuel": "delai",
+     "citation": "Lorsqu'il est fait application de l'article L. 188 A du livre des proc"
+    },
+    {
+     "lot": "43",
+     "n": 107,
+     "article": "196 bis",
+     "actuel": "delai",
+     "citation": "La situation dont il doit être tenu compte est celle existant au 1er j"
+    },
+    {
+     "lot": "43",
+     "n": 109,
+     "article": "196 bis",
+     "actuel": "delai",
+     "citation": "Les charges de famille dont il doit être tenu compte sont celles exist"
+    },
+    {
+     "lot": "44",
+     "n": 230,
+     "article": "199 terdecies-0 A",
+     "actuel": "delai",
+     "citation": "Les informations qui figurent sur cet état sont celles arrêtées au 31 "
+    }
+   ]
+  },
+  {
+   "famille": "« ne s'applique pas / n'est pas applicable » typé EX, lots 38 à 59 et 71 à 75",
+   "regle": "rappels v24 à v26",
+   "cibles": "41 règles EX hors lots 60 à 70 (10 au lot 42, 8 au lot 41 …), dont beaucoup d'amendes ou de majorations écartées qui restent EX",
+   "proposition": "relire avec l'article ; EX si l'impôt, l'amende ou le paiement est écarté, EF pour une règle, un avantage, un calcul ou une réintégration (217 undecies n41, n58, n78, n80)",
+   "liste": [
+    {
+     "lot": "41",
+     "n": 148,
+     "article": "1729 B",
+     "actuel": "exoneration",
+     "citation": "Les amendes prévues aux 1 et 2 ne sont pas applicables, en cas de prem"
+    },
+    {
+     "lot": "41",
+     "n": 149,
+     "article": "1729 B",
+     "actuel": "exoneration",
+     "citation": "Les amendes prévues aux 1 et 2 du présent article ne sont pas applicab"
+    },
+    {
+     "lot": "41",
+     "n": 177,
+     "article": "1731",
+     "actuel": "exoneration",
+     "citation": "La majoration prévue au 1 n'est pas applicable lorsque le dépôt tardif"
+    },
+    {
+     "lot": "41",
+     "n": 180,
+     "article": "1731 A",
+     "actuel": "exoneration",
+     "citation": "Toutefois, ces dispositions ne s'appliquent pas si le montant d'impôt "
+    },
+    {
+     "lot": "41",
+     "n": 212,
+     "article": "1736",
+     "actuel": "exoneration",
+     "citation": "Cette amende n'est pas applicable pour les infractions commises sur la"
+    },
+    {
+     "lot": "41",
+     "n": 214,
+     "article": "1736",
+     "actuel": "exoneration",
+     "citation": "L'amende n'est pas applicable en cas de première infraction commise au"
+    },
+    {
+     "lot": "41",
+     "n": 227,
+     "article": "1736",
+     "actuel": "exoneration",
+     "citation": "L'amende n'est pas applicable, en cas de première infraction commise a"
+    },
+    {
+     "lot": "41",
+     "n": 234,
+     "article": "1736",
+     "actuel": "exoneration",
+     "citation": "L'amende n'est pas applicable en cas de première infraction commise au"
+    },
+    {
+     "lot": "42",
+     "n": 6,
+     "article": "1737",
+     "actuel": "exoneration",
+     "citation": "V. - Les amendes mentionnées au 3 du I et aux II, III et IV du présent"
+    },
+    {
+     "lot": "42",
+     "n": 39,
+     "article": "1740 A bis",
+     "actuel": "exoneration",
+     "citation": "L'amende n'est pas applicable en cas de poursuites engagées contre le "
+    },
+    {
+     "lot": "42",
+     "n": 47,
+     "article": "1740 C",
+     "actuel": "exoneration",
+     "citation": "Le premier alinéa du présent article n'est pas applicable pour la mise"
+    },
+    {
+     "lot": "42",
+     "n": 114,
+     "article": "1758 A",
+     "actuel": "exoneration",
+     "citation": "– Cette majoration n'est pas applicable :"
+    },
+    {
+     "lot": "42",
+     "n": 130,
+     "article": "1763",
+     "actuel": "exoneration",
+     "citation": "L'amende n'est pas applicable, en cas de première infraction commise a"
+    },
+    {
+     "lot": "42",
+     "n": 161,
+     "article": "1767",
+     "actuel": "exoneration",
+     "citation": "Ces amendes ne sont pas applicables lorsque les sociétés concernées ap"
+    },
+    {
+     "lot": "42",
+     "n": 163,
+     "article": "1767",
+     "actuel": "exoneration",
+     "citation": "Cette amende n'est pas applicable lorsque cette ventilation erronée de"
+    },
+    {
+     "lot": "42",
+     "n": 165,
+     "article": "1767",
+     "actuel": "exoneration",
+     "citation": "Cette amende n'est pas applicable lorsque celle mentionnée au 3 est ap"
+    },
+    {
+     "lot": "42",
+     "n": 173,
+     "article": "1770 terdecies",
+     "actuel": "exoneration",
+     "citation": "Cette amende n'est pas applicable lorsqu'il est fait application à rai"
+    },
+    {
+     "lot": "42",
+     "n": 209,
+     "article": "1788 D",
+     "actuel": "exoneration",
+     "citation": "V. - Les amendes mentionnées au présent article ne sont pas applicable"
+    },
+    {
+     "lot": "43",
+     "n": 4,
+     "article": "182 B bis",
+     "actuel": "exoneration",
+     "citation": "La retenue à la source prévue à l'article 182 B n'est pas applicable a"
+    },
+    {
+     "lot": "43",
+     "n": 32,
+     "article": "1840 G ter",
+     "actuel": "exoneration",
+     "citation": "Le présent III n'est pas applicable en cas de licenciement, d'invalidi"
+    },
+    {
+     "lot": "43",
+     "n": 48,
+     "article": "1840 Y",
+     "actuel": "exoneration",
+     "citation": "Cette majoration n'est pas applicable lorsque le dépôt tardif de la dé"
+    },
+    {
+     "lot": "45",
+     "n": 44,
+     "article": "199 terdecies-0 AB",
+     "actuel": "exoneration",
+     "citation": "Les dispositions du troisième alinéa du présent 4° ne s'appliquent pas"
+    },
+    {
+     "lot": "45",
+     "n": 78,
+     "article": "199 terdecies-0 B",
+     "actuel": "exoneration",
+     "citation": "Sous réserve des conditions mentionnées aux d et f du I, ces dispositi"
+    },
+    {
+     "lot": "46",
+     "n": 23,
+     "article": "199 undecies C",
+     "actuel": "exoneration",
+     "citation": "La condition mentionnée au 5° n'est pas applicable aux logements dont "
+    },
+    {
+     "lot": "46",
+     "n": 85,
+     "article": "200",
+     "actuel": "exoneration",
+     "citation": "Toutefois, ces dispositions ne sont pas applicables lorsque la gestion"
+    },
+    {
+     "lot": "48",
+     "n": 44,
+     "article": "209-0 B",
+     "actuel": "exoneration",
+     "citation": "Les dispositions de l'alinéa précédent ne s'appliquent pas si l'une de"
+    },
+    {
+     "lot": "48",
+     "n": 81,
+     "article": "210",
+     "actuel": "exoneration",
+     "citation": "L'obligation prévue au a n'est pas applicable aux fusions ou apports v"
+    },
+    {
+     "lot": "48",
+     "n": 217,
+     "article": "217 duodecies",
+     "actuel": "exoneration",
+     "citation": "La condition prévue au 2° du même I bis n'est pas applicable."
+    },
+    {
+     "lot": "49",
+     "n": 58,
+     "article": "217 undecies",
+     "actuel": "exoneration",
+     "citation": "ces dispositions ne sont pas applicables si les immobilisations en cau"
+    },
+    {
+     "lot": "49",
+     "n": 78,
+     "article": "217 undecies",
+     "actuel": "exoneration",
+     "citation": "Toutefois, ces dispositions ne sont pas applicables dans le cas où, da"
+    },
+    {
+     "lot": "54",
+     "n": 102,
+     "article": "235 ter XB",
+     "actuel": "exoneration",
+     "citation": "- La taxe n'est pas applicable :"
+    },
+    {
+     "lot": "54",
+     "n": 126,
+     "article": "235 ter ZD",
+     "actuel": "exoneration",
+     "citation": "-La taxe n'est pas applicable :"
+    },
+    {
+     "lot": "55",
+     "n": 70,
+     "article": "238 bis-0 I ter",
+     "actuel": "exoneration",
+     "citation": "Cette rectification n'est pas applicable lorsque :"
+    },
+    {
+     "lot": "56",
+     "n": 130,
+     "article": "244 bis A",
+     "actuel": "exoneration",
+     "citation": "Le premier alinéa du présent 1 n'est pas applicable à la cession de l'"
+    },
+    {
+     "lot": "56",
+     "n": 239,
+     "article": "244 quater E",
+     "actuel": "exoneration",
+     "citation": "Toutefois, les dispositions de l'alinéa précédent ne sont pas applicab"
+    },
+    {
+     "lot": "58",
+     "n": 72,
+     "article": "244 quater Y",
+     "actuel": "exoneration",
+     "citation": "Ces dispositions ne sont pas applicables si les immobilisations en cau"
+    },
+    {
+     "lot": "58",
+     "n": 73,
+     "article": "244 quater Y",
+     "actuel": "exoneration",
+     "citation": "Ces dispositions ne sont pas applicables dans le cas où l'entreprise p"
+    },
+    {
+     "lot": "59",
+     "n": 24,
+     "article": "261",
+     "actuel": "exoneration",
+     "citation": "La condition d'exclusion des ressources issues des versements effectué"
+    },
+    {
+     "lot": "72",
+     "n": 228,
+     "article": "50-0 BC",
+     "actuel": "exoneration",
+     "citation": "Pour les boutiques de vente à bord d'aéronefs, les informations repris"
+    },
+    {
+     "lot": "74",
+     "n": 222,
+     "article": "56 J sexdecies",
+     "actuel": "exoneration",
+     "citation": "Toutefois, l'indication du poids et du titre des ouvrages n'est pas ex"
+    },
+    {
+     "lot": "74",
+     "n": 227,
+     "article": "56 J sexdecies",
+     "actuel": "exoneration",
+     "citation": "Toutefois, l'indication du poids et du titre des ouvrages n'est pas ex"
+    }
+   ]
+  },
+  {
+   "famille": "Conformité ou obéissance à un autre texte (description, cahier des charges, arrêté)",
+   "regle": "Q2 avant Q7, rappel v18",
+   "cibles": "7 règles : 208 septies n235 et n237 (RT), 50-0 D n232 et 50 sexies I n219 (OB), 54-0 B n104 (RT), 41 septies J n150 et N n160 (OB, à lire)",
+   "proposition": "une seule règle : RT quand la phrase ne fait que rendre applicable un autre texte",
+   "liste": [
+    {
+     "lot": "47",
+     "n": 235,
+     "article": "208 septies",
+     "actuel": "renvoi_texte",
+     "citation": "Pour la détermination de leurs résultats imposables, les bénéficiaires"
+    },
+    {
+     "lot": "47",
+     "n": 237,
+     "article": "208 septies",
+     "actuel": "renvoi_texte",
+     "citation": "Pour la détermination de leurs résultats imposables, les bénéficiaires"
+    },
+    {
+     "lot": "72",
+     "n": 150,
+     "article": "41 septies J",
+     "actuel": "obligation",
+     "citation": "Les données de transaction mentionnées à l'article 242 nonies M de l'a"
+    },
+    {
+     "lot": "72",
+     "n": 160,
+     "article": "41 septies N",
+     "actuel": "obligation",
+     "citation": "Les données de paiement mentionnées à l'article 242 nonies P de l'anne"
+    },
+    {
+     "lot": "72",
+     "n": 232,
+     "article": "50-0 D",
+     "actuel": "obligation",
+     "citation": "Les capsules visées à l'article 50-0 C sont conformes à la description"
+    },
+    {
+     "lot": "73",
+     "n": 219,
+     "article": "50 sexies I",
+     "actuel": "obligation",
+     "citation": "I. – Tout utilisateur d'un système de billetterie informatisée doit se"
+    },
+    {
+     "lot": "74",
+     "n": 104,
+     "article": "54-0 B",
+     "actuel": "renvoi_texte",
+     "citation": "Les capsules représentatives de droits visées au II de l'article 302 M"
+    }
+   ]
+  },
+  {
+   "famille": "Passif « est déclaré / est acquitté au plus tard … » typé DL",
+   "regle": "R2 b contre R2 c",
+   "cibles": "6 règles : 39:n90, 40:n19, n104, 62:n136, 70:n201, 75:n13",
+   "proposition": "relire avec l'article : OB si le devoir n'est posé nulle part ailleurs",
+   "liste": [
+    {
+     "lot": "39",
+     "n": 90,
+     "article": "1649 ter A",
+     "actuel": "delai",
+     "citation": "-La déclaration prévue au I est souscrite par voie électronique au plu"
+    },
+    {
+     "lot": "40",
+     "n": 19,
+     "article": "1668",
+     "actuel": "delai",
+     "citation": "S'il résulte de cette liquidation un complément d'impôt, il est acquit"
+    },
+    {
+     "lot": "40",
+     "n": 104,
+     "article": "1673 bis",
+     "actuel": "delai",
+     "citation": "La retenue à la source exigible en vertu des dispositions de l'article"
+    },
+    {
+     "lot": "62",
+     "n": 136,
+     "article": "302 U bis",
+     "actuel": "delai",
+     "citation": "L'impôt est déclaré au plus tard le dixième jour du mois suivant l'exi"
+    },
+    {
+     "lot": "70",
+     "n": 201,
+     "article": "88",
+     "actuel": "delai",
+     "citation": "Cette déclaration est souscrite auprès de l'administration fiscale, au"
+    },
+    {
+     "lot": "75",
+     "n": 13,
+     "article": "6 C",
+     "actuel": "delai",
+     "citation": "En application du 2° de l'article 87 A du code général des impôts, la "
+    }
+   ]
+  },
+  {
+   "famille": "Éléments sous un chapeau redevable ou « La taxe est due : »",
+   "regle": "R9, rappel v21, Q8",
+   "cibles": "284 V B (60:n70 à n72), 302 bis WC (lot 62), 231 ter n222 à n224, 231 quater n207 à n209 ; le 1° de 231 ter / 231 quater est classé non lu (mécanique) alors que c'est un élément comme les autres : à vérifier",
+   "proposition": "type du chapeau, RD ou EF ; vérifier pourquoi le 1° n'est pas une règle lue"
+  },
+  {
+   "famille": "« s'applique aux X dont [seuil] » ou « cette limite s'applique » typé CD",
+   "regle": "précisions v3, R11 bis",
+   "cibles": "39 decies A n54 (rang 22), 39 decies F, 199 novovicies (2), 199 tervicies A, 257 n171 ; 199 undecies B « Ce seuil de chiffre d'affaires est ramené à … » et 200 sexdecies « Cette limite est majorée » (CD à garder : elles fixent la valeur du seuil)",
+   "proposition": "relire ces 6 ; décider d'abord la règle (EF pour le champ sans marqueur)"
+  },
+  {
+   "famille": "Chapeau « s'applique également » sous une liste de taux",
+   "regle": "guide v2 introduction contre v3 / v21",
+   "cibles": "278-0 bis n184 et ses pareilles dans les listes de taux (lots 59 et 60)",
+   "proposition": "après décision du guide (rang 3) ; ne rien changer avant"
+  }
+ ],
+ "rappels_de_guide_proposes": [
+  "Critères cumulatifs d'une définition sous « remplit les conditions cumulatives suivantes » : CD, même sous un chapeau supérieur « Aux fins du présent … » ou « est entendu par : » (redite de R9, Q10 et du rappel des restes v26) ; remplace la décision v26 du rang 52 et celle de 223 WN n12.",
+  "Date de référence (« la situation … est celle existant au 1er janvier », « les informations … sont celles arrêtées au 31 décembre ») : pas DL, qui exige un acte à accomplir avant une date ; AS si la date sert à apprécier une situation pour le calcul, OB si elle dit ce que l'état doit contenir (R4 d).",
+  "« L'impôt est déclaré / acquitté au plus tard le … » quand le devoir n'est posé nulle part ailleurs dans l'article : OB (R2 c, passif compris).",
+  "« est / sont conforme(s) à la description … », « doit se conformer au cahier des charges annexé à l'arrêté » : RT (Q2 avant Q7).",
+  "« ne sont pas applicables » qui écarte une réintégration, une reprise de déduction ou une règle de calcul : EF.",
+  "Éléments sous un chapeau qui désigne le redevable (« sont tenues au paiement de l'impôt : ») : RD ; sous « La taxe est due : » : EF ; jamais FG ou AS par le contenu (R9).",
+  "« Cette limite s'applique par objet et par an » : maille d'application d'un seuil, AS ; « La déduction s'applique aux véhicules dont … » sans « à condition que » : EF (v3) ; décision à prendre sur l'arbitrage avec la règle v3 condition / taux."
+ ],
+ "decision": "Rien d'appliqué : aucune étiquette, aucune donnée, aucun guide ni aucun outil modifiés. 13 corrections de rang (avec voisines) et 8 balayages sont à valider avant tout relabel. Trois décisions de guide sont à prendre avant de relire : (1) critères cumulatifs d'une définition : CD ou DF ; (2) « s'applique aux X dont … » et « s'applique également » sous une liste de taux : EF ou CD, EF ou TX ; (3) date de référence : AS ou OB, jamais DL.",
+ "comparaison_v25_v26_v27": {
+  "strict": {
+   "v24": "37/60 = 61,7 %",
+   "v25": "42/60 = 70,0 %",
+   "v26": "44/60 = 73,3 %",
+   "v27": "44/60 = 73,3 %"
+  },
+  "premiere_lecture_en_erreur": {
+   "v25": "8 (+1 ambigu)",
+   "v26": "9 (+1 aucun des deux, +1 ambigu)",
+   "v27": "13 (+1 ambigu)"
+  },
+  "lecteur_en_erreur_ou_page": {
+   "v25": "9 (tous des artefacts de page)",
+   "v26": "5 (dont 2 par page incomplète : rangs 52 et 56)",
+   "v27": "2 (aucun artefact décisif)"
+  },
+  "estimation_apres_analyse": {
+   "v24": "68,3 %",
+   "v25": "85,0 %",
+   "v26": "81,7 %",
+   "v27": "76,7 %"
+  },
+  "tension_du_guide": {
+   "v25": "R2 b contre R2 c (rangs 2 et 15 de v26 ; 1 ambigu en v25)",
+   "v26": "R2 b contre R2 c (2, 15), plafonnement (3)",
+   "v27": "3 (TX ou EF), 22 (CD ou EF), 7 et 54 (CD ou DF, décision antérieure contraire) ; 8 et 11 relèvent d'un trou de R2"
+  },
+  "diagnostic": "Le plateau vient d'abord d'erreurs de la relecture, de plus en plus visibles à mesure que les artefacts de page disparaissent : le lecteur est en tort 9 fois sur 18 en v25, 5 sur 16 en v26, 2 sur 16 en v27, et la première lecture 8, 9 puis 13. Les contradictions du guide pèsent peu : 4 désaccords sur 16 en v27 (3, 22, 7, 54), plus un trou (8, 11) ; aucune règle de v2 à v5 ne se contredit en toutes lettres, mais le guide empile des rappels dont l'ordre n'est pas écrit et dont certains contredisent une décision d'analyse antérieure (rang 52 de v26 contre le rappel des restes v26). Le mécanisme qui maintient le plateau : chaque tour corrige les familles trouvées par l'échantillon et leurs voisines listées, et l'échantillon suivant tombe sur d'autres familles (v27 : dates de référence, conformité à un autre texte, éléments sous chapeau redevable, « La taxe est due », réintégration écartée). Seules 3 familles sur 8 de v27 (EX/EF, élément de liste R9, DF/CD des 223) reviennent de v25 ou v26, ce qui est le signe d'une longue traîne de petites familles et non d'un défaut central. Le 73 % strict mesure donc surtout la relecture réelle (estimation 76,7 % si la première lecture tient sur ses 2 cas), pas un plafond du lecteur."
+ },
+ "limite": "analyse faite par un seul rédacteur (Modèle de langage), règle par règle, à partir de la page du lecteur (work_l4v27/controle_aveugle/pages_p0*.txt), du guide v5 complet (guide v2 et précisions v3, v4, v4.1, v5, v5.1, v5.2 et tous les rappels), de l'article du corpus et des lectures voisines des lots ; verdicts non relus par un second lecteur ; les recherches par expression régulière servent à dimensionner les balayages et à repérer des voisines, elles n'ont posé aucune étiquette ; seul le verdict du rang 6 est de confiance haute, celui du rang 3 est faible ; les comptes de balayage sont des bornes hautes ou des listes à relire, pas des corrections ; l'estimation d'accord suppose que la première lecture tient sur ses 2 cas et que le lecteur a raison sur les autres."
+}

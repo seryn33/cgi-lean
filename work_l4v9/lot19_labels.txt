@@ -1,0 +1,25 @@
+# Lot 19, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1, chapeau de liste en contexte (heuristique v14.1), types masqués, ancrage rangs 0/5/9
+0 46 quater-0 ZM / 46 quater-0 ZY bis / 46 quater-0 ZY nonies: OB DL PR OB OB CD CD TX AS AS
+10 46 quater-0 ZY quater / 46 quater-0 ZY quinquies / 46 quater-0 ZY septies: AS AS AS TX DF DF DF AS OB OB
+20 46 quater-0 ZY sexdecies / 46 quater-0 ZY ter / 46 quater-0 ZY ter: OB OB AS AS AS AS AS AS CD TX
+30 46 quater-0 ZY ter / 46 quater-0 ZZ / 46 quater-0 ZZ bis A: TX TX TX OB OB OB CD CD CD CD
+40 46 quater-0 ZZ bis A / 46 quater-0 ZZ bis D / 46 quater-0 ZZ ter: OB OB OB AS OB OB DL OB PR RT
+50 46 quater-0 ZZ ter / 46 quater-0 ZZD / 46 quater-0 ZZD: CD AS RV OB OB PR OB OB OB OB
+60 46 quater-0 ZZD / 46 quater-0 ZZD / 46 quater-0 ZZD: OB OB OB OB OB OB OB OB OB OB
+70 46 quater-0 ZZD / 46 quater-0 ZZE / 46 quater-0 ZZF: OB OB OB CD CD OB OB PR PR PR
+80 46 quater-0 ZZG / 46 quaterdecies V / 46 quaterdecies W: RV OB OB PR DL PR PR PR PR PR
+90 46 quaterdecies X / 46 quaterdecies X / 46 quaterdecies Y: PR PR PR PR PR PR PR OB OB OB
+100 46 quaterdecies Y / 46 quaterdecies Y / 46 quaterdecies Z: OB OB OB OB OB OB OB OB AS AS
+110 46 quindecies B / 46 quindecies C / 46 quindecies E: CD CD CD CD AS AS CD CD OB PR
+120 46 quindecies E / 46 quindecies G / 46 quindecies K: OB OB OB OB PR PR AS AS DL CD
+130 46 quindecies K / 46 quindecies N / 46 quindecies O: OB PR OB CD CD CD EF DF CD OB
+140 46 quindecies O / 46 quindecies Q / 46 quindecies QB: OB OB OB OB SA PR PR PR PR PR
+150 46 quindecies QB / 46 quindecies QC / 46 quindecies S: DL DL DL PR OB OB PR OB OB EF
+160 46 quindecies T / 46 quindecies W / 46 ter A: DF AS AS AS AS OB PR PR OB OB
+170 46 ter A / 46 ter B / 46 ter C: OB PR OB OB OB CD AS CD CD OB
+180 46 ter C / 46 terdecies B / 46 terdecies C: OB EF OB OB PR DL OB OB EF EF
+190 46 terdecies D / 46 terdecies DA / 46 terdecies DA: PR OB OB PR OB OB PR OB OB OB
+200 46 terdecies DA / 46 terdecies F / 46 terdecies H: OB OB OB AS AS AS OB OB OB OB
+210 46 terdecies H / 48 / 49 B: DL OB PR PR OB OB OB OB OB OB
+220 49 B / 49 B / 49 E: EF EF RD DL PR OB PR OB OB OB
+230 49 E / 49 F / 49 I bis: OB OB OB OB OB OB RV OB OB OB

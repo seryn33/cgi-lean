@@ -1,0 +1,25 @@
+# Lot 65, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 39 bis@L'exclusion des terrains et participations prévue / 39 bis@Les entreprises désignées au 1 peuvent, / 39 bis@Les réclamations et les recours contentieux: EF EF TX DF AS EF AS AS AS PR
+10 39 bis@Les entreprises de presse ne bénéficient / 39 bis A@Pour l'application de la phrase précédente, / 39 bis A@Cette fraction est égale à 40: EF EF EF EF EF AS DF RV AS AS
+20 39 bis A@Les immobilisations acquises au moyen des / 39 bis B@Les entreprises mentionnées au présent 1 / 39 bis B@Les sommes déduites en application du: DF SA CD EF EF EF AS AS AS SA
+30 39 bis B@Sans préjudice de l'application du quinzième / 39 decies@Lorsque la remontée mécanique est acquise / 39 decies@Par dérogation au même premier alinéa,: SA CD EF EF DL RD EF AS EF DL
+40 39 decies@Par dérogation au premier alinéa du / 39 decies@La déduction cesse à compter de / 39 decies A@e) Le carburant B100 constitué à: EF EF EF AS AS FG AS EF EF EF
+50 39 decies A@Pour les véhicules mentionnés au 1 / 39 decies A@Elle s'applique à l'entreprise qui fait / 39 decies A@b) 75 % pour les véhicules: TX TX TX EF CD RD TX EF TX TX
+60 39 decies A@c) 40 % pour les véhicules / 39 decies A@Ces contrats sont ceux conclus à / 39 decies A@Cette déduction est de 60 %: TX AS DL AS EF DL FG EF EF TX
+70 39 decies A@Cette déduction est répartie sur la / 39 decies A@La déduction cesse à compter de / 39 decies B@I. - Les petites et moyennes: AS FG EF EF AS FG EF CD CD EF
+80 39 decies B@La déduction est applicable aux biens / 39 decies B@Cette déduction est répartie sur la / 39 decies B@- Le présent article s'applique aux: DL DL DL AS AS AS FG EF DF EF
+90 39 decies B@- Le bénéfice de la déduction / 39 decies C@4° Une somme égale à 40 / 39 decies C@Pour le calcul de la déduction: CD EF TX TX TX TX TX EF AS AS
+100 39 decies C@-L'entreprise qui prend en location un / 39 decies C@1° De 20 % pour les / 39 decies C bis@3° Une somme égale à 85: EF EF AS EF TX TX TX CD EF TX
+110 39 decies C bis@a) Un niveau d'émission d'oxydes de / 39 decies C bis@Les coûts supplémentaires, hors frais financiers, / 39 decies C bis@Elle peut également déduire une somme: CD TX EF TX EF AS AS AS AS TX
+120 39 decies C bis@L'entreprise peut déduire une somme égale / 39 decies C bis@L'entreprise qui donne le bien en / 39 decies D@-La déduction est répartie linéairement sur: TX AS EF AS AS EF SA EF DL AS
+130 39 decies D@En cas de sortie du bien / 39 decies E@I.-Les établissements d'enseignement, à titre onéreux, / 39 decies E@-L'établissement ou l'association mentionné au I: AS AS EF FG EF EF DL AS AS EF
+140 39 decies E@Cette déduction est répartie pro rata / 39 decies F@-La déduction mentionnée au I s'applique / 39 decies F@Cette déduction est répartie pro rata: AS EF FG EF DL CD AS AS EF AS
+150 39 decies F@Si l'entreprise crédit-preneuse ou locataire acquiert / 39 decies F@-Pour l'application du VI, les petites / 39 decies G@Cette déduction est répartie pro rata: EF FG EF CD TX DF EF DL AS AS
+160 39 decies G@Si l'entreprise crédit-preneuse ou locataire acquiert / 39 duodecies@Le régime des plus-values à court / 39 duodecies@Pour l'application du présent article, les: EF FG EF EF CD DF DF DF DF DF
+170 39 duodecies@Pour l'application de ces dispositions, les / 39 duodecies@En cas de cession par le / 39 duodecies@Lorsque la vente ayant donné lieu: DF DF EF EF CD DL AS AS AS DF
+180 39 duodecies@Ces dispositions sont applicables pour la / 39 duodecies@La plus ou moins-value ainsi calculée / 39 duodecies A@ces amortissements sont calculés sur le: DL AS DF EF AS DF AS DF DF AS
+190 39 duodecies A@ces amortissements sont calculés sur le / 39 duodecies A@Les dispositions des 1 à 5 / 39 novodecies@Par exception, le premier alinéa du: AS DF DF DF DL EF FG DL EF EX
+200 39 octies A@Pour ouvrir droit à provision, les / 39 octies A@Lorsque l'implantation est réalisée dans un / 39 octies A@La filiale doit avoir pour activité: CD EF CD AS EF TX EF CD EF CD
+210 39 octies A@L'investissement est égal au montant des / 39 octies A@- Le bénéfice des dispositions prévues / 39 octies D@I. - Les entreprises françaises qui: AS DL EF EF AS EF PR RT EF EF
+220 39 octies D@L'acquisition de titres doit conférer à / 39 octies D@Ces bénéfices sont retenus avant déduction / 39 octies D@Le montant de l'investissement ouvrant droit: CD AS CD CD SA AS SA SA PR AS
+230 39 octies D@Pour la détermination des résultats des / 39 octies E@Ces conditions sont appréciées au titre / 39 octies E@Le bénéfice de la provision est: EF PR DL EF CD CD TX DL SA CD

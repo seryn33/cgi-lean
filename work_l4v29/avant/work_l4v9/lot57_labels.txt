@@ -1,0 +1,25 @@
+# Lot 57, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 244 quater E@Lorsque l'investissement est réalisé par une / 244 quater F@d) Des dépenses visant à indemniser / 244 quater F@– Un décret fixe les conditions: AS TX TX TX AS AS TX AS AS RV
+10 244 quater I@I. - Les entreprises industrielles et / 244 quater I@- L'assiette du crédit d'impôt est / 244 quater I@Les dépenses mentionnées au présent III: EF CD CD CD RV AS AS AS CD AS
+20 244 quater I@V. - A. - Le taux / 244 quater I@- A. - Le montant total / 244 quater I@Le plafond à retenir pour l'ensemble: TX TX TX TX TX TX AS TX TX TX
+30 244 quater I@C. - Pour l'application du présent / 244 quater I@Cet avis, qui peut être assorti / 244 quater I@E. - La décision de délivrance: DF CD TX CD PR PR AS AS EX DL
+40 244 quater I@- Le crédit d'impôt s'applique par / 244 quater I@X. - Lorsque les investissements sont / 244 quater J@b) Lorsque le bénéficiaire de l'avance: AS AS AS AS AS AS EF EF EX EX
+50 244 quater J@c) Lorsque le bénéficiaire de l'avance / 244 quater J@Ce dernier montant est majoré de / 244 quater J@Un décret en Conseil d'Etat définit: EX AS AS CD TX TX TX CD TX RV
+60 244 quater J@– Le montant du crédit d'impôt / 244 quater J@V. – L'organisme chargé de gérer / 244 quater K@D. - Les aides publiques reçues: AS AS AS AS CD OB EF AS CD AS
+70 244 quater K@- Le taux du crédit d'impôt / 244 quater K@C. - L'excédent de crédit d'impôt / 244 quater L@I. – Les entreprises agricoles bénéficient: TX TX AS AS AS AS AS AS CD EF
+80 244 quater L@Le montant du crédit d'impôt mentionné / 244 quater O@I. – Les entreprises mentionnées au / 244 quater O@Le crédit d'impôt est plafonné à: TX CD AS AS CD EF EF AS TX TX
+90 244 quater O@– Les entreprises pouvant bénéficier du / 244 quater O@239 quater B et 239 quater / 244 quater T@C. - Le prêt avance mutation: CD CD RV AS CD CD AS EF EF CD
+100 244 quater T@D. - Le montant du prêt / 244 quater T@Cette créance constitue un produit imposable / 244 quater T@- Les ministres chargés de l'économie,: TX RV CD CD AS AS AS AS CD PR
+110 244 quater T@Une convention conclue entre l'établissement de / 244 quater T@- Un décret fixe les modalités / 244 quater U@1° Aux personnes physiques à raison: PR OB PR OB AS RV CD EX CD CD
+120 244 quater U@2° Aux sociétés civiles non soumises / 244 quater U@Toutefois, lorsque l'avance est consentie pour / 244 quater U@La durée de remboursement de l'avance: CD TX TX PR OB PR CD TX TX CD
+130 244 quater U@Par dérogation, cette durée est portée / 244 quater U@A.-L'avance remboursable sans intérêt prévue au / 244 quater U@D.-Lorsque l'avance est consentie pour financer: CD AS AS AS AS EF CD RV EX PR
+140 244 quater U@Par dérogation, lorsque l'une des deux / 244 quater U@H.-Par dérogation au second alinéa du / 244 quater U@– Un décret fixe les modalités: TX TX CD CD AS EF TX EF TX RV
+150 244 quater V@I. – Les établissements de crédit / 244 quater V@Les modalités de calcul du crédit / 244 quater V@– La société mentionnée au cinquième: EF RV PR AS AS RV AS AS AS OB
+160 244 quater V@– Lorsque les sociétés de personnes / 244 quater W@Le crédit d'impôt ne s'applique pas / 244 quater W@c) L'entreprise locataire ou crédit-preneuse aurait: AS RT RT EF EF EF EF EF CD CD
+170 244 quater W@Pour les entreprises soumises à l'impôt / 244 quater W@a) L'entreprise signe avec une personne / 244 quater W@Pour les investissements afférents à l'acquisition: EF EF CD CD CD CD AS AS AS AS
+180 244 quater W@Lorsque l'investissement a pour objet de / 244 quater W@1° 38,25 % pour les entreprises / 244 quater W@Le bénéfice du crédit d'impôt prévu: AS AS RV AS TX TX TX TX EF FG
+190 244 quater W@a) Lorsque l'investissement consiste en la / 244 quater W@Elle est formalisée dans la déclaration / 244 quater W@Ce délai est réduit à la: FG FG FG CD DL OB CD CD CD CD
+200 244 quater W@Si, dans le délai ainsi défini, / 244 quater W@Toutefois, la reprise du crédit d'impôt / 244 quater W@Le présent article est applicable aux: SA EX EF SA SA EX CD CD DF EF
+210 244 quater W@Un décret fixe les conditions d'application / 244 quater X@Pour ces logements, les obligations de / 244 quater X@e) Une fraction, définie par décret,: RV CD EF CD CD CD CD CD CD CD
+220 244 quater X@f) Les logements sont financés par / 244 quater X@Ouvre également droit au bénéfice du / 244 quater X@b) Les logements sont donnés en: CD EX CD EF CD EF EF EF CD CD
+230 244 quater X@Ouvrent également droit au bénéfice du / 244 quater X@Ce montant est retenu dans la / 244 quater X@Lorsque l'investissement est réalisé dans les: EF AS RV AS AS TX AS TX FG FG

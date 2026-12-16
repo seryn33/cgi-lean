@@ -1,0 +1,25 @@
+# Lot 72, RELECTURE manuelle après v23, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17 à v23, vue v17, ancrage rangs 0/5/9 article@mots (relecture 09/12/2026, sans script de typage)
+0 30-0 D ter@i) Pompes à chaleur géothermiques eau / 30-0 D ter@Dans le cas d'une pompe à / 30-0 D ter@-Pour les autres pompes à chaleur,: CD CD CD CD OB CD OB CD CD CD
+10 30-0 D ter@Pour les pompes à chaleur caractérisées / 30-0 D ter@Les chaudières mentionnées au présent 3° / 30-0 D ter@-supérieure ou égale à 90 %: CD CD CD CD CD CD CD CD CD CD
+20 30-0 D ter@-supérieure ou égale à 98 % / 30-0 E@Les équipements de production d'électricité utilisant / 30-0 E@Le bilan carbone, la quantité d'argent: CD CD OB OB CD CD CD CD CD RV
+30 30-0 H@Pour l'application du présent article, l'infrastructure / 30-0 I@2° Classe A, B ou C / 35@Les déclarations prévues aux 1° et: DF CD CD CD CD CD CD DF OB OB
+40 35@Lors de toute modification de la / 4 J@1° 540 000 € ou 270 / 4 K@En ce qui concerne les rémunérations: OB OB RT TX OB CD CD CD CD DF
+50 4 LA@Les entreprises qui tiennent une comptabilité / 4 M@Au plus tard à l'âge d'un / 4 octies@2° Leur prix de vente ne: EF AS CD CD CD CD CD DF CD CD
+60 4 octies@La réalisation de cette condition est / 41 bis@Le registre des biens prévu au / 41 decies@5° La base d'imposition et le: AS OB OB OB OB OB OB OB OB OB
+70 41 decies@6° Le montant déductible de la / 41 nonies@Lorsqu'aucune opération n'a été réalisée dans / 41 quater@Ils doivent être identifiés.: OB DL OB AS AS OB PR DL OB OB
+80 41 quater@Ces informations sont conservées dans leur / 41 quinquies A@d) La base d'imposition, avec indication / 41 quinquies A@Si la transmission par l'assujetti n'est: OB RT OB OB OB OB OB OB OB PR
+90 41 quinquies B@Le registre prévu au X de / 41 quinquies B@Ce registre est transmis à l'administration / 41 quinquies C@3° Une description des services, leur: OB OB OB OB OB DL OB OB OB OB
+100 41 quinquies D@e) Toute augmentation ou réduction ultérieure / 41 septies@Les logiciels de télétransmission des factures / 41 septies@La restitution doit pouvoir être opérée: OB OB OB DF OB OB OB OB OB OB
+110 41 septies@Les données sont restituées lisiblement en / 41 septies@Elle comprend au minimum les informations / 41 septies@Les messages factures reçus, quelle que: OB OB OB OB OB OB OB OB OB OB
+120 41 septies@Les fichiers informatiques dans lesquels sont / 41 septies A@Constitue un raccordement au sens du / 41 septies A bis@Lorsque le signataire de l'accord formel: OB OB OB DF OB DF OB OB OB OB
+130 41 septies A bis@Le numéro d'immatriculation mentionné à l'article / 41 septies B@1° La liste des plateformes agréées, / 41 septies C@D'être en capacité de transmettre les: OB OB OB OB PR PR PR PR OB OB
+140 41 septies C@Un standard de format mixte composé / 41 septies D@- A compter du 1er septembre / 41 septies I@La transmission des informations par les: OB OB OB OB OB OB OB DF OB OB
+150 41 septies J@Les données de transaction mentionnées à / 41 septies M@I. - Pour l'application de l'article / 41 septies M@- Les transmissions des informations mentionnées: RT OB OB OB OB DL DL DL DL OB
+160 41 septies N@Les données de paiement mentionnées à / 41 septies P@3° Pour les assujettis qui bénéficient / 41 ter@Lorsque des biens destinés à faire: RT OB OB OB DL DL OB OB OB OB
+170 41 undecies@Dans la demande de remboursement, la / 41 undecies@1.1.3 Gaz de pétrole liquéfié (GPL) / 41 undecies@1.2.2 Gazole destiné aux moyens de: OB DF OB DF DF DF DF DF DF DF
+180 41 undecies@1.2.3 Gaz de pétrole liquéfié (GPL) / 41 undecies@2.2 Location de moyens de transport / 41 undecies@3.7 Dépenses relatives aux voitures particulières: DF DF DF DF DF DF DF DF DF DF
+190 41 undecies@5.1 Frais de voyage, tels que / 42@Les personnes qui réalisent des opérations / 44@Les personnes qui effectuent des ventes: DF DF DF DF DF OB OB OB OB RT
+200 46@Lorsqu'un bateau destiné à une navigation / 50-0 A@L'attestation comporte notamment les informations suivantes / 50-0 A bis@Le directeur interrégional des douanes et: OB RT RT OB PR OB OB PR OB PR
+210 50-0 A bis@Ce mandat doit être exclusif, rédigé / 50-0 A bis@4° Le montant des droits d'accise / 50-0 B@le plan des lieux de vente: OB OB OB OB OB OB OB PR OB OB
+220 50-0 B@Pour sa part, le titulaire du / 50-0 BB@f le nombre de contenants et / 50-0 C@Les capsules représentatives de droits destinées: OB OB OB OB OB OB OB OB EF OB
+230 50-0 C@Les indications reprises au a doivent / 50-0 G@Pour l'application des dispositions du 3° / 50-0 H@3° La déclaration comporte un numéro: OB DL RT OB OB OB OB OB OB OB

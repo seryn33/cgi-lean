@@ -1,0 +1,25 @@
+# Lot 27 (CGI), lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1/v5.2, rappels v17, v18 et v19, vue v17 sans troncature de ligne, ancrage rangs 0/5/9 par article@premiers mots recopiés de la vue
+0 1382 C@Pour bénéficier de cette exonération, le propriétaire / 1382 C bis@Lorsque la déclaration est souscrite / 1382 E@Les communes et les établissements publics de coopération intercommunale à fiscalité propre peuvent, par une délibération prise dans les conditions prévues à l'article 1639 A bis et pour la part: CD EX CD RV CD EF EX CD EX EF
+10 1382 E@Cette délibération ne peut / 1382 H@L'exonération prévue au I du présent article cesse / 1382 H@Lorsque les conditions requises: DL EX EX EF EF EF EF SA EF EF
+20 1382 H@A défaut d'option / 1383@La délibération peut toutefois / 1383@L'exonération temporaire prévue au même premier alinéa ne s'applique pas aux terrains: EF CD OB EX EF EF EF EX EF EF
+30 1383@Les I et II s'appliquent également / 1383-0 B bis@L'exonération s'applique pour une durée de cinq ans / 1383 A@Le bénéfice de l'exonération est subordonné au respect des dispositions du même: EF CD EF CD EX EF CD EX CD CD
+40 1383 C ter@Sauf délibération contraire / 1383 C ter@Cette exonération cesse / 1383 D@Elle cesse définitivement de s'appliquer à compter de l'année qui suit le septième: EX EF EF EF EF EF OB CD EX EF
+50 1383 D@Le bénéfice de l'exonération / 1383 E@Elle cesse définitivement / 1383 E bis@Pour bénéficier de l'exonération prévue au présent article: CD OB OB EX EF EF CD CD EF CD
+60 1383 E bis@Le bénéfice de l'exonération / 1383 F@A défaut du dépôt / 1383 F@En dehors des zones: CD EX EF EF CD SA EF OB CD CD
+70 1383 G@Les communes / 1383 G@Lorsque la déclaration est souscrite / 1383 G bis@Lorsque les conditions requises: EX AS AS RV CD EF EX CD EF EF
+80 1383 G ter@Les communes / 1383 H@L'exonération s'applique aux immeubles rattachés, entre / 1383 H@Toutefois, sur option: EX CD EF EF EX EF EF OB CD CD
+90 1383 H@Elle doit être exercée / 1383 I@En cas de changement / 1383 I@Les obligations déclaratives: DL RV EX EF EF EF OB CD DL RV
+100 1383 J@I.-Sont exonérés / 1383 J@A défaut du dépôt / 1383 J@En dehors des zones: EX EF EF EF CD SA EF OB CD CD
+110 1383 K@L'exonération s'applique / 1383 K@L'exonération porte sur / 1384@I. – Les constructions neuves: EF EF EF CD SA EF OB CD RT EX
+120 1384@Pour bénéficier de l'exonération, le propriétaire doit produire / 1384 A@L'exonération s'applique aux constructions de logements locatifs / 1384 A@La définition technique: CD EF EX EF EX EF EF EF EF RV
+130 1384 A@Pour les constructions de logements mentionnées au deuxième alinéa du I, la durée de l'exonération est portée à vingt-cinq / 1384 A@L'exonération est maintenue / 1384 B@Pour les logements pris à bail: EF EF EX EF EX EF EX EF EX EF
+140 1384 B@Lorsqu'elle est supprimée / 1384 B@Au titre de 2014 / 1384 B@A compter de 2018: EF AS AS AS AS AS AS AS AS AS
+150 1384 C@I. – Les logements acquis / 1384 C@L'exonération de quinze ans est applicable à compter de l'année qui suit celle de l'achèvement des travaux d'amélioration. / 1384 C@L'exonération de quinze ans est applicable à compter de l'année qui suit celle de l'achèvement des travaux d'amélioration pour: EX EF EF EX CD EF EF RV EX EF
+160 1384 C@La durée de l'exonération est portée à vingt-cinq ans lorsque la décision de subvention intervient entre le 1er juillet 2004 et le 31 décembre 2018 / 1384 C@Lorsqu'elle est supprimée / 1384 C bis@Un décret précise: EF CD OB EX EF EF CD CD CD RV
+170 1384 C bis@La durée de l'exonération prévue au I / 1384 D@La définition des locaux / 1384 F@Cette exonération s'applique: EF EX EF EF SA RV EX EF EX EF
+180 1384 F@Pour bénéficier de l'exonération prévue au I / 1388-0@1° D'une part, la somme des produits, calculés respectivement pour la commune et le département, du taux d'abattement / 1388 bis@I. – La base d'imposition: CD EX EF AS AS AS AS AS EF EX
+190 1388 bis@Cet abattement s'applique / 1388 bis@V. – Les I et II / 1388 octies@Les communes: EF EF CD OB OB EF EX CD EF EX
+200 1388 octies@Pour bénéficier de cet abattement / 1388 quater@Pour bénéficier des dispositions / 1388 quinquies@Cet abattement s'applique: CD OB EF EX DF CD OB PR EX EF
+210 1388 quinquies@Cet abattement cesse / 1388 quinquies@V. – En cas de changement / 1388 quinquies@Lorsqu'un contribuable bénéficie: EF AS AS AS AS EF OB EF DL EF
+220 1388 quinquies@A défaut d'option / 1388 quinquies A@Cet abattement s'applique / 1388 quinquies C@Sur délibération: EF CD EX OB EF EF EX CD EF EX
+230 1388 quinquies C@Le bénéfice de l'abattement / 1388 sexies@I. – A Mayotte / 1388 sexies@2° 100 % la première année: CD EX EF AS EF EX EF AS AS AS

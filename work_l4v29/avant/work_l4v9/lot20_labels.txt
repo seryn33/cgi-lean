@@ -1,0 +1,25 @@
+# Lot 20, lecture directe de production, guide v2 + v3 + v4/v4.1 + v5/v5.1, chapeau de liste en contexte (heuristique v14.1), types masqués, ancrage rangs 0/5/9
+0 49 I bis / 49 N / 49 Q: OB OB OB PR OB OB OB OB PR CD
+10 49 Q / 49 Y / 49 ZA: CD AS OB PR AS OB OB OB PR DF
+20 49 ZA / 49 ZC / 49 ZC: PR OB OB OB PR DF DF DF DF DF
+30 49 ZC / 49 ZC / 49 bis: DF DF AS DF AS DF AS DF DF EF
+40 49 bis / 49 octies B / 49 quater: AS AS AS AS DL AS AS EF PR EF
+50 49 quater / 49 quater / 49 quinquies: EF EF EF EF EF EF EF EF AS OB
+60 49 quinquies / 49 septies G / 49 septies H: OB OB DF DF DF DF AS PR RV PR
+70 49 septies H / 49 septies I ter / 49 septies M: DL DL DL DF PR PR PR AS AS OB
+80 49 septies M / 49 septies P / 49 septies R: OB DL OB EF PR AS OB OB OB PR
+90 49 septies S / 49 septies T / 49 septies VA: PR PR EF PR PR PR DF DF PR OB
+100 49 septies VA / 49 septies VB / 49 septies VD: PR DL DL SA DL CD AS AS AS AS
+110 49 septies VE / 49 septies WB / 49 septies WC: OB PR DL OB EF PR EF AS AS PR
+120 49 septies WD / 49 septies WG / 49 septies XB: OB AS AS EF PR SA OB OB OB AS
+130 49 septies XB / 49 septies YC / 49 septies YQ: AS DF AS AS AS PR OB AS AS EF
+140 49 septies YR / 49 septies YT / 49 septies ZB bis: AS OB PR OB OB OB AS AS OB PR
+150 49 septies ZB bis / 49 septies ZM / 49 septies ZO: OB OB OB OB OB AS AS OB OB OB
+160 49 septies ZO / 49 septies ZZ / 49 septies ZZ bis: OB EF AS AS DL EF AS AS AS DF
+170 49 septies ZZ bis / 49 septies ZZ quinquies / 49 septies ZZB: AS AS OB PR OB OB AS AS AS AS
+180 49 septies ZZB / 49 septies ZZB bis / 49 septies ZZE: DL AS AS DF AS AS AS OB PR OB
+190 49 septies ZZE / 49 septies ZZG / 49 septies ZZH: OB OB AS AS DL DL AS AS AS AS
+200 49 septies ZZH / 49 septies ZZL / 49 septies ZZO: AS AS OB OB OB CD AS AS EF RV
+210 49 septies ZZP / 49 septies ZZR / 49 septies ZZR: CD AS OB DL OB DL OB EF OB OB
+220 49 septies ZZR / 49 septies ZZS / 49 septies ZZT: DL DL EF AS PR PR CD CD CD CD
+230 49 septies ZZT / 49 septies ZZV / 49 septies ZZW: CD AS DF EF DL DL OB EF AS AS

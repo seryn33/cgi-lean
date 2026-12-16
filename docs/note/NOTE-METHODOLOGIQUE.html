@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CGI Lean · Note méthodologique</title><style>
+@page {size:A4; margin:0}
+* {box-sizing:border-box}
+body {margin:0; background:#e8eeee; color:#123449; font:11.5pt/1.39 Arial,sans-serif}
+.page {margin:10mm auto; width:210mm; min-height:297mm; padding:14mm 17mm; background:white;
+  display:flex; flex-direction:column; box-shadow:0 2mm 7mm #12344917}
+header,footer {display:flex; justify-content:space-between; color:#006b63; font:bold 10pt Arial,sans-serif}
+header {padding-bottom:3mm; border-bottom:1pt solid; margin-bottom:5mm}
+footer {padding-top:2mm; border-top:.6pt solid #b8d5d0; font:9pt Arial,sans-serif; color:#445f6d}
+main {flex:1}
+h1,.lead,.extrait {font-family:Georgia,serif; font-weight:normal}
+h1 {font-size:25pt; line-height:1.2; margin:0 0 12pt}
+h2 {font-size:13pt; margin:13pt 0 5pt; color:#006b63}
+p {margin:0 0 9pt}
+.kicker,.brouillon {font:bold 10pt/1.3 Arial,sans-serif; color:#ad501f; margin-bottom:6pt}
+.kicker {letter-spacing:.1em}
+.lead {font-size:14pt; line-height:1.35; color:#006b63; margin-bottom:12pt}
+.source,.preuve,.reserve {font-size:9pt; color:#445f6d}
+.callout,.extrait {background:#eaf5f2; border-left:2pt solid #006b63; padding:9pt}
+a {color:#006b63; text-underline-offset:2pt}
+pre,.preuve {font:9pt/1.4 "Courier New",monospace; white-space:pre-wrap; overflow-wrap:anywhere}
+table {border-collapse:collapse; width:100%; table-layout:fixed; margin:0 0 12pt;
+  font:10.5pt/1.22 Arial,sans-serif; font-variant-numeric:tabular-nums}
+th,td {padding:5pt 6pt; text-align:left; border-bottom:.6pt solid #b8d5d0}
+th {background:#123449; color:white}
+tbody tr:nth-child(even) {background:#eaf5f2}
+.dense {font-size:9.5pt}
+.dense th,.dense td {padding:3.5pt 6pt}
+article {height:118mm; break-inside:avoid; position:relative; padding:1mm 0}
+article+article {margin-top:5mm; border-top:1pt solid #006b63; padding-top:5mm}
+article h2 {margin:0 0 6pt; font-size:12pt; color:#123449}
+.statut {position:absolute; right:0; top:1mm; color:#006b63; font-weight:bold}
+article+article .statut {top:5mm}
+.liens {display:flex; flex-wrap:wrap; gap:4mm; font:bold 11pt/1.3 Arial,sans-serif}
+.extrait {line-height:1.3}
+.brouillon {font-size:9pt; margin:0 0 3pt}
+.explication {line-height:1.3; margin-bottom:6pt}
+.reserve {position:absolute; bottom:10mm; left:0; right:0; padding-bottom:19mm; border-bottom:1px dotted; margin:0}
+.reserve::after {content:""; position:absolute; bottom:8mm; left:0; right:0; border-top:1px dotted}
+.choix {position:absolute; bottom:0; left:0; right:0; margin:0; font:bold 10.5pt Arial,sans-serif;
+  display:flex; justify-content:space-between}
+.choix label {cursor:pointer; flex:1}
+.choix input {appearance:none; width:12pt; height:12pt; vertical-align:middle; border:1pt solid #006b63;
+  margin:0 3pt 0 0; cursor:pointer}
+.choix input:checked {background:#006b63; box-shadow:inset 0 0 0 2pt white}
+
+@media print {
+  html,body {background:white; print-color-adjust:exact; -webkit-print-color-adjust:exact}
+  .page {box-shadow:none; margin:0; break-after:page}
+  .page:last-child {break-after:auto}
+}
+@media screen and (max-width:800px) {
+  .page {width:100%; min-height:auto; padding:5vw; margin:0 0 1em}
+  main {min-width:0; overflow-x:auto}
+  table {min-width:35rem}
+  h1 {font-size:20pt}
+  article {height:auto}
+  .statut,.reserve,.choix {position:static; margin-bottom:8pt}
+  .reserve::after {display:none}
+  footer {margin-top:1em}
+}
+</style></head><body>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">SYNTHÈSE</p>
+<h1>Vérifier les renvois du droit fiscal</h1>
+<p class="lead">Au 13/12/2026, la relecture retient 261 des 265 signalements du bilan. Les 273 fiches documentent aussi les 4 faux positifs écartés et les 8 cas corrigés depuis le 08/11/2026.</p>
+<p>Le tableau compte les occurrences. Un article peut donc figurer plusieurs fois.</p>
+<table data-widths="31 11 17 15 15 11"><colgroup><col style="width:31%"><col style="width:11%"><col style="width:17%"><col style="width:15%"><col style="width:15%"><col style="width:11%"></colgroup><thead><tr><th>Signal</th><th>Actifs</th><th>Date future</th><th>Écartés</th><th>Corrigés</th><th>Total</th></tr></thead><tbody><tr><td>REF · Renvoi</td><td>81</td><td>42</td><td>4</td><td>0</td><td>127</td></tr><tr><td>HIE · Annexe vers CGI</td><td>123</td><td>11</td><td>0</td><td>8</td><td>142</td></tr><tr><td>TMP · Échéance</td><td>3</td><td>0</td><td>0</td><td>0</td><td>3</td></tr><tr><td>LOG · Plage inversée</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Total</td><td>208</td><td>53</td><td>4</td><td>8</td><td>273</td></tr></tbody></table>
+<h2>Comment lire ces résultats</h2>
+<p>Les 208 cas actifs et les 53 cas avec date future subsistent. La date indique une fin de version source ou un début de version cible. La relecture a reclassé 8 renvois vers le CGI de REF en HIE, sans changer leurs identifiants.</p>
+<p>Deux réserves subsistent. Le texte visé par REF-01-0165 reste incertain et la version citée par la DILA pour REF-01-0060 manque dans le lot. La relecture écarte REF-01-0059 car l’engagement de huit ans figure à l’article 1594 I bis du CGI, et REF-01-0024 car l’article 1609 bis était en vigueur pendant toute l’année 2010 visée par la dérogation.</p>
+<p class="callout">Les contrôles automatiques ne valent pas validation par un fiscaliste. Un renvoi historique peut encore avoir une fonction.</p>
+<h2>Accord sur le typage des règles</h2>
+<p>Deux tirages de 60 parmi les 17 933 lectures directes du CGI et des annexes donnent environ 80 à 85 % d’accord strict. Ce taux ne vaut pas pour les 47 620 règles publiées, dont 10 106 lignes de tableaux typées automatiquement « bareme » hors grille. À l’aveugle, l’accord atteint 51/60 (85,0 %, 73,9 % à 91,9 %) en v30 sous v7 et 48/60 (80,0 %, 68,2 % à 88,2 %) en v31 sous v8 (Wilson à 95 %, marge moyenne ± 9 points). Le seuil de 90 % est manqué. Aucun gain n’est établi pour v8, non intégré. Les outils de la même famille de modèles peuvent partager des erreurs.</p>
+<p class="source">Fiches et justification · catalogue/defauts.json et results/relecture_cibles_divergentes.json.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>1 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">SOURCES ET PÉRIMÈTRE</p>
+<h1>Deux états de la base LEGI</h1>
+<p class="lead">La Direction de l’information légale et administrative (DILA) diffuse les textes consolidés de LEGI sous Licence Ouverte 2.0.</p>
+<p>La comparaison part de la livraison globale du 08/11/2026. Le programme applique dans l’ordre les 39 incréments suivants. Il ajoute ou remplace les fichiers XML, puis traite les listes de suppressions de fichiers et de dossiers. L’heure est celle de l’archive, sans déduction de fuseau.</p>
+<table data-widths="48 26 26"><colgroup><col style="width:48%"><col style="width:26%"><col style="width:26%"></colgroup><thead><tr><th>Sélection LEGI</th><th>08/11/2026</th><th>13/12/2026</th></tr></thead><tbody><tr><td>Fichiers XML sélectionnés</td><td>50 541</td><td>50 558</td></tr><tr><td>Versions extraites</td><td>43 008</td><td>43 025</td></tr><tr><td>Articles retenus</td><td>7 445</td><td>7 440</td></tr><tr><td>Renvois extraits</td><td>23 413</td><td>23 407</td></tr><tr><td>Signaux candidats</td><td>728</td><td>719</td></tr><tr><td>Confirmés avant relecture</td><td>273</td><td>265</td></tr></tbody></table>
+<h2>Quels textes entrent dans le décompte ?</h2>
+<p>Les sources du catalogue relèvent du CGI, de ses annexes I à IV et du Livre des procédures fiscales (LPF). L’index technique inclut aussi le Code des impositions sur les biens et services (CIBS), notamment pour résoudre les renvois entre codes. Les volumes du tableau couvrent cet ensemble.</p>
+<h2>Pourquoi un autre total de renvois dans le dépôt ?</h2>
+<p>Le corpus historique de typage provient de lexifina/france-law, révision e43e5b33f9 du 07/12/2026. Il compte 50 598 unités de texte et 23 411 renvois. Ici, les 23 407 renvois de décembre viennent directement des XML. Les deux dates du tableau suivent la même méthode.</p>
+<p class="source">Manifeste et empreintes des archives · results/fraicheur_20261213/archives.json. Les compteurs figurent dans bilan.json. Le corpus historique est identifié dans data/inputs.lock.json.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>2 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">DÉTECTION</p>
+<h1>Du texte au verdict</h1>
+<p class="lead">Un renvoi dont la cible manque dans l’index appelle une vérification. Il faut encore identifier le code visé et la version qui couvrait le jour observé.</p>
+<h2>Sélectionner la version</h2>
+<p>Le début de la version est inclus, sa fin exclue. Une fin ouverte ne donne aucune date d’expiration exploitable. Le filtre tient compte des changements différés. Une version marquée modifiée ou abrogée peut couvrir le jour étudié si sa fin explicite est ultérieure. En cas de doublon, le tri utilise le début et l’identifiant de version.</p>
+<h2>Repérer et résoudre une citation</h2>
+<p>Le programme reconnaît les références isolées, les listes et les bornes des plages. Il normalise espaces, suffixes et ponctuation, puis recherche la désignation dans le code déduit du contexte. Un lien CITATION explicite peut préserver une désignation complète. Les résultats distinguent cible trouvée, absente, ambiguë ou externe.</p>
+<h2>Relire le XML avant de retenir un cas</h2>
+<p>Le bilan daté compte 277 accords sur 278 contrôles XML en décembre. Dans 8 de ces accords, le lien CITATION désigne un autre texte que celui testé. Un accord ne garantit donc pas que le programme a identifié la cible.</p>
+<p class="callout">Rejet dans le bilan · HIE-01-0099. La détection cherchait l’article 9 dans le CGI. Dans « ladite annexe », le lien DILA mène à un article en vigueur d’une autre annexe.</p>
+<p>Sur 719 candidats, le bilan compte 264 confirmations doubles et 1 confirmation par le texte officiel. La relecture a écarté un renvoi valide à un arrêté, un pourcentage pris pour un numéro d’article, une désignation mal découpée et un renvoi historique.</p>
+<p>Pour REF-01-0024, le II de l’article 1640 B (LEGIARTI000034596360, en vigueur depuis le 05/05/2017) conserve la dérogation « au titre de l’année 2010 ». L’article 1609 bis (LEGIARTI000006312331) était en vigueur du 31/03/2000 au 01/01/2011 exclu. Cette lecture temporelle repose sur le passage, sans lien LEGI explicite.</p>
+<p class="source">Traçabilité · tools/refs.py, tools/verdicts.py, tools/second_check.py, puis controles_final.json et faults.json dans le bilan daté.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>3 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">RELECTURE DES CIBLES</p>
+<h1>Quand le suffixe fait partie du numéro</h1>
+<p class="lead">Dans le II de l’article 1840 G ter du CGI, le programme a réduit « au I bis de l’article 1594 » au seul numéro 1594. Ce découpage explique le faux positif REF-01-0059.</p>
+<h2>Identifier l’engagement visé</h2>
+<p>Après avis à l’aveugle d’un second lecteur isolé, le pilotage a vérifié la numérotation et le contenu dans LEGI. Aucun article ne porte le seul numéro 1594. L’article 1594 I (LEGIARTI000030783682) ne prévoit pas l’engagement évoqué au II.</p>
+<p>L’article 1594 I bis prévoit l’engagement d’affecter l’immeuble pendant huit ans à l’exploitation d’un hôtel, d’une résidence de tourisme ou d’un village de vacances. Les articles 1840 G ter et 1594 I bis citent aussi l’article L441-1 du code du tourisme.</p>
+<h2>Vérifier la chronologie</h2>
+<table data-widths="24 35 41"><colgroup><col style="width:24%"><col style="width:35%"><col style="width:41%"></colgroup><thead><tr><th>Article du CGI</th><th>Version LEGI</th><th>Période de la version</th></tr></thead><tbody><tr><td>1840 G ter</td><td>LEGIARTI000030021470</td><td>Du 01/01/2015 au 21/02/2026</td></tr><tr><td>1840 G ter</td><td>LEGIARTI000053543390</td><td>Depuis le 21/02/2026</td></tr><tr><td>1594 I bis</td><td>LEGIARTI000030783679</td><td>Depuis le 06/06/2015, fin non renseignée</td></tr></tbody></table>
+<p>La rédaction antérieure employait déjà la même formule. La cible était en vigueur au début de la version source observée et le restait au 13/12/2026. Les dates de fin sont exclues.</p>
+<p class="callout">Aucun lien LEGI explicite ne relie ces deux articles. La lecture repose sur le numéro complet et la nature de l’engagement. Lean vérifie la source et l’inclusion des deux dates dans l’intervalle fourni pour la cible. L’interprétation du renvoi relève de la relecture.</p>
+<p class="source">Décision · catalogue/defauts.json. Le relevé antérieur dans results/relecture_cibles_divergentes.json conserve la trace de la recherche sur le numéro isolé.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>4 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">FRAÎCHEUR</p>
+<h1>Ce qui a changé entre les relevés</h1>
+<p class="lead">La comparaison, ou « diff », suit le signal, sa version et son verdict avant relecture des cibles. Une modification du XML peut se limiter aux métadonnées.</p>
+<p>Le programme rapproche les occurrences selon le type de constat, l’article normalisé, le code et la désignation visés, ainsi que les détails propres au détecteur. Un rang distingue les répétitions dans un article. Si des occurrences identiques permutent, ce rang ne permet plus de les suivre individuellement.</p>
+<table data-widths="43 26 31"><colgroup><col style="width:43%"><col style="width:26%"><col style="width:31%"></colgroup><thead><tr><th>Évolution</th><th>Tous les candidats</th><th>Confirmés à une date</th></tr></thead><tbody><tr><td>Inchangé</td><td>714</td><td>265</td></tr><tr><td>Nouveau</td><td>5</td><td>0</td></tr><tr><td>Modifié</td><td>5</td><td>0</td></tr><tr><td>Corrigé depuis</td><td>9</td><td>8</td></tr><tr><td>Ensemble distinct</td><td>733</td><td>273</td></tr></tbody></table>
+<p>Le tableau prend l’union des identifiants. « Modifié » inclut la disparition sans acte établi. « Corrigé depuis » exige un acte lié à la transition. Un candidat déjà rejeté peut donc figurer parmi les disparitions du tableau sans entrer au catalogue.</p>
+<h2>Lire les corrections dans leur chronologie</h2>
+<p>Le décret n° 2026-1073 a modifié la source de 2 renvois et abrogé celle de 6 autres, avec effet au 23/11/2026. Ainsi, dans l’annexe III, l’article 46 quater-0 W renvoyait à l’article 220 quater du CGI. La preuve porte sur la rédaction du 08/11/2026.</p>
+<p class="source">Comparer sur Légifrance · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051762558/2026-11-08">Version initiale</a> · <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000055125024/2026-11-23">Texte modifié</a> · <a href="https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055119451">Décret au Journal officiel</a></p>
+<p class="callout">Parmi les cas avec date future, 42 présentent une fin de version source et 11 un début futur de cible. La borne atypique du 22/02/2222 apparaît 29 fois. Aucune de ces dates ne garantit une correction.</p>
+<p class="source">Données · results/diff_fraicheur_20261213.json et catalogue/defauts.json.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>5 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">PREUVE FORMELLE</p>
+<h1>Ce que Lean vérifie sur une fiche</h1>
+<p class="lead">Prenons le renvoi HIE-01-0004. Dans l’annexe II, l’article 286 I cite « articles 302 M, 302 M bis et 302 M ter ». La question porte sur la dernière désignation, 302 M ter.</p>
+<h2>Traduire la question en opérations vérifiables</h2>
+<p>Le générateur encode chaque désignation normalisée par une clé. Il part des index du dépôt, ajoute ou retire les clés nécessaires à l’état daté et reconstruit l’état antérieur en inversant les changements. La présence d’une clé se teste alors par calcul.</p>
+<p>Le théorème vérifie que le jour du constat appartient à l’intervalle fourni pour la source et que son numéro figure dans le bon index. Il cherche ensuite la cible dans le CGI. L’absence doit persister après retrait des tirets. Le noyau de Lean vérifie la réduction de cette expression à vrai.</p>
+<pre>import CgiLean
+#print CgiLean.Catalogue.hie_01_0004
+#print axioms CgiLean.Catalogue.hie_01_0004</pre>
+<h2>Chaque famille a son propre test</h2>
+<p>Hors fiches écartées, REF et HIE testent l’absence de cible. Pour les fiches écartées, Lean vérifie la source. Il vérifie aussi que l’intervalle fourni pour la cible contient le début de la version source et la date du constat pour REF-01-0059, les deux bornes de l’année 2010 pour REF-01-0024. TMP compare les dates. L’article 881 L du CGI contient ainsi « jusqu'au 31 décembre 2021 », une échéance antérieure au constat.</p>
+<p>Pour LOG, la note de l’article 73 de l’annexe IV donne « articles 164 L à 164 A ». Lean vérifie l’ordre décroissant des lettres, la présence de la borne de départ et l’absence de la borne d’arrivée.</p>
+<p class="callout">Les mots cités et l’identifiant de version apparaissent en commentaire. Lean ne compare pas le texte avec l’archive. Il ne choisit ni le code voulu par le rédacteur, ni une correction possible.</p>
+<p class="source">Pièces · tools/catalogue_lean.py et CgiLean/Catalogue.lean. L’exemple ci-dessus peut être enregistré dans verification.lean après compilation du projet.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>6 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">CONTRÔLE DES PREUVES</p>
+<h1>Lire l’audit et les essais de mutation</h1>
+<p class="lead">Le projet principal contient 944 théorèmes, dont 273 pour les fiches du catalogue, y compris les 4 fiches écartées sans preuve d’absence de cible.</p>
+<p>Dans le projet Lean du bilan de décembre, proved.csv compte 262 cas. Il regroupe 261 des 265 cas confirmés et REF-01-0193, marqué « incertain ». Les 4 autres confirmations reposent sur une lecture (basis=reading). Dans confirmed.csv, lean_theorem reste vide. Cherchez l’id dans catalogue/defauts.csv pour trouver theoreme et fichier_lean dans le projet principal.</p>
+<table data-widths="69 31"><colgroup><col style="width:69%"><col style="width:31%"></colgroup><thead><tr><th>Contrôle du projet principal</th><th>Résultat</th></tr></thead><tbody><tr><td>Tâches terminées par Lake</td><td>313</td></tr><tr><td>Occurrences de sorry ou admit</td><td>0</td></tr><tr><td>Occurrences de native_decide</td><td>0</td></tr><tr><td>Déclarations axiom, unsafe, implemented_by ou extern</td><td>0</td></tr><tr><td>Théorèmes témoins interrogés</td><td>39</td></tr></tbody></table>
+<h2>Que signifie le verdict AUDIT OK ?</h2>
+<p>Le script cherche des motifs interdits dans les sources, puis exécute #print axioms sur les témoins. Il refuse sorryAx, ofReduceBool et trustCompiler. Un contrôle complémentaire interroge les 273 théorèmes du catalogue. Chacun dépend de Classical.choice, Quot.sound, propext.</p>
+<h2>Faire échouer une preuve à dessein</h2>
+<p>Lean accepte les 3 fichiers témoins. Il rejette les 7 variantes altérées, dont un renvoi vers une clé inexistante, un ordre d’articles rompu et une tranche manquante. Les 10/10 résultats attendus concernent ces essais ciblés sur les index et les renvois.</p>
+<p class="callout">Un mauvais choix à l’extraction peut produire des données cohérentes entre elles. Une preuve peut donc passer alors que le lecteur aurait désigné une autre cible.</p>
+<p class="source">Chaîne · leanprover/lean4:v4.35.0. Relevés · tools/note/verification.json et results/mutation_results.json.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>7 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">TYPAGE DES RÈGLES</p>
+<h1>Quelle fonction remplit la phrase ?</h1>
+<p class="lead">Les règles classées selon le guide gardent leurs étiquettes v7. Le candidat v8, non intégré, précise les critères. Le typage ne détermine pas les constats retenus.</p>
+<p>Le lecteur repère le sujet et le verbe de la prescription d’ouverture. Au besoin, il relit le texte qui introduit la liste. Il suit les questions dans l’ordre et s’arrête dès qu’un critère s’applique.</p>
+<table class="dense" data-widths="13 87"><colgroup><col style="width:13%"><col style="width:87%"></colgroup><thead><tr><th>Code</th><th>Objet à reconnaître, dans l’ordre du guide</th></tr></thead><tbody><tr><td>NR</td><td>Aucune prescription autonome après lecture du contexte</td></tr><tr><td>RV</td><td>Pouvoir confié à une autorité de poser une règle générale</td></tr><tr><td>RT</td><td>Contenu applicable emprunté à un autre texte</td></tr><tr><td>SA</td><td>Sanction ou retrait d’un avantage pour manquement</td></tr><tr><td>FG</td><td>Événement qui rend l’impôt dû</td></tr><tr><td>RD</td><td>Personne redevable de l’impôt</td></tr><tr><td>EX</td><td>Octroi ou limitation d’un allégement nommé</td></tr><tr><td>CD</td><td>Condition d’accès ou de maintien</td></tr><tr><td>TX</td><td>Taux, tarif ou plafond chiffré</td></tr><tr><td>DL</td><td>Durée ou échéance au centre de la prescription</td></tr><tr><td>OB</td><td>Obligation d’agir, de renseigner ou de s’abstenir</td></tr><tr><td>PR</td><td>Procédure administrative ou modalité d’un acte</td></tr><tr><td>AS</td><td>Calcul d’une assiette, d’une grandeur ou d’une imputation</td></tr><tr><td>DF</td><td>Définition d’une notion ou d’une nomenclature</td></tr><tr><td>EF</td><td>Autre effet sur un droit, un champ ou un statut</td></tr></tbody></table>
+<h2>Exemple de distinction</h2>
+<p>Créer le devoir de déposer une déclaration relève de OB, même si une date suit. Fixer la seule échéance d’un dépôt déjà prévu relève de DL. Préciser le canal de dépôt relève de PR. Le mot « déclaration » seul ne tranche rien.</p>
+<p>Les 47 620 règles publiées se répartissent en 27 879 règles principales, 9 635 éléments d’énumération et 10 106 lignes de barème. Chaque ligne de tableau reçoit automatiquement l’étiquette « bareme » hors grille. Un barème peut compter plusieurs lignes.</p>
+<p>Selon work_l4v31bis/README.md, aucune révision proposée ne concernait les 60 règles du tirage v31. Deux fichiers expérimentaux manquent pour le vérifier dans l’export.</p>
+<p class="source">Grilles · data/rules_reading_guide_v7.txt et work_l4v31bis/controle_aveugle/GUIDE_v8.txt. Mesures · tools/note/mesures.json.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>8 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">PROTOCOLE</p>
+<h1>Ce que le lecteur pouvait voir</h1>
+<p class="lead">Le lecteur a reçu le guide, les consignes et les citations en contexte. Les étiquettes attendues sont restées masquées jusqu’au dépôt des réponses.</p>
+<h2>Constituer un tirage neuf</h2>
+<p>Sur les 27 879 règles principales, 17 933 sont issues d’une lecture directe du CGI et de ses annexes. Les deux tirages partent de ces règles et excluent les 9 946 autres.</p>
+<p>Une clé associe le code, l’article, l’unité de texte et la position de départ. Chaque tirage exclut les clés déjà tirées. Un article peut revenir avec une autre clé. La graine fixée avant sélection détermine l’ordre des clés et des rangs. Des plafonds s’appliquent par article et par lot du CGI.</p>
+<table data-widths="12 12 22 18 19 17"><colgroup><col style="width:12%"><col style="width:12%"><col style="width:22%"><col style="width:18%"><col style="width:19%"><col style="width:17%"></colgroup><thead><tr><th>Série</th><th>Guide</th><th>Graine</th><th>Exclues</th><th>Éligibles</th><th>Articles</th></tr></thead><tbody><tr><td>v30</td><td>v7</td><td>699463305</td><td>960</td><td>16 973</td><td>58</td></tr><tr><td>v31</td><td>v8</td><td>611156711</td><td>1 020</td><td>16 913</td><td>56</td></tr></tbody></table>
+<h2>Accord par source</h2>
+<table data-widths="15 25 16 20 24"><colgroup><col style="width:15%"><col style="width:25%"><col style="width:16%"><col style="width:20%"><col style="width:24%"></colgroup><thead><tr><th>Série</th><th>Source</th><th>Tirés</th><th>Strict</th><th>Compatible</th></tr></thead><tbody><tr><td>v30</td><td>CGI</td><td>45</td><td>38/45</td><td>40/45</td></tr><tr><td>v30</td><td>annexes</td><td>15</td><td>13/15</td><td>13/15</td></tr><tr><td>v31</td><td>CGI</td><td>45</td><td>36/45</td><td>38/45</td></tr><tr><td>v31</td><td>annexes</td><td>15</td><td>12/15</td><td>12/15</td></tr></tbody></table>
+<p>Dans une session isolée, sans accès au dépôt, le lecteur associe un code à chaque rang. L’article et les mots initiaux servent à détecter un décalage. En cas d’ambiguïté, le lecteur peut indiquer un second choix.</p>
+<p class="callout">L’accord strict exige que le code principal coïncide. L’accord compatible accepte aussi le second choix. Une divergence n’identifie pas à elle seule une erreur du lecteur.</p>
+<p class="source">Effectifs · results/rules_corrections_v30.json et results/rules_stats.json. Protocole · tools/rules_control_v30.py et tools/rules_control_v31.py. Agrégats et empreintes · tools/note/mesures.json.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>9 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">RÉSULTATS</p>
+<h1>Accords observés de v12 à v31</h1>
+<p class="lead">Chaque ligne décrit son propre tirage. Les intervalles de Wilson à 95 % sont recalculés à partir des effectifs, avant tout arrondi.</p>
+<table class="dense" data-widths="10 13 14 25 14 24"><colgroup><col style="width:10%"><col style="width:13%"><col style="width:14%"><col style="width:25%"><col style="width:14%"><col style="width:24%"></colgroup><thead><tr><th>Série</th><th>Strict</th><th>Taux</th><th>Intervalle</th><th>Compat.</th><th>Intervalle</th></tr></thead><tbody><tr><td>v12</td><td>40/60</td><td>66,7 %</td><td>54,1 % à 77,3 %</td><td>49/60</td><td>70,1 % à 89,4 %</td></tr><tr><td>v13</td><td>49/60</td><td>81,7 %</td><td>70,1 % à 89,4 %</td><td>54/60</td><td>79,9 % à 95,3 %</td></tr><tr><td>v14</td><td>48/60</td><td>80,0 %</td><td>68,2 % à 88,2 %</td><td>52/60</td><td>75,8 % à 93,1 %</td></tr><tr><td>v15</td><td>41/60</td><td>68,3 %</td><td>55,8 % à 78,7 %</td><td>43/60</td><td>59,2 % à 81,5 %</td></tr><tr><td>v16</td><td>50/60</td><td>83,3 %</td><td>72,0 % à 90,7 %</td><td>56/60</td><td>84,1 % à 97,4 %</td></tr><tr><td>v17</td><td>44/60</td><td>73,3 %</td><td>61,0 % à 82,9 %</td><td>50/60</td><td>72,0 % à 90,7 %</td></tr><tr><td>v18</td><td>56/60</td><td>93,3 %</td><td>84,1 % à 97,4 %</td><td>58/60</td><td>88,6 % à 99,1 %</td></tr><tr><td>v19</td><td>49/60</td><td>81,7 %</td><td>70,1 % à 89,4 %</td><td>57/60</td><td>86,3 % à 98,3 %</td></tr><tr><td>v22</td><td>47/60</td><td>78,3 %</td><td>66,4 % à 86,9 %</td><td>55/60</td><td>81,9 % à 96,4 %</td></tr><tr><td>v23</td><td>23/60</td><td>38,3 %</td><td>27,1 % à 51,0 %</td><td>25/60</td><td>30,1 % à 54,3 %</td></tr><tr><td>v24</td><td>37/60</td><td>61,7 %</td><td>49,0 % à 72,9 %</td><td>44/60</td><td>61,0 % à 82,9 %</td></tr><tr><td>v25</td><td>42/60</td><td>70,0 %</td><td>57,5 % à 80,1 %</td><td>44/60</td><td>61,0 % à 82,9 %</td></tr><tr><td>v26</td><td>44/60</td><td>73,3 %</td><td>61,0 % à 82,9 %</td><td>45/60</td><td>62,8 % à 84,2 %</td></tr><tr><td>v27</td><td>44/60</td><td>73,3 %</td><td>61,0 % à 82,9 %</td><td>44/60</td><td>61,0 % à 82,9 %</td></tr><tr><td>v28</td><td>44/60</td><td>73,3 %</td><td>61,0 % à 82,9 %</td><td>51/60</td><td>73,9 % à 91,9 %</td></tr><tr><td>v29</td><td>44/60</td><td>73,3 %</td><td>61,0 % à 82,9 %</td><td>46/60</td><td>64,6 % à 85,6 %</td></tr><tr><td>v30</td><td>51/60</td><td>85,0 %</td><td>73,9 % à 91,9 %</td><td>53/60</td><td>77,8 % à 94,2 %</td></tr><tr><td>v31</td><td>48/60</td><td>80,0 %</td><td>68,2 % à 88,2 %</td><td>50/60</td><td>72,0 % à 90,7 %</td></tr></tbody></table>
+<h2>Ruptures dans la série</h2>
+<p>En v15, les rangs d’un lot étaient décalés. La ligne conserve la mesure initiale. En v23, une attribution par mots-clés donnait souvent le code AS par défaut. Les deux épisodes affectent la comparaison. Les versions v20 et v21 n’ont pas de mesure distincte archivée.</p>
+<p>Le cumul strict de v30 et v31 donne 99/120, soit 82,5 % (Wilson à 95 % de 74,7 % à 88,3 %, demi-largeur d’environ 6,8 points). Il décrit deux tirages sous des guides différents et ne permet pas d’estimer l’effet propre d’un guide.</p>
+<p class="source">Sources · results/rules_control_v*.json, hors fichiers d’analyse et recalculs après réalignement, et tools/note/mesures.json. Les intervalles des deux colonnes portent sur le même tirage.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>10 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">DÉSACCORDS</p>
+<h1>Où les lectures divergent</h1>
+<p class="lead">Chaque tirage porte sur des règles différentes. L’écart d’accord ne permet pas d’isoler l’effet du guide.</p>
+<table class="dense" data-widths="12 12 22 12 14 28"><colgroup><col style="width:12%"><col style="width:12%"><col style="width:22%"><col style="width:12%"><col style="width:14%"><col style="width:28%"></colgroup><thead><tr><th>Série</th><th>Guide</th><th>Accord</th><th>Ratio</th><th>Taux</th><th>Wilson 95 %</th></tr></thead><tbody><tr><td>v30</td><td>v7</td><td>Strict</td><td>51/60</td><td>85,0 %</td><td>73,9 % à 91,9 %</td></tr><tr><td>v30</td><td>v7</td><td>Compatible</td><td>53/60</td><td>88,3 %</td><td>77,8 % à 94,2 %</td></tr><tr><td>v31</td><td>v8</td><td>Strict</td><td>48/60</td><td>80,0 %</td><td>68,2 % à 88,2 %</td></tr><tr><td>v31</td><td>v8</td><td>Compatible</td><td>50/60</td><td>83,3 %</td><td>72,0 % à 90,7 %</td></tr></tbody></table>
+<p>Le lecteur indique 4 alternatives en v30 et 4 en v31. Pour les 9 et 12 désaccords stricts respectifs, le tableau compte les choix principaux par code initial.</p>
+<table class="dense" data-widths="20 40 40"><colgroup><col style="width:20%"><col style="width:40%"><col style="width:40%"></colgroup><thead><tr><th>Référence</th><th>Choix en v30</th><th>Choix en v31</th></tr></thead><tbody><tr><td>CD</td><td>EF (1), OB (1), TX (1)</td><td>AS (1), DF (1), DL (1), OB (1)</td></tr><tr><td>DF</td><td>·</td><td>EF (1)</td></tr><tr><td>DL</td><td>·</td><td>PR (1)</td></tr><tr><td>EF</td><td>DL (1), EX (1)</td><td>AS (1), OB (2)</td></tr><tr><td>EX</td><td>·</td><td>CD (1)</td></tr><tr><td>OB</td><td>PR (1)</td><td>RD (1)</td></tr><tr><td>PR</td><td>EF (1), RT (1)</td><td>·</td></tr><tr><td>SA</td><td>·</td><td>OB (1)</td></tr><tr><td>TX</td><td>EF (1)</td><td>·</td></tr></tbody></table>
+<p>Les causes en v30 et v31 sont le guide (4 puis 5), la lecture (4 puis 6) et les cas limites (1 puis 1). CD et OB se confondent encore après admission. En v31, la restriction du nombre de cessions oppose aussi EF et OB.</p>
+<p class="callout">Ces arbitrages éditoriaux laissent les scores intacts. Le lecteur et l’outil de typage relèvent de la même famille de modèles. Des erreurs communes peuvent accroître l’accord.</p>
+<p class="source">Mesures et relectures · results/controles_aveugles.json et results/rules_control_v*_analyse.json.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>11 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">LIMITES ET SUITES</p>
+<h1>Ce que l’on peut conclure</h1>
+<p class="lead">Un constat se cite avec son identifiant, la date d’observation et le code visé. Ces précisions permettent de le contester ou de le reproduire.</p>
+<h2>Le temps change le sens du constat</h2>
+<p>La fraîcheur du lot est le 13/12/2026 21:27:49. Une publication ultérieure peut modifier la version consultée. Le lien source vise la rédaction datée. Le lien cible peut ouvrir une ancienne version, utile pour établir ce que le numéro désignait. Son existence à l’écran ne suffit pas à dater sa vigueur.</p>
+<h2>La couverture des erreurs reste inconnue</h2>
+<p>Les recherches partent des formes de renvoi reconnues. Une formule inhabituelle, une note mal découpée ou une référence implicite peuvent leur échapper. Faute d’un inventaire indépendant des défauts réels, on ignore la part manquée. L’échantillon de 30 fiches conserve les 29 cas retenus et REF-01-0024, écarté après sélection. Il ne permet pas d’estimer la prévalence.</p>
+<h2>Quelle incertitude traduit l’intervalle ?</h2>
+<p>Wilson donne une plage de référence pour une proportion d’accord sous un modèle binomial. Les quotas, le voisinage des règles dans un article et les choix de guide peuvent rendre les observations dépendantes. L’intervalle ne couvre ni ces biais ni le risque d’une erreur partagée.</p>
+<p class="callout">L’absence d’une cible dans l’index ne prouve ni l’inapplicabilité de la disposition ni un préjudice fiscal. Aucune fiche ne prescrit de remplacer ou d’abroger un texte.</p>
+<h2>Relecture et diffusion</h2>
+<p class="source">En attente · 20 explications et contrôle sur Légifrance de 30 fiches (seuil de conformité de 28/30). Code · LICENSE. Données produites · LICENSE-DATA.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>12 / 13</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc7base</b><span>Note méthodologique</span></header>
+<main>
+<p class="kicker">REPRODUCTION</p>
+<h1>Refaire les vérifications</h1>
+<p class="lead">Les documents se reconstruisent hors ligne à partir des sorties conservées. Refaire l’extraction XML suppose de disposer aussi des archives de la DILA.</p>
+<h2>Recalculer les documents</h2>
+<pre>bash tools/note/construire.sh</pre>
+<p>Depuis la racine du dépôt, la commande régénère chiffres.json, les HTML et les PDF. Le calcul utilise Python et sa bibliothèque standard. Le PDF utilise ReportLab, lxml et pypdf, avec Arial, Georgia et Courier New sur macOS ou DejaVu sur Linux. Les gabarits contrôlent les nombres avant l’impression.</p>
+<h2>Vérifier une preuve et refaire les essais</h2>
+<pre>lake build
+bash tools/audit.sh
+bash tools/mutation.sh
+lake env lean verification.lean</pre>
+<p>Pour la dernière ligne, enregistrer les commandes Lean données dans la section sur la preuve. Pour actualiser le relevé versionné du build, lancer python3 tools/note/releve.py. La reconstruction des chiffres vérifie l’empreinte des sources et le résultat des mutations.</p>
+<h2>Repartir des fichiers LEGI</h2>
+<pre>tools/reconstruire.sh --legi DOSSIER_LEGI --sortie ../reconstruction</pre>
+<p>DOSSIER_LEGI contient la livraison globale et les incréments. Le README détaille les dépendances. La commande vérifie les empreintes des archives, des sorties datées, des contrôles et du catalogue.</p>
+<p class="callout">Les effectifs publiés permettent de recalculer les accords et les intervalles. Rejouer le tirage exige la population figée. Reproduire une lecture indépendante impose une nouvelle session isolée et un nouveau tirage.</p>
+<p class="source">Archives DILA · echanges.dila.gouv.fr/OPENDATA/LEGI/ · Freemium_legi_global_20261108-140000.tar.gz et incréments.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>13 / 13</b></footer>
+</section>
+</body></html>

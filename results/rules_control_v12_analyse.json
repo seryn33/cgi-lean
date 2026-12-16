@@ -1,0 +1,110 @@
+{
+ "source": "results/rules_control_v12.json (lecteur séparé, graine 80803)",
+ "decision": "trancher dans le guide : data/rules_reading_guide_v5.txt (R7 à R14), pas de type secondaire systématique, mesure stricte inchangée ; chapeau de liste ajouté en contexte dans les pages",
+ "categories": {
+  "justifications et pièces : condition ou obligation (R7)": {
+   "rangs": [
+    0,
+    3,
+    5,
+    52,
+    53,
+    33,
+    44,
+    47
+   ],
+   "desaccords": [
+    0,
+    3,
+    5,
+    52
+   ]
+  },
+  "retrait, résiliation, motifs : sanction ou procédure (R8)": {
+   "rangs": [
+    48,
+    49,
+    51
+   ],
+   "desaccords": [
+    48,
+    49,
+    51
+   ]
+  },
+  "éléments de liste sans chapeau visible ou chapeau d'exception (R9)": {
+   "rangs": [
+    11,
+    15,
+    50,
+    58,
+    40,
+    4
+   ],
+   "desaccords": [
+    11,
+    15,
+    40,
+    50,
+    58
+   ]
+  },
+  "assiette, taux, effet, définition (R10, R11)": {
+   "rangs": [
+    12,
+    14,
+    16,
+    25,
+    29,
+    31,
+    34,
+    55,
+    59,
+    22
+   ],
+   "desaccords": [
+    12,
+    14,
+    22,
+    25
+   ]
+  },
+  "durée ou procédure (R12)": {
+   "rangs": [
+    1,
+    28,
+    35
+   ],
+   "desaccords": [
+    1
+   ]
+  },
+  "faculté (R13)": {
+   "rangs": [
+    6
+   ],
+   "desaccords": [
+    6
+   ]
+  },
+  "convention ou statuts (R14)": {
+   "rangs": [
+    10,
+    21
+   ],
+   "desaccords": [
+    10,
+    21
+   ]
+  },
+  "autres ambiguïtés (obligation/redevable, obligation/définition)": {
+   "rangs": [
+    17,
+    45
+   ],
+   "desaccords": []
+  }
+ },
+ "desaccords_couverts": 20,
+ "desaccords": 20
+}

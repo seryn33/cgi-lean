@@ -1,0 +1,5 @@
+name = "cgi-lean"
+defaultTargets = ["CgiLean"]
+
+[[lean_lib]]
+name = "CgiLean"

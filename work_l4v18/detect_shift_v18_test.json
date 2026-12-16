@@ -1,0 +1,63 @@
+{
+ "lot21_avant": [
+  {
+   "debut": 102,
+   "fin": 149,
+   "decalage": 1,
+   "gain_nats": 51.3
+  },
+  {
+   "debut": 165,
+   "fin": 239,
+   "decalage": 1,
+   "gain_nats": 28.6
+  }
+ ],
+ "lot21_zone2_seule": [
+  {
+   "debut": 165,
+   "fin": 239,
+   "decalage": 1,
+   "gain_nats": 37.8
+  }
+ ],
+ "lot21_zone1_seule": [
+  {
+   "debut": 102,
+   "fin": 149,
+   "decalage": 1,
+   "gain_nats": 56.4
+  },
+  {
+   "debut": 165,
+   "fin": 194,
+   "decalage": 1,
+   "gain_nats": 17.4
+  }
+ ],
+ "lot21_realigne": [
+  {
+   "debut": 165,
+   "fin": 194,
+   "decalage": 1,
+   "gain_nats": 17.4
+  }
+ ],
+ "sensibilite": {
+  "15": {
+   "detectes": 55,
+   "lots": 75,
+   "zones_hors_injection": 21
+  },
+  "25": {
+   "detectes": 69,
+   "lots": 75,
+   "zones_hors_injection": 18
+  },
+  "40": {
+   "detectes": 71,
+   "lots": 74,
+   "zones_hors_injection": 19
+  }
+ }
+}

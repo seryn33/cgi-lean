@@ -1,0 +1,494 @@
+{
+ "graine": 182526,
+ "lots": [
+  "25",
+  "26"
+ ],
+ "empreintes": {
+  "25": "1993e13968fa6a1607e6df420da0efca16d06b28c9feb54371569eba041e20fa",
+  "26": "c8c70ced6ce9ff5e240d2908bee17f594a009888a3df49c038bfb0ffeb646f79"
+ },
+ "note": "aucun type ici ; ne pas transmettre au lecteur",
+ "regles": [
+  {
+   "rang": 0,
+   "code": "cgi",
+   "stem": "125-D",
+   "article": "125 D",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 1,
+   "code": "cgi",
+   "stem": "108",
+   "article": "108",
+   "unit": 4,
+   "start": 0
+  },
+  {
+   "rang": 2,
+   "code": "cgi",
+   "stem": "1045-bis",
+   "article": "1045 bis",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 3,
+   "code": "cgi",
+   "stem": "1379",
+   "article": "1379",
+   "unit": 11,
+   "start": 188
+  },
+  {
+   "rang": 4,
+   "code": "cgi",
+   "stem": "1055",
+   "article": "1055",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 5,
+   "code": "cgi",
+   "stem": "115",
+   "article": "115",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 6,
+   "code": "cgi",
+   "stem": "100-bis",
+   "article": "100 bis",
+   "unit": 2,
+   "start": 0
+  },
+  {
+   "rang": 7,
+   "code": "cgi",
+   "stem": "1072",
+   "article": "1072",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 8,
+   "code": "cgi",
+   "stem": "1066",
+   "article": "1066",
+   "unit": 1,
+   "start": 4
+  },
+  {
+   "rang": 9,
+   "code": "cgi",
+   "stem": "125-0-A",
+   "article": "125-0 A",
+   "unit": 22,
+   "start": 0
+  },
+  {
+   "rang": 10,
+   "code": "cgi",
+   "stem": "1057",
+   "article": "1057",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 11,
+   "code": "cgi",
+   "stem": "1051",
+   "article": "1051",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 12,
+   "code": "cgi",
+   "stem": "115-quinquies",
+   "article": "115 quinquies",
+   "unit": 3,
+   "start": 3
+  },
+  {
+   "rang": 13,
+   "code": "cgi",
+   "stem": "119-quater",
+   "article": "119 quater",
+   "unit": 11,
+   "start": 3
+  },
+  {
+   "rang": 14,
+   "code": "cgi",
+   "stem": "119-bis",
+   "article": "119 bis",
+   "unit": 4,
+   "start": 3
+  },
+  {
+   "rang": 15,
+   "code": "cgi",
+   "stem": "1085",
+   "article": "1085",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 16,
+   "code": "cgi",
+   "stem": "119-ter",
+   "article": "119 ter",
+   "unit": 4,
+   "start": 0
+  },
+  {
+   "rang": 17,
+   "code": "cgi",
+   "stem": "125-0-A",
+   "article": "125-0 A",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 18,
+   "code": "cgi",
+   "stem": "125-0-A",
+   "article": "125-0 A",
+   "unit": 4,
+   "start": 0
+  },
+  {
+   "rang": 19,
+   "code": "cgi",
+   "stem": "1133",
+   "article": "1133",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 20,
+   "code": "cgi",
+   "stem": "1040",
+   "article": "1040",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 21,
+   "code": "cgi",
+   "stem": "1379",
+   "article": "1379",
+   "unit": 27,
+   "start": 0
+  },
+  {
+   "rang": 22,
+   "code": "cgi",
+   "stem": "125-0-A",
+   "article": "125-0 A",
+   "unit": 20,
+   "start": 733
+  },
+  {
+   "rang": 23,
+   "code": "cgi",
+   "stem": "100-bis",
+   "article": "100 bis",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 24,
+   "code": "cgi",
+   "stem": "125-0-A",
+   "article": "125-0 A",
+   "unit": 39,
+   "start": 0
+  },
+  {
+   "rang": 25,
+   "code": "cgi",
+   "stem": "1075",
+   "article": "1075",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 26,
+   "code": "cgi",
+   "stem": "1047",
+   "article": "1047",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 27,
+   "code": "cgi",
+   "stem": "125-A",
+   "article": "125 A",
+   "unit": 3,
+   "start": 0
+  },
+  {
+   "rang": 28,
+   "code": "cgi",
+   "stem": "111",
+   "article": "111",
+   "unit": 6,
+   "start": 3
+  },
+  {
+   "rang": 29,
+   "code": "cgi",
+   "stem": "1090-B",
+   "article": "1090 B",
+   "unit": 1,
+   "start": 186
+  },
+  {
+   "rang": 30,
+   "code": "cgi",
+   "stem": "111-ter",
+   "article": "111 ter",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 31,
+   "code": "cgi",
+   "stem": "123-bis",
+   "article": "123 bis",
+   "unit": 5,
+   "start": 0
+  },
+  {
+   "rang": 32,
+   "code": "cgi",
+   "stem": "1062",
+   "article": "1062",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 33,
+   "code": "cgi",
+   "stem": "123-bis",
+   "article": "123 bis",
+   "unit": 2,
+   "start": 3
+  },
+  {
+   "rang": 34,
+   "code": "cgi",
+   "stem": "120",
+   "article": "120",
+   "unit": 6,
+   "start": 0
+  },
+  {
+   "rang": 35,
+   "code": "cgi",
+   "stem": "1070",
+   "article": "1070",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 36,
+   "code": "cgi",
+   "stem": "1064",
+   "article": "1064",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 37,
+   "code": "cgi",
+   "stem": "1131",
+   "article": "1131",
+   "unit": 4,
+   "start": 0
+  },
+  {
+   "rang": 38,
+   "code": "cgi",
+   "stem": "119-bis-A",
+   "article": "119 bis A",
+   "unit": 12,
+   "start": 3
+  },
+  {
+   "rang": 39,
+   "code": "cgi",
+   "stem": "117-quater",
+   "article": "117 quater",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 40,
+   "code": "cgi",
+   "stem": "125-0-A",
+   "article": "125-0 A",
+   "unit": 14,
+   "start": 10
+  },
+  {
+   "rang": 41,
+   "code": "cgi",
+   "stem": "1207",
+   "article": "1207",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 42,
+   "code": "cgi",
+   "stem": "1000",
+   "article": "1000",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 43,
+   "code": "cgi",
+   "stem": "119-quater",
+   "article": "119 quater",
+   "unit": 10,
+   "start": 0
+  },
+  {
+   "rang": 44,
+   "code": "cgi",
+   "stem": "1052",
+   "article": "1052",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 45,
+   "code": "cgi",
+   "stem": "118",
+   "article": "118",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 46,
+   "code": "cgi",
+   "stem": "1001",
+   "article": "1001",
+   "unit": 17,
+   "start": 0
+  },
+  {
+   "rang": 47,
+   "code": "cgi",
+   "stem": "125-A",
+   "article": "125 A",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 48,
+   "code": "cgi",
+   "stem": "119-quater",
+   "article": "119 quater",
+   "unit": 9,
+   "start": 3
+  },
+  {
+   "rang": 49,
+   "code": "cgi",
+   "stem": "125-0-A",
+   "article": "125-0 A",
+   "unit": 42,
+   "start": 3
+  },
+  {
+   "rang": 50,
+   "code": "cgi",
+   "stem": "112",
+   "article": "112",
+   "unit": 6,
+   "start": 0
+  },
+  {
+   "rang": 51,
+   "code": "cgi",
+   "stem": "1023",
+   "article": "1023",
+   "unit": 0,
+   "start": 617
+  },
+  {
+   "rang": 52,
+   "code": "cgi",
+   "stem": "1000",
+   "article": "1000",
+   "unit": 0,
+   "start": 198
+  },
+  {
+   "rang": 53,
+   "code": "cgi",
+   "stem": "125-0-A",
+   "article": "125-0 A",
+   "unit": 43,
+   "start": 0
+  },
+  {
+   "rang": 54,
+   "code": "cgi",
+   "stem": "102-ter",
+   "article": "102 ter",
+   "unit": 3,
+   "start": 366
+  },
+  {
+   "rang": 55,
+   "code": "cgi",
+   "stem": "1135",
+   "article": "1135",
+   "unit": 0,
+   "start": 0
+  },
+  {
+   "rang": 56,
+   "code": "cgi",
+   "stem": "121",
+   "article": "121",
+   "unit": 1,
+   "start": 0
+  },
+  {
+   "rang": 57,
+   "code": "cgi",
+   "stem": "1379",
+   "article": "1379",
+   "unit": 10,
+   "start": 0
+  },
+  {
+   "rang": 58,
+   "code": "cgi",
+   "stem": "119-bis-A",
+   "article": "119 bis A",
+   "unit": 7,
+   "start": 3
+  },
+  {
+   "rang": 59,
+   "code": "cgi",
+   "stem": "1382",
+   "article": "1382",
+   "unit": 13,
+   "start": 611
+  }
+ ]
+}

@@ -1,0 +1,959 @@
+{
+ "controle": "v24",
+ "graine": 509241,
+ "lots": [
+  "39",
+  "74"
+ ],
+ "code": "CGI et annexe IV",
+ "accord_strict": "37/60 = 61,7 % (IC 95 % 49,0 à 72,9 %)",
+ "non_ambigus": "28/40",
+ "compatible": "44/60",
+ "par_groupe": {
+  "CGI": "26/45",
+  "annexe_IV": "11/15"
+ },
+ "bilan": {
+  "lecteur_juste": 16,
+  "premiere_juste": 4,
+  "ambigus": 3,
+  "note": "sur 23 désaccords : 16 où le lecteur suit le guide (relecture à corriger), 4 où la relecture tient (8, 17, 37, 41), 3 ambigus (7, 14, 58) dont aucune des deux lectures ne suit clairement le guide pour 7 et 58"
+ },
+ "accord_apres_analyse": {
+  "relecture_juste_ou_tenue": "41/60 = 68.3 % (IC 95 % 55.8 à 78.7 %)",
+  "avec_ambigus": "44/60 = 73.3 % (IC 95 % 61.0 à 82.9 %)",
+  "note": "relecture juste ou tenue = 37 accords + désaccords où la relecture est juste ; estimation de l'analyste, pas une mesure indépendante"
+ },
+ "desaccords": [
+  {
+   "rang": 4,
+   "lot": "67",
+   "n_lot": 157,
+   "article": "57",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "EF~CD",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "R9 (chapeau d'exception), rappel v19 (EX seulement pour la dispense d'une déclaration ou d'un paiement)",
+   "motif": "« La condition … n'est pas exigée lorsque … » est une dispense de condition, pas une exonération d'impôt : chapeau d'exception = effet"
+  },
+  {
+   "rang": 7,
+   "lot": "47",
+   "n_lot": 31,
+   "article": "202 ter",
+   "groupe": "CGI",
+   "premiere": "DL",
+   "lecteur": "RT",
+   "verdict": "ambigu",
+   "type_selon_guide": "OB~DL",
+   "regle_guide": "R2b contre R2c",
+   "motif": "« La société doit, dans un délai de soixante jours …, produire … les déclarations qu'il est normalement tenu de souscrire » : la phrase crée le devoir (R2c : OB) mais les déclarations sont posées ailleurs (R2b : DL) ; la première lecture DL est défendable, RT du lecteur est faux (aucun renvoi applicable)"
+  },
+  {
+   "rang": 8,
+   "lot": "62",
+   "n_lot": 167,
+   "article": "302 bis WA",
+   "groupe": "CGI",
+   "premiere": "RT",
+   "lecteur": "AS",
+   "verdict": "premiere",
+   "type_selon_guide": "RT",
+   "regle_guide": "rappel v23 (régis comme en matière de) ; guide v2 Q2",
+   "motif": "« recouvrée et contrôlée selon les mêmes procédures et sous les mêmes sanctions … que la TVA » : RT au rappel v23 ; le lecteur a typé l'alinéa précédent (arrêté fixant les taux) ou un calcul, pas la phrase"
+  },
+  {
+   "rang": 10,
+   "lot": "66",
+   "n_lot": 11,
+   "article": "39 quaterdecies",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "EF~AS",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "guide v2 Q2 (même article), précisions v3 (effet/assiette)",
+   "motif": "« le premier alinéa reste applicable, dans les mêmes conditions, à concurrence de … » : le même article reste applicable = effet (AS en secondaire à cause du « à concurrence de »), aucune exonération au sens de Q4"
+  },
+  {
+   "rang": 11,
+   "lot": "73",
+   "n_lot": 206,
+   "article": "50 sexies D",
+   "groupe": "annexe_IV",
+   "premiere": "OB",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "R13 (faculté)",
+   "motif": "« il peut être fait usage de cartes d'entrée » : faculté sans sujet contribuable ni devoir, pas d'obligation"
+  },
+  {
+   "rang": 12,
+   "lot": "40",
+   "n_lot": 215,
+   "article": "1686",
+   "groupe": "CGI",
+   "premiere": "OB",
+   "lecteur": "RD",
+   "verdict": "lecteur",
+   "type_selon_guide": "RD",
+   "regle_guide": "guide v2 Q8 (redevable) ; v23 « est considérée comme assujettie »",
+   "motif": "« sont responsables des sommes dues … par leurs locataires » : désigne qui répond de l'impôt à la place du redevable ; l'avis dans les trois mois n'est que la condition de cette responsabilité (la sanction SA reste une lecture secondaire)"
+  },
+  {
+   "rang": 13,
+   "lot": "72",
+   "n_lot": 126,
+   "article": "41 septies A",
+   "groupe": "annexe_IV",
+   "premiere": "DF",
+   "lecteur": "OB",
+   "verdict": "lecteur",
+   "type_selon_guide": "OB",
+   "regle_guide": "R4d (contenu exigé) / R5, R9",
+   "motif": "élément a) de la liste de ce que l'audit de conformité vérifie : contenu exigé d'un audit dont dépend l'agrément, pas une nomenclature ni une définition. Le chapeau (« L'audit de conformité … permet de s'assurer : », n124) est lui aussi typé DF à tort. La page de contrôle ne donnait que l'alinéa précédent (3°), sans ce chapeau"
+  },
+  {
+   "rang": 14,
+   "lot": "41",
+   "n_lot": 68,
+   "article": "1716 bis",
+   "groupe": "CGI",
+   "premiere": "EF",
+   "lecteur": "PR~EF",
+   "verdict": "ambigu",
+   "type_selon_guide": "PR~EF",
+   "regle_guide": "guide v2 Q7 (mode de paiement) contre R13",
+   "motif": "« droits de mutation … peuvent être acquittés par la remise d'œuvres d'art » : le guide v2 range le mode de paiement dans la procédure (Q7, PR), mais R13 range « peut » ouvrant un choix du contribuable dans l'effet (EF) ; deux règles écrites donnent deux réponses"
+  },
+  {
+   "rang": 17,
+   "lot": "72",
+   "n_lot": 170,
+   "article": "41 undecies",
+   "groupe": "annexe_IV",
+   "premiere": "OB",
+   "lecteur": "DF~OB",
+   "verdict": "premiere",
+   "type_selon_guide": "OB",
+   "regle_guide": "R4d (contenu exigé), R9",
+   "motif": "« Dans la demande de remboursement, la nature des biens et des services acquis est ventilée selon les codes suivants : » impose le contenu de la demande (OB) ; les codes suivants sont les éléments de la liste, pas une définition. Le lecteur a pris la nomenclature pour une définition (DF~OB, OB en secondaire)"
+  },
+  {
+   "rang": 24,
+   "lot": "39",
+   "n_lot": 132,
+   "article": "1651 C",
+   "groupe": "CGI",
+   "premiere": "EF",
+   "lecteur": "PR~DF",
+   "verdict": "lecteur",
+   "type_selon_guide": "PR",
+   "regle_guide": "guide v2 Q13 (organes, commissions), R3",
+   "motif": "composition d'une commission (président, agents de l'administration, notaire, représentants des contribuables) : organe de procédure, pas un effet par défaut ni une définition « comprend »"
+  },
+  {
+   "rang": 26,
+   "lot": "56",
+   "n_lot": 136,
+   "article": "244 bis A",
+   "groupe": "CGI",
+   "premiere": "CD",
+   "lecteur": "AS",
+   "verdict": "lecteur",
+   "type_selon_guide": "AS",
+   "regle_guide": "R11 bis (calcul), v3",
+   "motif": "« la composition de l'actif est appréciée à la clôture du … exercice » : règle de calcul servant à apprécier une condition, ni condition (pas de seuil) ni effet du chapeau"
+  },
+  {
+   "rang": 30,
+   "lot": "48",
+   "n_lot": 233,
+   "article": "217 octies",
+   "groupe": "CGI",
+   "premiere": "CD",
+   "lecteur": "AS",
+   "verdict": "lecteur",
+   "type_selon_guide": "AS",
+   "regle_guide": "R11 bis, rappel v22 (« il est tenu compte de » pour un seuil = AS)",
+   "motif": "« il est tenu compte de l'ensemble des financements » pour apprécier un plafond : règle de calcul, pas le plafond lui-même"
+  },
+  {
+   "rang": 32,
+   "lot": "58",
+   "n_lot": 227,
+   "article": "259 C",
+   "groupe": "CGI",
+   "premiere": "DF",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "rappel v19 (réputés situés = EF pour les fictions de lieu), R11",
+   "motif": "chapeau « Le lieu des prestations … est réputé se situer en France » et élément 2° : fiction de lieu = effet, pas définition"
+  },
+  {
+   "rang": 33,
+   "lot": "45",
+   "n_lot": 9,
+   "article": "199 terdecies-0 A",
+   "groupe": "CGI",
+   "premiere": "DL",
+   "lecteur": "CD~DL",
+   "verdict": "lecteur",
+   "type_selon_guide": "CD",
+   "regle_guide": "R9 (élément d'une liste de conditions), R2b",
+   "motif": "élément d'une liste de conditions (chapeau « ne s'applique que lorsque les conditions suivantes sont satisfaites ») : « Ce quota doit être atteint au plus tard … » reste une condition ; R9 passe avant R2b"
+  },
+  {
+   "rang": 37,
+   "lot": "73",
+   "n_lot": 131,
+   "article": "50 duodecies",
+   "groupe": "annexe_IV",
+   "premiere": "EX",
+   "lecteur": "DF",
+   "verdict": "premiere",
+   "type_selon_guide": "EX",
+   "regle_guide": "guide v2 Q4 et R9 ; rappel v18",
+   "motif": "liste des marchandises importées en franchise de TVA (50 duodecies, rangs 84 à 154 du lot 73, déjà passés EF→EX au commit 5b35ed9) : EX au guide Q4 et R9. Le lecteur ne voyait aucun chapeau (très éloigné de la citation) et a typé la nomenclature en DF"
+  },
+  {
+   "rang": 40,
+   "lot": "70",
+   "n_lot": 7,
+   "article": "796-0",
+   "groupe": "CGI",
+   "premiere": "EF",
+   "lecteur": "EX",
+   "verdict": "lecteur",
+   "type_selon_guide": "EX",
+   "regle_guide": "guide v2 Q4",
+   "motif": "« Sont exonérées de droits de mutation par décès les personnes dispensées … » : exonère, donc Q4 avant l'effet"
+  },
+  {
+   "rang": 41,
+   "lot": "61",
+   "n_lot": 31,
+   "article": "293 C",
+   "groupe": "CGI",
+   "premiere": "EF",
+   "lecteur": "EX~EF",
+   "verdict": "premiere",
+   "type_selon_guide": "EF",
+   "regle_guide": "R9 (chapeau d'exception), guide v2 Q2 (« ne sont pas applicables »)",
+   "motif": "« La franchise … n'est pas applicable : » : chapeau d'exception, effet pour le chapeau et chaque élément. Le lecteur a classé la franchise en exonération, mais la phrase l'écarte"
+  },
+  {
+   "rang": 46,
+   "lot": "39",
+   "n_lot": 73,
+   "article": "1649 quater B quater",
+   "groupe": "CGI",
+   "premiere": "OB",
+   "lecteur": "PR~OB",
+   "verdict": "lecteur",
+   "type_selon_guide": "PR",
+   "regle_guide": "R4d (forme seule = procédure), précisions v3",
+   "motif": "« La déclaration récapitulative … prévue en matière d'IS … est souscrite par voie électronique » : la phrase ne fixe que la forme d'un dépôt prévu ailleurs"
+  },
+  {
+   "rang": 47,
+   "lot": "41",
+   "n_lot": 57,
+   "article": "1708",
+   "groupe": "CGI",
+   "premiere": "RV",
+   "lecteur": "PR~RV",
+   "verdict": "lecteur",
+   "type_selon_guide": "PR",
+   "regle_guide": "R1 (complément), guide v2 Q13",
+   "motif": "« Cette taxe est perçue dans des conditions qui sont fixées par décret » : le décret est dans un complément ; la proposition principale est la perception (recouvrement) ; RV du lecteur en secondaire"
+  },
+  {
+   "rang": 49,
+   "lot": "51",
+   "n_lot": 184,
+   "article": "223 VK",
+   "groupe": "CGI",
+   "premiere": "DF",
+   "lecteur": "CD~DF",
+   "verdict": "lecteur",
+   "type_selon_guide": "CD",
+   "regle_guide": "R9, guide v2 (liste de conditions : condition)",
+   "motif": "élément b) sous « Entité constitutive non significative … à la condition que : » : élément d'une liste de conditions"
+  },
+  {
+   "rang": 50,
+   "lot": "53",
+   "n_lot": 58,
+   "article": "223 WS septies",
+   "groupe": "CGI",
+   "premiere": "RT",
+   "lecteur": "AS",
+   "verdict": "lecteur",
+   "type_selon_guide": "AS",
+   "regle_guide": "R9 (type du chapeau), R11",
+   "motif": "élément 1° sous « Pour le calcul de ce rapport : » : le bénéfice qualifié est déterminé = calcul ; « conformément à la sous-section 1 » n'est pas la fonction de la liste"
+  },
+  {
+   "rang": 58,
+   "lot": "63",
+   "n_lot": 33,
+   "article": "31",
+   "groupe": "CGI",
+   "premiere": "EX",
+   "lecteur": "EF~PR",
+   "verdict": "ambigu",
+   "type_selon_guide": "PR~EF",
+   "regle_guide": "R13 (exception « peut demander »)",
+   "motif": "« le conjoint survivant … peut demander la reprise à son profit … du dispositif » : R13 exception (« peut demander ») donnerait PR, mais la demande de poursuite d'un avantage ne vise pas clairement l'administration (EF) ; la première lecture EX (exonération) est fausse dans les deux cas"
+  },
+  {
+   "rang": 59,
+   "lot": "58",
+   "n_lot": 190,
+   "article": "258",
+   "groupe": "CGI",
+   "premiere": "DF",
+   "lecteur": "EF",
+   "verdict": "lecteur",
+   "type_selon_guide": "EF",
+   "regle_guide": "rappel v19, R9",
+   "motif": "élément a) sous « Le lieu de livraison … est réputé se situer en France lorsque : » : fiction de lieu = effet"
+  }
+ ],
+ "par_lot": {
+  "39": {
+   "regles_controlees": 2,
+   "desaccords": 2,
+   "verdicts": {
+    "lecteur": 2
+   },
+   "rangs": [
+    24,
+    46
+   ]
+  },
+  "40": {
+   "regles_controlees": 2,
+   "desaccords": 1,
+   "verdicts": {
+    "lecteur": 1
+   },
+   "rangs": [
+    12
+   ]
+  },
+  "41": {
+   "regles_controlees": 2,
+   "desaccords": 2,
+   "verdicts": {
+    "ambigu": 1,
+    "lecteur": 1
+   },
+   "rangs": [
+    14,
+    47
+   ]
+  },
+  "42": {
+   "regles_controlees": 1,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "43": {
+   "regles_controlees": 2,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "44": {
+   "regles_controlees": 1,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "45": {
+   "regles_controlees": 1,
+   "desaccords": 1,
+   "verdicts": {
+    "lecteur": 1
+   },
+   "rangs": [
+    33
+   ]
+  },
+  "47": {
+   "regles_controlees": 1,
+   "desaccords": 1,
+   "verdicts": {
+    "ambigu": 1
+   },
+   "rangs": [
+    7
+   ]
+  },
+  "48": {
+   "regles_controlees": 1,
+   "desaccords": 1,
+   "verdicts": {
+    "lecteur": 1
+   },
+   "rangs": [
+    30
+   ]
+  },
+  "49": {
+   "regles_controlees": 2,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "51": {
+   "regles_controlees": 1,
+   "desaccords": 1,
+   "verdicts": {
+    "lecteur": 1
+   },
+   "rangs": [
+    49
+   ]
+  },
+  "52": {
+   "regles_controlees": 1,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "53": {
+   "regles_controlees": 2,
+   "desaccords": 1,
+   "verdicts": {
+    "lecteur": 1
+   },
+   "rangs": [
+    50
+   ]
+  },
+  "54": {
+   "regles_controlees": 1,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "55": {
+   "regles_controlees": 2,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "56": {
+   "regles_controlees": 2,
+   "desaccords": 1,
+   "verdicts": {
+    "lecteur": 1
+   },
+   "rangs": [
+    26
+   ]
+  },
+  "57": {
+   "regles_controlees": 2,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "58": {
+   "regles_controlees": 2,
+   "desaccords": 2,
+   "verdicts": {
+    "lecteur": 2
+   },
+   "rangs": [
+    32,
+    59
+   ]
+  },
+  "59": {
+   "regles_controlees": 1,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "61": {
+   "regles_controlees": 2,
+   "desaccords": 1,
+   "verdicts": {
+    "premiere": 1
+   },
+   "rangs": [
+    41
+   ]
+  },
+  "62": {
+   "regles_controlees": 2,
+   "desaccords": 1,
+   "verdicts": {
+    "premiere": 1
+   },
+   "rangs": [
+    8
+   ]
+  },
+  "63": {
+   "regles_controlees": 2,
+   "desaccords": 1,
+   "verdicts": {
+    "ambigu": 1
+   },
+   "rangs": [
+    58
+   ]
+  },
+  "65": {
+   "regles_controlees": 1,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "66": {
+   "regles_controlees": 2,
+   "desaccords": 1,
+   "verdicts": {
+    "lecteur": 1
+   },
+   "rangs": [
+    10
+   ]
+  },
+  "67": {
+   "regles_controlees": 2,
+   "desaccords": 1,
+   "verdicts": {
+    "lecteur": 1
+   },
+   "rangs": [
+    4
+   ]
+  },
+  "69": {
+   "regles_controlees": 1,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "70": {
+   "regles_controlees": 2,
+   "desaccords": 1,
+   "verdicts": {
+    "lecteur": 1
+   },
+   "rangs": [
+    40
+   ]
+  },
+  "71": {
+   "regles_controlees": 2,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  },
+  "72": {
+   "regles_controlees": 8,
+   "desaccords": 2,
+   "verdicts": {
+    "lecteur": 1,
+    "premiere": 1
+   },
+   "rangs": [
+    13,
+    17
+   ]
+  },
+  "73": {
+   "regles_controlees": 6,
+   "desaccords": 2,
+   "verdicts": {
+    "lecteur": 1,
+    "premiere": 1
+   },
+   "rangs": [
+    11,
+    37
+   ]
+  },
+  "74": {
+   "regles_controlees": 1,
+   "desaccords": 0,
+   "verdicts": {},
+   "rangs": []
+  }
+ },
+ "par_tranche_de_lots": {
+  "38-47": {
+   "regles_controlees": 12,
+   "desaccords": 7,
+   "lecteur": 5,
+   "premiere": 0,
+   "ambigu": 2
+  },
+  "48-57": {
+   "regles_controlees": 14,
+   "desaccords": 4,
+   "lecteur": 4,
+   "premiere": 0,
+   "ambigu": 0
+  },
+  "58-67": {
+   "regles_controlees": 14,
+   "desaccords": 7,
+   "lecteur": 4,
+   "premiere": 2,
+   "ambigu": 1
+  },
+  "68-75": {
+   "regles_controlees": 20,
+   "desaccords": 5,
+   "lecteur": 3,
+   "premiere": 2,
+   "ambigu": 0
+  }
+ },
+ "par_groupe_detail": {
+  "CGI": {
+   "regles_controlees": 45,
+   "desaccords": 19,
+   "verdicts": {
+    "lecteur": 14,
+    "ambigu": 3,
+    "premiere": 2
+   },
+   "accord_strict": "26/45"
+  },
+  "annexe_IV": {
+   "regles_controlees": 15,
+   "desaccords": 4,
+   "verdicts": {
+    "lecteur": 2,
+    "premiere": 2
+   },
+   "accord_strict": "11/15"
+  }
+ },
+ "confusions_premiere_vers_lecteur": {
+  "EX→EF": 3,
+  "RT→AS": 2,
+  "EF→PR": 2,
+  "CD→AS": 2,
+  "DF→EF": 2,
+  "EF→EX": 2,
+  "DL→RT": 1,
+  "OB→EF": 1,
+  "OB→RD": 1,
+  "DF→OB": 1,
+  "OB→DF": 1,
+  "DL→CD": 1,
+  "EX→DF": 1,
+  "OB→PR": 1,
+  "RV→PR": 1,
+  "DF→CD": 1
+ },
+ "motifs_recurrents": [
+  {
+   "motif": "exonération contre effet (dispense de condition, fiction de lieu, champ d'un régime)",
+   "rangs": [
+    4,
+    10,
+    40,
+    41,
+    58
+   ],
+   "n": 5,
+   "verdicts": "lecteur 4 (4, 10, 40), relecture 1 (41), ambigu 1 (58)",
+   "sens": "la première lecture met EX sur une dispense de condition (4, 10, 58) et EF sur une vraie exonération (40) ; le lecteur met EX sur une franchise écartée (41)",
+   "regle": "R9 chapeau d'exception = EF ; rappel v19 : EX seulement pour la dispense d'une déclaration ou d'un paiement ; guide v2 Q4 pour « Sont exonérées »"
+  },
+  {
+   "motif": "élément de liste : type du chapeau, ou chapeau absent de la page",
+   "rangs": [
+    13,
+    26,
+    32,
+    33,
+    37,
+    49,
+    50,
+    59,
+    17
+   ],
+   "n": 9,
+   "verdicts": "lecteur 7, relecture 2 (17, 37)",
+   "sens": "la première lecture type le contenu de l'élément (DF, RT, CD au lieu de la fonction de la liste) ; le lecteur se trompe quand la page ne montre pas le chapeau (13, 37)",
+   "regle": "R9, R6"
+  },
+  {
+   "motif": "nomenclature ou fiction typée définition",
+   "rangs": [
+    13,
+    32,
+    37,
+    49,
+    59,
+    17
+   ],
+   "n": 6,
+   "verdicts": "lecteur 4 (13, 32, 49, 59), relecture 2 (17, 37)",
+   "sens": "DF mis par la première lecture sur des fictions de lieu (EF), contenu d'audit (OB), conditions d'une liste (CD) ; DF mis par le lecteur sur une liste d'importation en franchise (EX) et sur un contenu de demande (OB)",
+   "regle": "rappel v19 (fiction de lieu = EF), R9, Q4"
+  },
+  {
+   "motif": "assiette contre condition ou renvoi (règle de calcul servant à apprécier un seuil)",
+   "rangs": [
+    26,
+    30,
+    50,
+    8
+   ],
+   "n": 4,
+   "verdicts": "lecteur 3 (26, 30, 50), relecture 1 (8)",
+   "sens": "la première lecture met CD ou RT sur une règle de calcul ; le lecteur met AS sur une phrase de renvoi de régime (8)",
+   "regle": "R11 bis, rappel v22 (« il est tenu compte de » = AS) ; rappel v23 (« régis comme en matière de » = RT)"
+  },
+  {
+   "motif": "procédure contre obligation, effet ou renvoi (forme, organe, perception)",
+   "rangs": [
+    14,
+    24,
+    46,
+    47,
+    58
+   ],
+   "n": 5,
+   "verdicts": "lecteur 3 (24, 46, 47), ambigu 2 (14, 58)",
+   "sens": "la première lecture ne met pas PR sur la composition d'une commission, la forme du dépôt ou la perception renvoyée au décret",
+   "regle": "R3, R4d, R1 (complément)"
+  },
+  {
+   "motif": "faculté (« peut »)",
+   "rangs": [
+    11,
+    14,
+    58
+   ],
+   "n": 3,
+   "verdicts": "lecteur 1 (11), ambigu 2 (14, 58)",
+   "sens": "R13 (faculté = EF) entre en conflit avec les règles de procédure (mode de paiement, demande) : deux ambiguïtés non tranchées par le guide",
+   "regle": "R13 contre guide v2 Q7 et exception « peut demander »"
+  },
+  {
+   "motif": "obligation, délai et redevable : devoir créé par la phrase ou désignation du responsable",
+   "rangs": [
+    7,
+    11,
+    12,
+    33
+   ],
+   "n": 4,
+   "verdicts": "lecteur 3 (11, 12, 33), ambigu 1 (7)",
+   "sens": "OB mis par défaut sur une faculté (11) et sur la responsabilité d'un tiers (12) ; DL mis sur un élément de liste de conditions (33)",
+   "regle": "R13, Q8, R9 avant R2b ; R2b contre R2c pour 7"
+  }
+ ],
+ "diagnostic": "Contrairement au contrôle v23 (35 désaccords sur 37 en faveur du lecteur, lecture par défaut AS), la relecture tient sur 4 désaccords et le défaut AS a disparu (la première lecture n'a AS sur aucun des 23 désaccords). Les erreurs restantes sont des confusions fines entre effet, exonération, définition, procédure et élément de liste, concentrées sur les listes (9 rangs) et sur les dispenses/fictions (5 rangs). Pas de décalage de rang : les citations des 23 rangs correspondent aux lectures relues (lots 39 à 73). Désaccords présents dans les quatre tranches de lots, sans lot qui concentre l'erreur (au plus 2 par lot).",
+ "corrections_proposees": [
+  {
+   "lot": "67",
+   "n_lot": 157,
+   "rang": 4,
+   "article": "57",
+   "actuel": "EX",
+   "propose": "EF",
+   "raison": "dispense de la condition de dépendance (chapeau d'exception, R9) ; pas d'exonération d'impôt"
+  },
+  {
+   "lot": "66",
+   "n_lot": 11,
+   "rang": 10,
+   "article": "39 quaterdecies",
+   "actuel": "EX",
+   "propose": "EF",
+   "raison": "« le premier alinéa reste applicable » : même article rendu applicable, effet (Q2)"
+  },
+  {
+   "lot": "73",
+   "n_lot": 206,
+   "rang": 11,
+   "article": "50 sexies D (annexe IV)",
+   "actuel": "OB",
+   "propose": "EF",
+   "raison": "faculté « il peut être fait usage de » (R13)"
+  },
+  {
+   "lot": "40",
+   "n_lot": 215,
+   "rang": 12,
+   "article": "1686",
+   "actuel": "OB",
+   "propose": "RD",
+   "raison": "propriétaires et locataires principaux « responsables des sommes dues » (Q8)"
+  },
+  {
+   "lot": "72",
+   "n_lot": 126,
+   "rang": 13,
+   "article": "41 septies A (annexe IV)",
+   "actuel": "DF",
+   "propose": "OB",
+   "raison": "contenu de l'audit de conformité (R4d, R5) ; à faire avec le chapeau n124 (DF → OB) et les éléments b), c) … de la même liste"
+  },
+  {
+   "lot": "39",
+   "n_lot": 132,
+   "rang": 24,
+   "article": "1651 C",
+   "actuel": "EF",
+   "propose": "PR",
+   "raison": "composition d'une commission (Q13, R3)"
+  },
+  {
+   "lot": "56",
+   "n_lot": 136,
+   "rang": 26,
+   "article": "244 bis A",
+   "actuel": "CD",
+   "propose": "AS",
+   "raison": "règle de calcul de la composition de l'actif (R11 bis)"
+  },
+  {
+   "lot": "48",
+   "n_lot": 233,
+   "rang": 30,
+   "article": "217 octies",
+   "actuel": "CD",
+   "propose": "AS",
+   "raison": "« il est tenu compte de » pour un plafond (R11 bis)"
+  },
+  {
+   "lot": "58",
+   "n_lot": 227,
+   "rang": 32,
+   "article": "259 C",
+   "actuel": "DF",
+   "propose": "EF",
+   "raison": "fiction de lieu « réputé se situer » (rappel v19)"
+  },
+  {
+   "lot": "45",
+   "n_lot": 9,
+   "rang": 33,
+   "article": "199 terdecies-0 A",
+   "actuel": "DL",
+   "propose": "CD",
+   "raison": "élément d'une liste de conditions (R9 avant R2b)"
+  },
+  {
+   "lot": "70",
+   "n_lot": 7,
+   "rang": 40,
+   "article": "796-0",
+   "actuel": "EF",
+   "propose": "EX",
+   "raison": "« Sont exonérées de droits de mutation » (Q4)"
+  },
+  {
+   "lot": "39",
+   "n_lot": 73,
+   "rang": 46,
+   "article": "1649 quater B quater",
+   "actuel": "OB",
+   "propose": "PR",
+   "raison": "la phrase ne fixe que la forme du dépôt (voie électronique) d'une déclaration prévue ailleurs (R4d)"
+  },
+  {
+   "lot": "41",
+   "n_lot": 57,
+   "rang": 47,
+   "article": "1708",
+   "actuel": "RV",
+   "propose": "PR",
+   "raison": "décret dans un complément ; proposition principale = perception (R1) ; correction de second rang, ambiguïté RV~PR"
+  },
+  {
+   "lot": "51",
+   "n_lot": 184,
+   "rang": 49,
+   "article": "223 VK",
+   "actuel": "DF",
+   "propose": "CD",
+   "raison": "élément d'une liste introduite par « à la condition que » (R9)"
+  },
+  {
+   "lot": "53",
+   "n_lot": 58,
+   "rang": 50,
+   "article": "223 WS septies",
+   "actuel": "RT",
+   "propose": "AS",
+   "raison": "élément d'une liste « Pour le calcul de ce rapport » (R9, R11)"
+  },
+  {
+   "lot": "58",
+   "n_lot": 190,
+   "rang": 59,
+   "article": "258",
+   "actuel": "DF",
+   "propose": "EF",
+   "raison": "élément d'une liste « réputé se situer en France lorsque » (rappel v19, R9)"
+  },
+  {
+   "lot": "63",
+   "n_lot": 33,
+   "rang": 58,
+   "article": "31",
+   "actuel": "EX",
+   "propose": "PR ou EF (à trancher)",
+   "raison": "EX faux dans les deux lectures ; PR si la demande vise l'administration (R13 exception), EF sinon ; à corriger après décision sur l'ambiguïté"
+  }
+ ],
+ "balayages_proposes": [
+  {
+   "famille": "fiction de lieu « réputé (ne pas) se situer en France » typée DF",
+   "regle": "rappel v19",
+   "cibles": "lot 58 n185, n189, n193, n194, n196, n197, n223, n225, n228 (même motif que rangs 32 et 59)",
+   "proposition": "DF → EF après relecture individuelle (chapeau et éléments)"
+  },
+  {
+   "famille": "« souscrites par voie électronique » typées OB",
+   "regle": "R4d",
+   "cibles": "lot 39 n57, n66, n68, n69, n72, n74, n75 (1649 quater B quater, même motif que le rang 46)",
+   "proposition": "OB → PR si la phrase ne fixe que la forme du dépôt"
+  },
+  {
+   "famille": "« il est tenu compte de … » pour un seuil typé CD",
+   "regle": "R11 bis",
+   "cibles": "lot 50 n1 (220 Z septies), lot 52 n163 (223 VZ ter), lot 55 n215 et n222 (238 quindecies), lot 68 n35 (70)",
+   "proposition": "CD → AS après relecture (même motif que le rang 30)"
+  },
+  {
+   "famille": "chapeau d'exception « la condition n'est pas exigée » typé EX",
+   "regle": "R9, rappel v19",
+   "cibles": "lot 47 n165 (207), lot 50 n197 (221 bis), lot 71 n126 (975) ; les « n'est pas exigée dans la limite de … » (lot 63 n5, lot 68 n178) et les mentions dispensées (lot 74 n222, n227) restent EX sans changement",
+   "proposition": "EX → EF quand la phrase dispense d'une condition (même motif que le rang 4)"
+  }
+ ],
+ "rappels_de_guide_proposes": [
+  "Dispense de condition (« la condition … n'est pas exigée ») = EF ; EX réservé à l'exonération d'impôt et à la dispense d'une déclaration ou d'un paiement (R9, rappel v19). Redit, car 3 désaccords sur 5 de la famille exonération/effet en viennent (4, 10, 58).",
+  "Fiction de lieu « réputé (ne pas) se situer en France » : EF, y compris pour chaque élément de la liste (rappel v19, redit).",
+  "Forme seule d'un dépôt prévu ailleurs (« est souscrite par voie électronique ») : PR (R4d, redit).",
+  "« il est tenu compte de … » pour apprécier un seuil ou un plafond : AS (R11 bis, redit).",
+  "Faculté impersonnelle (« il peut être fait usage de ») : EF (R13) ; composition d'une commission : PR (R3).",
+  "À trancher (trois ambiguïtés) : (a) mode de paiement par remise d'œuvres d'art, 1716 bis : PR (guide v2 Q7) ou EF (R13) ? Proposition : PR, le mode de paiement est écrit en toutes lettres en Q7 ; (b) « doit, dans un délai de …, produire les déclarations qu'il est normalement tenu de souscrire », 202 ter : proposition OB (R2c, la phrase crée le devoir) ; (c) « peut demander la reprise à son profit du dispositif » : proposition PR si la demande est faite à l'administration, sinon EF.",
+  "Construction du contrôle : pour les éléments de liste dont le chapeau est éloigné (rangs 13 et 37), la page ne donnait ni le chapeau ni l'élément qui le porte ; ajouter le chapeau de la liste d'origine même éloigné, ou écarter ces règles du tirage, sinon l'erreur du lecteur est un artefact."
+ ],
+ "decision": "Rien d'appliqué : aucune étiquette modifiée, PRD non régénéré. Les 17 corrections de rang (16 où le lecteur a raison, plus le rang 58) et les 4 balayages sont à valider avant tout relabel ; la correction du rang 58 attend la décision sur l'ambiguïté.",
+ "limite": "analyse faite par un seul rédacteur (Modèle de langage) à partir de la citation entière, du chapeau et de l'alinéa précédent des pages de contrôle (chapeau du rang 13 pris dans data/rules_reading_direct_lot72.jsonl, n124) ; verdicts non relus par un second lecteur ; balayages repérés par expression, non lus règle par règle."
+}
