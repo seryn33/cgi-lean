@@ -1,4 +1,4 @@
-HIE-01-0002 Au 13/12/2026, le renvoi de l’article 286 I de l’annexe II du CGI vers l’article 302 D du CGI n’a pas de cible en vigueur dans le corpus.
-HIE-01-0003 Au 13/12/2026, le renvoi de l’article 286 I de l’annexe II du CGI vers l’article 407 du CGI n’a pas de cible en vigueur dans le corpus.
-HIE-01-0004 Au 13/12/2026, le renvoi de l’article 286 I de l’annexe II du CGI vers l’article 302 M ter du CGI n’a pas de cible en vigueur dans le corpus.
-REF-01-0128 Au 13/12/2026, le renvoi de l’article 286 I de l’annexe II du CGI vers l’article 614 du CGI n’a pas de cible en vigueur dans le corpus.
+HIE-01-0002 Référence affichée : CGI 302 D. L’ordonnance 2021-1843, art. 10, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.
+HIE-01-0003 Référence affichée : CGI 407. L’ordonnance 2023-1210, art. 25, a abrogé l’ancienne disposition. Son art. 7, al. 2 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.
+HIE-01-0004 Référence affichée : CGI 302 M ter. L’ordonnance 2021-1843, art. 10, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.
+REF-01-0128 Référence affichée : CGI 614. L’ordonnance 2023-1210, art. 25, a abrogé l’ancienne disposition. Son art. 7, al. 2 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.

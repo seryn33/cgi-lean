@@ -19,11 +19,6 @@ if [[ -f tools/publication/inventaire.py ]]; then
     exit 0
 fi
 export PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 TZ=UTC
-python3 -B - <<'PY'
-import shutil
-if shutil.disk_usage(".").free < 26 * 1024**3:
-    raise SystemExit("Prévoir 26 Gio libres, dont 25 Gio de réserve.")
-PY
 (
     tmp=$(mktemp -d "$PWD/.ci.XXXXXXXX")
     export TMPDIR="$tmp"

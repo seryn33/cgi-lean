@@ -9,8 +9,7 @@ python3 -m tools.note.produire
 python3 -m unittest tools.note.test_note
 
 # Le moteur PDF peut utiliser un interpréteur local distinct de celui du projet.
-documents=(docs/note/NOTE-METHODOLOGIQUE.html docs/note/METHODOLOGY-SUMMARY.html
-           docs/echantillon/ECHANTILLON-30.html)
+documents=(docs/note/NOTE-METHODOLOGIQUE.html docs/note/METHODOLOGY-SUMMARY.html)
 for candidat in "${PYTHON_PDF:-}" python3; do
     if [[ -n "$candidat" ]] && "$candidat" -c 'import reportlab, lxml.html, pypdf' 2>/dev/null; then
         "$candidat" tools/note/pdf.py "${documents[@]}"

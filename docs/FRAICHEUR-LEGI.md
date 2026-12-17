@@ -14,13 +14,13 @@ La légende de `results/fraicheur_20261213/index.html`, ajoutée le 15/12/2026 e
 
 Exécutez les commandes depuis la racine de la copie à vérifier.
 
-**Dépôt de préparation.** Les listes historiques `results/sha256_fraicheur_20261213_a.txt` et `results/sha256_fraicheur_20261213_b.txt` conservent l’empreinte d’origine. Un contrôle direct avec l’une ou l’autre échoue uniquement sur la page HTML. Pour cette seule page, `tools/reconstruire.py` et la CI utilisent l’empreinte de `docs/publication/BILAN.sha256`. Pour vérifier la page annotée, exécutez la commande suivante.
+**Copie de travail avant diffusion.** Les listes historiques `results/sha256_fraicheur_20261213_a.txt` et `results/sha256_fraicheur_20261213_b.txt` conservent l’empreinte d’origine. Un contrôle direct avec l’une ou l’autre échoue uniquement sur la page HTML. Pour cette seule page, `tools/reconstruire.py` et la CI utilisent l’empreinte de `docs/publication/BILAN.sha256`. Pour vérifier la page annotée, exécutez la commande suivante.
 
 ```sh
 (cd results && shasum -a 256 -c ../docs/publication/BILAN.sha256)
 ```
 
-**Export public et archive B.** La commande ci-dessus vérifie aussi la page anonymisée. Lors de l’assemblage, l’export reporte son empreinte dans la copie de `BILAN.sha256`. Les deux listes livrées intègrent les empreintes des fichiers anonymisés fixées dans `docs/publication/REECRITURES.sha256`, qui reste dans le dépôt de préparation. Pour vérifier les 238 fichiers livrés, page comprise, utilisez l’une des listes de l’export.
+**Édition distribuée et archive B.** La commande ci-dessus vérifie aussi la page anonymisée. Lors de l’assemblage, l’export reporte son empreinte dans la copie de `BILAN.sha256`. Les deux listes livrées intègrent les empreintes des fichiers anonymisés fixées dans `docs/publication/REECRITURES.sha256`, qui reste dans le dépôt de préparation. Pour vérifier les 238 fichiers livrés, page comprise, utilisez l’une des listes de l’export.
 
 ```sh
 (cd results && shasum -a 256 -c sha256_fraicheur_20261213_a.txt)

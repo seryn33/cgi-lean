@@ -169,3 +169,15 @@ Les deux scripts isolés supposent que le fichier `increments/liste.txt` est dé
 python3 -B tools/catalogue_legi.py --legi DOSSIER_LEGI
 python3 -B tools/catalogue_cibles.py --legi DOSSIER_LEGI
 ```
+
+
+## Annotations documentaires RC8 | RC8 documentary annotations
+
+La RC8 ajoute les champs suivants :
+- `acte_abrogation_cible`: objet ou null, composé de `nature`, `numero`, `article`, `url`, `date_effet` (null si non établie) et `preuve`. La date annoncée par l’acte et la fin affichée d’une version ne sont pas interchangeables.
+- `substitution_legale`: objet ou null : `acte`, `article`, `url`, `champ`, `date_effet_generale`, `niveau`, `cible_reprise` (objet ou null avec code, article, subdivision, URL, date et preuve si vérifiés). Dans cette édition, le seul niveau non nul est `clause_reperee_cible_a_verifier` et `cible_reprise` reste null. Un champ nul ne signifie jamais qu’il n’existe pas de reprise.
+- `url_cible` garde l’identifiant historique et indique à quelle date la version a été consultée si le lien est daté. `url_future` désigne séparément la version à venir. Un lien daté non relu est un candidat, pas une preuve.
+- `classe` désigne la famille du signal, pas une conclusion juridique. `classe_fr` et `classe_en` peuvent préciser « référence affichée, clause repérée » sans changer l’identifiant du signal. `reserve` est indépendant de `statut`, et `reserve_motif` précise la preuve manquante. `fiche_liee` rapproche des occurrences sans fusion de compteurs.
+- Sérialiser les deux objets en JSON compact UTF-8 dans les cellules CSV, et en objets JSON natifs dans le JSON du catalogue. Le contrôle de cohérence compare les objets après désérialisation ; l’absence d’un champ n’est pas assimilée à la chaîne de caractères « null ».
+
+In this release, the two documentary fields are native JSON objects or null, and compact JSON cells or empty cells in CSV. `fiche_liee` is an optional related record. A substitution clause is not evidence of an exact successor. Historical and future target links remain separate.

@@ -77,7 +77,13 @@ def examiner(data):
     elif data.startswith(b"%PDF-"):
         for stream in re.findall(rb"stream\r?\n(.*?)\r?\n?endstream", data, re.S):
             try:
-                total.update(chercher(zlib.decompress(stream)))
+                contenu = zlib.decompress(stream)
+                if contenu.startswith(b"\x00\x01\x00\x00"):
+                    # Contact public hérité dans la licence des fontes TrueType DejaVu.
+                    # L’exception ne couvre ni le texte du document ni d’autres occurrences.
+                    contenu = re.sub(rb"contact: fonts at gnome d[o]t[ \n]org\.",
+                                     b"contact public de la fonte", contenu)
+                total.update(chercher(contenu))
             except zlib.error:
                 pass  # flux non Flate, déjà contrôlé en brut
     return total

@@ -15,7 +15,7 @@ from tools.note import chiffres, editions, empreintes, produire
 from tools.publication import chiffres as publication
 
 ROOT = publication.ROOT
-VERSION = "1.0.0-rc7base"
+VERSION = "1.0.0-rc8"
 
 
 class CoherencePublication(unittest.TestCase):
@@ -33,10 +33,9 @@ class CoherencePublication(unittest.TestCase):
         retenus = self.note["catalogue"]["maintenus"]
         ecartes = sum(r["statut"] == "ecarte" for r in self.catalogue)
         resume = (f"Au {jour}, le bilan LEGI de CGI Lean confirme {fin['confirmes']} signalements "
-                  f"sur {fin['candidats']} candidats. La relecture des cibles en écarte {ecartes} "
-                  f"et retient {retenus} constats.")
+                  f"sur {fin['candidats']} candidats. Le catalogue retient {retenus} constats documentaires, sans validation juridique.")
         for cle, valeur in (("version", VERSION), ("license", "Apache-2.0"), ("abstract", resume)):
-            self.assertEqual(re.findall(rf"^{cle}:(.*)$", cff, re.M), [f' "{valeur}"'], cle)
+            self.assertEqual(re.findall(rf"^(?:# )?{cle}:(.*)$", cff, re.M), [f' "{valeur}"'], cle)
         self.assertRegex(cff, r"(?m)^message: .*Licence Ouverte Etalab 2\.0")
         dates = re.findall(r"^(?:# )?date-released:.*$", cff, re.M)
         self.assertEqual(len(dates), 1)
@@ -59,7 +58,10 @@ class CoherencePublication(unittest.TestCase):
     def test_licences(self):
         publication.verifier_licences()
         self.assertIn("Apache License", (ROOT / "LICENSE").read_text())
-        self.assertIn("Open Licence version 2.0 (Etalab)", (ROOT / "LICENSE-DATA").read_text())
+        for chemin in ("LICENSE-DATA", "docs/publication/licences/option-b/LICENSE-DATA"):
+            licence = (ROOT / chemin).read_text(encoding="utf-8")
+            self.assertIn("Licence Ouverte / Open Licence, version 2.0 (Etalab)", licence)
+            self.assertIn("https://www.data.gouv.fr/pages/legal/licences/etalab-2-0", licence)
         self.assertIn("DILA, Licence Ouverte 2.0", (ROOT / "NOTICE").read_text())
         for nom, fr in (("README.md", True), ("README.en.md", False)):
             texte = (ROOT / nom).read_text(encoding="utf-8")
@@ -166,7 +168,7 @@ class CoherencePublication(unittest.TestCase):
         self.assertEqual(journal, publication.remplacer(journal, "rc7", publication.journal()))
         self.assertIn(f"## {VERSION}\n", journal)
         entree = publication.journal()
-        for mention in ("REF-01-0024", "D-0035", "2010-1657", "sans lien LEGI explicite",
+        for mention in ("REF-01-0024", "agent IA du projet", "2010-1657", "sans lien LEGI explicite",
                         "261 constats sont retenus", "208 actifs", "4 faux positifs écartés"):
             self.assertIn(mention, entree)
         self.assertEqual(self.note["publication"]["version"], VERSION)
@@ -243,7 +245,9 @@ class CoherencePublication(unittest.TestCase):
         self.assertEqual({r["fraicheur"] for r in self.catalogue}, {self.fin["fraicheur"]})
         with (ROOT / "catalogue/defauts.csv").open(encoding="utf-8", newline="") as flux:
             for ligne, fiche in zip(csv.DictReader(flux), self.catalogue, strict=True):
-                attendu = {k: v or "" for k, v in fiche.items()}
+                from tools.catalogue_csv import CHAMPS_CSV_JSON, lire_cells_csv
+                attendu = {k: v if k in CHAMPS_CSV_JSON else v or "" for k, v in fiche.items()}
+                ligne = lire_cells_csv(ligne)
                 attendu["reserve"] = "true" if fiche["reserve"] else "false"
                 self.assertEqual(ligne, attendu, fiche["id"])
         page = (ROOT / "catalogue/index.html").read_text(encoding="utf-8")
@@ -274,7 +278,7 @@ class CoherencePublication(unittest.TestCase):
         self.assertEqual(self.note["catalogue"]["reserves"],
                          {"texte_incertain": incertain, "versions_introuvables": versions})
         index = {r["id"]: r for r in self.catalogue}
-        self.assertEqual({i for i, r in index.items() if r["reserve"]}, {incertain, *versions})
+        self.assertEqual({i for i, r in index.items() if r["reserve"]}, {incertain, *versions, "HIE-01-0127", "HIE-01-0128"})
         self.assertIn("texte visé reste indéterminé", index[incertain]["description"])
         for ident in versions:
             self.assertIn("version citée par la DILA reste introuvable", index[ident]["description"])
@@ -288,14 +292,17 @@ class CoherencePublication(unittest.TestCase):
             for valeur in (incertain, *versions, ecarte, index[ecarte]["cible"], "REF-01-0024", "1609 bis"):
                 self.assertIn(valeur, texte, nom)
             if nom.endswith(".html"):
-                self.assertIn(VERSION, texte, nom)
+                version_attendue = "1.0.0-rc7base" if "echantillon/" in nom else VERSION
+                self.assertIn(version_attendue, texte, nom)
                 self.assertTrue(any(all(i in p for i in [incertain, *versions, ecarte])
                                     for p in re.findall(r"<p>(.*?)</p>", texte)), nom)
         extrait = (ROOT / "docs/echantillon/ECHANTILLON-30.html").read_text(encoding="utf-8")
         articles = dict(re.findall(r"<article>\s*<h2>(.*?)</h2>(.*?)</article>", extrait, re.S))
         self.assertEqual(set(articles).intersection([incertain, *versions, ecarte]), {incertain})
         self.assertIn("Cible à vérifier", articles[incertain])
-        self.assertIn(index[incertain]["description"], extrait)
+        empreintes.verifier_archives()
+        self.assertIn("LEGIARTI000006327125", extrait)
+        self.assertIn("Le lien vers l’article 2 de l’annexe IV désigne un candidat", index[incertain]["description"])
         for texte in ("responsable du traitement", "SIENA et FIU.net", "annexe IV est périmé",
                       "reste indéterminé", "en réserve"):
             self.assertIn(texte, articles[incertain])
@@ -341,5 +348,8 @@ class CoherencePublication(unittest.TestCase):
                 self.assertEqual(self.note[cle], calcul[cle])
         for nom, doc in docs.items():
             with self.subTest(edition=nom):
+                if nom.startswith("echantillon/"):
+                    empreintes.verifier_archives()
+                    continue
                 texte = (ROOT / "docs" / (nom + ".html")).read_text(encoding="utf-8")
                 self.assertEqual(texte, editions.rendre(nom, doc, calcul))

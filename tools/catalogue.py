@@ -10,6 +10,7 @@ import re
 
 import catalogue_lean
 from catalogue_balayage import occurrences
+from catalogue_csv import ligne_csv
 from catalogue_lean import ANNEE_2010, CIBLE_1594, CIBLE_1609
 from catalogue_cibles import ARRETE, CREATION, SORTIE
 from corpus import ROOT
@@ -224,8 +225,8 @@ def construire():
                           "du 29 décembre 2010 de finances pour 2011 abroge l’article 1609 bis à compter "
                           "des impositions de 2011. La version de l’article 1640 B "
                           f"({version}, état {source['etat']} depuis le {date_fr(source['debut'])}) conserve "
-                          "ce dispositif historique. La relecture documentaire externe du 15/12/2026 "
-                          "(D-0035) conclut pour le même motif « REF-01-0024, conforme à tort ». "
+                          "ce dispositif historique. Le contrôle documentaire par un agent IA du projet du 15/12/2026 "
+                          "conclut pour le même motif « REF-01-0024, conforme à tort ». "
                           "L’exclusion repose sur cette lecture temporelle du passage, sans lien LEGI explicite.")
             elif ident == "REF-01-0059":
                 if not en_vigueur(CIBLE_1594, source["debut"]):
@@ -303,7 +304,33 @@ def construire():
     if (len(ids) != len(lignes) or len(ids) != sum(diff["confirmes"]["total"].values())
             or {r["id"] for r in lignes if r["statut"] != "corrige_depuis"} != set(confirmes)):
         raise ValueError("Couverture ou unicité des confirmations incorrecte")
+    appliquer_annotations(lignes)
     return lignes, bilan
+
+
+CHAMPS_ANNOTATIONS = ("acte_abrogation_cible", "substitution_legale", "fiche_liee")
+
+
+def appliquer_annotations(lignes):
+    """Ajouter les annotations éditoriales sans modifier les faits ou signatures LEGI."""
+    chemin = Path(__file__).with_name("catalogue_annotations.json")
+    annotations = json.loads(chemin.read_text(encoding="utf-8"))
+    index = {r["id"]: r for r in lignes}
+    modifies = {*CHAMPS_ANNOTATIONS, "description", "classe_fr", "classe_en",
+                "reserve", "reserve_motif", "reserve_motif_en", "url_cible"}
+    if not annotations.keys() <= index.keys():
+        raise ValueError("Annotation sans fiche")
+    for ligne in lignes:
+        ligne.update(dict.fromkeys(CHAMPS_ANNOTATIONS))
+        a = annotations.get(ligne["id"], {})
+        if not a.keys() <= modifies or (a.get("fiche_liee") and a["fiche_liee"] not in index):
+            raise ValueError(f"{ligne['id']} : annotation invalide")
+        url = a.get("url_cible")
+        if url and not re.fullmatch(re.escape(article(ligne["version_cible"])) + r"(/\d{4}-\d{2}-\d{2})?", url):
+            raise ValueError(f"{ligne['id']} : le lien ne vise pas la version cible déclarée")
+        if ligne["id"] == "REF-01-0165":
+            a = dict(a, description=a["description"] + " " + ligne["description"])
+        ligne.update(a)
 
 
 def csv_texte(champs, lignes):
@@ -343,7 +370,7 @@ def generer(racine, selection=None):
     fichiers = {
         "catalogue/defauts.json": json.dumps(lignes, ensure_ascii=False, indent=2) + "\n",
         "catalogue/defauts.csv": csv_texte(lignes[0], (
-            dict(r, reserve=json.dumps(r["reserve"])) for r in lignes
+            ligne_csv(r) for r in lignes
         )),
         "catalogue/index.html": modele.replace("__DEFAUTS_JSON__", donnees),
         catalogue_lean.FICHIER: catalogue_lean.generer(LOT, bilan, lignes),

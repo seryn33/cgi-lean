@@ -1,11 +1,9 @@
 CGI Lean, données produites par le projet
 Copyright (c) 2026 Prompt ID (Samuel De Queiroz), https://prompt-id.com
-Licence Ouverte / Open Licence version 2.0 (Etalab).
 
-Le texte intégral de cette licence n'a pas pu être vérifié hors ligne.
-Ce fichier renvoie au texte officiel et ne le reproduit pas.
-https://www.etalab.gouv.fr/licence-ouverte-open-licence/
-https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf
+Licence Ouverte / Open Licence, version 2.0 (Etalab).
+Texte officiel : https://www.data.gouv.fr/pages/legal/licences/etalab-2-0
+Version PDF intégrale : https://www.justice.gouv.fr/sites/default/files/2023-04/ETALAB-Licence-Ouverte-v2.0.pdf
 
-Le périmètre et les sources sont décrits dans NOTICE.
-Les textes de la DILA conservent leur Licence Ouverte 2.0.
+Voir NOTICE pour le périmètre, la provenance et les dates des données.
+Les données sources restent soumises à leurs conditions de réutilisation respectives. Le code est couvert séparément par LICENSE.

@@ -2,7 +2,7 @@
 
 [Getting started](docs/GETTING-STARTED.md) · [Catalogue](catalogue/index.html) · [Glossary](docs/GETTING-STARTED.md#key-terms) · [Français](README.md)
 
-CGI Lean looks for drafting issues in France's General Tax Code (CGI), its annexes I to IV, the Tax Procedures Code and the Code of Taxes on Goods and Services. It compares two snapshots of LEGI, France’s public legislation database, and uses Lean to check claims about the extracted articles.
+CGI Lean flags cross-references and inconsistencies for review in dated LEGI snapshots. Lean verifies properties of the extracted data, not legal interpretation. This project is not a tax calculator or legal validation.
 
 **A finding to review.** Search the [offline catalogue](catalogue/index.html) for `HIE-01-0002`. Article 286 I of Annex II cites CGI article 302 D. The program finds the source and cannot find the target in the list of articles selected for that date. Enable JavaScript or look up the record in the [catalogue CSV](catalogue/defauts.csv).
 
@@ -12,16 +12,22 @@ CGI Lean looks for drafting issues in France's General Tax Code (CGI), its annex
 
 ## Results
 
+The automated report for 13 December 2026 records 265 confirmations out of 719 candidates before review. The catalogue has 273 records: 208 active, 53 with a future change in legal status, 8 whose signal no longer appears in the later report, and 4 excluded. The 261 retained records represent 233 source–target pairs, 163 distinct source provisions and 136 distinct targets, keyed by code and provision. Do not add these counts to the separate historical register. A future date may apply to the source or the target; it does not by itself establish that a reference was corrected.
+
+For 114 records (88 active and 26 with a future change), the repealing instrument for the old target falls within one of three substitution provisions examined. This does not establish a specific replacement for each occurrence. The other 147 (120 active and 27 with a future change) are outside this matching exercise, not a list of ineffective references. A printed old number can still have legal effect under a substitution provision. The catalogue distinguishes the displayed reference, the end of a version and its legal effect. Two references to CGI article 297 have a caveat: the statutory deferral of recodification to 1 January 2027 does not match the September boundary displayed for the version consulted.
+
+Some entries with a future change may display a “repealed” badge on Légifrance even though the version interval and the effective-date provision point to a later date. LPF articles L. 26 and L. 32 illustrate the display issue. Check the version history and transitional rules; do not infer an effective date from the badge alone. Notes below a provision are distinguished from its operative text.
+
 The [confirmed findings CSV](results/fraicheur_20261213/confirmed.csv) preserves the findings before review. To see the retained findings, filter the [catalogue](catalogue/defauts.csv) for `actif` and `vigueur_differee`. A future date may mark the end of the source version or the start of a target version. It does not guarantee a correction.
 
 The `lean_theorem` column in `confirmed.csv` is empty even when `basis` is `proved`. The [dated report](results/fraicheur_20261213/index.html) counts proofs in its own Lean project. Look up the `id` in the [catalogue CSV](catalogue/defauts.csv) to find `theoreme` and `fichier_lean` in the main project. The [catalogue](catalogue/SCHEMA.md#reading-the-catalogue-in-english) also documents findings since corrected and excluded records. For excluded records, Lean checks that the index contains the source and that its version covers the observation date. Each record describes any additional checks.
 
-**Two findings still need review.** Use the catalogue’s “Caveats” filter to find them.
+**Four records are caveated.** See the two cases below and the two CGI article 297 timeline entries using the catalogue’s “Caveats” filter.
 
 - In `REF-01-0165`, article 164 FG of Annex IV refers to the “data controller mentioned in article 2” without naming the text. Article 2 of the order of 14 June 1982 describes how the bank account register processes data without naming the controller. Article 2 of the order of 23 August 2021, which introduced article 164 FG, lists SIENA and FIU.net, two information exchange systems. This list concerns secure communication channels. The 1982 order is therefore closer in subject matter, but that alone cannot identify the intended text. Article 2 of Annex IV has expired. The record remains active with a caveat.
 - In `REF-01-0060`, CGI article 1847 refers to “article 1666 of this code”. The version cited by DILA could not be found in the dataset.
 
-**Why exclude `REF-01-0024`?** The exception in CGI article 1640 B, II, 1, a) applies “au titre de l’année 2010” (for the year 2010). Article 1609 bis was in force throughout that year. Its last version ceased to apply on 1 January 2011. The version of article 1640 B in force since 5 May 2017 retains this historical provision. On 16 December 2026, the project lead confirmed the external reviewer’s assessment of 15 December (D-0035). The exclusion rests on the year specified in the text. No explicit LEGI link confirms this reading.
+**Why exclude `REF-01-0024`?** The exception in CGI article 1640 B, II, 1, a) applies “au titre de l’année 2010” (for the year 2010). Article 1609 bis was in force throughout that year. Its last version ceased to apply on 1 January 2011. The version of article 1640 B in force since 5 May 2017 retains this historical provision. On 16 December 2026, the project lead confirmed the documentary finding of a project AI agent on 15 December 2026. The exclusion rests on the year specified in the text. No explicit LEGI link confirms this reading.
 
 Lean checks that 1 January and 31 December 2010 fall within the period supplied for article 1609 bis. Verifying the source of those dates and interpreting the reference remain matters for review.
 
@@ -30,6 +36,8 @@ Lean checks that 1 January and 31 December 2010 fall within the period supplied 
 For this record, Lean also checks that the supplied target interval covers the start of the source version (2026-02-21) and the observation date (2026-12-13). Interpreting the reference remains a matter for review.
 
 **Rule typing** classifies each rule by function, such as a filing obligation or a deadline. Checks v30 and v31 compare these labels with those of a language model that reads the passages without seeing the expected answers. Agreement measures how often readings match. CI stands for confidence interval.
+
+The 944 theorem declarations are split across Catalogue 273, R 236, T 152, Lint 106, Calc 94, S 62, N 18 and F 3. The 273 catalogue declarations contain 245 distinct statements after removing names and normalising spacing: 28 repeat a statement. This is not a measure of legal accuracy or coverage.
 
 <!-- chiffres -->
 | Measure | Result |
@@ -52,7 +60,7 @@ Of the 27,879 main rules, [17,933 were identified by direct reading](results/rul
 
 Rules classified using the guide retain their v7 labels. A language model checked the labels blind under v7 in v30, then used candidate guide v8 on 60 new rules in v31. This release does not adopt v8. Two different samples under different guides cannot establish that v8 improves typing.
 
-According to the [historical record](work_l4v31bis/README.md), none of the proposed label changes concerned the v31 sample. The export omits both experimental files. You can recalculate the scores from the export alone, but you cannot repeat the overlap check.
+According to the [historical record](work_l4v31bis/README.md), none of the proposed label changes concerned the v31 sample. The 182 archived key files allow the typing scores to be reproduced. Rules covered by those keys cannot be used in a future blind check. This does not imply that all other experimental files are distributed.
 
 Strict agreement requires matching primary labels. Compatible agreement also counts a match on an alternative label for an ambiguous passage. The review and labelling tools belong to the same model family and may share errors. The margin is about ± 9 percentage points (the rounded mean of the half-widths of the two separate strict agreement intervals). The pooled interval has a half-width of about 6.8 percentage points. These figures describe agreement between readings and cannot establish legal accuracy. See the [blind check summary](results/controles_aveugles.json).
 <!-- /chiffres -->
@@ -67,15 +75,19 @@ The [review of older sources](docs/OLD-SOURCES.md) lists the versions confirmed 
 
 Run `tools/note/construire.sh` to regenerate the [figures](docs/note/chiffres.json), HTML and PDF files offline. For PDF rendering, `PYTHON_PDF` can point to a separate interpreter with ReportLab, lxml and pypdf. The reference editions use ReportLab 4.4.9, lxml 6.1.1 and pypdf 6.21.4 with Arial, Georgia and Courier New on macOS. Output bytes may differ with DejaVu on Linux. Run `python3 tools/note/empreintes.py` to check the [document hashes](docs/publication/NOTE.sha256) without regenerating the files.
 
-## External review
+## Planned human review
 
 <!-- relecture -->
-**Pending** · The 20 plain-language explanations and the external Légifrance review are pending. At least 28/30 findings must conform.
+**Pending** · The 20 plain-language explanations and the planned human Légifrance review are pending. At least 28/30 findings must conform.
 <!-- /relecture -->
+
+The historical sample and the [copy submitted to the reviewer](docs/echantillon/RELECTURE-JURISTE-30.pdf) each have 16 pages. They share 29 findings; the submitted copy replaces REF-01-0024 with HIE-01-0029. A conforming finding must pass both source-and-date verification and classification (including substitution clauses). A discrepancy or unresolved finding remains in the denominator. The project AI’s documentary check found 24 conforming, 4 discrepancies and 2 unresolved; it is not the human review.
+
+Calc remains separate in `CgiLean/Calc/`: 94 checks of the encoded arithmetic, not tax liability. Lint accounts for 106 declarations.
 
 ## Rebuild the dated results
 
-The rebuild requires a POSIX shell, Python 3.11 or later, the system library `libarchive` and the [pinned Lean and Lake toolchain](lean-toolchain) already on your `PATH`. The directory must support symbolic links. Repository checks also use Git and Bash. Allow at least 26 GiB of free space, including a 25 GiB reserve. The reference environment uses Python 3.14.3 and SQLite 3.53.4. Binary output may vary across library versions.
+The rebuild requires a POSIX shell, Python 3.11 or later, the system library `libarchive` and the [Lean with Lake](https://lean-lang.org/install/) (version pinned in `lean-toolchain`) already on your `PATH`. The directory must support symbolic links. Repository checks also use Git and Bash. Allow at least 26 GiB of free space, including a 25 GiB reserve. The reference environment uses Python 3.14.3 and SQLite 3.53.4. Binary output may vary across library versions.
 
 1. Prepare an isolated Python environment with the [pinned packages](requirements.txt). Given local packages in `../wheels/`, run `python3 -m venv .venv`, then `. .venv/bin/activate` and `python3 -m pip install --no-index --find-links ../wheels -r requirements.txt`.
 2. Gather the previously downloaded archives from [DILA's public LEGI directory](https://echanges.dila.gouv.fr/OPENDATA/LEGI/). Append each filename alone to this base URL. Put `Freemium_legi_global_20261108-140000.tar.gz` in `../legi/` and all increments in `../legi/increments/`. The [archive manifest](docs/publication/ARCHIVES.sha256) lists local paths and expected SHA-256 digests. Keep the files compressed.
@@ -118,7 +130,7 @@ The caption of the [13 December report](results/fraicheur_20261213/index.html), 
 Example for one record, including the observation date and article version.
 
 <!-- citation -->
-Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0-rc7base. LEGI, 2026-12-13, CGI, Annex II, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
+Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0-rc8. LEGI, 2026-12-13, CGI, Annex II, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
 <!-- /citation -->
 
 See [CITATION.cff](CITATION.cff) and [CONTRIBUTING.md](CONTRIBUTING.md).

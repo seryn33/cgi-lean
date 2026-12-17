@@ -64,14 +64,14 @@ article+article .statut {top:5mm}
 }
 </style></head><body>
 <section class="page">
-<header><b>CGI Lean · 1.0.0-rc7base</b><span>Methodology summary</span></header>
+<header><b>CGI Lean · 1.0.0-rc8</b><span>Methodology summary</span></header>
 <main>
 <p class="kicker">SCOPE AND FINDINGS</p>
 <h1>Checking references in French tax law</h1>
 <p class="lead">Of 273 records, 261 were retained on 13/12/2026, 4 excluded as false positives and 8 resolved since 08/11/2026 (day/month/year).</p>
 <p>The catalogue covers the General Tax Code (CGI), its annexes I to IV and the Tax Procedures Code (LPF). The index also covers the Code on Taxes on Goods and Services (CIBS). One article can have several records.</p>
 <table data-widths="31 11 17 15 15 11"><colgroup><col style="width:31%"><col style="width:11%"><col style="width:17%"><col style="width:15%"><col style="width:15%"><col style="width:11%"></colgroup><thead><tr><th>Finding</th><th>Active</th><th>Future date</th><th>Excluded</th><th>Resolved</th><th>Total</th></tr></thead><tbody><tr><td>REF · Reference</td><td>81</td><td>42</td><td>4</td><td>0</td><td>127</td></tr><tr><td>HIE · Annex to CGI</td><td>123</td><td>11</td><td>0</td><td>8</td><td>142</td></tr><tr><td>TMP · Deadline</td><td>3</td><td>0</td><td>0</td><td>0</td><td>3</td></tr><tr><td>LOG · Range</td><td>1</td><td>0</td><td>0</td><td>0</td><td>1</td></tr><tr><td>Total</td><td>208</td><td>53</td><td>4</td><td>8</td><td>273</td></tr></tbody></table>
-<p>Two findings remain open. The text cited in REF-01-0165 is uncertain. The version DILA cites in REF-01-0060 is missing from this extract. We excluded REF-01-0059 because the eight-year commitment points to CGI article 1594 I bis, and REF-01-0024 because article 1609 bis was in force throughout 2010, the year covered by the exception. Neither reading relies on an explicit LEGI link.</p>
+<p>Among the caveats, the text cited in REF-01-0165 is uncertain. The version DILA cites in REF-01-0060 is missing from this extract. We excluded REF-01-0059 because the eight-year commitment points to CGI article 1594 I bis, and REF-01-0024 because article 1609 bis was in force throughout 2010, the year covered by the exception. Neither reading relies on an explicit LEGI link.</p>
 <h2>Why keep resolved findings?</h2>
 <p>Decree 2026-1073 amended the sources of 2 references and repealed those of 6 others on 23/11/2026. The records link to the decree and preserve the earlier proofs.</p>
 <p>Future dates mark a source version’s end (42 cases) or a target version’s start (11). These findings still count. A correction is not guaranteed.</p>
@@ -80,10 +80,24 @@ article+article .statut {top:5mm}
 <p class="callout">A tax specialist has yet to validate these findings. A missing target in the index cannot establish a taxpayer’s liability.</p>
 <p class="source">Data · catalogue/defauts.json, catalogue/SCHEMA.md and results/relecture_cibles_divergentes.json.</p>
 </main>
-<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>1 / 3</b></footer>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>1 / 4</b></footer>
 </section>
 <section class="page">
-<header><b>CGI Lean · 1.0.0-rc7base</b><span>Methodology summary</span></header>
+<header><b>CGI Lean · 1.0.0-rc8</b><span>Methodology summary</span></header>
+<main>
+<p class="kicker">SCOPE</p>
+<h1>What the catalogue and Calc establish</h1>
+<p>A substitution provision was identified for 114 references, without establishing exact replacements. The legal timeline remains reserved for 2 entries. Calc has 94 declarations, separate from Lint (106). The catalogue contains 245 distinct statements. None determines tax liability.</p>
+<p>A substitution provision does not establish a match at subdivision level. Check the instrument, legal effective date and transitional rules.</p>
+<p>The project AI’s documentary check found 24 conforming records, 4 discrepancies and 2 unresolved. This is separate from the human review, which is still pending.</p>
+<p>The historical sample and the submitted sample are preserved without edits. The proposed threshold requires both documentary accuracy and a reasoned classification, with discrepancies and unresolved findings kept in the denominator.</p>
+<p>The archived keys allow the typing scores to be reproduced, but the rules concerned cannot be reused in a blind check.</p>
+<p class="source">Pending · 20 explanations and 30 Légifrance checks. At least 28/30 must conform. See LICENSE for code and LICENSE-DATA for project data.</p>
+</main>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>2 / 4</b></footer>
+</section>
+<section class="page">
+<header><b>CGI Lean · 1.0.0-rc8</b><span>Methodology summary</span></header>
 <main>
 <p class="kicker">METHOD AND PROOF</p>
 <h1>From a citation to a checkable claim</h1>
@@ -99,10 +113,10 @@ article+article .statut {top:5mm}
 <p class="callout">The audit checks 39 witnesses and a separate check covers 273 catalogue theorems. All 3 controls passed and all 7 altered examples failed. Lean cannot validate the extraction or establish legislative intent.</p>
 <p class="source">Evidence · CgiLean/Catalogue.lean, tools/note/verification.json and results/mutation_results.json.</p>
 </main>
-<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>2 / 3</b></footer>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>3 / 4</b></footer>
 </section>
 <section class="page">
-<header><b>CGI Lean · 1.0.0-rc7base</b><span>Methodology summary</span></header>
+<header><b>CGI Lean · 1.0.0-rc8</b><span>Methodology summary</span></header>
 <main>
 <p class="kicker">RULE CLASSIFICATION</p>
 <h1>How often do two readings agree?</h1>
@@ -111,7 +125,7 @@ article+article .statut {top:5mm}
 <p>A language model saw the guide and context, with v7 labels hidden. Strict agreement requires matching primary labels. Compatible agreement allows an alternative.</p>
 <table class="dense" data-widths="12 12 22 12 14 28"><colgroup><col style="width:12%"><col style="width:12%"><col style="width:22%"><col style="width:12%"><col style="width:14%"><col style="width:28%"></colgroup><thead><tr><th>Round</th><th>Guide</th><th>Agreement</th><th>Ratio</th><th>Rate</th><th>Wilson 95 %</th></tr></thead><tbody><tr><td>v30</td><td>v7</td><td>Strict</td><td>51/60</td><td>85.0%</td><td>73.9% to 91.9%</td></tr><tr><td>v30</td><td>v7</td><td>Compatible</td><td>53/60</td><td>88.3%</td><td>77.8% to 94.2%</td></tr><tr><td>v31</td><td>v8</td><td>Strict</td><td>48/60</td><td>80.0%</td><td>68.2% to 88.2%</td></tr><tr><td>v31</td><td>v8</td><td>Compatible</td><td>50/60</td><td>83.3%</td><td>72.0% to 90.7%</td></tr></tbody></table>
 <h2>How the samples were drawn</h2>
-<p>Each draw excluded earlier samples. work_l4v31bis/README.md reports no proposed changes to the v31 sample. The export lacks both files needed to check this.</p>
+<p>Each draw excluded earlier samples. work_l4v31bis/README.md reports no proposed changes to the v31 sample. The archived keys allow the typing scores to be reproduced, but those rules cannot be used in a future blind check.</p>
 <table data-widths="15 26 17 22 20"><colgroup><col style="width:15%"><col style="width:26%"><col style="width:17%"><col style="width:22%"><col style="width:20%"></colgroup><thead><tr><th>Round</th><th>Seed</th><th>CGI</th><th>Annexes</th><th>Articles</th></tr></thead><tbody><tr><td>v30</td><td>699463305</td><td>45</td><td>15</td><td>58</td></tr><tr><td>v31</td><td>611156711</td><td>45</td><td>15</td><td>56</td></tr></tbody></table>
 <p>Pooled strict agreement · 99/120 (82.5%, 95% Wilson interval of 74.7% to 88.3%, half-width about 6.8 percentage points). The margin of about ± 9 percentage points is the rounded mean half-width of the two separate strict intervals. No gain is proven for v8, which has not been adopted.</p>
 <p class="callout">Both tools come from the same model family and may share errors. Quotas and clustering by article limit generalisation. The share of anomalies the detector misses is unknown.</p>
@@ -119,8 +133,7 @@ article+article .statut {top:5mm}
 <pre>lake build
 bash tools/audit.sh &amp;&amp; bash tools/mutation.sh
 bash tools/note/construire.sh</pre>
-<p class="source">Pending · 20 explanations and 30 Légifrance checks. At least 28/30 must conform. See LICENSE for code and LICENSE-DATA for project data.</p>
 </main>
-<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>3 / 3</b></footer>
+<footer><span>DILA · LEGI · 13/12/2026 21:27:49</span><b>4 / 4</b></footer>
 </section>
 </body></html>

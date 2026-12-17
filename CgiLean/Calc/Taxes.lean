@@ -9,7 +9,7 @@ def src_is : List Src := [⟨"219", "LEGIARTI000053542939", "Le taux normal de l
 def is (benef : Nat) (pme : Bool) : Nat :=
   if pme then pct 1500 (min benef 4250000) + pct 2500 (benef - 4250000) else pct 2500 benef
 theorem is_mono (pme : Bool) {x y : Nat} (h : x ≤ y) : is x pme ≤ is y pme := by
-  unfold is; cases pme <;> simp only [Bool.false_eq_true, if_false, if_true]
+  unfold is; cases pme <;> simp only [Bool.false_eq_true, ite_false, ite_true]
   · exact pct_mono _ h
   · exact Nat.add_le_add (pct_mono _ (by omega)) (pct_mono _ (by omega))
 /-- Exemple : 100 000 € de bénéfice, PME : 6 375 € + 14 375 € = 20 750 €. -/

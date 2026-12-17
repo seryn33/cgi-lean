@@ -115,13 +115,13 @@ class Edition:
     def reserves(self, en=False):
         if en:
             return self.bloc(
-                "Two findings remain open. The text cited in {parent} is uncertain. The version DILA cites "
+                "Among the caveats, the text cited in {parent} is uncertain. The version DILA cites "
                 "in {versions} is missing from this extract. We excluded {lecture[id]} because the eight-year commitment "
                 "points to CGI article {lecture[cible]}, and {derogation[id]} because article {derogation[cible]} "
                 "was in force throughout {derogation[annee]}, the year covered by the exception. "
                 "Neither reading relies on an explicit LEGI link.")
         return self.bloc(
-            "Deux réserves subsistent. Le texte visé par {parent} reste incertain et la version citée par la DILA "
+            "Parmi les réserves, le texte visé par {parent} reste incertain et la version citée par la DILA "
             "pour {versions} manque dans le lot. La relecture écarte {lecture[id]} car l’engagement de huit ans figure "
             "à l’article {lecture[cible]} du CGI, et {derogation[id]} car l’article {derogation[cible]} était en vigueur "
             "pendant toute l’année {derogation[annee]} visée par la dérogation.")
@@ -217,8 +217,14 @@ def note(c):
         doc.reserves(),
         cadre("Les contrôles automatiques ne valent pas validation par un fiscaliste. Un renvoi historique peut encore avoir une fonction."),
         h("Accord sur le typage des règles"),
-        doc.typage(),
-        src("Fiches et justification · catalogue/defauts.json et results/relecture_cibles_divergentes.json."))
+        doc.typage())
+    page("Périmètre", "Ce que le catalogue et Calc établissent",
+        p("Pour {publication[substitution]} occurrences, une clause de substitution est repérée, sans équivalence certaine de subdivision. Le calendrier du CGI est en réserve pour {publication[reserves_297]} fiches."),
+        p("Calc : {publication[calc]} déclarations distinctes de Lint ({publication[lint]}). Le catalogue a {publication[catalogue_distincts]} énoncés distincts. Ces modèles ne liquident pas l’impôt."),
+        p("Une clause de substitution n’établit pas à elle seule une correspondance de subdivision ; vérifier l’acte, la date d’effet et les dispositions transitoires."),
+        p("Le contrôle documentaire par un agent IA du projet donne {publication[conforme_ia]} fiches conformes, {publication[ecarts_ia]} écarts et {publication[indetermine_ia]} indéterminées. La relecture humaine est distincte et reste en attente."),
+        p("L’échantillon historique et le document remis au juriste sont conservés sans retouche. Le seuil proposé exige une vérification matérielle et une qualification motivée ; les écarts et indéterminés restent au dénominateur."),
+        p("Les clés de typage permettent de reproduire les scores ; les règles concernées ne peuvent plus servir à l’aveugle."))
     page("Sources et périmètre", "Deux états de la base LEGI",
         intro("La Direction de l’information légale et administrative (DILA) diffuse les textes consolidés de LEGI sous {l[licence]}."),
         p("La comparaison part de la livraison globale du {origine}. Le programme applique dans l’ordre les {l[increments]} incréments suivants. Il ajoute ou remplace les fichiers XML, puis traite les listes de suppressions de fichiers et de dossiers. L’heure est celle de l’archive, sans déduction de fuseau."),
@@ -323,7 +329,6 @@ def note(c):
         h("Exemple de distinction"),
         p("Créer le devoir de déposer une déclaration relève de OB, même si une date suit. Fixer la seule échéance d’un dépôt déjà prévu relève de DL. Préciser le canal de dépôt relève de PR. Le mot « déclaration » seul ne tranche rien."),
         p("Les {regles} règles publiées se répartissent en {principales} règles principales, {elements} éléments d’énumération et {baremes} lignes de barème. Chaque ligne de tableau reçoit automatiquement l’étiquette « bareme » hors grille. Un barème peut compter plusieurs lignes."),
-        p("Selon {releve}, aucune révision proposée ne concernait les {v[n]} règles du tirage v{v[version]}. Deux fichiers expérimentaux manquent pour le vérifier dans l’export."),
         src("Grilles · {avant[source_guide]} et {apres[source_guide]}. Mesures · tools/note/mesures.json."))
     page("Protocole", "Ce que le lecteur pouvait voir",
         intro("Le lecteur a reçu le guide, les consignes et les citations en contexte. Les étiquettes attendues sont restées masquées jusqu’au dépôt des réponses."),
@@ -408,6 +413,13 @@ def anglais(c):
         p("France’s Directorate of Legal and Administrative Information (DILA) supplies LEGI under {l[licence]}. We applied {l[increments]} updates in order, including deletions, to the {origine} baseline. The archive timestamp has no stated time zone."),
         cadre("A tax specialist has yet to validate these findings. A missing target in the index cannot establish a taxpayer’s liability."),
         src("Data · catalogue/defauts.json, catalogue/SCHEMA.md and results/relecture_cibles_divergentes.json."))
+    page("Scope", "What the catalogue and Calc establish",
+        p("A substitution provision was identified for {publication[substitution]} references, without establishing exact replacements. The legal timeline remains reserved for {publication[reserves_297]} entries. Calc has {publication[calc]} declarations, separate from Lint ({publication[lint]}). The catalogue contains {publication[catalogue_distincts]} distinct statements. None determines tax liability."),
+        p("A substitution provision does not establish a match at subdivision level. Check the instrument, legal effective date and transitional rules."),
+        p("The project AI’s documentary check found {publication[conforme_ia]} conforming records, {publication[ecarts_ia]} discrepancies and {publication[indetermine_ia]} unresolved. This is separate from the human review, which is still pending."),
+        p("The historical sample and the submitted sample are preserved without edits. The proposed threshold requires both documentary accuracy and a reasoned classification, with discrepancies and unresolved findings kept in the denominator."),
+        p("The archived keys allow the typing scores to be reproduced, but the rules concerned cannot be reused in a blind check."),
+        doc.relecture(True))
     page("Method and proof", "From a citation to a checkable claim",
         intro("The snapshot covers {articles} articles and {renvois} cross-references. The dated report counts {f[confirmes]} confirmations out of {f[candidats]} candidates before review."),
         h("How the checks work"),
@@ -425,15 +437,14 @@ def anglais(c):
         p("A language model saw the guide and context, with v{a[guide]} labels hidden. Strict agreement requires matching primary labels. Compatible agreement allows an alternative."),
         accords_recents(c["controles"], True),
         h("How the samples were drawn"),
-        p("Each draw excluded earlier samples. {releve} reports no proposed changes to the v{v[version]} sample. The export lacks both files needed to check this."),
+        p("Each draw excluded earlier samples. {releve} reports no proposed changes to the v{v[version]} sample. The archived keys allow the typing scores to be reproduced, but those rules cannot be used in a future blind check."),
         tableau([15, 26, 17, 22, 20], ["Round", "Seed", "CGI", "Annexes", "Articles"],
                 [[f'v{x["version"]}', x["graine"], x["groupes"]["CGI"]["n"],
                   x["groupes"]["annexes"]["n"], x["articles"]] for x in c["controles"]["tirages"]]),
         p("Pooled strict agreement · {cumul} ({pct_cumul}, {t[niveau]}% Wilson interval of {ic_cumul}, half-width about {marge_cumul} percentage points). The margin of about ± {synth[marge]} percentage points is the rounded mean half-width of the two separate strict intervals. No gain is proven for v{v[guide]}, which has not been adopted."),
         cadre("Both tools come from the same model family and may share errors. Quotas and clustering by article limit generalisation. The share of anomalies the detector misses is unknown."),
         h("Reproduction and next steps"),
-        doc.code("lake build\nbash tools/audit.sh && bash tools/mutation.sh\nbash tools/note/construire.sh"),
-        doc.relecture(True))
+        doc.code("lake build\nbash tools/audit.sh && bash tools/mutation.sh\nbash tools/note/construire.sh"))
     doc.annexes(True)
     return doc.pages
 
@@ -474,6 +485,8 @@ def echantillon(c):
         doc.source("{parent} · {ref_incertaine[description]}"),
         doc.source("LOG · Le lien vise le début de la plage. TMP · Il vise la source de l’échéance. Date future · Fin de la version source ou début de la version cible."),
         p("Comparer le passage à la cible. Motiver son choix entre « conforme », « douteux » si la lecture est ambiguë et « faux » en cas de contradiction."),
+        p("Pour {publication[substitution]} occurrences, une clause de substitution est repérée, sans équivalence certaine de subdivision. Le calendrier du CGI est en réserve pour {publication[reserves_297]} fiches."),
+        p("Calc : {publication[calc]} déclarations distinctes de Lint ({publication[lint]}). Le catalogue a {publication[catalogue_distincts]} énoncés distincts. Ces modèles ne liquident pas l’impôt."),
         h("Accord sur le typage des règles"),
         doc.typage(),
         doc.source("Textes · DILA, LEGI, {l[licence]}. Échantillon sans représentativité statistique revendiquée."),

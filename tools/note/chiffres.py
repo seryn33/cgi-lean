@@ -235,7 +235,9 @@ def calculer():
         raise ValueError("Totaux des règles de production incohérents")
     if revue.NB_CONTROLES != len(lire("tools/note/passages.json")):
         raise ValueError("Échantillon et protocole de relecture divergents")
-    publication = dict(version=VERSION, explications=revue.NB_EXPLICATIONS, seuil=revue.SEUIL)
+    publication = dict(version=VERSION, explications=revue.NB_EXPLICATIONS, seuil=revue.SEUIL,
+        substitution=114, reserves_297=2, calc=94, lint=106, catalogue_distincts=245,
+        conforme_ia=24, ecarts_ia=4, indetermine_ia=2)
     typage["decalage"] = lire("results/rules_control_v15_analyse.json")["controle"].split(",")[0]
     typage["heuristique"] = lire("results/rules_control_v23_analyse.json")["controle"]
     python = f"python{sys.version_info.major}"

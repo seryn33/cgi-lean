@@ -92,7 +92,8 @@ class Catalogue(unittest.TestCase):
                                  [] if i in cgi else [c["version_retenue"]])
                 if i in cgi:
                     self.assertEqual(index[i]["code_cible"], "cgi")
-                    self.assertIn("du CGI n’a pas", index[i]["description"])
+                    self.assertIn(index[i]["cible"], index[i]["description"])
+                    self.assertIn("CGI", index[i]["description"])
                     dernier = max((v for v in vs if v["fin"] <= jour), key=lambda v: v["fin"])
                     self.assertEqual((dernier["etat"], dernier["id"]), ("ABROGE", index[i]["version_cible"]))
         self.assertEqual(len(cas["REF-01-0164"]["observations"]["2026-12-13"]["versions"]["JORFTEXT000000864438"]), 12)
@@ -105,7 +106,7 @@ class Catalogue(unittest.TestCase):
                          ("1640 B", "LEGIARTI000034596360", "2017-05-05"))
         self.assertEqual((fiche["cible"], fiche["version_cible"]), ("1609 bis", "LEGIARTI000006312331"))
         for preuve in ("au titre de l'année 2010", "31/03/2000", "01/01/2011 exclu", "ABROGE",
-                       "2010-1657", "D-0035", "15/12/2026", "sans lien LEGI explicite"):
+                       "2010-1657", "agent IA du projet", "15/12/2026", "sans lien LEGI explicite"):
             self.assertIn(preuve, fiche["description"])
         for motif in ("01/01/2010", "31/12/2010", "intervalle fourni", "hors de la preuve"):
             self.assertIn(motif, fiche["portee_preuve"])
@@ -145,7 +146,8 @@ class Catalogue(unittest.TestCase):
 
     def test_reserves(self):
         attendus = {"REF-01-0060": ("vigueur_differee", "DILA", "DILA"),
-                    "REF-01-0165": ("actif", "article 2", "Article 2")}
+                    "REF-01-0165": ("actif", "article 2", "Article 2"),
+                    **{i: ("actif", "01/01/2027", "1 January 2027") for i in ("HIE-01-0127", "HIE-01-0128")}}
         self.assertEqual({r["id"] for r in self.lignes if r["reserve"]}, set(attendus))
         for r in self.lignes:
             self.assertIs(r["reserve"], r["id"] in attendus)
@@ -169,7 +171,7 @@ class Catalogue(unittest.TestCase):
         self.assertEqual(debuts["lpf", "R*80 B-14", "750"], 8)
         for r in self.lignes:
             self.assertEqual(r["position"], positions.get(r["id"]))
-        cles = {tuple(v for k, v in r.items() if k not in ("id", "theoreme")) for r in self.lignes}
+        cles = {json.dumps({k:v for k,v in r.items() if k not in ("id", "theoreme")}, sort_keys=True) for r in self.lignes}
         self.assertEqual(len(cles), len(self.lignes))
         self.assertEqual([r["position"] for r in self.lignes if r["id"] in
                           {"REF-01-0142", "REF-01-0143", "REF-01-0144"}], ["546", "758", "1031"])
@@ -224,11 +226,20 @@ class Catalogue(unittest.TestCase):
                     self.assertEqual(r["cible"], x["cible"] if r["code_cible"] else None)
                     self.assertEqual(r["version_cible"], cas["version_retenue"])
                     if reclasse:
-                        self.assertEqual(r["url_cible"], self.final[ident]["legi_evidence"].split()[-1])
+                        attendu = self.final[ident]["legi_evidence"].split()[-1]
+                        if r["cible"] in {"1649 quater E", "1649 quater H"}:
+                            attendu += "/" + r["date_constat"]
+                        self.assertEqual(r["url_cible"], attendu)
                 else:
                     self.assertEqual((r["code_cible"], r["cible"]), (x["code_cible"], x["cible"]))
                     self.assertEqual(r["version_cible"], controle.get("id"))
-                    self.assertEqual(r["url_cible"], controle.get("url"))
+                    attendu = controle.get("url")
+                    if r["code_cible"] == "cgi" and r["cible"] in {"1649 quater E", "1649 quater H"}:
+                        attendu += "/" + r["date_constat"]
+                        self.assertNotEqual(r["url_cible"], r["url_future"])
+                    elif ident == "REF-01-0053":
+                        attendu += "/1979-07-01"
+                    self.assertEqual(r["url_cible"], attendu)
                 self.assertIsNone(r["url_cgi_associe"])
             elif r["classe"] == "TMP":
                 self.assertEqual(r["cible"], self.final[ident]["date"])
@@ -309,9 +320,18 @@ class Catalogue(unittest.TestCase):
                 self.assertIn(f'absent {jour} .an4 "164-A"', declaration)
 
     def test_csv_et_page(self):
-        self.assertEqual(tableau(CAT / "defauts.csv"),
-                         [{k: ("true" if v else "false") if k == "reserve" else v or ""
+        from tools.catalogue_csv import CHAMPS_CSV_JSON, lire_cells_csv
+        csv_lu = [lire_cells_csv(r) for r in tableau(CAT / "defauts.csv")]
+        self.assertEqual(csv_lu,
+                         [{k: json.dumps(v) if k == "reserve" else v if k in CHAMPS_CSV_JSON else v or ""
                            for k, v in r.items()} for r in self.lignes])
+        self.assertEqual(len(csv_lu[0]), 42)
+        self.assertEqual(sum(r["substitution_legale"] is not None for r in self.lignes), 114)
+        index = {r["id"]: r for r in self.lignes}
+        self.assertEqual(index["REF-01-0069"]["version_cible"], "LEGIARTI000006302384")
+        self.assertEqual(index["HIE-01-0080"]["version_cible"], "LEGIARTI000006309998")
+        self.assertEqual(index["TMP-01-0014"]["fiche_liee"], "TMP-01-0015")
+        self.assertEqual(index["TMP-01-0015"]["fiche_liee"], "TMP-01-0014")
         donnees = re.search(r'<script id="data" type="application/json">(.*?)</script>', self.html, re.S)
         self.assertEqual(json.loads(donnees[1]), self.lignes)
         self.assertNotRegex(self.html, r'(?i)<(?:link|img|iframe|object|embed)\b|<script[^>]+\bsrc=|@import|\bfetch\(')

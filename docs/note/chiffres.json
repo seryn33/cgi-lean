@@ -1,9 +1,17 @@
 {
   "python": "python3",
   "publication": {
-    "version": "1.0.0-rc7base",
+    "version": "1.0.0-rc8",
     "explications": 20,
-    "seuil": 28
+    "seuil": 28,
+    "substitution": 114,
+    "reserves_297": 2,
+    "calc": 94,
+    "lint": 106,
+    "catalogue_distincts": 245,
+    "conforme_ia": 24,
+    "ecarts_ia": 4,
+    "indetermine_ia": 2
   },
   "externe": null,
   "legi": {
@@ -224,7 +232,10 @@
       "acte_correcteur": "Décret n°2026-1073 du 19 novembre 2026 - art. 1",
       "id_acte": "JORFTEXT000055119451",
       "article_acte": "LEGIARTI000055121781",
-      "url_acte": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055119451"
+      "url_acte": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055119451",
+      "acte_abrogation_cible": null,
+      "substitution_legale": null,
+      "fiche_liee": null
     },
     "theoremes": 273
   },
@@ -260,8 +271,8 @@
               "k": 13,
               "pct": 86.66666666666667,
               "ic95": [
-                62.11801716767766,
-                96.26387408969346
+                62.1180171677,
+                96.2638740897
               ],
               "affichage": {
                 "accord": "13/15",
@@ -276,8 +287,8 @@
               "k": 13,
               "pct": 86.66666666666667,
               "ic95": [
-                62.11801716767766,
-                96.26387408969346
+                62.1180171677,
+                96.2638740897
               ],
               "affichage": {
                 "accord": "13/15",
@@ -295,8 +306,8 @@
               "k": 38,
               "pct": 84.44444444444444,
               "ic95": [
-                71.21609112760373,
-                92.25457651524174
+                71.2160911276,
+                92.2545765152
               ],
               "affichage": {
                 "accord": "38/45",
@@ -311,8 +322,8 @@
               "k": 40,
               "pct": 88.88888888888889,
               "ic95": [
-                76.50090300423143,
-                95.1595282054328
+                76.5009030042,
+                95.1595282054
               ],
               "affichage": {
                 "accord": "40/45",
@@ -413,8 +424,8 @@
               "k": 36,
               "pct": 80.0,
               "ic95": [
-                66.177030883858,
-                89.10387319216872
+                66.1770308839,
+                89.1038731922
               ],
               "affichage": {
                 "accord": "36/45",
@@ -429,8 +440,8 @@
               "k": 38,
               "pct": 84.44444444444444,
               "ic95": [
-                71.21609112760373,
-                92.25457651524174
+                71.2160911276,
+                92.2545765152
               ],
               "affichage": {
                 "accord": "38/45",
@@ -448,8 +459,8 @@
               "k": 12,
               "pct": 80.0,
               "ic95": [
-                54.81455128483065,
-                92.95245065301845
+                54.8145512848,
+                92.952450653
               ],
               "affichage": {
                 "accord": "12/15",
@@ -464,8 +475,8 @@
               "k": 12,
               "pct": 80.0,
               "ic95": [
-                54.81455128483065,
-                92.95245065301845
+                54.8145512848,
+                92.952450653
               ],
               "affichage": {
                 "accord": "12/15",
@@ -569,8 +580,8 @@
       "k": 99,
       "pct": 82.5,
       "ic95": [
-        74.72429012735073,
-        88.25946405543354
+        74.7242901274,
+        88.2594640554
       ],
       "affichage": {
         "accord": "99/120",
@@ -591,8 +602,8 @@
           "k": 40,
           "pct": 66.66666666666666,
           "ic95": [
-            54.05686645211969,
-            77.2707384764773
+            54.0568664521,
+            77.2707384765
           ],
           "affichage": {
             "accord": "40/60",
@@ -607,8 +618,8 @@
           "k": 49,
           "pct": 81.66666666666667,
           "ic95": [
-            70.08024625353195,
-            89.44220311080235
+            70.0802462535,
+            89.4422031108
           ],
           "affichage": {
             "accord": "49/60",
@@ -628,8 +639,8 @@
           "k": 49,
           "pct": 81.66666666666667,
           "ic95": [
-            70.08024625353195,
-            89.44220311080235
+            70.0802462535,
+            89.4422031108
           ],
           "affichage": {
             "accord": "49/60",
@@ -644,8 +655,8 @@
           "k": 54,
           "pct": 90.0,
           "ic95": [
-            79.85053527602123,
-            95.33571655261159
+            79.850535276,
+            95.3357165526
           ],
           "affichage": {
             "accord": "54/60",
@@ -665,8 +676,8 @@
           "k": 48,
           "pct": 80.0,
           "ic95": [
-            68.2181941943721,
-            88.17149467710252
+            68.2181941944,
+            88.1714946771
           ],
           "affichage": {
             "accord": "48/60",
@@ -681,8 +692,8 @@
           "k": 52,
           "pct": 86.66666666666667,
           "ic95": [
-            75.83484032350039,
-            93.08589051941303
+            75.8348403235,
+            93.0858905194
           ],
           "affichage": {
             "accord": "52/60",
@@ -702,8 +713,8 @@
           "k": 41,
           "pct": 68.33333333333333,
           "ic95": [
-            55.76623297382323,
-            78.69413244763348
+            55.7662329738,
+            78.6941324476
           ],
           "affichage": {
             "accord": "41/60",
@@ -718,8 +729,8 @@
           "k": 43,
           "pct": 71.66666666666667,
           "ic95": [
-            59.23271483560883,
-            81.49317157156729
+            59.2327148356,
+            81.4931715716
           ],
           "affichage": {
             "accord": "43/60",
@@ -739,8 +750,8 @@
           "k": 50,
           "pct": 83.33333333333334,
           "ic95": [
-            71.96838683638548,
-            90.68682302080853
+            71.9683868364,
+            90.6868230208
           ],
           "affichage": {
             "accord": "50/60",
@@ -755,8 +766,8 @@
           "k": 56,
           "pct": 93.33333333333333,
           "ic95": [
-            84.07464268680285,
-            97.37713012754938
+            84.0746426868,
+            97.3771301275
           ],
           "affichage": {
             "accord": "56/60",
@@ -776,8 +787,8 @@
           "k": 44,
           "pct": 73.33333333333333,
           "ic95": [
-            60.99128690331635,
-            82.86735999671944
+            60.9912869033,
+            82.8673599967
           ],
           "affichage": {
             "accord": "44/60",
@@ -792,8 +803,8 @@
           "k": 50,
           "pct": 83.33333333333334,
           "ic95": [
-            71.96838683638548,
-            90.68682302080853
+            71.9683868364,
+            90.6868230208
           ],
           "affichage": {
             "accord": "50/60",
@@ -813,8 +824,8 @@
           "k": 56,
           "pct": 93.33333333333333,
           "ic95": [
-            84.07464268680285,
-            97.37713012754938
+            84.0746426868,
+            97.3771301275
           ],
           "affichage": {
             "accord": "56/60",
@@ -829,8 +840,8 @@
           "k": 58,
           "pct": 96.66666666666667,
           "ic95": [
-            88.6362257256914,
-            99.0810680743802
+            88.6362257257,
+            99.0810680744
           ],
           "affichage": {
             "accord": "58/60",
@@ -850,8 +861,8 @@
           "k": 49,
           "pct": 81.66666666666667,
           "ic95": [
-            70.08024625353195,
-            89.44220311080235
+            70.0802462535,
+            89.4422031108
           ],
           "affichage": {
             "accord": "49/60",
@@ -866,8 +877,8 @@
           "k": 57,
           "pct": 95.0,
           "ic95": [
-            86.29948352365147,
-            98.28504978356042
+            86.2994835237,
+            98.2850497836
           ],
           "affichage": {
             "accord": "57/60",
@@ -887,8 +898,8 @@
           "k": 47,
           "pct": 78.33333333333333,
           "ic95": [
-            66.37997242680522,
-            86.87695595180968
+            66.3799724268,
+            86.8769559518
           ],
           "affichage": {
             "accord": "47/60",
@@ -903,8 +914,8 @@
           "k": 55,
           "pct": 91.66666666666666,
           "ic95": [
-            81.93105798166557,
-            96.38795433982693
+            81.9310579817,
+            96.3879543398
           ],
           "affichage": {
             "accord": "55/60",
@@ -924,8 +935,8 @@
           "k": 23,
           "pct": 38.333333333333336,
           "ic95": [
-            27.088272374082024,
-            50.982404175900065
+            27.0882723741,
+            50.9824041759
           ],
           "affichage": {
             "accord": "23/60",
@@ -940,8 +951,8 @@
           "k": 25,
           "pct": 41.66666666666667,
           "ic95": [
-            30.064278558341616,
-            54.27191897735987
+            30.0642785583,
+            54.2719189774
           ],
           "affichage": {
             "accord": "25/60",
@@ -961,8 +972,8 @@
           "k": 37,
           "pct": 61.66666666666667,
           "ic95": [
-            49.01759582409994,
-            72.91172762591798
+            49.0175958241,
+            72.9117276259
           ],
           "affichage": {
             "accord": "37/60",
@@ -977,8 +988,8 @@
           "k": 44,
           "pct": 73.33333333333333,
           "ic95": [
-            60.99128690331635,
-            82.86735999671944
+            60.9912869033,
+            82.8673599967
           ],
           "affichage": {
             "accord": "44/60",
@@ -998,8 +1009,8 @@
           "k": 42,
           "pct": 70.0,
           "ic95": [
-            57.49129205308551,
-            80.10183386123089
+            57.4912920531,
+            80.1018338612
           ],
           "affichage": {
             "accord": "42/60",
@@ -1014,8 +1025,8 @@
           "k": 44,
           "pct": 73.33333333333333,
           "ic95": [
-            60.99128690331635,
-            82.86735999671944
+            60.9912869033,
+            82.8673599967
           ],
           "affichage": {
             "accord": "44/60",
@@ -1035,8 +1046,8 @@
           "k": 44,
           "pct": 73.33333333333333,
           "ic95": [
-            60.99128690331635,
-            82.86735999671944
+            60.9912869033,
+            82.8673599967
           ],
           "affichage": {
             "accord": "44/60",
@@ -1051,8 +1062,8 @@
           "k": 45,
           "pct": 75.0,
           "ic95": [
-            62.76792992295218,
-            84.22347746994332
+            62.767929923,
+            84.2234774699
           ],
           "affichage": {
             "accord": "45/60",
@@ -1072,8 +1083,8 @@
           "k": 44,
           "pct": 73.33333333333333,
           "ic95": [
-            60.99128690331635,
-            82.86735999671944
+            60.9912869033,
+            82.8673599967
           ],
           "affichage": {
             "accord": "44/60",
@@ -1088,8 +1099,8 @@
           "k": 44,
           "pct": 73.33333333333333,
           "ic95": [
-            60.99128690331635,
-            82.86735999671944
+            60.9912869033,
+            82.8673599967
           ],
           "affichage": {
             "accord": "44/60",
@@ -1109,8 +1120,8 @@
           "k": 44,
           "pct": 73.33333333333333,
           "ic95": [
-            60.99128690331635,
-            82.86735999671944
+            60.9912869033,
+            82.8673599967
           ],
           "affichage": {
             "accord": "44/60",
@@ -1125,8 +1136,8 @@
           "k": 51,
           "pct": 85.0,
           "ic95": [
-            73.88541093022145,
-            91.90255941983226
+            73.8854109302,
+            91.9025594198
           ],
           "affichage": {
             "accord": "51/60",
@@ -1146,8 +1157,8 @@
           "k": 44,
           "pct": 73.33333333333333,
           "ic95": [
-            60.99128690331635,
-            82.86735999671944
+            60.9912869033,
+            82.8673599967
           ],
           "affichage": {
             "accord": "44/60",
@@ -1162,8 +1173,8 @@
           "k": 46,
           "pct": 76.66666666666667,
           "ic95": [
-            64.56372962239806,
-            85.56043826335717
+            64.5637296224,
+            85.5604382634
           ],
           "affichage": {
             "accord": "46/60",
@@ -1184,8 +1195,8 @@
           "k": 51,
           "pct": 85.0,
           "ic95": [
-            73.88541093022145,
-            91.90255941983226
+            73.8854109302,
+            91.9025594198
           ],
           "affichage": {
             "accord": "51/60",
@@ -1200,8 +1211,8 @@
           "k": 53,
           "pct": 88.33333333333333,
           "ic95": [
-            77.82121197582914,
-            94.23227935994394
+            77.8212119758,
+            94.2322793599
           ],
           "affichage": {
             "accord": "53/60",
@@ -1222,8 +1233,8 @@
           "k": 48,
           "pct": 80.0,
           "ic95": [
-            68.2181941943721,
-            88.17149467710252
+            68.2181941944,
+            88.1714946771
           ],
           "affichage": {
             "accord": "48/60",
@@ -1238,8 +1249,8 @@
           "k": 50,
           "pct": 83.33333333333334,
           "ic95": [
-            71.96838683638548,
-            90.68682302080853
+            71.9683868364,
+            90.6868230208
           ],
           "affichage": {
             "accord": "50/60",
@@ -1364,7 +1375,7 @@
         "classe": "REF",
         "classe_fr": "Renvoi sans cible en vigueur",
         "classe_en": "Reference with no target in force",
-        "description": "Au 13/12/2026, le renvoi de la note de l’article 1402 du CGI vers l’article 861 du CGI n’a pas de cible en vigueur dans le corpus.",
+        "description": "Une note sous CGI 1402 mentionne CGI 861. La dernière version retrouvée du 861 prend fin le 27 mars 2004 ; ne pas assimiler cette note au dispositif de l’article.",
         "extrait": "articles 860 et 861",
         "position": "417",
         "theoreme": "CgiLean.Catalogue.ref_01_0004",
@@ -1387,6 +1398,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Les obligations des notaires, avocats et avoués sont précisées aux articles 860 et 861.",
         "explication": "La note de l’article 1402 cite deux articles du CGI. Le second, l’article 861, n’a pas de version en vigueur dans le corpus à la date du constat."
       },
@@ -1407,7 +1421,7 @@
         "classe": "REF",
         "classe_fr": "Signal écarté après relecture",
         "classe_en": "Finding excluded after review",
-        "description": "Au II, 1, a) de l’article 1640 B du CGI, la dérogation « au titre de l'année 2010 » vise l’article 1609 bis dans sa rédaction applicable cette année-là. Sa dernière version (LEGIARTI000006312331, état ABROGE), en vigueur du 31/03/2000 au 01/01/2011 exclu, couvre toute l’année 2010. L’article 108, XIX, C, 1 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 abroge l’article 1609 bis à compter des impositions de 2011. La version de l’article 1640 B (LEGIARTI000034596360, état VIGUEUR depuis le 05/05/2017) conserve ce dispositif historique. La relecture documentaire externe du 15/12/2026 (D-0035) conclut pour le même motif « REF-01-0024, conforme à tort ». L’exclusion repose sur cette lecture temporelle du passage, sans lien LEGI explicite.",
+        "description": "Au II, 1, a) de l’article 1640 B du CGI, la dérogation « au titre de l'année 2010 » vise l’article 1609 bis dans sa rédaction applicable cette année-là. Sa dernière version (LEGIARTI000006312331, état ABROGE), en vigueur du 31/03/2000 au 01/01/2011 exclu, couvre toute l’année 2010. L’article 108, XIX, C, 1 de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011 abroge l’article 1609 bis à compter des impositions de 2011. La version de l’article 1640 B (LEGIARTI000034596360, état VIGUEUR depuis le 05/05/2017) conserve ce dispositif historique. Le contrôle documentaire par un agent IA du projet du 15/12/2026 conclut pour le même motif « REF-01-0024, conforme à tort ». L’exclusion repose sur cette lecture temporelle du passage, sans lien LEGI explicite.",
         "extrait": "articles 1379,1586,1599 bis, 1609 bis, 1609 quinquies C, 1609 nonies B et 1609 nonies C",
         "position": "1235",
         "theoreme": "CgiLean.Catalogue.ref_01_0024",
@@ -1430,6 +1444,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "et des articles 1379,1586,1599 bis, 1609 bis, 1609 quinquies C, 1609 nonies B et 1609 nonies C du présent code",
         "explication": "La suite de la phrase de l’article 1640 B précise « au titre de l’année 2010 ». L’article 1609 bis était en vigueur toute cette année-là. Sa dernière version a pris fin le 01/01/2011. Cette lecture temporelle, sans lien LEGI explicite, justifie l’exclusion."
       },
@@ -1473,6 +1490,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "ainsi que des articles 1464,1464 A, 1464 F, 1464 H, 1464 İ, 1464 M, 1469 A quater, 1518 A, 1518 A ter, 1518 A quater et 1647 D",
         "explication": "Deux références de l’article 1640 se terminent par « A quater ». Le signal concerne celle dont le numéro est le plus petit, l’article 1469 A quater, absent de la version du CGI consultée."
       },
@@ -1488,12 +1508,12 @@
         "code_cible": "an2",
         "cible": "384 septies-0 K",
         "version_cible": "LEGIARTI000006296341",
-        "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006296341",
+        "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006296341/1979-07-01",
         "url_cgi_associe": null,
         "classe": "REF",
         "classe_fr": "Renvoi sans cible en vigueur",
         "classe_en": "Reference with no target in force",
-        "description": "Au 13/12/2026, le renvoi de la note de l’article 1741 A du CGI vers l’article 384 septies-0 K de l’annexe II du CGI n’a pas de cible en vigueur dans le corpus.",
+        "description": "Une note sous CGI 1741 A renvoie à une série de l’annexe II qui se termine à 384 septies-0 K. La version officielle consultée (LEGIARTI000006296341) prend fin le 1er janvier 1982.",
         "extrait": "art. 384 septies-0 A à 384 septies-0 D et 384 septies-0 I à 384 septies-0 K",
         "position": "1436",
         "theoreme": "CgiLean.Catalogue.ref_01_0053",
@@ -1516,6 +1536,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Voir Annexe II, art. 384 septies-0 A à 384 septies-0 D et 384 septies-0 I à 384 septies-0 K.",
         "explication": "La note de l’article 1741 A indique deux séries d’articles de l’annexe II. La seconde finit à l’article 384 septies-0 K, que l’index ne retrouve pas parmi les articles en vigueur."
       },
@@ -1534,9 +1557,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048639264",
         "url_cgi_associe": null,
         "classe": "REF",
-        "classe_fr": "Renvoi sans cible en vigueur",
-        "classe_en": "Reference with no target in force",
-        "description": "Au 13/12/2026, le renvoi de l’article 1753 du CGI vers l’article 1810 du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "Référence affichée : CGI 1810. L’ordonnance 2026-265, art. 6, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.",
         "extrait": "articles 1789 et 1790,1810 et 1815",
         "position": "539",
         "theoreme": "CgiLean.Catalogue.ref_01_0055",
@@ -1559,6 +1582,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "6",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2026-265",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053791010/2026-05-03"
+        },
+        "substitution_legale": {
+          "acte": "2026-265",
+          "article": "3",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2026-05-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053791010/2026-05-03"
+        },
+        "fiche_liee": null,
         "passage": "à l'article 1788 A, aux articles 1789 et 1790,1810 et 1815, aux articles 1837 à 1839,1840 B, 1840 I et 1840 O à 1840 Q",
         "explication": "Malgré l’absence d’espace après la virgule, le numéro 1810 désigne un article distinct de celui qui le précède. Le corpus ne donne aucune version de cet article en vigueur à la date du constat."
       },
@@ -1579,7 +1620,7 @@
         "classe": "REF",
         "classe_fr": "Renvoi sans cible en vigueur",
         "classe_en": "Reference with no target in force",
-        "description": "Au 13/12/2026, le renvoi de la note de l’article 239 quater du CGI vers l’article 40 quinquies du CGI n’a pas de cible en vigueur dans le corpus.",
+        "description": "Une note sous CGI 239 quater cite notamment CGI 40 quinquies. Sa dernière version (LEGIARTI000006302384, état ABROGE) prend fin le 1er janvier 2014. La note est distincte du dispositif.",
         "extrait": "art. 39 quinquies C, 40 quinquies et 93 ter",
         "position": "985",
         "theoreme": "CgiLean.Catalogue.ref_01_0069",
@@ -1602,6 +1643,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Voir art. 39 quinquies C, 40 quinquies et 93 ter.",
         "explication": "La note de l’article 239 quater contient trois références. Celle du milieu, l’article 40 quinquies, ne correspond à aucun article en vigueur du CGI dans le corpus."
       },
@@ -1620,9 +1664,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006305003",
         "url_cgi_associe": null,
         "classe": "REF",
-        "classe_fr": "Renvoi sans cible en vigueur",
-        "classe_en": "Reference with no target in force",
-        "description": "Au 13/12/2026, le renvoi de l’article 332 du CGI vers l’article 316 du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "Référence affichée : CGI 316. L’ordonnance 2021-1843, art. 10, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.",
         "extrait": "articles 315 et 316",
         "position": "410",
         "theoreme": "CgiLean.Catalogue.ref_01_0098",
@@ -1645,6 +1689,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "10",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2021-1843",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000044590230"
+        },
+        "substitution_legale": {
+          "acte": "2021-1843",
+          "article": "3",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2022-01-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044595086/2026-04-15"
+        },
+        "fiche_liee": null,
         "passage": "les personnes ou sociétés qui distillent ou rectifient des produits d'achat ou des matières de récolte autres que celles visées aux articles 315 et 316.",
         "explication": "L’article 332 cite deux articles consécutifs du CGI. Le second, 316, manque dans l’index en vigueur. L’abrogation différée concerne l’article qui les cite."
       },
@@ -1663,9 +1725,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304899",
         "url_cgi_associe": null,
         "classe": "REF",
-        "classe_fr": "Renvoi sans cible en vigueur",
-        "classe_en": "Reference with no target in force",
-        "description": "Au 13/12/2026, le renvoi de l’article 524 du CGI vers l’article 535 du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "CGI 524 affiche encore une référence au I, alinéa 2 du CGI 535 ; la version retrouvée du 535 finit le 1er juillet 2025. La convention d’habilitation et la responsabilité de la concordance du titre se retrouvent dans le code de commerce L. 832-4, en lien avec L. 833-1. Ne pas en déduire la date de sortie de chaque disposition de 524.",
         "extrait": "article 535",
         "position": "1124",
         "theoreme": "CgiLean.Catalogue.ref_01_0107",
@@ -1688,6 +1750,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "25",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2023-1210",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048624942/2026-10-04"
+        },
+        "substitution_legale": {
+          "acte": "2023-1210",
+          "article": "7, al. 2",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2025-07-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048624906/2026-10-04"
+        },
+        "fiche_liee": null,
         "passage": "Lorsque les professionnels bénéficient de l'habilitation prévue au deuxième alinéa du I de l'article 535",
         "explication": "La base signale une abrogation différée de l’article 524 du CGI. À la date du constat, celui-ci renvoie encore à l’article 535, déjà absent de l’index en vigueur."
       },
@@ -1731,6 +1811,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "les immeubles ou fractions d'immeubles mentionnés aux articles 710 et 711, à concurrence des trois-quarts de leur valeur",
         "explication": "Dans le passage « articles 710 et 711 », c’est le plus petit numéro qui pose question. Le catalogue ne trouve pas d’article 710 en vigueur dans le CGI."
       },
@@ -1774,6 +1857,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Les articles 38 à 41,44 à 56 et l'article R. 30-1 du livre des procédures fiscales s'appliquent aux propriétaires récoltants",
         "explication": "Pour suivre le renvoi de l’article 37 de l’annexe I, il faut ouvrir le livre des procédures fiscales. Le catalogue n’y trouve aucune version en vigueur de l’article R. 30-1, même en ignorant le tiret."
       },
@@ -1817,6 +1903,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "une caution solvable qui garantit à l'administration des douanes et droits indirects le paiement du précompte sur remise prévue à l'article 281.",
         "explication": "L’article 276 renvoie à l’article 281 de la même annexe, absent de l’index en vigueur. Le changement prévu le 01/08/2027 concerne l’article qui fait le renvoi."
       },
@@ -1835,9 +1924,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041472213",
         "url_cgi_associe": null,
         "classe": "HIE",
-        "classe_fr": "Renvoi d’une annexe au CGI sans cible en vigueur",
-        "classe_en": "Reference from an annex to the CGI with no target in force on the observation date",
-        "description": "Au 13/12/2026, le renvoi de l’article 286 I de l’annexe II du CGI vers l’article 302 M ter du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "Référence affichée : CGI 302 M ter. L’ordonnance 2021-1843, art. 10, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.",
         "extrait": "articles 302 M, 302 M bis et 302 M ter",
         "position": "6464",
         "theoreme": "CgiLean.Catalogue.hie_01_0004",
@@ -1860,6 +1949,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "10",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2021-1843",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000044590230"
+        },
+        "substitution_legale": {
+          "acte": "2021-1843",
+          "article": "3",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2022-01-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044595086/2026-04-15"
+        },
+        "fiche_liee": null,
         "passage": "La validation des documents mentionnés aux articles 302 M, 302 M bis et 302 M ter du code général des impôts pour l'expédition ou l'enlèvement des produits vitivinicoles",
         "explication": "L’article 286 I de l’annexe II énumère trois variantes d’un même numéro du CGI. Le catalogue ne trouve aucune version en vigueur de la variante « ter », l’article 302 M ter."
       },
@@ -1878,9 +1985,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043662353",
         "url_cgi_associe": null,
         "classe": "HIE",
-        "classe_fr": "Renvoi d’une annexe au CGI sans cible en vigueur",
-        "classe_en": "Reference from an annex to the CGI with no target in force on the observation date",
-        "description": "Au 13/12/2026, le renvoi de l’article 286 J de l’annexe II du CGI vers l’article 575 A du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "Référence affichée : CGI 575 A. L’ordonnance 2021-1843, art. 10, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.",
         "extrait": "article 575 A",
         "position": "5075",
         "theoreme": "CgiLean.Catalogue.hie_01_0007",
@@ -1903,6 +2010,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "10",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2021-1843",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000044590230"
+        },
+        "substitution_legale": {
+          "acte": "2021-1843",
+          "article": "3",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2022-01-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044595086/2026-04-15"
+        },
+        "fiche_liee": null,
         "passage": "Pour les produits mentionnés à l'article 575 A du code général des impôts, les entrepositaires agréés",
         "explication": "L’article 286 J de l’annexe II renvoie au CGI. La lettre A fait partie du numéro recherché. Le corpus ne contient aucune version en vigueur de l’article 575 A."
       },
@@ -1921,9 +2046,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304726",
         "url_cgi_associe": null,
         "classe": "HIE",
-        "classe_fr": "Renvoi d’une annexe au CGI sans cible en vigueur",
-        "classe_en": "Reference from an annex to the CGI with no target in force on the observation date",
-        "description": "Au 13/12/2026, le renvoi de l’article 289 de l’annexe II du CGI vers l’article 306 du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "Référence affichée : CGI 306. L’ordonnance 2023-1210, art. 25, a abrogé l’ancienne disposition. Son art. 7, al. 2 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.",
         "extrait": "article 306",
         "position": "2225",
         "theoreme": "CgiLean.Catalogue.hie_01_0018",
@@ -1946,6 +2071,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "25",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2023-1210",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048624942/2026-10-04"
+        },
+        "substitution_legale": {
+          "acte": "2023-1210",
+          "article": "7, al. 2",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2025-07-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000048624906/2026-10-04"
+        },
+        "fiche_liee": null,
         "passage": "prévue par l'article 306 du code général des impôts et l'article 50 C de l'annexe IV au même code",
         "explication": "Ce renvoi de l’article 289 de l’annexe II vise un numéro sans lettre, l’article 306 du CGI. Le catalogue fournit un lien vers cet article mais n’en recense aucune version en vigueur."
       },
@@ -1964,9 +2107,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041472213",
         "url_cgi_associe": null,
         "classe": "HIE",
-        "classe_fr": "Renvoi d’une annexe au CGI sans cible en vigueur",
-        "classe_en": "Reference from an annex to the CGI with no target in force on the observation date",
-        "description": "Au 13/12/2026, le renvoi de l’article 289 de l’annexe II du CGI vers l’article 302 M ter du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "Référence affichée : CGI 302 M ter. L’ordonnance 2021-1843, art. 10, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.",
         "extrait": "articles 302 M, 302 M bis et 302 M ter",
         "position": "5350",
         "theoreme": "CgiLean.Catalogue.hie_01_0022",
@@ -1989,6 +2132,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "10",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2021-1843",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000044590230"
+        },
+        "substitution_legale": {
+          "acte": "2021-1843",
+          "article": "3",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2022-01-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044595086/2026-04-15"
+        },
+        "fiche_liee": null,
         "passage": "après présentation d'un des documents mentionnés aux articles 302 M, 302 M bis et 302 M ter du code général des impôts",
         "explication": "Dans la liste de l’article 289 de l’annexe II, la mention « ter » distingue la cible de ses voisines. Aucune version en vigueur de l’article 302 M ter ne figure dans l’index du CGI."
       },
@@ -2032,6 +2193,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Autorisation d'employer des empreintes fiscales en lieu et place de vignettes, prévue par le II de l'article 54 A de l'annexe IV au code général des impôts",
         "explication": "Ce passage de l’article 289 fait passer le lecteur de l’annexe II à l’annexe IV. Dans cette dernière, le catalogue ne trouve pas d’article 54 A en vigueur."
       },
@@ -2075,6 +2239,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "n'a pas bénéficié pour cet immeuble des réductions d'impôt prévues aux articles 199 undecies et 199 undecies A du code général des impôts",
         "explication": "L’article 294 E de l’annexe II cite deux articles du CGI que seule la lettre A distingue. La référence sans cette lettre, l’article 199 undecies, manque dans l’index en vigueur."
       },
@@ -2093,9 +2260,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043829240",
         "url_cgi_associe": null,
         "classe": "HIE",
-        "classe_fr": "Renvoi d’une annexe au CGI sans cible en vigueur",
-        "classe_en": "Reference from an annex to the CGI with no target in force on the observation date",
-        "description": "Au 13/12/2026, le renvoi de l’article 111-0 HD de l’annexe III du CGI vers l’article 302 F bis du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "Référence affichée : CGI 302 F bis. L’ordonnance 2021-1843, art. 10, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.",
         "extrait": "article 302 F bis",
         "position": "30",
         "theoreme": "CgiLean.Catalogue.hie_01_0066",
@@ -2118,6 +2285,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "10",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2021-1843",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000044590230"
+        },
+        "substitution_legale": {
+          "acte": "2021-1843",
+          "article": "3",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2022-01-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044595086/2026-04-15"
+        },
+        "fiche_liee": null,
         "passage": "Pour l'application du 3° de l'article 302 F bis du code général des impôts, la navigation maritime",
         "explication": "Le numéro avec tiret désigne l’article 111-0 HD de l’annexe III. Le renvoi vise l’article 302 F bis du CGI, dont le corpus ne contient aucune version en vigueur."
       },
@@ -2136,9 +2321,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000041472213",
         "url_cgi_associe": null,
         "classe": "HIE",
-        "classe_fr": "Renvoi d’une annexe au CGI sans cible en vigueur",
-        "classe_en": "Reference from an annex to the CGI with no target in force on the observation date",
-        "description": "Au 13/12/2026, le renvoi de l’article 111 M de l’annexe III du CGI vers l’article 302 M ter du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "Référence affichée : CGI 302 M ter. L’ordonnance 2021-1843, art. 10, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.",
         "extrait": "article 302 M ter",
         "position": "364",
         "theoreme": "CgiLean.Catalogue.hie_01_0071",
@@ -2161,6 +2346,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "10",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2021-1843",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000044590230"
+        },
+        "substitution_legale": {
+          "acte": "2021-1843",
+          "article": "3",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2022-01-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044595086/2026-04-15"
+        },
+        "fiche_liee": null,
         "passage": "sous couvert du document administratif électronique mentionné à l'article 302 M ter du code précité",
         "explication": "La lettre M figure dans les deux numéros. Dans l’annexe III, l’article 111 M est présent, mais sa cible dans le CGI, l’article 302 M ter, manque dans l’index en vigueur."
       },
@@ -2204,6 +2407,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "La déclaration prévue à l'article 527 du code général des impôts mentionne le nombre des ouvrages en platine, en or et en argent",
         "explication": "L’article 209-0 A de l’annexe III invite à consulter l’article 527 du CGI. Le lien cible permet de retrouver une rédaction de cet article. Le corpus n’en donne aucune en vigueur au jour du constat."
       },
@@ -2247,6 +2453,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Un document indiquant les sociétés du groupe relevant des dispositions des articles 44 octies, 44 octies A, 44 duodecies et 44 terdecies du code général des impôts",
         "explication": "La liste de l’article 46 quater-0 ZL commence par deux références presque identiques. Celle qui se termine par « octies » sans lettre A, l’article 44 octies, manque dans l’index du CGI en vigueur."
       },
@@ -2290,6 +2499,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "alinéa du b du 3° de l'article 1561 du code général des impôts est applicable aux compétitions relevant des activités sportives ci-après",
         "explication": "L’article 126 F figure dans l’annexe IV à la date du constat. Le corpus ne contient aucune version en vigueur de l’article 1561 du CGI auquel il renvoie."
       },
@@ -2333,6 +2545,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Pour l'application de l'article 1564 du code général des impôts, les organisateurs de réunions sportives et les exploitants de spectacles peuvent utiliser un système informatisé",
         "explication": "L’article 131 A de l’annexe IV contient plusieurs renvois au CGI à vérifier. Celui-ci vise l’article 1564, dont le corpus ne contient aucune version en vigueur."
       },
@@ -2376,6 +2591,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Les organisateurs de réunions sportives et les exploitants de spectacles mentionnés à l'article 1559 du code précité",
         "explication": "L’article 1559 est une autre référence au CGI relevée dans l’article 131 A de l’annexe IV. Ce numéro aussi manque parmi les articles en vigueur dans l’index."
       },
@@ -2394,9 +2612,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048639291",
         "url_cgi_associe": null,
         "classe": "HIE",
-        "classe_fr": "Renvoi d’une annexe au CGI sans cible en vigueur",
-        "classe_en": "Reference from an annex to the CGI with no target in force on the observation date",
-        "description": "Au 13/12/2026, le renvoi de l’article 151 de l’annexe IV du CGI vers l’article 1791 du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "L’annexe IV 151 affiche CGI 1791. La version liée a couru jusqu’au 1er mai 2026 ; une autre version programmée en avril n’est pas entrée en vigueur. L’ordonnance 2026-265 prévoit la substitution pour les références visées. La disposition d’arrivée précise reste à établir.",
         "extrait": "article 1791",
         "position": "1599",
         "theoreme": "CgiLean.Catalogue.hie_01_0107",
@@ -2419,6 +2637,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "6",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2026-265",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053791010/2026-05-03"
+        },
+        "substitution_legale": {
+          "acte": "2026-265",
+          "article": "3",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2026-05-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000053791010/2026-05-03"
+        },
+        "fiche_liee": null,
         "passage": "En cas de perte ou de détournement le cercle serait tenu sans préjudice des sanctions prévues par l'article 1791 du code général des impôts",
         "explication": "L’article 151 de l’annexe IV mentionne encore l’article 1791 du CGI. Le lien cible mène à une rédaction ancienne, mais l’index ne contient aucune version en vigueur au jour du constat."
       },
@@ -2439,7 +2675,7 @@
         "classe": "REF",
         "classe_fr": "Renvoi dont le texte cible reste à vérifier",
         "classe_en": "Reference with an uncertain parent text",
-        "description": "L’article 164 FG de l’annexe IV cite « l’article 2 » sans nommer le texte. L’article 2 de l’arrêté du 14 juin 1982 (LEGIARTI000006327125, en vigueur depuis le 15/01/2004, fin non renseignée) décrit le traitement « Gestion du fichier des comptes bancaires et assimilés » sans désigner de « responsable du traitement ». L’arrêté du 23 août 2021 a créé l’article 164 FG par son article 1. Son article 2 (LEGIARTI000043971541, en vigueur depuis le 26/08/2021, fin non renseignée) énumère SIENA et FIU.net. L’article 2 de l’annexe IV (LEGIARTI000006301170) est périmé depuis le 30/05/2014. Le texte visé reste indéterminé. La fiche reste active et en réserve.",
+        "description": "L’article 164 FG de l’annexe IV renvoie à un article 2 non qualifié. Les textes envisagés ne permettent pas d’établir la cible. Le lien vers l’article 2 de l’annexe IV désigne un candidat, pas la destination du renvoi. Le candidat de l’annexe IV est LEGIARTI000006327125 ; son numéro seul ne démontre pas l’équivalence. L’article 164 FG de l’annexe IV cite « l’article 2 » sans nommer le texte. L’article 2 de l’arrêté du 14 juin 1982 (LEGIARTI000006327125, en vigueur depuis le 15/01/2004, fin non renseignée) décrit le traitement « Gestion du fichier des comptes bancaires et assimilés » sans désigner de « responsable du traitement ». L’arrêté du 23 août 2021 a créé l’article 164 FG par son article 1. Son article 2 (LEGIARTI000043971541, en vigueur depuis le 26/08/2021, fin non renseignée) énumère SIENA et FIU.net. L’article 2 de l’annexe IV (LEGIARTI000006301170) est périmé depuis le 30/05/2014. Le texte visé reste indéterminé. La fiche reste active et en réserve.",
         "extrait": "article 2",
         "position": "43",
         "theoreme": "CgiLean.Catalogue.ref_01_0165",
@@ -2462,6 +2698,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Le responsable du traitement mentionné à l'article 2 veille à ce que chaque accès aux informations traitées soit consigné dans des journaux.",
         "explication": "Le texte visé reste indéterminé. L’article 2 de l’arrêté du 14 juin 1982 décrit le fichier sans désigner de « responsable du traitement ». Celui de l’arrêté créant 164 FG énumère SIENA et FIU.net, et celui de l’annexe IV est périmé. La fiche reste en réserve."
       },
@@ -2505,6 +2744,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "avec l'indication de leur superficie et de leur catégorie résultant du classement défini à l'article L. 4.",
         "explication": "Dans le livre des procédures fiscales, l’article R*4-1 renvoie à un numéro précédé de la lettre L. Le catalogue ne trouve pas d’article L. 4 en vigueur dans ce même livre."
       },
@@ -2523,9 +2765,9 @@
         "url_cible": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006304747",
         "url_cgi_associe": null,
         "classe": "REF",
-        "classe_fr": "Renvoi sans cible en vigueur",
-        "classe_en": "Reference with no target in force",
-        "description": "Au 13/12/2026, le renvoi de l’article R*80 B-14 du LPF vers l’article 401 du CGI n’a pas de cible en vigueur dans le corpus.",
+        "classe_fr": "Référence ancienne ; clause de substitution repérée",
+        "classe_en": "Historical reference; substitution provision identified",
+        "description": "Référence affichée : CGI 401. L’ordonnance 2021-1843, art. 10, a abrogé l’ancienne disposition. Son art. 3 prévoit une substitution dans ce champ ; la disposition de remplacement, sa subdivision et sa date d’effet restent à vérifier.",
         "extrait": "articles 302 D bis, 401,402 bis, 403,406,434,435,438,520 A, 1582,1613 bis, 1613 ter et 1613 quater",
         "position": "750",
         "theoreme": "CgiLean.Catalogue.ref_01_0208",
@@ -2548,6 +2790,24 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": {
+          "article": "10",
+          "date_effet": null,
+          "nature": "ordonnance",
+          "numero": "2021-1843",
+          "preuve": "acte recoupé pour le code et numéro",
+          "url": "https://www.legifrance.gouv.fr/jorf/id/JORFSCTA000044590230"
+        },
+        "substitution_legale": {
+          "acte": "2021-1843",
+          "article": "3",
+          "champ": "ancienne disposition abrogée dans le champ de la clause",
+          "cible_reprise": null,
+          "date_effet_generale": "2022-01-01",
+          "niveau": "clause_reperee_cible_a_verifier",
+          "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000044595086/2026-04-15"
+        },
+        "fiche_liee": null,
         "passage": "boissons alcooliques et non alcooliques relevant des articles 302 D bis, 401,402 bis, 403,406,434,435,438,520 A, 1582,1613 bis, 1613 ter et 1613 quater du code général des impôts",
         "explication": "Dans cette liste du livre des procédures fiscales, les virgules séparent des articles du CGI. Le deuxième, l’article 401, n’a pas de version en vigueur dans le corpus."
       },
@@ -2566,9 +2826,9 @@
         "url_cible": null,
         "url_cgi_associe": null,
         "classe": "TMP",
-        "classe_fr": "Échéance passée",
+        "classe_fr": "Échéance dépassée",
         "classe_en": "Past deadline",
-        "description": "Au 13/12/2026, l’article 881 L du CGI mentionne encore l’échéance du 31/12/2021.",
+        "description": "L’article 881 L conserve une disposition applicable jusqu’au 31 décembre 2021 dans la version examinée depuis le 21 février 2026. La date est dépassée ; sa présence ne suffit pas à démontrer une erreur.",
         "extrait": "jusqu'au 31 décembre 2021",
         "position": null,
         "theoreme": "CgiLean.Catalogue.tmp_01_0066",
@@ -2591,6 +2851,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "la perception d'une contribution au taux de 0,01 % jusqu'au 31 décembre 2021, sous réserve de l'article 881 M du présent code.",
         "explication": "L’article 881 L contient encore les mots « jusqu'au 31 décembre 2021 ». Cette échéance était déjà passée quand la version examinée est entrée en vigueur. La seule date ne permet pas de conclure que le passage est inutile."
       },
@@ -2611,7 +2874,7 @@
         "classe": "LOG",
         "classe_fr": "Plage d’articles inversée",
         "classe_en": "Reversed article range",
-        "description": "La note de l’article 73 de l’annexe IV du CGI cite la plage de 164 L à 164 A dans l’ordre alphabétique décroissant.",
+        "description": "La note sous l’article 73 écrit « 164 L à 164 A ». Le chapitre des machines à timbrer et une note parallèle utilisent la borne 164 AL : la lettre L finale pourrait manquer. Aucun acte correctif ni intention de l’auteur ne sont établis.",
         "extrait": "articles 164 L à 164 A",
         "position": null,
         "theoreme": "CgiLean.Catalogue.log_01_0002",
@@ -2634,6 +2897,9 @@
         "id_acte": null,
         "article_acte": null,
         "url_acte": null,
+        "acte_abrogation_cible": null,
+        "substitution_legale": null,
+        "fiche_liee": null,
         "passage": "Voir les conditions générales d'utilisation prescrites par les articles 164 L à 164 A.",
         "explication": "Dans la note de l’article 73, la série « articles 164 L à 164 A » remonte l’alphabet de L vers A. Le catalogue retrouve l’article de départ mais pas celui d’arrivée. Inverser les lettres ne suffirait donc pas à retrouver les deux articles."
       }
@@ -2656,12 +2922,14 @@
       10,
       11,
       12,
-      13
+      13,
+      14
     ],
     "note/METHODOLOGY-SUMMARY": [
       1,
       2,
-      3
+      3,
+      4
     ],
     "echantillon/ECHANTILLON-30": [
       1,

@@ -117,7 +117,7 @@ def inserer(explications, controles, root=ROOT):
     bilan = valider(explications, controles, root)
     script = root / "tools/publication/regenerer.sh"
     if not script.is_file():
-        raise ValueError("Import réservé au dépôt de préparation")
+        raise ValueError("Import réservé à la copie de travail")
     if any(f.resolve().is_relative_to((root / "tests").resolve()) for f in (explications, controles)):
         raise ValueError("Import de données de test interdit")
     if any(f.is_symlink() or not f.resolve().is_relative_to(root.resolve()) for f in sorties(root)):

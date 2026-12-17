@@ -1,3 +1,4 @@
+import zlib
 """Vérifier le refus des données sensibles sans conserver de valeur utilisable."""
 import contextlib
 import io
@@ -41,6 +42,16 @@ class Confidentialite(unittest.TestCase):
         with zipfile.ZipFile(flux, "w", compression=zipfile.ZIP_DEFLATED) as archive:
             archive.writestr("a.xml", b"ghp_" + b"x" * 36)
         self.assertGreaterEqual(scan.examiner(flux.getvalue())["GitHub"], 1)
+
+        def pdf(stream):
+            return b"%PDF-1.6\nstream\n" + zlib.compress(stream) + b"\nendstream\n"
+
+        marqueur = b"d" + b"ot"
+        adresse = b"contact: fonts at gnome " + marqueur + b"\norg."
+        police = b"\x00\x01\x00\x00"
+        self.assertFalse(scan.examiner(pdf(police + adresse)))
+        self.assertEqual(scan.examiner(pdf(adresse))["agent"], 1)
+        self.assertEqual(scan.examiner(pdf(police + adresse + b" " + marqueur + b" "))["agent"], 1)
 
     def test_echec_sans_divulgation(self):
         with tempfile.TemporaryDirectory() as d:

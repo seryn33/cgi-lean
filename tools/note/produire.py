@@ -57,6 +57,8 @@ def verifier(html, chiffres):
 def ecrire():
     chiffres = lire(JSON)
     for nom, doc in documents(chiffres).items():
+        if nom.startswith("echantillon/"):
+            continue  # Le document témoin est figé et contrôlé par empreinte.
         html = rendre(nom, doc, chiffres)
         verifier(html, chiffres)
         path = ROOT / "docs" / (nom + ".html")

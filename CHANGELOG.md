@@ -1,31 +1,38 @@
 # Journal des versions
 
+## 1.0.0-rc8
+- Clarification du périmètre : 273 fiches, 261 retenues (208 actives, 53 à vigueur différée), 8 signaux disparus et 4 écartés. Le catalogue distingue le renvoi imprimé de sa substitution juridique. 114 occurrences relèvent des trois clauses examinées ; les reprises précises ne sont pas affirmées par défaut. Réserve sur les deux références au CGI 297.
+- Séparation du contrôle documentaire par des agents IA du projet et de la relecture humaine. Le bilan IA du 15 décembre a donné 14 renvois persistants, un écarté et 15 indéterminés. La passe matérielle sur l’autre échantillon donne 24 conformes, 4 écarts et 2 indéterminées. Aucun de ces résultats ne constitue un avis de juriste.
+- Réconciliation des deux PDF : le document soumis est distinct de l’échantillon historique ; le critère de relecture distingue identité, extrait, dates et qualification. La copie effectivement relue et son bilan seront indiqués lors de la diffusion.
+- Documentation des 94 théorèmes Calc et 106 Lint ; 245 énoncés distincts pour les 273 déclarations du catalogue. Documentation de l’environnement Python, vérification Lean, vérification d’intégrité et reconstruction complète séparées. Liens de licence et attributions actualisés.
+- Les essais de typage ne démontrent ni amélioration du nouveau guide ni justesse fiscale. Les clés restent distribuées pour reproduire les scores ; les règles concernées ne peuvent plus être réutilisées à l’aveugle. Calc reste à part, sans promesse de liquidation fiscale.
+
 <!-- rc7 -->
 ## 1.0.0-rc7base
 
 **E20.** Le 16/12/2026, le porteur du projet a confirmé l’exclusion de **REF-01-0024**. Au II, 1, a) de l’article 1640 B du CGI, la dérogation vaut « au titre de l’année 2010 ». La version `LEGIARTI000034596360`, en vigueur depuis le 05/05/2017, conserve ce dispositif historique. La dernière version de l’article 1609 bis (`LEGIARTI000006312331`, état ABROGE) a couru du 31/03/2000 au 01/01/2011 exclu. Elle couvrait donc toute l’année 2010. L’[article 108, XIX, C, 1, de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000023315177) l’abroge à compter des impositions de 2011.
 
-La relecture documentaire externe du 15/12/2026 (D-0035) aboutit au même constat, « REF-01-0024, conforme à tort ». Cette conclusion repose sur la lecture temporelle du passage, sans lien LEGI explicite. Le théorème individuel vérifie la source au constat et les bornes de l’année dans l’intervalle fourni pour la cible. L’interprétation du renvoi reste hors de la preuve.
+Le contrôle documentaire du 15 décembre 2026 par un agent IA du projet aboutit au même constat, « REF-01-0024, conforme à tort ». Cette conclusion repose sur la lecture temporelle du passage, sans lien LEGI explicite. Le théorème individuel vérifie la source au constat et les bornes de l’année dans l’intervalle fourni pour la cible. L’interprétation du renvoi reste hors de la preuve.
 
 Sur les 273 fiches du [catalogue](catalogue/defauts.json), **261 constats sont retenus au 13/12/2026** (208 actifs et 53 à vigueur différée). Les autres fiches documentent 8 cas corrigés depuis le 08/11/2026 et 4 faux positifs écartés. Les réserves sur REF-01-0060 et REF-01-0165 restent visibles. L’[échantillon](docs/echantillon/ECHANTILLON-30.pdf) conserve ses 30 fiches, dont 29 retenues et une écartée (REF-01-0024).
 
-La citation, les éditions et l’archive B portent l’étiquette `1.0.0-rc7base`.
+La citation, les éditions et l’archive B de cette version portaient l’étiquette `1.0.0-rc7base`.
 
-**En attente** · Les 20 explications en langage clair et le contrôle externe sur Légifrance restent à recevoir. Le seuil est d’au moins 28/30 fiches conformes.
+**En attente** · Les 20 explications en langage clair et le retour de la relecture humaine prévue sur Légifrance restent à recevoir. Le seuil est d’au moins 28/30 fiches conformes.
 <!-- /rc7 -->
 
 <!-- rc6 -->
 ## 1.0.0-rc6base
 
 - **E17.** Les 9 défauts relevés lors de l’audit à froid de rc5 ont été traités. Le [bilan](results/fraicheur_20261213/index.html) distingue les titres du détecteur des statuts après relecture. Le catalogue expose les champs `reserve`, `reserve_motif` et `reserve_motif_en`. La note détaille la répartition des règles et la population des contrôles de typage. Les corrections F1 à F6 précisent les positions partagées, la recherche en texte intégral, la lecture des sorties Lean, les consignes en anglais, le renvoi de 164 FG et l’état XML DISJOINT, ainsi que les dates issues de `fin_source`.
-- **E18.** La [documentation des sources anciennes](docs/SOURCES-ANCIENNES.md) au 11/12/2026 indique pour chacune des 17 sources vérifiées l’identifiant de la version en vigueur. Elle présente aussi les 5 constats de D-0029 et les 35 cas en réserve.
+- **E18.** La [documentation des sources anciennes](docs/SOURCES-ANCIENNES.md) au 11/12/2026 indique pour chacune des 17 sources vérifiées l’identifiant de la version en vigueur. Elle présente aussi les 5 constats de la revue des sources anciennes et les 35 cas en réserve.
 - **Licences.** Le 16/12/2026, le porteur du projet a retenu l’option B. Le [code](LICENSE) relève de la licence Apache-2.0 et les [données produites](LICENSE-DATA) de la Licence Ouverte Etalab 2.0. L’archive A est retirée.
 
-Le pilotage a vérifié les retours de la **relecture documentaire externe du 15/12/2026**. Le contrôle indépendant de huit fiches confirme les cibles du catalogue. Les renvois de REF-01-0139, de REF-01-0141 à REF-01-0145 et de REF-01-0176 visent des articles du CGI, hors annexe II. REF-01-0164, déjà écartée, vise l’article 4 de l’arrêté du 14 juin 1982. Le contrôle de cohérence des versions des sources anciennes confirme les neuf identifiants en vigueur déjà utilisés par E18.
+Le pilotage a vérifié le contrôle documentaire du 15 décembre 2026 par un agent IA du projet. Ce contrôle ne constitue pas un avis juridique. Le recoupement distinct de huit fiches confirme les cibles du catalogue. Les renvois de REF-01-0139, de REF-01-0141 à REF-01-0145 et de REF-01-0176 visent des articles du CGI, hors annexe II. REF-01-0164, déjà écartée, vise l’article 4 de l’arrêté du 14 juin 1982. Le contrôle de cohérence des versions des sources anciennes confirme les neuf identifiants en vigueur déjà utilisés par E18.
 
 Aucun statut ni effectif ne change. Sur les 273 fiches du [catalogue](catalogue/defauts.json), **262 constats sont retenus au 13/12/2026** (209 actifs et 53 à vigueur différée). Les autres fiches documentent 8 cas corrigés depuis le 08/11/2026 et 3 cas écartés. Les réserves sur REF-01-0060 et REF-01-0165 restent visibles. Le projet conserve ses 944 théorèmes.
 
-**En attente** · Les 20 explications en langage clair et le contrôle externe sur Légifrance restent à recevoir. Le seuil est d’au moins 28/30 fiches conformes.
+**En attente à cette version** · Les 20 explications en langage clair et le retour de la relecture humaine prévue sur Légifrance restent à recevoir. Le seuil proposé est d’au moins 28 fiches conformes sur 30.
 <!-- /rc6 -->
 
 <!-- rc5 -->
@@ -42,7 +49,7 @@ Les effectifs du [catalogue](catalogue/defauts.json) restent inchangés. Sur 273
 
 La citation, les éditions et les noms des archives d’essai A et B portent l’étiquette `1.0.0-rc5base`.
 
-**En attente** · Les 20 explications en langage clair et le contrôle externe sur Légifrance restent à recevoir. Le seuil est d’au moins 28/30 fiches conformes.
+**En attente à cette version** · Les 20 explications en langage clair et le retour de la relecture humaine prévue sur Légifrance restent à recevoir. Le seuil proposé est d’au moins 28 fiches conformes sur 30.
 
 Consulter [LICENSE](LICENSE) pour le code et [LICENSE-DATA](LICENSE-DATA) pour les données produites dans cette copie.
 <!-- /rc5 -->
@@ -61,7 +68,7 @@ La base intègre les corrections de l’audit E13. M1 précise la population des
 
 La citation, les éditions et les noms des archives d’essai A et B portent l’étiquette `1.0.0-rc4base`.
 
-**En attente** · Les 20 explications en langage clair et le contrôle externe sur Légifrance restent à recevoir. Le seuil est d’au moins 28/30 fiches conformes.
+**En attente à cette version** · Les 20 explications en langage clair et le retour de la relecture humaine prévue sur Légifrance restent à recevoir. Le seuil proposé est d’au moins 28 fiches conformes sur 30.
 
 Consulter [LICENSE](LICENSE) pour le code et [LICENSE-DATA](LICENSE-DATA) pour les données produites dans cette copie.
 
@@ -71,7 +78,7 @@ Consulter [LICENSE](LICENSE) pour le code et [LICENSE-DATA](LICENSE-DATA) pour l
 - La [relecture des cibles](results/relecture_cibles_divergentes.json) (E11) a rattaché 8 renvois au CGI et écarté 2 faux positifs. Dans un cas, l’article cité était en vigueur. Dans l’autre, le programme avait pris un pourcentage pour un numéro d’article.
 - Le [catalogue](catalogue/defauts.json) compte 273 fiches. Au 13/12/2026, il retient 263 constats (210 actifs et 53 à vigueur différée). Les autres fiches documentent 8 cas corrigés depuis le 08/11/2026 et les 2 faux positifs écartés.
 
-**En attente** · Les 20 explications en langage clair et le contrôle externe sur Légifrance restent à recevoir. Le seuil est d’au moins 28/30 fiches conformes.
+**En attente à cette version** · Les 20 explications en langage clair et le retour de la relecture humaine prévue sur Légifrance restent à recevoir. Le seuil proposé est d’au moins 28 fiches conformes sur 30.
 
 Consulter [LICENSE](LICENSE) pour le code et [LICENSE-DATA](LICENSE-DATA) pour les données produites dans cette copie.
 
@@ -97,4 +104,4 @@ L’accord strict exige la même étiquette principale. L’accord compatible ac
 - Catalogue hors ligne des renvois et échéances signalés, avec liens datés et preuves Lean.
 - Mesure du typage à l’aveugle v30 avec intervalles de Wilson.
 - Reconstruction locale et vérification des résultats par SHA-256.
-- Note méthodologique, résumé anglais et échantillon de relecture. Le contrôle externe sur Légifrance et les vingt explications en langage clair restent en attente.
+- Note méthodologique, résumé anglais et échantillon de relecture. À cette version, le retour de la relecture humaine prévue sur Légifrance et les vingt explications en langage clair sont encore en attente.

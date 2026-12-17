@@ -26,7 +26,9 @@ def _score(k, n):
     p = k / n
     centre = p + Z**2 / (2 * n)
     marge = Z * (p * (1 - p) / n + Z**2 / (4 * n**2)) ** 0.5
-    bornes = [100 * x / (1 + Z**2 / n) for x in (centre - marge, centre + marge)]
+    # Stabilise la sérialisation des nombres flottants entre plateformes.
+    # Les effectifs restent exacts et la précision affichée est au dixième.
+    bornes = [round(100 * x / (1 + Z**2 / n), 10) for x in (centre - marge, centre + marge)]
     return dict(k=k, pct=100 * p, ic95=bornes, affichage=dict(
         accord=f"{k}/{n}", pct=f"{100 * p:.1f}", ic95=[f"{x:.1f}" for x in bornes]))
 

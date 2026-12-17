@@ -86,7 +86,7 @@ footer { margin-top:2rem; border-top:1px solid var(--line); padding:1rem 0 2rem;
 <header>
   <div class="wrap">
     <div class="mast">
-      <span><span class="brand"><b aria-hidden="true">§</b> CGI Lean</span> · 1.0.0-rc7base</span>
+      <span><span class="brand"><b aria-hidden="true">§</b> CGI Lean</span> · 1.0.0-rc8</span>
       <span>Dernier incrément LEGI du <time id="date"></time></span>
     </div>
     <div class="hero">
@@ -184,6 +184,7 @@ const fields = {
   url_source:'Texte source', etat_source:'État XML de la source au dernier incrément', debut_source:'Début de version',
   fin_source:'Fin de version', code_cible:'Code cible', cible:'Cible', version_cible:'Identifiant de la version cible',
   url_cible:'Version cible', url_cgi_associe:'Article associé du CGI',
+  acte_abrogation_cible:'Acte d’abrogation de la cible', substitution_legale:'Clause de substitution', fiche_liee:'Fiche liée',
   objet_futur:'Objet de la prochaine version datée', debut_futur:'Début de cette version',
   version_future:'Identifiant de cette version', url_future:'Texte de cette version',
   date_effet_correction:'Effet de la correction',
@@ -210,7 +211,7 @@ function valueOfField(key, value) {
   return value;
 }
 function familyLabel(row) {
-  return row.classe + ' · ' + (row.classe === 'REF' ? 'Renvoi' : row.classe_fr);
+  return row.classe + ' · ' + row.classe_fr;
 }
 function sheet(row) {
   const dl = element('dl');
@@ -225,10 +226,13 @@ function sheet(row) {
     const value = valueOfField(key, raw);
     const dd = element('dd');
     if (key === 'reserve_motif_en') dd.lang = 'en';
-    if (key.startsWith('url_') && /^https:\/\/(www\.)?legifrance\.gouv\.fr\//i.test(raw)) {
+    if (typeof raw === 'object') {
+      dd.textContent = Object.entries(raw).filter(([k, v]) => v !== null && k !== 'url').map(([k, v]) => k + ' : ' + v).join(' · ');
+      if (/^https:\/\/www\.legifrance\.gouv\.fr\//.test(raw.url || '')) dd.append(element('br'), link(raw.url, 'Voir le texte'));
+    } else if (key.startsWith('url_') && /^https:\/\/(www\.)?legifrance\.gouv\.fr\//i.test(raw)) {
       dd.append(link(raw, raw));
       if (key === 'url_cible' && reference) {
-        dd.append(element('p', 'Ce lien ouvre une version antérieure de l’article dans le code contrôlé, souvent abrogée ou périmée. L’URL ne contient pas de date.'));
+        dd.append(element('p', 'Ce lien ouvre une version antérieure de l’article dans le code contrôlé, souvent abrogée ou périmée. La date de consultation ajoutée à l’URL, si présente, ne désigne pas la version future.'));
       }
     } else if (key === 'fichier_lean' && /^(?:[\w-]+\/)*[\w-]+\.lean$/.test(raw)) {
       dd.append(link('../' + raw, raw));

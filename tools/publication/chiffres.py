@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT))
 from tools.note.empreintes import TITRES
 from tools.publication import inserer_explications as revue
 
-VERSION = "1.0.0-rc7base"
+VERSION = "1.0.0-rc8"
 NOTE = ROOT / "docs/note/chiffres.json"
 RESULTS = ROOT / "results"
 LOT = RESULTS / "fraicheur_20261213"
@@ -100,8 +100,8 @@ def mesures(fr):
             "Le guide v8 n’est pas intégré à cette version. Ces tirages distincts sous deux guides différents "
             "ne démontrent aucune amélioration due à v8.\n\n"
             "Selon le [relevé historique](work_l4v31bis/README.md), aucune révision proposée ne concernait "
-            "les règles du tirage v31. L’export seul permet de recalculer les scores, mais pas de refaire "
-            "ce recoupement, car il ne contient pas les deux fichiers expérimentaux.\n\n"
+            "les règles du tirage v31. Les 182 fichiers de clés archivés permettent de reproduire les scores de typage. "
+            "Les règles concernées ne peuvent plus servir à un futur contrôle à l’aveugle. Ceci ne signifie pas que tous les autres fichiers expérimentaux sont distribués.\n\n"
             "L’accord strict exige la même étiquette principale. L’accord compatible accepte aussi un autre "
             "choix déclaré en cas d’ambiguïté. Le modèle de relecture et l’outil de typage appartiennent à la même "
             "famille de modèles et peuvent partager des erreurs. La marge est d’environ "
@@ -125,8 +125,8 @@ def mesures(fr):
             f"v8 on {controle['n']} new rules in v31. This release does not adopt v8. Two different "
             "samples under different guides cannot establish that v8 improves typing.\n\n"
             "According to the [historical record](work_l4v31bis/README.md), none of the proposed label "
-            "changes concerned the v31 sample. The export omits both experimental files. You can recalculate "
-            "the scores from the export alone, but you cannot repeat the overlap check.\n\n"
+            "changes concerned the v31 sample. The 182 archived key files allow the typing scores to be reproduced. "
+            "Rules covered by those keys cannot be used in a future blind check. This does not imply that all other experimental files are distributed.\n\n"
             "Strict agreement requires matching primary labels. Compatible agreement also counts a match "
             "on an alternative label for an ambiguous passage. The review and labelling tools belong "
             "to the same model family and may share errors. The margin is about "
@@ -142,19 +142,19 @@ def relecture(fr):
     minimum = f"{revue.SEUIL}/{revue.NB_CONTROLES}"
     if donnees is None:
         if fr:
-            return (f"**En attente** · Les {revue.NB_EXPLICATIONS} explications en langage clair et le contrôle "
-                    f"externe sur Légifrance restent à recevoir. Le seuil est d’au moins {minimum} fiches conformes.")
-        return (f"**Pending** · The {revue.NB_EXPLICATIONS} plain-language explanations and the external "
+            return (f"**En attente** · Les {revue.NB_EXPLICATIONS} explications en langage clair et le retour de la relecture "
+                    f"humaine prévue sur Légifrance restent à recevoir. Le seuil est d’au moins {minimum} fiches conformes.")
+        return (f"**Pending** · The {revue.NB_EXPLICATIONS} plain-language explanations and the planned human "
                 f"Légifrance review are pending. At least {minimum} findings must conform.")
     score = f"{donnees['conformes']}/{revue.NB_CONTROLES}"
     ecarts = ", ".join(r["id"] for r in donnees["ecarts"])
     if fr:
         etat = "atteint" if donnees["seuil_atteint"] else "non atteint"
-        return (f"Contrôle externe sur Légifrance · {score} fiches conformes, seuil de {minimum} {etat}. "
+        return (f"Relecture humaine sur Légifrance · {score} fiches conformes, seuil de {minimum} {etat}. "
                 f"Écarts · {ecarts or 'aucun'}. Les {len(donnees['explications'])} explications et les remarques "
                 "figurent dans la [note](docs/note/NOTE-METHODOLOGIQUE.pdf).")
     etat = "met" if donnees["seuil_atteint"] else "missed"
-    return (f"External Légifrance review · {score} findings conform, threshold of {minimum} {etat}. "
+    return (f"Human Légifrance review · {score} findings conform, threshold of {minimum} {etat}. "
             f"Discrepancies · {ecarts or 'none'}. See the [summary](docs/note/METHODOLOGY-SUMMARY.pdf) "
             f"for the {len(donnees['explications'])} explanations and review notes.")
 
@@ -165,15 +165,15 @@ def journal():
     statuts = cat["statuts"]
     cas = cat["derogation"]
     selection = note["echantillon"]
-    return f"""## {VERSION}
+    return f"""## 1.0.0-rc7base
 
 **E20.** Le 16/12/2026, le porteur du projet a confirmé l’exclusion de **{cas['id']}**. Au II, 1, a) de l’article {cas['source']} du CGI, la dérogation vaut « au titre de l’année {cas['annee']} ». La version `{cas['version']}`, en vigueur depuis le {cas['debut']}, conserve ce dispositif historique. La dernière version de l’article {cas['cible']} (`{cas['version_cible']}`, état ABROGE) a couru du {cas['debut_cible']} au {cas['fin_cible']} exclu. Elle couvrait donc toute l’année {cas['annee']}. L’[article 108, XIX, C, 1, de la loi n° 2010-1657 du 29 décembre 2010 de finances pour 2011](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000023315177) l’abroge à compter des impositions de 2011.
 
-La relecture documentaire externe du 15/12/2026 (D-0035) aboutit au même constat, « {cas['id']}, conforme à tort ». Cette conclusion repose sur la lecture temporelle du passage, sans lien LEGI explicite. Le théorème individuel vérifie la source au constat et les bornes de l’année dans l’intervalle fourni pour la cible. L’interprétation du renvoi reste hors de la preuve.
+Le contrôle documentaire du 15 décembre 2026 par un agent IA du projet aboutit au même constat, « {cas['id']}, conforme à tort ». Cette conclusion repose sur la lecture temporelle du passage, sans lien LEGI explicite. Le théorème individuel vérifie la source au constat et les bornes de l’année dans l’intervalle fourni pour la cible. L’interprétation du renvoi reste hors de la preuve.
 
 Sur les {cat['n']} fiches du [catalogue](catalogue/defauts.json), **{cat['maintenus']} constats sont retenus au {legi['date']}** ({statuts['actif']} actifs et {statuts['vigueur_differee']} à vigueur différée). Les autres fiches documentent {statuts['corrige_depuis']} cas corrigés depuis le {legi['origine']} et {statuts['ecarte']} faux positifs écartés. Les réserves sur {cat['reserves']['versions_introuvables'][0]} et {cat['reserves']['texte_incertain']} restent visibles. L’[échantillon](docs/echantillon/ECHANTILLON-30.pdf) conserve ses {selection['n']} fiches, dont {selection['maintenus']} retenues et une écartée ({cas['id']}).
 
-La citation, les éditions et l’archive B portent l’étiquette `{VERSION}`.
+La citation, les éditions et l’archive B de cette version portaient l’étiquette `1.0.0-rc7base`.
 
 {relecture(True)}"""
 
@@ -378,14 +378,13 @@ def citation(texte):
     statuts = Counter(f["statut"] for f in lire(ROOT / "catalogue/defauts.json"))
     retenus = statuts["actif"] + statuts["vigueur_differee"]
     resume = (f"Au {jour}, le bilan LEGI de CGI Lean confirme {fin['confirmes']} signalements "
-              f"sur {fin['candidats']} candidats. La relecture des cibles en écarte {statuts['ecarte']} "
-              f"et retient {retenus} constats.")
+              f"sur {fin['candidats']} candidats. Le catalogue retient {retenus} constats documentaires, sans validation juridique.")
     verifier(re.findall(r"^license:(.*)$", texte, re.M) == [' "Apache-2.0"']
              and re.search(r"^message: .*Licence Ouverte Etalab 2\.0", texte, re.M),
              "Licences du code ou des données absentes ou incorrectes dans CITATION.cff")
     texte, n = re.subn(r"^abstract:.*$", f'abstract: "{resume}"', texte, flags=re.M)
     verifier(n == 1, "Résumé absent ou dupliqué dans CITATION.cff")
-    texte, n = re.subn(r"^version:.*$", f'version: "{VERSION}"', texte, flags=re.M)
+    texte, n = re.subn(r"^(# )?version:.*$", lambda m: f'{m[1] or ""}version: "{VERSION}"', texte, flags=re.M)
     verifier(n == 1, "Version absente ou dupliquée dans CITATION.cff")
     return texte
 

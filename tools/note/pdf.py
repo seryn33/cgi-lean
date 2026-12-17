@@ -110,10 +110,10 @@ def tableau(c, t, y):
 STYLES = {
     "kicker": ("Gras", 10, 13, TERRE, 0, 6),
     "h1": ("Livre", 25, 30, ENCRE, 0, 13),
-    "lead": ("Livre", 14, 19, VERT, 0, 12),
+    "lead": ("Livre", 13.5, 18, VERT, 0, 10),
     "h2": ("Gras", 13, 17, VERT, 7, 5),
-    "p": ("Sans", 11.5, 16, ENCRE, 0, 9),
-    "callout": ("Sans", 11.5, 16, ENCRE, 3, 10),
+    "p": ("Sans", 11, 14.5, ENCRE, 0, 7),
+    "callout": ("Sans", 11, 14.5, ENCRE, 3, 8),
     "source": ("Sans", 9, 12, GRIS, 0, 6),
     "liens": ("Gras", 11, 15, VERT, 0, 8),
     "extrait": ("Livre", 11.5, 15, ENCRE, 0, 9),
