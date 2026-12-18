@@ -15,7 +15,7 @@ from tools.note import chiffres, editions, empreintes, produire
 from tools.publication import chiffres as publication
 
 ROOT = publication.ROOT
-VERSION = "1.0.0-rc8"
+VERSION = "1.0.0-rc9"
 
 
 class CoherencePublication(unittest.TestCase):
@@ -73,7 +73,7 @@ class CoherencePublication(unittest.TestCase):
         self.assertNotRegex(journal, r"(?i)licence[^.<>]{0,40}en attente")
 
     def test_export_licences(self):
-        # Exercer la sélection sans toucher à la paire du dépôt de préparation.
+        # Exercer la sélection sans toucher à la paire de la copie de travail avant diffusion.
         with tempfile.TemporaryDirectory(dir=ROOT / "tests") as dossier:
             racine = Path(dossier)
             for nom in ("README.md", "README.en.md"):

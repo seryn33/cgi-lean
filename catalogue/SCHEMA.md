@@ -1,5 +1,7 @@
 # Catalogue des signalements | Catalogue of findings
 
+[Qualifications liées à la loi de finances pour 2025](../docs/QUALIFICATION-LOI-FINANCES-2025.md) · [English](../docs/QUALIFICATION-FINANCE-LAW-2025.md)
+
 ## Lecture en français
 
 [Ouvrir les fiches](index.html) · [CSV](defauts.csv) · [JSON](defauts.json) · [Schéma JSON](defauts.schema.json)

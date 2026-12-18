@@ -1,5 +1,7 @@
 # CGI Lean
 
+[Documentary assessments linked to the Finance Act for 2025](docs/QUALIFICATION-FINANCE-LAW-2025.md)
+
 [Getting started](docs/GETTING-STARTED.md) · [Catalogue](catalogue/index.html) · [Glossary](docs/GETTING-STARTED.md#key-terms) · [Français](README.md)
 
 CGI Lean flags cross-references and inconsistencies for review in dated LEGI snapshots. Lean verifies properties of the extracted data, not legal interpretation. This project is not a tax calculator or legal validation.
@@ -113,13 +115,13 @@ Local checks run the Python tests, the check for shifts between batches (v18) wi
 
 The caption of the [13 December report](results/fraicheur_20261213/index.html), updated on 16 December 2026, explains that the review retained 261 of the 265 confirmed findings and excluded 4. The [rebuild guide](docs/FRAICHEUR-LEGI.md#vérifier-le-bilan-sans-les-archives-legi) lists the full SHA-256 hashes. Run the command for your copy from its root directory.
 
-**Preparation repository.** The historical lists `results/sha256_fraicheur_20261213_a.txt` and `results/sha256_fraicheur_20261213_b.txt` retain the original hash (`9599add4…`). Checking either list directly fails only for this page. For the annotated page (`6785cbc8…`), `tools/reconstruire.py` and CI use `docs/publication/BILAN.sha256`.
+**Working copy before release.** The historical lists `results/sha256_fraicheur_20261213_a.txt` and `results/sha256_fraicheur_20261213_b.txt` retain the original hash (`9599add4…`). Checking either list directly fails only for this page. For the annotated page (`6785cbc8…`), `tools/reconstruire.py` and CI use `docs/publication/BILAN.sha256`.
 
 ```sh
 (cd results && shasum -a 256 -c ../docs/publication/BILAN.sha256)
 ```
 
-**Public export and archive B.** The same command checks the anonymised page against the hash in the distributed copy (`af5d62a5…`). To verify all 238 files, including the page, use either of the two lists in that copy.
+**Distributed edition.** The same command checks the anonymised page against the hash in the distributed copy (`af5d62a5…`). To verify all 238 files, including the page, use either of the two lists in that copy.
 
 ```sh
 (cd results && shasum -a 256 -c sha256_fraicheur_20261213_a.txt)
@@ -130,7 +132,7 @@ The caption of the [13 December report](results/fraicheur_20261213/index.html), 
 Example for one record, including the observation date and article version.
 
 <!-- citation -->
-Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0-rc8. LEGI, 2026-12-13, CGI, Annex II, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
+Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0-rc9. LEGI, 2026-12-13, CGI, Annex II, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
 <!-- /citation -->
 
 See [CITATION.cff](CITATION.cff) and [CONTRIBUTING.md](CONTRIBUTING.md).

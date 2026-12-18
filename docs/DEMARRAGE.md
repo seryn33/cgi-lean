@@ -42,7 +42,7 @@ Lisez les totaux vérifiés par SHA-256 en fin de sortie. En cas d’écart, con
 <!-- mesures -->
 | Résultat attendu | Temps | Disque |
 | --- | ---: | ---: |
-| Page · une fiche sur 273 | 0,017 s | 487,7 Kio |
+| Page · une fiche sur 273 | 0,017 s | 490,0 Kio |
 | [4 constats actifs](../examples/article.txt) | 0,048 s | 0,0 Mio |
 | [261 retenus au 13/12/2026 (208 actifs et 53 à vigueur différée), 8 corrigés depuis le 08/11/2026 et 4 écartés](../examples/compteurs.txt) | 0,048 s | 0,0 Mio |
 | [`CgiLean.Catalogue.hie_01_0002`](../examples/preuve.txt) | 13,591 s | 51,8 Mio |

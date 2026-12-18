@@ -1,9 +1,17 @@
 # Journal des versions
 
+## 1.0.0-rc9
+
+- Précision des réserves sur les deux références au CGI 297 : reprise par l’article L. 213-172 du CIBS au 01/01/2027, sans changement de statut.
+- Ajout du tableau des 44 occurrences liées à la loi n° 2025-127 : 41 résidus sans reprise établie, 3 indéterminés, sans changement de statut.
+
+- Harmonisation des libellés de la copie de travail et de l’édition distribuée. La copie remise pour relecture humaine est identifiée ; le retour humain reste en attente.
+- Ajout de l’acte d’abrogation de l’article 1599 quinquies du CGI aux fiches REF-01-0026 et REF-01-0027. Aucune substitution légale ni modification du statut de ces fiches.
+
 ## 1.0.0-rc8
 - Clarification du périmètre : 273 fiches, 261 retenues (208 actives, 53 à vigueur différée), 8 signaux disparus et 4 écartés. Le catalogue distingue le renvoi imprimé de sa substitution juridique. 114 occurrences relèvent des trois clauses examinées ; les reprises précises ne sont pas affirmées par défaut. Réserve sur les deux références au CGI 297.
 - Séparation du contrôle documentaire par des agents IA du projet et de la relecture humaine. Le bilan IA du 15 décembre a donné 14 renvois persistants, un écarté et 15 indéterminés. La passe matérielle sur l’autre échantillon donne 24 conformes, 4 écarts et 2 indéterminées. Aucun de ces résultats ne constitue un avis de juriste.
-- Réconciliation des deux PDF : le document soumis est distinct de l’échantillon historique ; le critère de relecture distingue identité, extrait, dates et qualification. La copie effectivement relue et son bilan seront indiqués lors de la diffusion.
+- Réconciliation des deux PDF : le document soumis est distinct de l’échantillon historique ; le critère de relecture distingue identité, extrait, dates et qualification. La copie remise pour relecture humaine est [RELECTURE-JURISTE-30.pdf](docs/echantillon/RELECTURE-JURISTE-30.pdf) (SHA-256 : e5873cc2cf05b15402cab36103b0e665f79b3a971a64bd39aec8cd2dcbb3e77c). Sur cette copie, le contrôle documentaire par IA a donné 24 fiches conformes, 4 écarts et 2 indéterminées ; il ne vaut pas avis de juriste. Le retour de la relecture humaine reste en attente.
 - Documentation des 94 théorèmes Calc et 106 Lint ; 245 énoncés distincts pour les 273 déclarations du catalogue. Documentation de l’environnement Python, vérification Lean, vérification d’intégrité et reconstruction complète séparées. Liens de licence et attributions actualisés.
 - Les essais de typage ne démontrent ni amélioration du nouveau guide ni justesse fiscale. Les clés restent distribuées pour reproduire les scores ; les règles concernées ne peuvent plus être réutilisées à l’aveugle. Calc reste à part, sans promesse de liquidation fiscale.
 
@@ -16,7 +24,7 @@ Le contrôle documentaire du 15 décembre 2026 par un agent IA du projet aboutit
 
 Sur les 273 fiches du [catalogue](catalogue/defauts.json), **261 constats sont retenus au 13/12/2026** (208 actifs et 53 à vigueur différée). Les autres fiches documentent 8 cas corrigés depuis le 08/11/2026 et 4 faux positifs écartés. Les réserves sur REF-01-0060 et REF-01-0165 restent visibles. L’[échantillon](docs/echantillon/ECHANTILLON-30.pdf) conserve ses 30 fiches, dont 29 retenues et une écartée (REF-01-0024).
 
-La citation, les éditions et l’archive B de cette version portaient l’étiquette `1.0.0-rc7base`.
+La citation, les éditions et l’archive de l’édition distribuée (option B) de cette version portaient l’étiquette `1.0.0-rc7base`.
 
 **En attente** · Les 20 explications en langage clair et le retour de la relecture humaine prévue sur Légifrance restent à recevoir. Le seuil est d’au moins 28/30 fiches conformes.
 <!-- /rc7 -->

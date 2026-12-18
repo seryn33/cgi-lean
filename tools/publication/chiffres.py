@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT))
 from tools.note.empreintes import TITRES
 from tools.publication import inserer_explications as revue
 
-VERSION = "1.0.0-rc8"
+VERSION = "1.0.0-rc9"
 NOTE = ROOT / "docs/note/chiffres.json"
 RESULTS = ROOT / "results"
 LOT = RESULTS / "fraicheur_20261213"
@@ -173,7 +173,7 @@ Le contrôle documentaire du 15 décembre 2026 par un agent IA du projet aboutit
 
 Sur les {cat['n']} fiches du [catalogue](catalogue/defauts.json), **{cat['maintenus']} constats sont retenus au {legi['date']}** ({statuts['actif']} actifs et {statuts['vigueur_differee']} à vigueur différée). Les autres fiches documentent {statuts['corrige_depuis']} cas corrigés depuis le {legi['origine']} et {statuts['ecarte']} faux positifs écartés. Les réserves sur {cat['reserves']['versions_introuvables'][0]} et {cat['reserves']['texte_incertain']} restent visibles. L’[échantillon](docs/echantillon/ECHANTILLON-30.pdf) conserve ses {selection['n']} fiches, dont {selection['maintenus']} retenues et une écartée ({cas['id']}).
 
-La citation, les éditions et l’archive B de cette version portaient l’étiquette `1.0.0-rc7base`.
+La citation, les éditions et l’archive de l’édition distribuée (option B) de cette version portaient l’étiquette `1.0.0-rc7base`.
 
 {relecture(True)}"""
 

@@ -1,5 +1,7 @@
 # CGI Lean
 
+[Qualifications documentaires liées à la loi de finances pour 2025](docs/QUALIFICATION-LOI-FINANCES-2025.md)
+
 [Démarrage rapide](docs/DEMARRAGE.md) · [Catalogue](catalogue/index.html) · [Glossaire](docs/GLOSSAIRE.md) · [English](README.en.md)
 
 CGI Lean signale des renvois et incohérences à vérifier à partir des états datés de la base LEGI. Lean vérifie des propriétés des données extraites, pas l’interprétation du droit. Ce projet ne constitue ni une validation juridique ni un simulateur fiscal.
@@ -113,13 +115,13 @@ La vérification locale exécute les tests Python, le test de détection de déc
 
 La légende du [bilan du 13 décembre](results/fraicheur_20261213/index.html), mise à jour le 16/12/2026, distingue les 265 signalements confirmés avant relecture des 261 retenus et des 4 écartés. Le [guide de reconstruction](docs/FRAICHEUR-LEGI.md#vérifier-le-bilan-sans-les-archives-legi) donne les SHA-256 complets. Lancez la commande qui correspond à votre copie depuis sa racine.
 
-**Dépôt de préparation.** Les listes historiques `results/sha256_fraicheur_20261213_a.txt` et `results/sha256_fraicheur_20261213_b.txt` conservent l’empreinte d’origine (`9599add4…`). Leur contrôle direct échoue sur cette seule page. Pour la page annotée (`6785cbc8…`), `tools/reconstruire.py` et la CI utilisent `docs/publication/BILAN.sha256`.
+**Copie de travail avant diffusion.** Les listes historiques `results/sha256_fraicheur_20261213_a.txt` et `results/sha256_fraicheur_20261213_b.txt` conservent l’empreinte d’origine (`9599add4…`). Leur contrôle direct échoue sur cette seule page. Pour la page annotée (`6785cbc8…`), `tools/reconstruire.py` et la CI utilisent `docs/publication/BILAN.sha256`.
 
 ```sh
 (cd results && shasum -a 256 -c ../docs/publication/BILAN.sha256)
 ```
 
-**Export public et archive B.** La même commande vérifie la page anonymisée grâce à l’empreinte de la copie livrée (`af5d62a5…`). Pour vérifier les 238 fichiers, page comprise, utilisez l’une des deux listes livrées.
+**Édition distribuée.** La même commande vérifie la page anonymisée grâce à l’empreinte de la copie livrée (`af5d62a5…`). Pour vérifier les 238 fichiers, page comprise, utilisez l’une des deux listes livrées.
 
 ```sh
 (cd results && shasum -a 256 -c sha256_fraicheur_20261213_a.txt)
@@ -130,7 +132,7 @@ La légende du [bilan du 13 décembre](results/fraicheur_20261213/index.html), m
 Exemple pour une fiche, avec la date du constat et la version de l’article.
 
 <!-- citation -->
-Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0-rc8. LEGI, 2026-12-13, annexe II du CGI, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
+Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0-rc9. LEGI, 2026-12-13, annexe II du CGI, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
 <!-- /citation -->
 
 Voir [CITATION.cff](CITATION.cff) et [CONTRIBUTING.md](CONTRIBUTING.md).

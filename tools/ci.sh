@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 # Contrôler aussi les licences de la source avant toute préparation de la copie.
 python3 -B tools/publication/chiffres.py --check
 (cd results && shasum -a 256 -c ../docs/publication/BILAN.sha256)
-# Dans le dépôt de préparation, vérifier la politique puis tester sa projection.
+# Dans la copie de travail avant diffusion, vérifier la politique puis tester sa projection.
 if [[ -f tools/publication/inventaire.py ]]; then
     python3 -B -m unittest discover -s tests -p test_inventaire.py
     python3 -B -m unittest discover -s tests -p test_archive_rc.py

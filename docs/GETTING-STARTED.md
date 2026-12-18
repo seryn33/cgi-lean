@@ -59,7 +59,7 @@ Check the final SHA-256 totals. If they differ, check archives and versions befo
 <!-- mesures -->
 | Expected result | Time | Disk |
 | --- | ---: | ---: |
-| Page · one record out of 273 | 0.017 s | 487.7 KiB |
+| Page · one record out of 273 | 0.017 s | 490.0 KiB |
 | [4 active findings](../examples/article.txt) | 0.048 s | 0.0 MiB |
 | [261 retained on 2026-12-13 (208 active and 53 with a future date), 8 corrected since 2026-11-08 and 4 excluded](../examples/compteurs.txt) | 0.048 s | 0.0 MiB |
 | [`CgiLean.Catalogue.hie_01_0002`](../examples/preuve.txt) | 13.591 s | 51.8 MiB |

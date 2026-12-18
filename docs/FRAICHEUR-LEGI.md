@@ -9,7 +9,7 @@ La légende de `results/fraicheur_20261213/index.html`, ajoutée le 15/12/2026 e
 | Page du bilan du 13/12/2026 | SHA-256 |
 | --- | --- |
 | Originale, avant la légende | `9599add40cf8057bd6911bce0cca4352202a548e6b3800f24b351cee8cced878` |
-| Annotée dans le dépôt de préparation | `6785cbc817287bb0a6f6748a86d3822b0ff39fe60455eb06e443d0ea942d6523` |
+| Annotée dans la copie de travail avant diffusion | `6785cbc817287bb0a6f6748a86d3822b0ff39fe60455eb06e443d0ea942d6523` |
 | Annotée et anonymisée dans l’export public | `af5d62a56e1be3a3aa841e53805da6d52c3cef51ae025348c12a201929bfa014` |
 
 Exécutez les commandes depuis la racine de la copie à vérifier.
@@ -20,13 +20,13 @@ Exécutez les commandes depuis la racine de la copie à vérifier.
 (cd results && shasum -a 256 -c ../docs/publication/BILAN.sha256)
 ```
 
-**Édition distribuée et archive B.** La commande ci-dessus vérifie aussi la page anonymisée. Lors de l’assemblage, l’export reporte son empreinte dans la copie de `BILAN.sha256`. Les deux listes livrées intègrent les empreintes des fichiers anonymisés fixées dans `docs/publication/REECRITURES.sha256`, qui reste dans le dépôt de préparation. Pour vérifier les 238 fichiers livrés, page comprise, utilisez l’une des listes de l’export.
+**Édition distribuée.** La commande ci-dessus vérifie aussi la page anonymisée. Lors de l’assemblage, l’export reporte son empreinte dans la copie de `BILAN.sha256`. Les deux listes livrées intègrent les empreintes des fichiers anonymisés fixées dans `docs/publication/REECRITURES.sha256`, qui reste dans la copie de travail avant diffusion. Pour vérifier les 238 fichiers livrés, page comprise, utilisez l’une des listes de l’export.
 
 ```sh
 (cd results && shasum -a 256 -c sha256_fraicheur_20261213_a.txt)
 ```
 
-**Dans les deux arbres**, ce test compare les deux listes et vérifie les 238 fichiers avec les mêmes empreintes que le rejeu. Dans le dépôt de préparation, il reconstitue aussi la page sans légende et vérifie son empreinte d’origine.
+**Dans les deux arbres**, ce test compare les deux listes et vérifie les 238 fichiers avec les mêmes empreintes que le rejeu. Dans la copie de travail avant diffusion, il reconstitue aussi la page sans légende et vérifie son empreinte d’origine.
 
 ```sh
 python3 -B -m unittest discover -s tests -p test_fraicheur_sorties.py -k test_deux_rejeux
