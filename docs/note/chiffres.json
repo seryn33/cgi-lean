@@ -1,7 +1,7 @@
 {
   "python": "python3",
   "publication": {
-    "version": "1.0.0-rc9",
+    "version": "1.0.0",
     "explications": 20,
     "seuil": 28,
     "substitution": 114,

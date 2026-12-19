@@ -67,6 +67,8 @@ Selon le [relevé historique](work_l4v31bis/README.md), aucune révision propos�
 L’accord strict exige la même étiquette principale. L’accord compatible accepte aussi un autre choix déclaré en cas d’ambiguïté. Le modèle de relecture et l’outil de typage appartiennent à la même famille de modèles et peuvent partager des erreurs. La marge est d’environ ± 9 points (moyenne arrondie des demi-largeurs des deux intervalles stricts séparés). La demi-largeur de l’intervalle du cumul est d’environ 6,8 points. Ces mesures portent sur l’accord entre lectures, sans valider la justesse juridique des constats. Voir la [synthèse des contrôles](results/controles_aveugles.json).
 <!-- /chiffres -->
 
+Le suivi interne L4 comptait 17 932 lectures directes sur les 17 932 règles principales de sa population figée. Ce total ne porte pas sur les 27 879 règles principales de l’édition. Le [relevé des corrections v30](results/rules_corrections_v30.json) compte 17 940 entrées directes, dont sept « hors prescription », d’où les 17 933 du décompte publié. L’origine exacte de l’écart d’une règle avec la population figée L4 n’est pas établie.
+
 Le [bilan LEGI](results/fraicheur_20261213/bilan.json) et le [tableau des changements](results/diff_fraicheur_20261213.csv) comparent les XML aux deux dates. « Corrigé depuis » signifie que le signal a disparu et qu'un acte explique le changement de version, y compris une abrogation. Le [registre historique](data/faults_final.json) utilise aussi un corpus distinct. Ses effectifs ne s'ajoutent pas à ceux du bilan. Le décompte des théorèmes porte sur `CgiLean/` et exclut le projet Lean autonome du bilan daté.
 
 ## Documents de relecture
@@ -111,6 +113,12 @@ tools/ci.sh
 
 La vérification locale exécute les tests Python, le test de détection de décalages entre les lots (v18) avec restauration de son fichier, `lake build`, l'audit des preuves, les mutations, le contrôle des documents et la recherche de données privées. Elle s'arrête sur erreur. Pour vérifier les guides, les chiffres, les licences des README, les renvois aux licences dans les éditions et le résumé de citation, lancer `python3 tools/publication/chiffres.py --check`. Sans `--check`, le script actualise leurs blocs calculés.
 
+### Rejeu Python sous Linux
+
+Les suites de tests Python ont été rejouées en 3.12.16 avec le mode natif. En 3.11.18 et 3.13.18, seuls les huit tests ciblés d’extraction et de seconde lecture ont été rejoués ici en mode natif. Le rejeu complet sur ces deux versions n’est pas établi pour cette édition.
+
+En 3.14.3, dans un environnement qui interdit la création de sockets `AF_UNIX`, ces tests parallèles échouent avant leur travail applicatif. [Python privilégie `forkserver` sous Linux à partir de 3.14](https://docs.python.org/3.14/library/multiprocessing.html#contexts-and-start-methods). Les huit tests ciblés passent sous `fork` imposé ; ce contrôle ne remplace pas une CI native avec `forkserver`. Les paquets du rejeu de référence sont épinglés pour Python 3.14.3 dans [requirements.txt](requirements.txt).
+
 ### Vérifier l’empreinte du bilan
 
 La légende du [bilan du 13 décembre](results/fraicheur_20261213/index.html), mise à jour le 16/12/2026, distingue les 265 signalements confirmés avant relecture des 261 retenus et des 4 écartés. Le [guide de reconstruction](docs/FRAICHEUR-LEGI.md#vérifier-le-bilan-sans-les-archives-legi) donne les SHA-256 complets. Lancez la commande qui correspond à votre copie depuis sa racine.
@@ -132,7 +140,7 @@ La légende du [bilan du 13 décembre](results/fraicheur_20261213/index.html), m
 Exemple pour une fiche, avec la date du constat et la version de l’article.
 
 <!-- citation -->
-Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0-rc9. LEGI, 2026-12-13, annexe II du CGI, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
+Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0. LEGI, 2026-12-13, annexe II du CGI, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
 <!-- /citation -->
 
 Voir [CITATION.cff](CITATION.cff) et [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -67,6 +67,8 @@ According to the [historical record](work_l4v31bis/README.md), none of the propo
 Strict agreement requires matching primary labels. Compatible agreement also counts a match on an alternative label for an ambiguous passage. The review and labelling tools belong to the same model family and may share errors. The margin is about ± 9 percentage points (the rounded mean of the half-widths of the two separate strict agreement intervals). The pooled interval has a half-width of about 6.8 percentage points. These figures describe agreement between readings and cannot establish legal accuracy. See the [blind check summary](results/controles_aveugles.json).
 <!-- /chiffres -->
 
+The internal L4 tracker counted 17,932 directly read rules out of the 17,932 main rules in its frozen population. Its denominator is not the 27,879 main rules of this edition. The [v30 correction record](results/rules_corrections_v30.json) counts 17,940 direct entries, seven of which are outside the scope of prescriptions, leaving the published 17,933. The exact source of the one-rule difference from the frozen L4 population has not been established.
+
 The [LEGI report](results/fraicheur_20261213/bilan.json) and [change table](results/diff_fraicheur_20261213.csv) compare the XML records at the two dates. “Since corrected” means the finding disappeared and a legal act explains the version change, including repeal. The [historical register](data/faults_final.json) also draws on a separate corpus. Its figures should be read separately. The theorem count covers `CgiLean/` and excludes the independent Lean project in the dated report.
 
 ## Review documents
@@ -111,6 +113,12 @@ tools/ci.sh
 
 Local checks run the Python tests, the check for shifts between batches (v18) with file restoration, `lake build`, the proof audit, mutation tests, document checks and a privacy scan. Any failure stops the run. Use `python3 tools/publication/chiffres.py --check` to check the guides, README figures, licences, licence references in the review documents and the citation abstract. Omit `--check` to refresh the generated sections.
 
+### Python checks on Linux
+
+The Python test suites were rerun under Python 3.12.16 with the default start method. Only the eight targeted extraction and second-review tests were rerun here with the defaults of Python 3.11.18 and 3.13.18. Neither version has a verified full rerun for this edition.
+
+On Python 3.14.3, in an environment that prohibits creation of `AF_UNIX` sockets, these parallel tests fail before running application work. [Python defaults to `forkserver` on Linux starting with 3.14](https://docs.python.org/3.14/library/multiprocessing.html#contexts-and-start-methods). The eight targeted tests pass with forced `fork`; this does not replace a native CI run with `forkserver`. The reference replay dependencies are pinned for Python 3.14.3 in [requirements.txt](requirements.txt).
+
 ### Verify the report checksum
 
 The caption of the [13 December report](results/fraicheur_20261213/index.html), updated on 16 December 2026, explains that the review retained 261 of the 265 confirmed findings and excluded 4. The [rebuild guide](docs/FRAICHEUR-LEGI.md#vérifier-le-bilan-sans-les-archives-legi) lists the full SHA-256 hashes. Run the command for your copy from its root directory.
@@ -132,7 +140,7 @@ The caption of the [13 December report](results/fraicheur_20261213/index.html), 
 Example for one record, including the observation date and article version.
 
 <!-- citation -->
-Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0-rc9. LEGI, 2026-12-13, CGI, Annex II, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
+Samuel De Queiroz (Prompt ID), *CGI Lean*, version 1.0.0. LEGI, 2026-12-13, CGI, Annex II, art. 286 I, `LEGIARTI000038668407`, `HIE-01-0002`.
 <!-- /citation -->
 
 See [CITATION.cff](CITATION.cff) and [CONTRIBUTING.md](CONTRIBUTING.md).

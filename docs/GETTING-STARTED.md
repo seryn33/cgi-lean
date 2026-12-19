@@ -46,6 +46,8 @@ In `source`, the three numbers give the observation date, the version start date
 
 At the end of the [expected output](../examples/preuve.txt), `#print axioms` lists the logical assumptions on which the proof depends. A dependency on `sorryAx` would indicate a claim accepted without proof. For this record, the list contains `propext`, `Classical.choice` and `Quot.sound`. This check requires no LEGI archives.
 
+For the tested Python versions and the difference between default and forced `fork` runs, see [Python checks on Linux](../README.en.md#python-checks-on-linux). Depending on the Python version, parallel checks on Linux require permission to create `AF_UNIX` sockets.
+
 ## Rebuild from LEGI
 
 Alongside Python and Lean, use a POSIX shell, `libarchive` and the [Python packages](../requirements.txt). Follow the [offline setup](../README.en.md#rebuild-the-dated-results). Keep the compressed base archive in `../legi/` and updates in `../legi/increments/` as listed in the [DILA manifest](publication/ARCHIVES.sha256). Allow 26 GiB free after copying, including a 25 GiB reserve. Use a fresh output directory.

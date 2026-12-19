@@ -15,7 +15,7 @@ sys.path.insert(0, str(ROOT))
 from tools.note.empreintes import TITRES
 from tools.publication import inserer_explications as revue
 
-VERSION = "1.0.0-rc9"
+VERSION = "1.0.0"
 NOTE = ROOT / "docs/note/chiffres.json"
 RESULTS = ROOT / "results"
 LOT = RESULTS / "fraicheur_20261213"

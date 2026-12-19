@@ -8,6 +8,6 @@ authors:
   - family-names: "De Queiroz"
     given-names: "Samuel"
     affiliation: "Prompt ID"
-version: "1.0.0-rc9"
+version: "1.0.0"
 repository-code: "https://github.com/seryn33/cgi-lean"
-date-released: 2026-12-18
+date-released: 2026-12-19

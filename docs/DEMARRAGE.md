@@ -29,6 +29,8 @@ Dans `source`, les trois nombres donnent le jour du constat, le début et la fin
 
 À la fin de la [sortie attendue](../examples/preuve.txt), `#print axioms` liste les hypothèses logiques dont dépend la preuve. Une dépendance à `sorryAx` signalerait une preuve admise. Pour cette fiche, la liste contient `propext`, `Classical.choice` et `Quot.sound`. Cette vérification se fait sans les archives LEGI.
 
+Pour choisir la version de Python et distinguer un test ordinaire d’un test sous `fork` imposé, voir le [relevé des vérifications Linux](../README.md#rejeu-python-sous-linux). Selon la version, les vérifications parallèles sous Linux nécessitent que les sockets `AF_UNIX` soient autorisées.
+
 ## Rejouer depuis LEGI
 
 En plus de Python et de Lean avec Lake, prévoyez un shell POSIX, `libarchive` et les [paquets Python](../requirements.txt). Suivez la [préparation hors ligne](../README.md#reconstruire-les-résultats-datés). Placez l’archive complète dans `../legi/` et les mises à jour compressées dans `../legi/increments/` selon la [liste DILA](publication/ARCHIVES.sha256). Prévoyez 26 Gio libres après copie, dont 25 Gio de réserve, et une destination neuve.

@@ -15,7 +15,7 @@ from tools.note import chiffres, editions, empreintes, produire
 from tools.publication import chiffres as publication
 
 ROOT = publication.ROOT
-VERSION = "1.0.0-rc9"
+VERSION = "1.0.0"
 
 
 class CoherencePublication(unittest.TestCase):

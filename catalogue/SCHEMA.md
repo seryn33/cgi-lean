@@ -173,9 +173,11 @@ python3 -B tools/catalogue_cibles.py --legi DOSSIER_LEGI
 ```
 
 
-## Annotations documentaires RC8 | RC8 documentary annotations
+## Annotations documentaires | Documentary annotations
 
-La RC8 ajoute les champs suivants :
+Une piste de concordance ne suffit pas à modifier une réserve. Le catalogue distingue le renvoi imprimé, la clause de substitution et la preuve d’une reprise du passage précis. A possible correspondence does not change a caveat: the printed reference, the substitution clause and evidence of the exact successor provision are separate.
+
+Le catalogue expose les champs suivants :
 - `acte_abrogation_cible`: objet ou null, composé de `nature`, `numero`, `article`, `url`, `date_effet` (null si non établie) et `preuve`. La date annoncée par l’acte et la fin affichée d’une version ne sont pas interchangeables.
 - `substitution_legale`: objet ou null : `acte`, `article`, `url`, `champ`, `date_effet_generale`, `niveau`, `cible_reprise` (objet ou null avec code, article, subdivision, URL, date et preuve si vérifiés). Dans cette édition, le seul niveau non nul est `clause_reperee_cible_a_verifier` et `cible_reprise` reste null. Un champ nul ne signifie jamais qu’il n’existe pas de reprise.
 - `url_cible` garde l’identifiant historique et indique à quelle date la version a été consultée si le lien est daté. `url_future` désigne séparément la version à venir. Un lien daté non relu est un candidat, pas une preuve.

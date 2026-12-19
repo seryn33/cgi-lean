@@ -1,12 +1,21 @@
 # Journal des versions
 
-## 1.0.0-rc9
+## 1.0.0
+
+La relecture humaine du document soumis est toujours en attente. Le contrôle documentaire par IA ne vaut pas avis de juriste ni validation fiscale.
 
 - Précision des réserves sur les deux références au CGI 297 : reprise par l’article L. 213-172 du CIBS au 01/01/2027, sans changement de statut.
 - Ajout du tableau des 44 occurrences liées à la loi n° 2025-127 : 41 résidus sans reprise établie, 3 indéterminés, sans changement de statut.
 
 - Harmonisation des libellés de la copie de travail et de l’édition distribuée. La copie remise pour relecture humaine est identifiée ; le retour humain reste en attente.
 - Ajout de l’acte d’abrogation de l’article 1599 quinquies du CGI aux fiches REF-01-0026 et REF-01-0027. Aucune substitution légale ni modification du statut de ces fiches.
+
+- Distinction entre la population figée du suivi L4 et celle de l’édition, avec le détail du passage de 17 940 entrées directes à 17 933 règles principales. Aucun statut ni compteur du catalogue ne change.
+- Clarification du schéma : une piste de concordance ne suffit pas à modifier une réserve ou à valider une reprise.
+
+## 1.0.0-rc9
+
+Publiée le 18 décembre 2026. La version conserve les statuts du catalogue et documente les réserves CGI 297, les occurrences liées à la loi de finances pour 2025 et deux actes d’abrogation. La relecture humaine reste en attente.
 
 ## 1.0.0-rc8
 - Clarification du périmètre : 273 fiches, 261 retenues (208 actives, 53 à vigueur différée), 8 signaux disparus et 4 écartés. Le catalogue distingue le renvoi imprimé de sa substitution juridique. 114 occurrences relèvent des trois clauses examinées ; les reprises précises ne sont pas affirmées par défaut. Réserve sur les deux références au CGI 297.
