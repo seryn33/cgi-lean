@@ -105,10 +105,10 @@ Les étiquettes de typage et les preuves de rc1 ont été conservées. Les contr
 
 | Mesure | Résultat |
 | --- | --- |
-| Typage [v30](results/rules_control_v30.json), [guide v7](work_l4v30/controle_aveugle/GUIDE_v7.txt), accord strict | 51/60 (85,0 %, IC à 95 % de Wilson de 73,9 à 91,9 %) |
-| Typage [v30](results/rules_control_v30.json), [guide v7](work_l4v30/controle_aveugle/GUIDE_v7.txt), accord compatible | 53/60 (88,3 %, IC à 95 % de Wilson de 77,8 à 94,2 %) |
-| Typage [v31](results/rules_control_v31.json), [guide v8](work_l4v31bis/controle_aveugle/GUIDE_v8.txt), accord strict | 48/60 (80,0 %, IC à 95 % de Wilson de 68,2 à 88,2 %) |
-| Typage [v31](results/rules_control_v31.json), [guide v8](work_l4v31bis/controle_aveugle/GUIDE_v8.txt), accord compatible | 50/60 (83,3 %, IC à 95 % de Wilson de 72,0 à 90,7 %) |
+| Typage [v30](results/rules_control_v30.json), [guide v7](archive/work_l4v/work_l4v30/controle_aveugle/GUIDE_v7.txt), accord strict | 51/60 (85,0 %, IC à 95 % de Wilson de 73,9 à 91,9 %) |
+| Typage [v30](results/rules_control_v30.json), [guide v7](archive/work_l4v/work_l4v30/controle_aveugle/GUIDE_v7.txt), accord compatible | 53/60 (88,3 %, IC à 95 % de Wilson de 77,8 à 94,2 %) |
+| Typage [v31](results/rules_control_v31.json), [guide v8](archive/work_l4v/work_l4v31bis/controle_aveugle/GUIDE_v8.txt), accord strict | 48/60 (80,0 %, IC à 95 % de Wilson de 68,2 à 88,2 %) |
+| Typage [v31](results/rules_control_v31.json), [guide v8](archive/work_l4v/work_l4v31bis/controle_aveugle/GUIDE_v8.txt), accord compatible | 50/60 (83,3 %, IC à 95 % de Wilson de 72,0 à 90,7 %) |
 | Cumul descriptif des deux tirages, accord strict | 99/120 (82,5 %, IC à 95 % de Wilson de 74,7 à 88,3 %) |
 
 Le typage donne **environ 80 à 85 % d’accord strict**. L’objectif de 90 % n’est pas atteint. Les étiquettes publiées ont été produites sous le guide v7. Un modèle de langage les a contrôlées à l’aveugle sous v7 en v30, puis sous le guide candidat v8 en v31 sur 60 règles nouvelles. Le guide v8 n’est pas intégré à cette version. Aucune révision proposée ne concerne les règles du tirage v31. Ces tirages distincts sous deux guides différents ne démontrent aucune amélioration due à v8.

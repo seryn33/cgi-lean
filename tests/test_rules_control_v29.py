@@ -16,7 +16,7 @@ class ControleV29(unittest.TestCase):
     version = 29
     guide = 6
     archives = ARCHIVES
-    fichiers = ("rules_direct.py", "rules_control_v29.py")
+    fichiers = ("rules_direct.py", "rules_control_v29.py", "rules_archives_l4.py")
     references = {"76": "OB"}
 
     def setUp(self):

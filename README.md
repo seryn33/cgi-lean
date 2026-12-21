@@ -1,8 +1,24 @@
 # CGI Lean
 
+Au **13 décembre 2026**, le catalogue retient **261 renvois cassés ou douteux** dans le CGI et ses annexes, repérés à partir des états datés de LEGI : **208 actifs et 53 à vigueur différée**, sur 273 fiches. Ce sont des constats documentaires, pas 261 conclusions sur le droit applicable.
+
+| Fiche | Renvoi | Ce qu’un fiscaliste doit vérifier |
+| --- | --- | --- |
+| `HIE-01-0002` | Annexe II, art. 286 I → CGI 302 D, abrogé | La cible recodifiée à consulter pour la comptabilité matières des entrepositaires vitivinicoles. Une clause de substitution existe ; la fiche n’établit pas à elle seule la disposition précise. |
+| `HIE-01-0029` | Annexe II, art. 371 A bis → CGI 1649 quater C, abrogé | Le texte sur l’assistance en matière de gestion cite encore l’ancienne base de l’agrément des centres. La lecture de ce cas ne modifie aucun signal OGA. |
+| `HIE-01-0107` | Annexe IV, art. 151 → CGI 1791, version liée terminée au 1er mai 2026 | Retrouver la disposition de sanction en cas de perte ou de détournement de tickets de jeu ; la fiche signale une clause de substitution sans trancher la cible précise. |
+
+**Ce que Lean contrôle.** Des vérifications mécanisées (`decide` et contrôles structurels sur des tables extraites de LEGI), pas des théorèmes mathématiques abstraits ni une formalisation de l’interprétation du droit.
+
+**Limites.** La relecture par un juriste fiscaliste est en attente. Ce projet ne constitue pas un avis juridique ni un simulateur fiscal. Les réserves explicites sur le CGI 297 et les qualifications réservées concernant les OGA sont maintenues.
+
+[Catalogue hors ligne](catalogue/index.html) · [CSV des fiches](catalogue/defauts.csv) · [Démarrage rapide](docs/DEMARRAGE.md) · [Méthode et réserves](#résultats) · [English](README.en.md)
+
+## Résultats
+
 [Qualifications documentaires liées à la loi de finances pour 2025](docs/QUALIFICATION-LOI-FINANCES-2025.md)
 
-[Démarrage rapide](docs/DEMARRAGE.md) · [Catalogue](catalogue/index.html) · [Glossaire](docs/GLOSSAIRE.md) · [English](README.en.md)
+[Démarrage rapide](docs/DEMARRAGE.md) · [Glossaire](docs/GLOSSAIRE.md)
 
 CGI Lean signale des renvois et incohérences à vérifier à partir des états datés de la base LEGI. Lean vérifie des propriétés des données extraites, pas l’interprétation du droit. Ce projet ne constitue ni une validation juridique ni un simulateur fiscal.
 
@@ -11,8 +27,6 @@ CGI Lean signale des renvois et incohérences à vérifier à partir des états 
 **Vérifier cette preuve sans les archives LEGI.** Avec Python et Lean déjà installés, lancez `python3 examples/preuve.py HIE-01-0002` à la racine du projet. Comparez la réponse à la [sortie attendue](examples/preuve.txt). Le [guide](docs/DEMARRAGE.md#vérifier-la-preuve) explique la portée du résultat.
 
 « Confirmé » signifie que le signal a passé les contrôles automatiques du bilan daté. Après la [relecture initiale des cibles](results/relecture_cibles_divergentes.json) et les vérifications complémentaires, le catalogue rectifie des attributions et écarte quatre faux positifs. On ignore la part des anomalies qui échappent au détecteur. Une preuve structurelle porte sur les données extraites. Elle ne tranche ni l’intention du législateur ni les conséquences fiscales. **Aucun fiscaliste n’a validé ces résultats. Ce travail ne constitue pas un avis juridique.**
-
-## Résultats
 
 Le bilan automatique du 13 décembre 2026 contient 265 confirmations sur 719 candidats ; ce chiffre précède la relecture. Le catalogue contient 273 fiches : 208 actives, 53 à vigueur différée, 8 dont le signal a disparu depuis le bilan précédent, et 4 écartées. Les 261 fiches retenues comptent 233 couples source–cible, 163 articles sources et 136 cibles distincts, clés formées avec le code et l’article. Ne pas additionner ces résultats au registre historique distinct. Une échéance future peut concerner la source ou la cible ; elle ne garantit pas la correction d’un renvoi.
 
@@ -39,7 +53,7 @@ Pour cette fiche, Lean vérifie aussi que la période fournie pour la cible couv
 
 Le **typage** classe chaque règle selon sa fonction, par exemple une obligation de déclarer ou une échéance. Les contrôles v30 et v31 comparent ces étiquettes à celles d’un modèle de langage qui relit les passages sans voir les réponses attendues. L’accord mesure la concordance des lectures. IC signifie « intervalle de confiance ».
 
-Les 944 déclarations de théorèmes se répartissent en Catalogue 273, R 236, T 152, Lint 106, Calc 94, S 62, N 18 et F 3. Après retrait des noms et normalisation des espaces, les 273 déclarations du catalogue contiennent 245 énoncés distincts et 28 répétitions. Ce décompte ne mesure ni la justesse juridique ni la couverture du CGI.
+Les 944 vérifications, comptées comme déclarations Lean, se répartissent en Catalogue 273, R 236, T 152, Lint 106, Calc 94, S 62, N 18 et F 3. Après retrait des noms et normalisation des espaces, les 273 déclarations du catalogue contiennent 245 énoncés distincts et 28 répétitions. Ce décompte ne mesure ni la justesse juridique ni la couverture du CGI.
 
 <!-- chiffres -->
 | Mesure | Résultat |
@@ -49,11 +63,11 @@ Les 944 déclarations de théorèmes se répartissent en Catalogue 273, R 236, T
 | Évolution du bilan depuis le 08/11/2026 | 273 confirmés au départ, 265 inchangés, 8 corrigés depuis, 0 nouveaux et 0 modifiés |
 | Registre historique distinct | 261 confirmés sur 706 candidats, dont 257 avec preuve structurelle |
 | [Catalogue après relecture](catalogue/index.html) · 273 fiches | **261 constats retenus au 13/12/2026** (208 actifs et 53 à vigueur différée), 8 corrigés depuis le 08/11/2026 et 4 écartés |
-| Projet Lean à la racine | 944 théorèmes |
-| Typage [v30](results/rules_control_v30.json), [guide v7](work_l4v30/controle_aveugle/GUIDE_v7.txt), accord strict | 51/60 (85,0 %, IC à 95 % de Wilson de 73,9 à 91,9 %) |
-| Typage [v30](results/rules_control_v30.json), [guide v7](work_l4v30/controle_aveugle/GUIDE_v7.txt), accord compatible | 53/60 (88,3 %, IC à 95 % de Wilson de 77,8 à 94,2 %) |
-| Typage [v31](results/rules_control_v31.json), [guide v8](work_l4v31bis/controle_aveugle/GUIDE_v8.txt), accord strict | 48/60 (80,0 %, IC à 95 % de Wilson de 68,2 à 88,2 %) |
-| Typage [v31](results/rules_control_v31.json), [guide v8](work_l4v31bis/controle_aveugle/GUIDE_v8.txt), accord compatible | 50/60 (83,3 %, IC à 95 % de Wilson de 72,0 à 90,7 %) |
+| Projet Lean à la racine | 944 déclarations Lean vérifiées |
+| Typage [v30](results/rules_control_v30.json), [guide v7](archive/work_l4v/work_l4v30/controle_aveugle/GUIDE_v7.txt), accord strict | 51/60 (85,0 %, IC à 95 % de Wilson de 73,9 à 91,9 %) |
+| Typage [v30](results/rules_control_v30.json), [guide v7](archive/work_l4v/work_l4v30/controle_aveugle/GUIDE_v7.txt), accord compatible | 53/60 (88,3 %, IC à 95 % de Wilson de 77,8 à 94,2 %) |
+| Typage [v31](results/rules_control_v31.json), [guide v8](archive/work_l4v/work_l4v31bis/controle_aveugle/GUIDE_v8.txt), accord strict | 48/60 (80,0 %, IC à 95 % de Wilson de 68,2 à 88,2 %) |
+| Typage [v31](results/rules_control_v31.json), [guide v8](archive/work_l4v/work_l4v31bis/controle_aveugle/GUIDE_v8.txt), accord compatible | 50/60 (83,3 %, IC à 95 % de Wilson de 72,0 à 90,7 %) |
 | Cumul descriptif des deux tirages, accord strict | 99/120 (82,5 %, IC à 95 % de Wilson de 74,7 à 88,3 %) |
 
 **Population des deux tirages.** Les [47 620 règles publiées](results/rules_corrections_v30.json) se répartissent en 27 879 règles principales, 9 635 éléments d’énumération et 10 106 lignes de barème. Chaque ligne de tableau reçoit automatiquement l’étiquette `bareme` hors grille. Un même barème peut compter plusieurs lignes.
@@ -62,7 +76,7 @@ Sur les 27 879 règles principales, [17 933 sont issues d’une lecture directe]
 
 Les règles classées selon le guide gardent leurs étiquettes v7. Un modèle de langage les a contrôlées à l’aveugle sous v7 en v30, puis sous le guide candidat v8 en v31 sur 60 règles nouvelles. Le guide v8 n’est pas intégré à cette version. Ces tirages distincts sous deux guides différents ne démontrent aucune amélioration due à v8.
 
-Selon le [relevé historique](work_l4v31bis/README.md), aucune révision proposée ne concernait les règles du tirage v31. Les 182 fichiers de clés archivés permettent de reproduire les scores de typage. Les règles concernées ne peuvent plus servir à un futur contrôle à l’aveugle. Ceci ne signifie pas que tous les autres fichiers expérimentaux sont distribués.
+Selon le [relevé historique](archive/work_l4v/work_l4v31bis/README.md), aucune révision proposée ne concernait les règles du tirage v31. Les 182 fichiers de clés archivés permettent de reproduire les scores de typage. Les règles concernées ne peuvent plus servir à un futur contrôle à l’aveugle. Ceci ne signifie pas que tous les autres fichiers expérimentaux sont distribués.
 
 L’accord strict exige la même étiquette principale. L’accord compatible accepte aussi un autre choix déclaré en cas d’ambiguïté. Le modèle de relecture et l’outil de typage appartiennent à la même famille de modèles et peuvent partager des erreurs. La marge est d’environ ± 9 points (moyenne arrondie des demi-largeurs des deux intervalles stricts séparés). La demi-largeur de l’intervalle du cumul est d’environ 6,8 points. Ces mesures portent sur l’accord entre lectures, sans valider la justesse juridique des constats. Voir la [synthèse des contrôles](results/controles_aveugles.json).
 <!-- /chiffres -->
@@ -103,7 +117,7 @@ tools/reconstruire.sh --legi ../legi --sortie ../reconstruction
 
 Le [rejeu](docs/FRAICHEUR-LEGI.md) vérifie les archives, reprend l'extraction et les contrôles, compile les preuves du lot daté puis vérifie les sorties de la [liste SHA-256 versionnée](results/sha256_fraicheur_20261213_a.txt) en tenant compte de la [légende du bilan](#vérifier-lempreinte-du-bilan). Il recalcule aussi les mesures v29, v30 et v31 et leur synthèse, vérifiées par [une liste distincte](results/sha256_controles_aveugles.txt). Les identifiants historiques, les annotations et les réponses archivées restent des entrées figées. Le rejeu ne refait pas ces lectures. Le script prépare lui-même la liste des mises à jour du catalogue. Sans `--sortie`, il écrit les fichiers vérifiés dans `results/`, `catalogue/` et `CgiLean/`.
 
-Les références Git citées dans les anciennes analyses identifient les étapes de développement. La livraison a son propre historique. Les lectures archivées permettent de recalculer les scores publiés. Les anciens essais de classification et de comparaison hors LEGI ne font pas partie de cette reconstruction.
+Les dossiers de travail sont conservés dans [les archives L4](archive/work_l4v/README.md). Les références Git citées dans les anciennes analyses identifient les étapes de développement. La livraison a son propre historique. Les lectures archivées permettent de recalculer les scores publiés. Les anciens essais de classification et de comparaison hors LEGI ne font pas partie de cette reconstruction.
 
 ## Vérifier
 
@@ -111,7 +125,7 @@ Les références Git citées dans les anciennes analyses identifient les étapes
 tools/ci.sh
 ```
 
-La vérification locale exécute les tests Python, le test de détection de décalages entre les lots (v18) avec restauration de son fichier, `lake build`, l'audit des preuves, les mutations, le contrôle des documents et la recherche de données privées. Elle s'arrête sur erreur. Pour vérifier les guides, les chiffres, les licences des README, les renvois aux licences dans les éditions et le résumé de citation, lancer `python3 tools/publication/chiffres.py --check`. Sans `--check`, le script actualise leurs blocs calculés.
+La vérification locale exécute les tests Python, le test de détection de décalages entre les lots (v18) dans une copie temporaire, `lake build`, l'audit des preuves, les mutations, le contrôle des documents et la recherche de données privées. Elle s'arrête sur erreur. Pour vérifier les guides, les chiffres, les licences des README, les renvois aux licences dans les éditions et le résumé de citation, lancer `python3 tools/publication/chiffres.py --check`. Sans `--check`, le script actualise leurs blocs calculés.
 
 ### Rejeu Python sous Linux
 

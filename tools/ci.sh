@@ -22,33 +22,16 @@ export PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 TZ=UTC
 (
     tmp=$(mktemp -d "$PWD/.ci.XXXXXXXX")
     export TMPDIR="$tmp"
-    v18=work_l4v18/detect_shift_v18_test.json
     mutations=results/mutation_results.json
     restaurer() {
-        if [[ -f "$tmp/v18" ]]; then cp -p "$tmp/v18" "$v18"; fi
         if [[ -f "$tmp/mutations" ]]; then cp -p "$tmp/mutations" "$mutations"; fi
         rm -rf -- "$tmp"
     }
     trap restaurer EXIT
     trap 'exit 1' HUP INT TERM
-    python3 -B -m unittest discover -s tests
-    python3 -B -m unittest discover -s tools
-    python3 -B -m unittest tools.note.test_note
+    python3 -B tools/rules_archives_l4.py --check
+    python3 -B tools/rules_archives_l4.py tools/rejeu_tests_l4.py
     python3 -B tools/note/empreintes.py
-    python3 -B -m unittest discover -s work_l4v18 -p 'test_detect_v18.py'
-    cp -p "$v18" "$tmp/v18"
-    python3 -B work_l4v18/test_detect_v18.py
-    python3 -B - "$v18" <<'PY'
-from pathlib import Path
-import json
-import sys
-doc = json.loads(Path(sys.argv[1]).read_bytes())
-mesure = {k: (d["detectes"], d["lots"]) for k, d in doc["sensibilite"].items()}
-if not all(doc[k] for k in ("lot21_avant", "lot21_zone1_seule", "lot21_zone2_seule")) or mesure != {
-        "15": (60, 75), "25": (71, 75), "40": (73, 74)}:
-    raise SystemExit("Écart du diagnostic v18 sur les lots v30")
-PY
-    cp -p "$tmp/v18" "$v18"
     lake build
     tools/audit.sh
     cp -p "$mutations" "$tmp/mutations"

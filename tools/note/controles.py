@@ -10,6 +10,7 @@ from pathlib import Path
 import re
 from statistics import NormalDist
 
+from tools.rules_archives_l4 import chemin
 from tools.rules_control_v31 import V30, V31, protocole
 
 TIRAGES = ((V30, "work_l4v30"), (V31, "work_l4v31bis"))
@@ -105,7 +106,7 @@ def _extraire(spec, resultat, correspondance):
 
 def extraire_tirages(root):
     return [_extraire(spec, root / f"results/rules_control_v{spec.version}.json",
-                      root / dossier / "correspondance_rang_regle.json")
+                      chemin(root, dossier) / "correspondance_rang_regle.json")
             for spec, dossier in TIRAGES]
 
 
@@ -133,7 +134,7 @@ def calculer(root: Path) -> dict:
     codes = None
     for extrait in tirages:
         ajouter_tirage(lignes, extrait)
-        guide = (root / extrait["source_guide"]).read_text(encoding="utf-8")
+        guide = chemin(root, extrait["source_guide"]).read_text(encoding="utf-8")
         ordre = re.findall(r"^Q\d+ ([A-Z]{2}) \|", guide, re.MULTILINE)
         if set(ordre) != set(protocole.CODES) or (codes is not None and ordre != codes):
             raise ValueError("Codes du guide et du protocole différents")

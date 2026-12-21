@@ -12,7 +12,12 @@
             compare aux lectures relues ; écrit results/rules_control_v28.json (refuse d'écraser ; vérifie empreintes).
   Le contrôle doit être lu par un lecteur séparé qui n'a jamais vu les étiquettes ; ce script ne type rien."""
 import json, sys, pathlib, random, re, collections, hashlib
-ROOT = pathlib.Path(__file__).resolve().parent.parent; W = ROOT/"work_l4v28"; A = W/"controle_aveugle"
+if __package__:
+    from .rules_archives_l4 import chemin
+else:
+    from rules_archives_l4 import chemin
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent; W = chemin(ROOT, "work_l4v28"); A = W/"controle_aveugle"
 CODES = dict(TX="taux", EX="exoneration", AS="assiette", RD="redevable", FG="fait_generateur", OB="obligation", DL="delai", PR="procedure", SA="sanction",
              DF="definition", RV="renvoi", RT="renvoi_texte", CD="condition", EF="effet", NR=None)
 LOTS = tuple(f"{i}" for i in range(38, 76)); SEED = 330421
@@ -110,7 +115,7 @@ def debut_phrase(ps, u, start, quote):
     avant = re.sub(r"\s+", " ", ps[u][:start]).strip()
     if len(avant) < 8 or LBL.fullmatch(avant + " ") or re.fullmatch(r"[IVXL\dA-Za-z°.)\- –]{1,8}", avant): return ""
     return avant if len(avant) <= 300 else "… " + avant[-300:].split(" ", 1)[-1]
-PRIOR = tuple(sorted(p.parent.name for p in ROOT.glob("work_l4v*/correspondance_rang_regle.json") if p.parent.name != "work_l4v28"))  # contrôles v12 à v27 (14 dossiers)
+PRIOR = tuple(sorted(p.parent.name for p in chemin(ROOT, "work_l4v28").parent.glob("work_l4v*/correspondance_rang_regle.json") if p.parent.name != "work_l4v28"))  # contrôles v12 à v27 (14 dossiers)
 def first():
     seen = set()
     for f in PRIOR:

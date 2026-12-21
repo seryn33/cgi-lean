@@ -21,6 +21,11 @@ if __package__:
 else:
     from rules_direct import CODES, key, marque
 
+if __package__:
+    from .rules_archives_l4 import chemin
+else:
+    from rules_archives_l4 import chemin
+
 ROOT = Path(__file__).resolve().parents[1]
 # Les numéros des répertoires ne suivent pas toujours ceux des mesures.
 # v14 à v19 sont archivés sous v15 à v20. v23 se trouve sous v23b.
@@ -86,7 +91,7 @@ def population(controle=V29):
     seen, records, hashes = set(), {}, {}
 
     def read(name):
-        data = (ROOT / name).read_bytes()
+        data = chemin(ROOT, name).read_bytes()
         hashes[name] = hashlib.sha256(data).hexdigest()
         return data
 

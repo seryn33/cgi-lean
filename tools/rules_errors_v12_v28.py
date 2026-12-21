@@ -10,6 +10,11 @@ import json
 from collections import Counter
 from pathlib import Path
 
+if __package__:
+    from .rules_archives_l4 import chemin as resoudre_archive
+else:
+    from rules_archives_l4 import chemin as resoudre_archive
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "results/rules_errors_v12_v28.json"
 # Le numéro du chantier diffère parfois de celui de la mesure.
@@ -88,7 +93,7 @@ PAGES = {12: [11, 15, 40, 50], 13: [4, 59], 15: [21],
 
 
 def lire(nom):
-    return json.loads((ROOT / nom).read_text(encoding="utf-8"))
+    return json.loads(resoudre_archive(ROOT, nom).read_text(encoding="utf-8"))
 
 
 def par_rang(groupes, rangs):

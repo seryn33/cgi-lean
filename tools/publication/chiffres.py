@@ -74,7 +74,7 @@ def mesures(fr):
         total += k
         effectif += controle["n"]
         libelle = "Typage" if fr else "Rule typing"
-        source = f'{synthese[version]["archive"]}/controle_aveugle/GUIDE_{guide}.txt'
+        source = f'archive/work_l4v/{synthese[version]["archive"]}/controle_aveugle/GUIDE_{guide}.txt'
         verifier((ROOT / source).is_file(), f"Guide archivé absent en {version}")
         titre = f"{libelle} [{version}](results/{nom}), [guide {guide}]({source})"
         lignes_typage.extend([f"| {titre}, accord strict | {strict} |",
@@ -99,7 +99,7 @@ def mesures(fr):
             f"sous le guide candidat v8 en v31 sur {controle['n']} règles nouvelles. "
             "Le guide v8 n’est pas intégré à cette version. Ces tirages distincts sous deux guides différents "
             "ne démontrent aucune amélioration due à v8.\n\n"
-            "Selon le [relevé historique](work_l4v31bis/README.md), aucune révision proposée ne concernait "
+            "Selon le [relevé historique](archive/work_l4v/work_l4v31bis/README.md), aucune révision proposée ne concernait "
             "les règles du tirage v31. Les 182 fichiers de clés archivés permettent de reproduire les scores de typage. "
             "Les règles concernées ne peuvent plus servir à un futur contrôle à l’aveugle. Ceci ne signifie pas que tous les autres fichiers expérimentaux sont distribués.\n\n"
             "L’accord strict exige la même étiquette principale. L’accord compatible accepte aussi un autre "
@@ -124,7 +124,7 @@ def mesures(fr):
             "A language model checked the labels blind under v7 in v30, then used candidate guide "
             f"v8 on {controle['n']} new rules in v31. This release does not adopt v8. Two different "
             "samples under different guides cannot establish that v8 improves typing.\n\n"
-            "According to the [historical record](work_l4v31bis/README.md), none of the proposed label "
+            "According to the [historical record](archive/work_l4v/work_l4v31bis/README.md), none of the proposed label "
             "changes concerned the v31 sample. The 182 archived key files allow the typing scores to be reproduced. "
             "Rules covered by those keys cannot be used in a future blind check. This does not imply that all other experimental files are distributed.\n\n"
             "Strict agreement requires matching primary labels. Compatible agreement also counts a match "
@@ -251,7 +251,7 @@ def chiffres(fr):
 | Bilan du {fin} avant relecture | {len(lot)} confirmés sur {apres['candidats']} candidats, dont {prouves} avec preuve structurelle |
 | Évolution du bilan depuis le {debut} | {initial} confirmés au départ, {statuts['inchangé']} inchangés, {statuts['corrigé_depuis']} corrigés depuis, {statuts['nouveau']} nouveaux et {statuts['modifié']} modifiés |
 | Registre historique distinct | {len(anciens)} confirmés sur {len(historique)} candidats, dont {preuves_historiques} avec preuve structurelle |
-{detail}| Projet Lean à la racine | {theoremes} théorèmes |
+{detail}| Projet Lean à la racine | {theoremes} déclarations Lean vérifiées |
 {typage}"""
     return f"""| Measure | Result |
 | --- | --- |
@@ -259,7 +259,7 @@ def chiffres(fr):
 | Report on {fin} before review | {len(lot)} confirmed out of {apres['candidats']} candidates, including {prouves} with a structural proof |
 | Changes in the report since {debut} | {initial} confirmed at baseline, {statuts['inchangé']} unchanged, {statuts['corrigé_depuis']} since corrected, {statuts['nouveau']} new and {statuts['modifié']} modified |
 | Separate historical register | {len(anciens)} confirmed out of {len(historique)} candidates, including {preuves_historiques} with a structural proof |
-{detail}| Root Lean project | {theoremes} theorems |
+{detail}| Root Lean project | {theoremes} checked Lean declarations |
 {typage}"""
 
 

@@ -1,8 +1,24 @@
 # CGI Lean
 
+On **13 December 2026**, the catalogue retained **261 broken or questionable cross-references** in the CGI and its annexes from dated LEGI snapshots: **208 active and 53 with a future effective date**, out of 273 records. These are documentary findings, not 261 conclusions about applicable law.
+
+| Record | Cross-reference | What a tax lawyer should check |
+| --- | --- | --- |
+| `HIE-01-0002` | Annex II, art. 286 I → CGI 302 D, repealed | Identify the recodified provision for wine warehousekeepers’ stock accounts. A substitution clause exists; the record does not establish the specific replacement by itself. |
+| `HIE-01-0029` | Annex II, art. 371 A bis → CGI 1649 quater C, repealed | The rule on management assistance still cites the former legal basis for the approval of these centres. This example does not change any OGA finding. |
+| `HIE-01-0107` | Annex IV, art. 151 → CGI 1791, linked version ended on 1 May 2026 | Identify the penalty provision for the loss or misappropriation of gaming tickets. The record notes a substitution clause without settling the precise replacement. |
+
+**What Lean checks.** Mechanised checks (`decide` and structural checks on tables extracted from LEGI), not abstract mathematical theorems or a formalisation of legal interpretation.
+
+**Limits.** Review by a tax lawyer is pending. This project is not legal advice or a tax calculator. The explicit caveats on CGI article 297 and the reserved OGA assessments remain in place.
+
+[Offline catalogue](catalogue/index.html) · [Catalogue CSV](catalogue/defauts.csv) · [Getting started](docs/GETTING-STARTED.md) · [Methods and caveats](#results) · [Français](README.md)
+
+## Results
+
 [Documentary assessments linked to the Finance Act for 2025](docs/QUALIFICATION-FINANCE-LAW-2025.md)
 
-[Getting started](docs/GETTING-STARTED.md) · [Catalogue](catalogue/index.html) · [Glossary](docs/GETTING-STARTED.md#key-terms) · [Français](README.md)
+[Getting started](docs/GETTING-STARTED.md) · [Glossary](docs/GETTING-STARTED.md#key-terms)
 
 CGI Lean flags cross-references and inconsistencies for review in dated LEGI snapshots. Lean verifies properties of the extracted data, not legal interpretation. This project is not a tax calculator or legal validation.
 
@@ -11,8 +27,6 @@ CGI Lean flags cross-references and inconsistencies for review in dated LEGI sna
 **Check this proof without the LEGI archives.** With Python and Lean installed, run `python3 examples/preuve.py HIE-01-0002` from the project root. Compare the result with the [expected output](examples/preuve.txt). The [guide](docs/GETTING-STARTED.md#check-the-proof) explains what the proof covers.
 
 “Confirmed” means the finding passed the automated checks in the dated report. Following the [initial target review](results/relecture_cibles_divergentes.json) and further checks, the catalogue corrects target assignments and excludes four false positives. The share of anomalies the detector misses is unknown. Structural proofs concern the extracted data. They cannot establish legislative intent or tax consequences. **No tax professional has validated these results. This project does not provide legal advice.**
-
-## Results
 
 The automated report for 13 December 2026 records 265 confirmations out of 719 candidates before review. The catalogue has 273 records: 208 active, 53 with a future change in legal status, 8 whose signal no longer appears in the later report, and 4 excluded. The 261 retained records represent 233 source–target pairs, 163 distinct source provisions and 136 distinct targets, keyed by code and provision. Do not add these counts to the separate historical register. A future date may apply to the source or the target; it does not by itself establish that a reference was corrected.
 
@@ -39,7 +53,7 @@ For this record, Lean also checks that the supplied target interval covers the s
 
 **Rule typing** classifies each rule by function, such as a filing obligation or a deadline. Checks v30 and v31 compare these labels with those of a language model that reads the passages without seeing the expected answers. Agreement measures how often readings match. CI stands for confidence interval.
 
-The 944 theorem declarations are split across Catalogue 273, R 236, T 152, Lint 106, Calc 94, S 62, N 18 and F 3. The 273 catalogue declarations contain 245 distinct statements after removing names and normalising spacing: 28 repeat a statement. This is not a measure of legal accuracy or coverage.
+The 944 checks, counted as Lean declarations, are split across Catalogue 273, R 236, T 152, Lint 106, Calc 94, S 62, N 18 and F 3. The 273 catalogue declarations contain 245 distinct statements after removing names and normalising spacing: 28 repeat a statement. This is not a measure of legal accuracy or coverage.
 
 <!-- chiffres -->
 | Measure | Result |
@@ -49,11 +63,11 @@ The 944 theorem declarations are split across Catalogue 273, R 236, T 152, Lint 
 | Changes in the report since 2026-11-08 | 273 confirmed at baseline, 265 unchanged, 8 since corrected, 0 new and 0 modified |
 | Separate historical register | 261 confirmed out of 706 candidates, including 257 with a structural proof |
 | [Catalogue after review](catalogue/index.html) · 273 records | **261 findings retained on 2026-12-13** (208 active and 53 with a future date), 8 corrected since 2026-11-08 and 4 excluded |
-| Root Lean project | 944 theorems |
-| Rule typing [v30](results/rules_control_v30.json), [guide v7](work_l4v30/controle_aveugle/GUIDE_v7.txt), strict agreement | 51/60 (85.0%, Wilson 95% CI 73.9% to 91.9%) |
-| Rule typing [v30](results/rules_control_v30.json), [guide v7](work_l4v30/controle_aveugle/GUIDE_v7.txt), compatible agreement | 53/60 (88.3%, Wilson 95% CI 77.8% to 94.2%) |
-| Rule typing [v31](results/rules_control_v31.json), [guide v8](work_l4v31bis/controle_aveugle/GUIDE_v8.txt), strict agreement | 48/60 (80.0%, Wilson 95% CI 68.2% to 88.2%) |
-| Rule typing [v31](results/rules_control_v31.json), [guide v8](work_l4v31bis/controle_aveugle/GUIDE_v8.txt), compatible agreement | 50/60 (83.3%, Wilson 95% CI 72.0% to 90.7%) |
+| Root Lean project | 944 checked Lean declarations |
+| Rule typing [v30](results/rules_control_v30.json), [guide v7](archive/work_l4v/work_l4v30/controle_aveugle/GUIDE_v7.txt), strict agreement | 51/60 (85.0%, Wilson 95% CI 73.9% to 91.9%) |
+| Rule typing [v30](results/rules_control_v30.json), [guide v7](archive/work_l4v/work_l4v30/controle_aveugle/GUIDE_v7.txt), compatible agreement | 53/60 (88.3%, Wilson 95% CI 77.8% to 94.2%) |
+| Rule typing [v31](results/rules_control_v31.json), [guide v8](archive/work_l4v/work_l4v31bis/controle_aveugle/GUIDE_v8.txt), strict agreement | 48/60 (80.0%, Wilson 95% CI 68.2% to 88.2%) |
+| Rule typing [v31](results/rules_control_v31.json), [guide v8](archive/work_l4v/work_l4v31bis/controle_aveugle/GUIDE_v8.txt), compatible agreement | 50/60 (83.3%, Wilson 95% CI 72.0% to 90.7%) |
 | Descriptive total across both samples, strict agreement | 99/120 (82.5%, Wilson 95% CI 74.7% to 88.3%) |
 
 **Sampling population.** The [47,620 published rules](results/rules_corrections_v30.json) comprise 27,879 main rules, 9,635 enumeration items and 10,106 table rows automatically labelled `bareme` outside the guide. One schedule may span several rows.
@@ -62,7 +76,7 @@ Of the 27,879 main rules, [17,933 were identified by direct reading](results/rul
 
 Rules classified using the guide retain their v7 labels. A language model checked the labels blind under v7 in v30, then used candidate guide v8 on 60 new rules in v31. This release does not adopt v8. Two different samples under different guides cannot establish that v8 improves typing.
 
-According to the [historical record](work_l4v31bis/README.md), none of the proposed label changes concerned the v31 sample. The 182 archived key files allow the typing scores to be reproduced. Rules covered by those keys cannot be used in a future blind check. This does not imply that all other experimental files are distributed.
+According to the [historical record](archive/work_l4v/work_l4v31bis/README.md), none of the proposed label changes concerned the v31 sample. The 182 archived key files allow the typing scores to be reproduced. Rules covered by those keys cannot be used in a future blind check. This does not imply that all other experimental files are distributed.
 
 Strict agreement requires matching primary labels. Compatible agreement also counts a match on an alternative label for an ambiguous passage. The review and labelling tools belong to the same model family and may share errors. The margin is about ± 9 percentage points (the rounded mean of the half-widths of the two separate strict agreement intervals). The pooled interval has a half-width of about 6.8 percentage points. These figures describe agreement between readings and cannot establish legal accuracy. See the [blind check summary](results/controles_aveugles.json).
 <!-- /chiffres -->
@@ -101,7 +115,7 @@ The rebuild requires a POSIX shell, Python 3.11 or later, the system library `li
 tools/reconstruire.sh --legi ../legi --sortie ../reconstruction
 ```
 
-The [rebuild](docs/FRAICHEUR-LEGI.md) verifies the archives, reruns extraction and checks, builds the dated proofs and checks the outputs in the [versioned SHA-256 list](results/sha256_fraicheur_20261213_a.txt), accounting for the [report caption](#verify-the-report-checksum). It also recalculates the v29, v30 and v31 assessments and the summary, verified against a [separate list](results/sha256_controles_aveugles.txt). Historical identifiers, annotations and archived answers remain fixed inputs. Rebuilding does not recreate past readings. The script builds the update list required by the catalogue. Omitting `--sortie` writes verified files to `results/`, `catalogue/` and `CgiLean/`.
+The [rebuild](docs/FRAICHEUR-LEGI.md) verifies the archives, reruns extraction and checks, builds the dated proofs and checks the outputs in the [versioned SHA-256 list](results/sha256_fraicheur_20261213_a.txt), accounting for the [report caption](#verify-the-report-checksum). It also recalculates the v29, v30 and v31 assessments and the summary, verified against a [separate list](results/sha256_controles_aveugles.txt). [The L4 archive](archive/work_l4v/README.md) preserves the working folders. Historical identifiers, annotations and archived answers remain fixed inputs. Rebuilding does not recreate past readings. The script builds the update list required by the catalogue. Omitting `--sortie` writes verified files to `results/`, `catalogue/` and `CgiLean/`.
 
 Git references in earlier analyses identify development stages. This distribution has its own history. Completed assessments can be checked using the included records. Earlier classification experiments and comparisons outside LEGI are outside the scope of this rebuild.
 
@@ -111,7 +125,7 @@ Git references in earlier analyses identify development stages. This distributio
 tools/ci.sh
 ```
 
-Local checks run the Python tests, the check for shifts between batches (v18) with file restoration, `lake build`, the proof audit, mutation tests, document checks and a privacy scan. Any failure stops the run. Use `python3 tools/publication/chiffres.py --check` to check the guides, README figures, licences, licence references in the review documents and the citation abstract. Omit `--check` to refresh the generated sections.
+Local checks run the Python tests, the check for shifts between batches (v18) in a disposable copy, `lake build`, the proof audit, mutation tests, document checks and a privacy scan. Any failure stops the run. Use `python3 tools/publication/chiffres.py --check` to check the guides, README figures, licences, licence references in the review documents and the citation abstract. Omit `--check` to refresh the generated sections.
 
 ### Python checks on Linux
 

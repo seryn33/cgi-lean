@@ -7,6 +7,7 @@ import argparse
 from collections import Counter
 import hashlib
 import json
+import os
 from pathlib import Path
 import subprocess
 import sys
@@ -17,6 +18,20 @@ sys.path.insert(0, str(ROOT))
 from tools.publication.chiffres import verifier_licences
 from tools.rules_control_v30 import V30, protocole
 from tools.rules_control_v31 import V31
+from tools import rules_archives_l4
+
+# Le calcul historique encode ses chemins d'origine dans les JSON contrôlés.
+# Conserver ces identifiants et calculer dans une copie jetable à l'ancien layout.
+if __name__ == "__main__" and os.environ.get("CGI_LEAN_REJEU_L4") != "1":
+    arguments = argparse.ArgumentParser(description=__doc__)
+    arguments.add_argument("--sortie", type=Path, default=ROOT / "results")
+    arguments.add_argument("--check", action="store_true")
+    options = arguments.parse_args()
+    commande = ["tools/publication/controles.py", "--sortie", str(options.sortie.resolve())]
+    if options.check:
+        commande.append("--check")
+    raise SystemExit(rules_archives_l4.rejouer(commande))
+
 from work_l4v30 import historique
 
 ARCHIVES = {**historique.ARCHIVES, 30: "30", 31: "31bis"}

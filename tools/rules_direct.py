@@ -8,7 +8,12 @@ data/rules_reading_guide_v2.txt), type prédit masqué, paquets de 10 contrôlé
   batch NAME N           : lot de production : les N premières règles (ordre du corpus) de la population figée ni lues ni tirées.
   ingest NAME OUT [ref]  : lit work_l4v9/NAME_labels.txt (ou NAME_ref_labels.txt), lignes « rang: E1 … E10 », paquets de 10 contrôlés ; écrit OUT."""
 import json, sys, pathlib, random, re, glob, hashlib
-ROOT = pathlib.Path(__file__).resolve().parent.parent; W = ROOT/"work_l4v9"; T = ROOT/"tools"
+if __package__:
+    from .rules_archives_l4 import chemin
+else:
+    from rules_archives_l4 import chemin
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent; W = chemin(ROOT, "work_l4v9"); T = ROOT/"tools"
 sys.path.insert(0, str(T))
 CODES = dict(TX="taux", EX="exoneration", AS="assiette", RD="redevable", FG="fait_generateur", OB="obligation", DL="delai", PR="procedure", SA="sanction",
              DF="definition", RV="renvoi", RT="renvoi_texte", CD="condition", EF="effet", NR=None)
@@ -21,7 +26,7 @@ def seen():
     for f in glob.glob(str(ROOT/"data/rules_sample_reading*.jsonl")) + [str(ROOT/"data/rules_reading_dev.jsonl"), str(ROOT/"data/rules_reading_nontype.jsonl")] + glob.glob(str(ROOT/"data/rules_reading_v7*.jsonl")):
         for l in open(f):
             d = json.loads(l); s.add((d["code"], d["article"], d["quote"][:80]))
-    for f in glob.glob(str(ROOT/"work_l4v7/*_keys.json")):
+    for f in glob.glob(str(chemin(ROOT, "work_l4v7/*_keys.json"))):
         for d in json.load(open(f)): s.add((d["code"], d["article"], d["quote"][:80]))
     return s
 def load():
@@ -77,7 +82,7 @@ def draw(seed, n, name):
     from rules_ml_common import Model
     from rules_v5_krx import KRX
     R, paras = load(); F, pop = frozen(); idx = {key(r): i for i, r in enumerate(R)}
-    M7 = Model(ROOT/"work_l4v9/rules_model_v7.json", "rules_prio_v7_c474944"); M6 = Model(ROOT/"work_l4v7/rules_model_v6.json")
+    M7 = Model(chemin(ROOT, "work_l4v9/rules_model_v7.json"), "rules_prio_v7_c474944"); M6 = Model(chemin(ROOT, "work_l4v7/rules_model_v6.json"))
     pick = random.Random(seed).sample(pop, n); keys = []
     for k, kk in enumerate(pick):
         r = R[idx[kk]]; assert r.get("basis") == "apprentissage"

@@ -7,12 +7,17 @@ secondaire lu. La mesure graine 2027 est déclarée invalide (décalage d'une é
 from functools import cache
 import json, pathlib, math, sys, collections
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
+if __package__:
+    from .rules_archives_l4 import chemin
+else:
+    from rules_archives_l4 import chemin
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 from rules_ml_common import Model
 from rules_v5_krx import KRX
 S = [json.loads(l) for l in open(ROOT/"data/rules_reading_v7_blind.jsonl")]
 M = Model(ROOT/"data/rules_model.json")
-M6 = Model(ROOT/"work_l4v7/rules_model_v6.json")
+M6 = Model(chemin(ROOT, "work_l4v7/rules_model_v6.json"))
 S2 = [json.loads(l) for l in open(ROOT/"data/rules_reading_v7_blind2.jsonl")] if (ROOT/"data/rules_reading_v7_blind2.jsonl").exists() else []
 def ic(k, n):
     p = k / n; z = 1.96; d = 1 + z * z / n; c = (p + z * z / (2 * n)) / d; h = z * math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d
@@ -35,7 +40,7 @@ def v7(o):
     return predict(M, o["quote"])
 res8 = None
 if S2:
-    res8 = dict(population=json.load(open(ROOT/"work_l4v7/blind2_meta.json"))["population"],
+    res8 = dict(population=json.load(open(chemin(ROOT, "work_l4v7/blind2_meta.json")))["population"],
                 v8=score(v7, S2), v7_meme_echantillon=score(lambda o: o["predicted_v6"], S2), v6_meme_echantillon=score(lambda o: predict(M6, o["quote"]), S2),
                 v5_meme_echantillon=score(lambda o: o["predicted_v5"], S2), lues_sans_regle=sum(1 for o in S2 if not o["carries_rule"]),
                 par_source_v8={s_: dict(n=sum(source(o["quote"]) == s_ for o in S2), correct=sum(source(o["quote"]) == s_ and v7(o) == o["read_kind"] for o in S2)) for s_ in ("priorite_guide_v2", "modele")},
@@ -53,8 +58,8 @@ pd = D9["lecture_directe"]["precision"] if D9 else 1.0
 C10 = json.load(open(ROOT/"results/rules_control_v10.json")) if (ROOT/"results/rules_control_v10.json").exists() else None
 conf = collections.Counter((o["read_kind"], v7(o)) for o in S if v7(o) != o["read_kind"]).most_common(8)
 old = json.load(open(ROOT/"results/rules_precision.json")) if (ROOT/"results/rules_precision.json").exists() else {}
-meta = json.load(open(ROOT/"work_l4v7/blind_meta.json"))
-res = dict(seed_31337=res8, seed_8191=json.load(open(ROOT/"work_l4v7/seed_8191_frozen.json")),
+meta = json.load(open(chemin(ROOT, "work_l4v7/blind_meta.json")))
+res = dict(seed_31337=res8, seed_8191=json.load(open(chemin(ROOT, "work_l4v7/seed_8191_frozen.json"))),
            cgi_annexes_main=dict(total=len(main), lues=lus, lues_directement=dir_, apprises=app, estimation_globale=round((lus + pd * dir_ + p * app) / len(main), 3),
                                  note_estimation="lectures v7 comptées justes ; lectures directes à la précision mesurée graine 60437 ; apprises à la précision v8 mesurée graine 31337",
                                  estimation_basse=round((lus + pd * dir_ + (D9["v8"]["precision"] if D9 else p) * app) / len(main), 3),
